@@ -1,0 +1,64 @@
+{
+  "extremeLine/same/exact/exact/hugeSign": {
+    "family": "extremeLine",
+    "seed": 348003,
+    "a": "LINESTRING (0 0,1.0907417805450707e+215 9.560823014654324e+214,5.453708902725354e+214 4.780411507327161e+214)",
+    "b": "",
+    "scale": 1,
+    "jvm": "0",
+    "scaled": "-1",
+    "wasmText": "0",
+    "wasmBinary": "0"
+  },
+  "extremeLine/same/exact/exact/tinySign": {
+    "family": "extremeLine",
+    "seed": 348005,
+    "a": "LINESTRING (0 0,6.421316452173056e-196 9.230642399998768e-196,3.210658226086528e-196 4.615321199999383e-196)",
+    "b": "",
+    "scale": 1,
+    "jvm": "0",
+    "scaled": "-1",
+    "wasmText": "0",
+    "wasmBinary": "0"
+  },
+  "halfGrid/same/exact/exact/intermediate": {
+    "family": "halfGrid",
+    "seed": 348004,
+    "a": "POINT (0.0177055 1)",
+    "b": "",
+    "scale": 1000000,
+    "jvm": "0.017706",
+    "wasmText": "0.017706",
+    "wasmBinary": "0.017706"
+  },
+  "largeGrid/same/exact/exact/intermediate": {
+    "family": "largeGrid",
+    "seed": 348002,
+    "a": "POINT (-26066667733.349377 1)",
+    "b": "",
+    "scale": 1000000,
+    "jvm": "-2.6066667733349377E10",
+    "wasmText": "-26066667733.349377",
+    "wasmBinary": "-26066667733.349377"
+  },
+  "largeGrid/same/exact/exact/longLimit": {
+    "family": "largeGrid",
+    "seed": 348003,
+    "a": "POINT (-1661024104717671700 1)",
+    "b": "",
+    "scale": -0.1,
+    "jvm": "-9.223372036854776E17",
+    "wasmText": "-922337203685477600",
+    "wasmBinary": "-922337203685477600"
+  },
+  "distance/same/oneUlp/oneUlp/ok": {
+    "family": "distance",
+    "seed": 348001,
+    "a": "POINT (4.350873992170434e-249 -3.416815435997015e-249)",
+    "b": "POINT (-3.8947909322865923e-249 -4.218787856007277e-249)",
+    "scale": 1,
+    "jvm": "8.284573000998785E-249",
+    "wasmText": "8.284573000998784e-249",
+    "wasmBinary": "8.284573000998784e-249"
+  }
+}

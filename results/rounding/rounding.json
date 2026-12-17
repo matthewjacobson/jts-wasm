@@ -1,0 +1,5197 @@
+{
+  "node": "v24.24.0",
+  "baseline": "0.19.0",
+  "version": "0.20.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "runs": [
+    {
+      "seed": 953101,
+      "trials": 100,
+      "families": {
+        "stars": {
+          "previous": {
+            "cases": 100,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.5643308870494365e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "current": {
+            "cases": 100,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.5643308870494365e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "improved": [],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": []
+        },
+        "fixedStars": {
+          "previous": {
+            "cases": 100,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 0.6537334318697318,
+            "maxAbsoluteAreaError": 2.3279665243899217
+          },
+          "current": {
+            "cases": 100,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 0.6537334318697318,
+            "maxAbsoluteAreaError": 2.3279665243899217
+          },
+          "improved": [],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": []
+        },
+        "translatedStars": {
+          "previous": {
+            "cases": 100,
+            "fallback": 5,
+            "mismatches": 5,
+            "meanAbsoluteAreaError": 2.560613832726995,
+            "maxAbsoluteAreaError": 11.471913282490277
+          },
+          "current": {
+            "cases": 100,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 2.428113832726994,
+            "maxAbsoluteAreaError": 11.471913282490277
+          },
+          "improved": [
+            953104,
+            953113,
+            953138,
+            953144,
+            953172
+          ],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": [
+            {
+              "seed": 953104,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "area": 27346.938352877532
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 3.563352877532452,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 2.594602877532452,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7304582210242643
+              }
+            },
+            {
+              "seed": 953113,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "area": 23731.13234034856
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 1.1801596514414996,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 1.0551596514414996,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.7227722772277048
+              }
+            },
+            {
+              "seed": 953138,
+              "expected": {
+                "holes": [
+                  0,
+                  8
+                ],
+                "area": 25198.790300458957
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  1,
+                  7
+                ],
+                "error": 0.5403004589570628,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  8
+                ],
+                "error": 0.1653004589570628,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.599999999999909
+              }
+            },
+            {
+              "seed": 953144,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 23059.394817845874
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 11.323932154125941,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 6.2926821541259415,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6821192052980223
+              }
+            },
+            {
+              "seed": 953172,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 20957.11935555326
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 9.213105553259084,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 2.4631055532590835,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.654292343387624
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 174201,
+      "trials": 300,
+      "families": {
+        "stars": {
+          "previous": {
+            "cases": 300,
+            "fallback": 1,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.746229827404022e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "current": {
+            "cases": 300,
+            "fallback": 1,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.746229827404022e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "improved": [],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": [
+            {
+              "seed": 174500,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 25470.04734582939
+              },
+              "previous": {
+                "holes": [
+                  8
+                ],
+                "error": 0,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 0,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            }
+          ]
+        },
+        "fixedStars": {
+          "previous": {
+            "cases": 300,
+            "fallback": 3,
+            "mismatches": 1,
+            "meanAbsoluteAreaError": 0.6905412268347207,
+            "maxAbsoluteAreaError": 2.554627488254482
+          },
+          "current": {
+            "cases": 300,
+            "fallback": 1,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 0.6919214351680542,
+            "maxAbsoluteAreaError": 2.554627488254482
+          },
+          "improved": [
+            174207
+          ],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": [
+            {
+              "seed": 174207,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 24213.705783018766
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 0.512423643765942,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.569064268765942,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5505617977523798
+              }
+            },
+            {
+              "seed": 174456,
+              "expected": {
+                "holes": [
+                  5
+                ],
+                "area": 26659.131667794554
+              },
+              "previous": {
+                "holes": [
+                  5
+                ],
+                "error": 0.09489470544576761,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  5
+                ],
+                "error": 0.4523165804457676,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.8000000000001819
+              }
+            },
+            {
+              "seed": 174500,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 25470.04734582939
+              },
+              "previous": {
+                "holes": [
+                  8
+                ],
+                "error": 0.06202917061091284,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 0.06202917061091284,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            }
+          ]
+        },
+        "translatedStars": {
+          "previous": {
+            "cases": 300,
+            "fallback": 25,
+            "mismatches": 18,
+            "meanAbsoluteAreaError": 2.5220504084495157,
+            "maxAbsoluteAreaError": 12.384175782233797
+          },
+          "current": {
+            "cases": 300,
+            "fallback": 1,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 2.48761284710957,
+            "maxAbsoluteAreaError": 12.384175782233797
+          },
+          "improved": [
+            174207,
+            174247,
+            174275,
+            174279,
+            174295,
+            174310,
+            174317,
+            174321,
+            174339,
+            174372,
+            174408,
+            174420,
+            174423,
+            174438,
+            174443,
+            174448,
+            174459,
+            174464
+          ],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": [
+            {
+              "seed": 174207,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 24213.705783018766
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 3.169216981234058,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 3.637966981234058,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6415094339622556
+              }
+            },
+            {
+              "seed": 174212,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "area": 22513.875690461216
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 1.1555595387835638,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 3.5006904612164362,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6711409395973078
+              }
+            },
+            {
+              "seed": 174247,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 25192.825731648376
+              },
+              "previous": {
+                "holes": [
+                  7
+                ],
+                "error": 6.32573164837595,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 1.9507316483759496,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.8387096774192742
+              }
+            },
+            {
+              "seed": 174275,
+              "expected": {
+                "holes": [
+                  6
+                ],
+                "area": 24877.49315646554
+              },
+              "previous": {
+                "holes": [
+                  5
+                ],
+                "error": 0.1806564655416878,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  6
+                ],
+                "error": 2.961906465541688,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5335689045937215
+              }
+            },
+            {
+              "seed": 174279,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 22943.65777939186
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 4.814029391858639,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 0.03277939185863943,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 4,
+                "maxErrorInSteps": 0.8571428571428896
+              }
+            },
+            {
+              "seed": 174284,
+              "expected": {
+                "holes": [
+                  7
+                ],
+                "area": 26074.76608907576
+              },
+              "previous": {
+                "holes": [
+                  7
+                ],
+                "error": 0.39016092423844384,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  7
+                ],
+                "error": 2.141089075761556,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.592233009708707
+              }
+            },
+            {
+              "seed": 174295,
+              "expected": {
+                "holes": [
+                  0,
+                  10
+                ],
+                "area": 26178.152025590138
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  11
+                ],
+                "error": 2.1520255901377823,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  10
+                ],
+                "error": 6.277025590137782,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5090909090913556
+              }
+            },
+            {
+              "seed": 174310,
+              "expected": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "area": 26027.000802591396
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 1.592947408604232,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 0.1258025913957681,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.599999999999909
+              }
+            },
+            {
+              "seed": 174317,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 25186.663885105205
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 1.7736148947951733,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 2.0548648947951733,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5051546391753163
+              }
+            },
+            {
+              "seed": 174320,
+              "expected": {
+                "holes": [
+                  10
+                ],
+                "area": 24295.94617984196
+              },
+              "previous": {
+                "holes": [
+                  10
+                ],
+                "error": 7.852429841961566,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  10
+                ],
+                "error": 8.164929841961566,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5636363636367605
+              }
+            },
+            {
+              "seed": 174321,
+              "expected": {
+                "holes": [
+                  7
+                ],
+                "area": 25886.285952339178
+              },
+              "previous": {
+                "holes": [
+                  6
+                ],
+                "error": 1.8702976608219615,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  7
+                ],
+                "error": 4.7859523391780385,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5172413793102351
+              }
+            },
+            {
+              "seed": 174339,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 25045.14962649563
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 4.037873504370509,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 2.506623504370509,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6744186046512368
+              }
+            },
+            {
+              "seed": 174369,
+              "expected": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "area": 25101.731472600837
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 0.13772260083715082,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 0.6689726008371508,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5676959619952413
+              }
+            },
+            {
+              "seed": 174372,
+              "expected": {
+                "holes": [
+                  7
+                ],
+                "area": 25815.865672998996
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "error": 5.9594229989961605,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  7
+                ],
+                "error": 3.7719229989961605,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5076923076921958
+              }
+            },
+            {
+              "seed": 174408,
+              "expected": {
+                "holes": [
+                  6
+                ],
+                "area": 26296.697653047653
+              },
+              "previous": {
+                "holes": [
+                  5
+                ],
+                "error": 3.416403047653148,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  6
+                ],
+                "error": 0.666403047653148,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.9135559921414824
+              }
+            },
+            {
+              "seed": 174420,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 24020.979270199416
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "error": 3.698020199415623,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 1.9480201994156232,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6393442622947987
+              }
+            },
+            {
+              "seed": 174423,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 21635.010165532894
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 0.22891553289446165,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 1.2289155328944616,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5733333333332666
+              }
+            },
+            {
+              "seed": 174438,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "area": 24401.475101032604
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 1.4751010326035612,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "error": 4.881351032603561,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6734693877551763
+              }
+            },
+            {
+              "seed": 174443,
+              "expected": {
+                "holes": [
+                  4
+                ],
+                "area": 25697.259602233076
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 1.0216477669237065,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  4
+                ],
+                "error": 0.6153977669237065,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7165354330709306
+              }
+            },
+            {
+              "seed": 174448,
+              "expected": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "area": 27295.085211463098
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "error": 0.3977114630979486,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 1.4147885369020514,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5174129353233639
+              }
+            },
+            {
+              "seed": 174456,
+              "expected": {
+                "holes": [
+                  5
+                ],
+                "area": 26659.131667794554
+              },
+              "previous": {
+                "holes": [
+                  5
+                ],
+                "error": 4.868332205445768,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  5
+                ],
+                "error": 0.1629177945542324,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.72413793103442
+              }
+            },
+            {
+              "seed": 174459,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "area": 25953.966280228287
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 0.8725302282873599,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 0.24753022828735993,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.8000000000001819
+              }
+            },
+            {
+              "seed": 174464,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "area": 25187.709077045107
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 3.259672954893176,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 0.8534229548931762,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5179340028694241
+              }
+            },
+            {
+              "seed": 174485,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 24025.715068652593
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 8.43381865259289,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 4.15256865259289,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5199999999999818
+              }
+            },
+            {
+              "seed": 174500,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 25470.04734582939
+              },
+              "previous": {
+                "holes": [
+                  8
+                ],
+                "error": 3.202654170610913,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 3.202654170610913,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 648201,
+      "trials": 500,
+      "families": {
+        "stars": {
+          "previous": {
+            "cases": 500,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.666194293648005e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "current": {
+            "cases": 500,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.666194293648005e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "improved": [],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": []
+        },
+        "fixedStars": {
+          "previous": {
+            "cases": 500,
+            "fallback": 4,
+            "mismatches": 2,
+            "meanAbsoluteAreaError": 0.6341932529819898,
+            "maxAbsoluteAreaError": 3.1266140871121024
+          },
+          "current": {
+            "cases": 500,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 0.6301919448988631,
+            "maxAbsoluteAreaError": 3.1266140871121024
+          },
+          "improved": [
+            648430,
+            648545
+          ],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": [
+            {
+              "seed": 648298,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 24525.395819355195
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.12628810519527178,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.6165224801952718,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5433070866138223
+              }
+            },
+            {
+              "seed": 648430,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 25796.300974604594
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 2.000193354593648,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 0.2716777295936481,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5128205128194168
+              }
+            },
+            {
+              "seed": 648545,
+              "expected": {
+                "holes": [
+                  4
+                ],
+                "area": 24604.90592297922
+              },
+              "previous": {
+                "holes": [
+                  5
+                ],
+                "error": 0.4651707707816968,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  4
+                ],
+                "error": 0.22623547921830323,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.574506283662231
+              }
+            },
+            {
+              "seed": 648583,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  9
+                ],
+                "area": 24343.05497748128
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  9
+                ],
+                "error": 0.863571231278911,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  9
+                ],
+                "error": 0.340133731278911,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5307917888567317
+              }
+            }
+          ]
+        },
+        "translatedStars": {
+          "previous": {
+            "cases": 500,
+            "fallback": 40,
+            "mismatches": 30,
+            "meanAbsoluteAreaError": 2.6694621299463472,
+            "maxAbsoluteAreaError": 10.742092616579612
+          },
+          "current": {
+            "cases": 500,
+            "fallback": 0,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 2.5737155726856558,
+            "maxAbsoluteAreaError": 10.61786908191425
+          },
+          "improved": [
+            648210,
+            648219,
+            648244,
+            648250,
+            648253,
+            648268,
+            648271,
+            648295,
+            648296,
+            648323,
+            648336,
+            648338,
+            648389,
+            648399,
+            648419,
+            648429,
+            648430,
+            648433,
+            648437,
+            648438,
+            648452,
+            648482,
+            648506,
+            648530,
+            648572,
+            648578,
+            648594,
+            648625,
+            648668,
+            648691
+          ],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": [
+            {
+              "seed": 648210,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "area": 23800.07263887473
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 4.271111125268362,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 3.4273611252683622,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.8363636363635578
+              }
+            },
+            {
+              "seed": 648215,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 25281.331618257635
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.36286825763454544,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 5.887131742365455,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5752212389379565
+              }
+            },
+            {
+              "seed": 648219,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  1
+                ],
+                "area": 22882.296782489648
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  1
+                ],
+                "error": 10.73446751035226,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  1
+                ],
+                "error": 4.95321751035226,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.573770491803316
+              }
+            },
+            {
+              "seed": 648244,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 22587.87183288711
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 1.8405828871109406,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.47191711288905935,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6666666666667425
+              }
+            },
+            {
+              "seed": 648250,
+              "expected": {
+                "holes": [
+                  14
+                ],
+                "area": 27198.944984176913
+              },
+              "previous": {
+                "holes": [
+                  13
+                ],
+                "error": 4.02376582308716,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  14
+                ],
+                "error": 4.55501582308716,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5384615384614335
+              }
+            },
+            {
+              "seed": 648253,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "area": 24839.3960825361
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 1.3648325360991294,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 3.1148325360991294,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.7041800643087299
+              }
+            },
+            {
+              "seed": 648268,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 25673.096545321132
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  8
+                ],
+                "error": 4.034045321131998,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 1.7159546788680018,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5789473684210407
+              }
+            },
+            {
+              "seed": 648271,
+              "expected": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "area": 25037.6446761626
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 9.386573837400647,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "error": 5.324073837400647,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.599999999999909
+              }
+            },
+            {
+              "seed": 648295,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 23370.771078962272
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 7.1148289622724405,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 4.5210789622724405,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.723502304147587
+              }
+            },
+            {
+              "seed": 648296,
+              "expected": {
+                "holes": [
+                  0,
+                  11
+                ],
+                "area": 25808.101195279607
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  10
+                ],
+                "error": 3.8199452796070545,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  11
+                ],
+                "error": 1.2425547203929455,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7771587743732198
+              }
+            },
+            {
+              "seed": 648323,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 23894.8458825616
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 1.4083825615998649,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 3.904117438400135,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5555555555556566
+              }
+            },
+            {
+              "seed": 648336,
+              "expected": {
+                "holes": [
+                  4
+                ],
+                "area": 24505.69997215725
+              },
+              "previous": {
+                "holes": [
+                  3
+                ],
+                "error": 6.6062221572501585,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  4
+                ],
+                "error": 1.5437221572501585,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5443037974682738
+              }
+            },
+            {
+              "seed": 648338,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  9
+                ],
+                "area": 24992.072453862664
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  8
+                ],
+                "error": 1.3337961373363214,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  9
+                ],
+                "error": 0.5525461373363214,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5789473684210407
+              }
+            },
+            {
+              "seed": 648389,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 24822.478697562805
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 3.947447562804882,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 5.166197562804882,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5812672176309661
+              }
+            },
+            {
+              "seed": 648399,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 23480.560320035776
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 0.5646799642236147,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.5603200357763853,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.525423728813621
+              }
+            },
+            {
+              "seed": 648401,
+              "expected": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "area": 24892.51808406037
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 4.143084060371621,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 4.111834060371621,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6862745098039795
+              }
+            },
+            {
+              "seed": 648412,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 22700.191348203014
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 2.1288482030140585,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 5.3475982030140585,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5
+              }
+            },
+            {
+              "seed": 648419,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 21908.65806463777
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 2.685685362230288,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 1.5330646377697121,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.8321678321678974
+              }
+            },
+            {
+              "seed": 648429,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 24679.41637239847
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 0.2913723984711396,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 1.4163723984711396,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.6118598382749951
+              }
+            },
+            {
+              "seed": 648430,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 25796.300974604594
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 6.261525395406352,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 1.605275395406352,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.7435897435898369
+              }
+            },
+            {
+              "seed": 648433,
+              "expected": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "area": 24700.034620611194
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  8
+                ],
+                "error": 2.6283706111935317,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "error": 1.1283706111935317,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5652173913042589
+              }
+            },
+            {
+              "seed": 648437,
+              "expected": {
+                "holes": [
+                  6
+                ],
+                "area": 26278.10901276923
+              },
+              "previous": {
+                "holes": [
+                  7
+                ],
+                "error": 3.7347372307704063,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  6
+                ],
+                "error": 3.1715127692295937,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6938775510204778
+              }
+            },
+            {
+              "seed": 648438,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "area": 27921.92031790773
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.32656790773035027,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 1.4515679077303503,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 4,
+                "maxErrorInSteps": 0.7961783439491228
+              }
+            },
+            {
+              "seed": 648452,
+              "expected": {
+                "holes": [
+                  0,
+                  11
+                ],
+                "area": 25809.36709261658
+              },
+              "previous": {
+                "holes": [
+                  11
+                ],
+                "error": 10.742092616579612,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  11
+                ],
+                "error": 3.023342616579612,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5025906735752415
+              }
+            },
+            {
+              "seed": 648482,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 27230.91062883176
+              },
+              "previous": {
+                "holes": [
+                  6
+                ],
+                "error": 2.308121168240177,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 3.464371168240177,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.8320610687023873
+              }
+            },
+            {
+              "seed": 648495,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 24577.376693958402
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 9.53294395840203,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 4.407943958402029,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5438225976768081
+              }
+            },
+            {
+              "seed": 648502,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "area": 23976.864299426146
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "error": 7.458049426146317,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "error": 4.364299426146317,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5517241379309326
+              }
+            },
+            {
+              "seed": 648506,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "area": 25593.55481576492
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 1.0701842350790685,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "error": 0.6798157649209315,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 3,
+                "maxErrorInSteps": 0.9389312977098143
+              }
+            },
+            {
+              "seed": 648510,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 23162.55895585339
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 7.472294146609784,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 2.8785441466097836,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.8292682926828547
+              }
+            },
+            {
+              "seed": 648527,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 22982.360344124187
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 2.1084058758133324,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 0.3915941241866676,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.599999999999909
+              }
+            },
+            {
+              "seed": 648529,
+              "expected": {
+                "holes": [
+                  9
+                ],
+                "area": 27708.734136973526
+              },
+              "previous": {
+                "holes": [
+                  9
+                ],
+                "error": 1.6716369735258922,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  9
+                ],
+                "error": 0.7971130264741078,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6086956521739921
+              }
+            },
+            {
+              "seed": 648530,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 22205.693806928535
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 1.9936930714648042,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.7124430714648042,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5324675324675354
+              }
+            },
+            {
+              "seed": 648532,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "area": 25743.94294708649
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "error": 2.932052913511143,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "error": 1.2445529135111428,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.652173913043498
+              }
+            },
+            {
+              "seed": 648572,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  12
+                ],
+                "area": 26148.33772689754
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  11
+                ],
+                "error": 4.849773102461768,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  12
+                ],
+                "error": 0.24397689753823215,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.6923076923076223
+              }
+            },
+            {
+              "seed": 648578,
+              "expected": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "area": 25890.039194297315
+              },
+              "previous": {
+                "holes": [
+                  6
+                ],
+                "error": 1.4454442973146797,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 1.8670557026853203,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5199999999999818
+              }
+            },
+            {
+              "seed": 648587,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 22564.85547798299
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 1.1132720170098764,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 7.675772017009876,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6607869742199455
+              }
+            },
+            {
+              "seed": 648594,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  10
+                ],
+                "area": 24443.3733447139
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  10
+                ],
+                "error": 6.185844713898405,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  10
+                ],
+                "error": 4.373344713898405,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5060034305317913
+              }
+            },
+            {
+              "seed": 648625,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 23690.611610991797
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 7.799110991796624,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.33036099179662415,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5142857142857338
+              }
+            },
+            {
+              "seed": 648668,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  8
+                ],
+                "area": 23460.19964296667
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  8
+                ],
+                "error": 1.0746429666687618,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  8
+                ],
+                "error": 5.487857033331238,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.6363636363637397
+              }
+            },
+            {
+              "seed": 648691,
+              "expected": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "area": 27634.448849266297
+              },
+              "previous": {
+                "holes": [
+                  7
+                ],
+                "error": 3.8324007337032526,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "error": 0.08240073370325263,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 3,
+                "maxErrorInSteps": 0.9424460431655461
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "seed": 357101,
+      "trials": 500,
+      "families": {
+        "stars": {
+          "previous": {
+            "cases": 500,
+            "fallback": 0,
+            "mismatches": 1,
+            "meanAbsoluteAreaError": 1.5133991837501537e-12,
+            "maxAbsoluteAreaError": 1.0913936421275139e-11
+          },
+          "current": {
+            "cases": 500,
+            "fallback": 0,
+            "mismatches": 1,
+            "meanAbsoluteAreaError": 1.5133991837501537e-12,
+            "maxAbsoluteAreaError": 1.0913936421275139e-11
+          },
+          "improved": [],
+          "regressed": [],
+          "remaining": [
+            357386
+          ],
+          "fallbacks": []
+        },
+        "fixedStars": {
+          "previous": {
+            "cases": 500,
+            "fallback": 6,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 0.6597084308395275,
+            "maxAbsoluteAreaError": 2.4797445091571717
+          },
+          "current": {
+            "cases": 500,
+            "fallback": 1,
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 0.6592616514121761,
+            "maxAbsoluteAreaError": 2.4797445091571717
+          },
+          "improved": [],
+          "regressed": [],
+          "remaining": [],
+          "fallbacks": [
+            {
+              "seed": 357159,
+              "expected": {
+                "holes": [
+                  0,
+                  3
+                ],
+                "area": 26441.653794580765
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  3
+                ],
+                "error": 0.7290179192350479,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  3
+                ],
+                "error": 0.7817522942350479,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5310344827585141
+              }
+            },
+            {
+              "seed": 357209,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "area": 23074.236255701308
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "error": 0.003978673692472512,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "error": 0.4043692986924725,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6956521739130039
+              }
+            },
+            {
+              "seed": 357256,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 23618.2912016054
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 2.029482855399692,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.8068266053996922,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7441860465114587
+              }
+            },
+            {
+              "seed": 357277,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "area": 22089.871460481838
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 0.7913823568378575,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 0.6597895181621425,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5454545454549589
+              }
+            },
+            {
+              "seed": 357386,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 24337.051301672564
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 0.11471395243643201,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 0.11471395243643201,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            },
+            {
+              "seed": 357554,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "area": 25236.49195369919
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 0.3146869258089282,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 0.9924213008089282,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5714285714284415
+              }
+            }
+          ]
+        },
+        "translatedStars": {
+          "previous": {
+            "cases": 500,
+            "fallback": 55,
+            "mismatches": 34,
+            "meanAbsoluteAreaError": 2.6613508493828135,
+            "maxAbsoluteAreaError": 12.073529213579604
+          },
+          "current": {
+            "cases": 500,
+            "fallback": 6,
+            "mismatches": 1,
+            "meanAbsoluteAreaError": 2.579205784698905,
+            "maxAbsoluteAreaError": 12.073529213579604
+          },
+          "improved": [
+            357103,
+            357110,
+            357137,
+            357162,
+            357163,
+            357201,
+            357203,
+            357209,
+            357212,
+            357227,
+            357236,
+            357246,
+            357268,
+            357330,
+            357337,
+            357354,
+            357355,
+            357359,
+            357380,
+            357383,
+            357391,
+            357440,
+            357446,
+            357471,
+            357478,
+            357516,
+            357524,
+            357548,
+            357551,
+            357552,
+            357557,
+            357597,
+            357600
+          ],
+          "regressed": [],
+          "remaining": [
+            357439
+          ],
+          "fallbacks": [
+            {
+              "seed": 357103,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "area": 23610.658833123212
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 4.966166876787611,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 0.2786668767876108,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5203094777563138
+              }
+            },
+            {
+              "seed": 357107,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 24532.408863899767
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 1.4036361002326885,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 0.9661361002326885,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5199999999999818
+              }
+            },
+            {
+              "seed": 357109,
+              "expected": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "area": 25138.788229581936
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.06947958193632076,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 0.06947958193632076,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            },
+            {
+              "seed": 357110,
+              "expected": {
+                "holes": [
+                  5
+                ],
+                "area": 23031.904121718337
+              },
+              "previous": {
+                "holes": [
+                  4
+                ],
+                "error": 0.060371718336682534,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  5
+                ],
+                "error": 1.0333782816633175,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.6363636363637397
+              }
+            },
+            {
+              "seed": 357122,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 25787.58697657781
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 9.024476577811583,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 4.649476577811583,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5136186770428139
+              }
+            },
+            {
+              "seed": 357133,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "area": 19930.37335253185
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "error": 5.8766474681506224,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "error": 4.7828974681506224,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5341614906831182
+              }
+            },
+            {
+              "seed": 357137,
+              "expected": {
+                "holes": [
+                  0,
+                  11
+                ],
+                "area": 23863.67779824277
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  10
+                ],
+                "error": 4.834048242770223,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  11
+                ],
+                "error": 0.6659517572297773,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5111111111111768
+              }
+            },
+            {
+              "seed": 357146,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "area": 23570.28356685644
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 7.408566856440302,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 6.283566856440302,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5932203389829738
+              }
+            },
+            {
+              "seed": 357162,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "area": 23605.582301297767
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  8
+                ],
+                "error": 2.323948702232883,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 5.542698702232883,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5555555555556566
+              }
+            },
+            {
+              "seed": 357163,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "area": 21901.045004293665
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 8.201254293664533,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 3.826254293664533,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.72413793103442
+              }
+            },
+            {
+              "seed": 357185,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 25500.299343425006
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 6.236843425005645,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 2.3881565749943547,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5
+              }
+            },
+            {
+              "seed": 357201,
+              "expected": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "area": 20263.4337782326
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 4.777528232600162,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 2.7775282326001616,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 3,
+                "maxErrorInSteps": 0.743842364531929
+              }
+            },
+            {
+              "seed": 357203,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "area": 24897.4520967127
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 1.2979032873008691,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 3.641653287300869,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.771428571428487
+              }
+            },
+            {
+              "seed": 357206,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "area": 22639.486261881113
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 2.6387381188869767,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 0.20123811888697674,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.8157894736841627
+              }
+            },
+            {
+              "seed": 357209,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "area": 23074.236255701308
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 1.3612557013075275,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "error": 0.04875570130752749,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6956521739130039
+              }
+            },
+            {
+              "seed": 357212,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 24310.24959645559
+              },
+              "previous": {
+                "holes": [
+                  9
+                ],
+                "error": 2.0933464555891987,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 2.9370964555891987,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.511450381679424
+              }
+            },
+            {
+              "seed": 357223,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  2
+                ],
+                "area": 22196.786321481297
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  2
+                ],
+                "error": 4.557428518703091,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  2
+                ],
+                "error": 0.963678518703091,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6238532110094184
+              }
+            },
+            {
+              "seed": 357227,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 25702.844956789006
+              },
+              "previous": {
+                "holes": [
+                  7
+                ],
+                "error": 0.4987932109943358,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 2.313706789005664,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.588571428571413
+              }
+            },
+            {
+              "seed": 357236,
+              "expected": {
+                "holes": [
+                  7
+                ],
+                "area": 24267.25191062998
+              },
+              "previous": {
+                "holes": [
+                  8
+                ],
+                "error": 0.6855893700194429,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  7
+                ],
+                "error": 2.283160629980557,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6585365853659368
+              }
+            },
+            {
+              "seed": 357246,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 24605.65335726401
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "error": 7.465857264010992,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 1.1533572640109924,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.736842105263122
+              }
+            },
+            {
+              "seed": 357268,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 27988.08751395082
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 8.118763950820721,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.9124860491792788,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 3,
+                "maxErrorInSteps": 0.8443935926773065
+              }
+            },
+            {
+              "seed": 357291,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "area": 23542.87334853407
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 0.029598534070828464,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 1.3454014659291715,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7391304347825098
+              }
+            },
+            {
+              "seed": 357308,
+              "expected": {
+                "holes": [
+                  0,
+                  2
+                ],
+                "area": 22582.95810435139
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  2
+                ],
+                "error": 2.8856456486100797,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  2
+                ],
+                "error": 1.6043956486100797,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6363636363637397
+              }
+            },
+            {
+              "seed": 357330,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 22734.249264359216
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 0.9382356407841144,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.7180143592158856,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.8571428571428896
+              }
+            },
+            {
+              "seed": 357332,
+              "expected": {
+                "holes": [
+                  12
+                ],
+                "area": 25088.83610458328
+              },
+              "previous": {
+                "holes": [
+                  12
+                ],
+                "error": 6.757645416721061,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  12
+                ],
+                "error": 3.9451454167210613,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5049504950495702
+              }
+            },
+            {
+              "seed": 357337,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 23944.175565804737
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 4.613065804736834,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 6.894315804736834,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6326530612245733
+              }
+            },
+            {
+              "seed": 357354,
+              "expected": {
+                "holes": [
+                  7
+                ],
+                "area": 24884.864030815897
+              },
+              "previous": {
+                "holes": [
+                  6
+                ],
+                "error": 2.770280815897422,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  7
+                ],
+                "error": 0.22971918410257786,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7876106194689783
+              }
+            },
+            {
+              "seed": 357355,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "area": 20408.692158428315
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 1.1609084283154516,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  2
+                ],
+                "error": 0.1515915716845484,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5199999999999818
+              }
+            },
+            {
+              "seed": 357359,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 25628.49630620204
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  3
+                ],
+                "error": 2.6911937979602953,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 1.8786937979602953,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.5315315315319822
+              }
+            },
+            {
+              "seed": 357373,
+              "expected": {
+                "holes": [
+                  6
+                ],
+                "area": 25178.213601766936
+              },
+              "previous": {
+                "holes": [
+                  6
+                ],
+                "error": 0.11985176693633548,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  6
+                ],
+                "error": 4.2863982330636645,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7142857142857792
+              }
+            },
+            {
+              "seed": 357378,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 23177.99401603614
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.3184839638597623,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 3.9747339638597623,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.6666666666667425
+              }
+            },
+            {
+              "seed": 357380,
+              "expected": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "area": 24886.742188521886
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  6
+                ],
+                "error": 0.882811478113581,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "error": 1.007811478113581,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7507082152974363
+              }
+            },
+            {
+              "seed": 357381,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 21964.24573957292
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 1.1832395729215932,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 3.651989572921593,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6363636363637397
+              }
+            },
+            {
+              "seed": 357383,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 22656.601604218602
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 2.132854218602006,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 0.6796457813979941,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6226415094340609
+              }
+            },
+            {
+              "seed": 357386,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 24337.051301672564
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 5.198698327436432,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 5.198698327436432,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            },
+            {
+              "seed": 357391,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "area": 26129.784385601244
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  7
+                ],
+                "error": 0.6906356012441393,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "error": 1.4718856012441393,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5890410958904795
+              }
+            },
+            {
+              "seed": 357399,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "area": 24694.86318755423
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 5.175687554230535,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  6
+                ],
+                "error": 1.1368124457694648,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6027397260274938
+              }
+            },
+            {
+              "seed": 357404,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "area": 21778.265482168794
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "error": 3.609517831206176,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  3
+                ],
+                "error": 4.859517831206176,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5683060109288363
+              }
+            },
+            {
+              "seed": 357439,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  4
+                ],
+                "area": 22499.88546110022
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 3.3229611002207093,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 3.3229611002207093,
+                "mismatch": true,
+                "fallback": true
+              },
+              "repair": null
+            },
+            {
+              "seed": 357440,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 24555.97804737856
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  3
+                ],
+                "error": 3.290547378561314,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 5.634297378561314,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7571428571427532
+              }
+            },
+            {
+              "seed": 357446,
+              "expected": {
+                "holes": [
+                  8
+                ],
+                "area": 28140.942423416975
+              },
+              "previous": {
+                "holes": [
+                  7
+                ],
+                "error": 1.8174234169746342,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  8
+                ],
+                "error": 0.5888265830253658,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6721311475412222
+              }
+            },
+            {
+              "seed": 357448,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "area": 23441.04227921358
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 12.073529213579604,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  3
+                ],
+                "error": 12.073529213579604,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            },
+            {
+              "seed": 357471,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "area": 24862.90869334623
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 4.564943346231303,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 4.846193346231303,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5798319327732315
+              }
+            },
+            {
+              "seed": 357478,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "area": 25961.6724061678
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  6
+                ],
+                "error": 0.765093832200364,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "error": 0.452593832200364,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5151515151515014
+              }
+            },
+            {
+              "seed": 357498,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 24289.23380751698
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 2.202557516979141,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 2.202557516979141,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            },
+            {
+              "seed": 357516,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 20803.787364392418
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 9.568614392417658,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 7.756114392417658,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.763157894736878
+              }
+            },
+            {
+              "seed": 357524,
+              "expected": {
+                "holes": [
+                  10
+                ],
+                "area": 26048.81299094664
+              },
+              "previous": {
+                "holes": [
+                  9
+                ],
+                "error": 2.218259053359361,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  10
+                ],
+                "error": 3.937009053359361,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6800000000000637
+              }
+            },
+            {
+              "seed": 357526,
+              "expected": {
+                "holes": [
+                  0,
+                  12
+                ],
+                "area": 24964.38900502339
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  12
+                ],
+                "error": 10.017244976610527,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  12
+                ],
+                "error": 6.892244976610527,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5636363636363058
+              }
+            },
+            {
+              "seed": 357548,
+              "expected": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "area": 24522.439046826246
+              },
+              "previous": {
+                "holes": [
+                  4
+                ],
+                "error": 5.24845317375366,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  4
+                ],
+                "error": 4.90470317375366,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.7184466019416504
+              }
+            },
+            {
+              "seed": 357551,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "area": 25759.039203818516
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  5
+                ],
+                "error": 8.695453818516398,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  5
+                ],
+                "error": 0.5392038185163983,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5744680851064459
+              }
+            },
+            {
+              "seed": 357552,
+              "expected": {
+                "holes": [
+                  6
+                ],
+                "area": 25214.979316157413
+              },
+              "previous": {
+                "holes": [
+                  5
+                ],
+                "error": 2.3644338425874594,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  6
+                ],
+                "error": 1.4894338425874594,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 2,
+                "maxErrorInSteps": 0.7129186602871869
+              }
+            },
+            {
+              "seed": 357557,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "area": 24638.168163798895
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 0.20683620110503398,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  5
+                ],
+                "error": 3.613086201105034,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 3,
+                "maxErrorInSteps": 0.7006802721089116
+              }
+            },
+            {
+              "seed": 357558,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "area": 22665.67676062156
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 7.698239378438302,
+                "mismatch": false,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  4
+                ],
+                "error": 7.698239378438302,
+                "mismatch": false,
+                "fallback": true
+              },
+              "repair": null
+            },
+            {
+              "seed": 357597,
+              "expected": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "area": 24384.780198135937
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  0,
+                  8
+                ],
+                "error": 3.0926981359370984,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  0,
+                  7
+                ],
+                "error": 2.2489481359370984,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.6794258373206503
+              }
+            },
+            {
+              "seed": 357600,
+              "expected": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "area": 25412.93360912278
+              },
+              "previous": {
+                "holes": [
+                  0,
+                  8
+                ],
+                "error": 0.47264087721850956,
+                "mismatch": true,
+                "fallback": true
+              },
+              "current": {
+                "holes": [
+                  0,
+                  7
+                ],
+                "error": 2.6523591227814904,
+                "mismatch": false,
+                "fallback": false
+              },
+              "repair": {
+                "changedOrdinates": 1,
+                "maxErrorInSteps": 0.5849056603774443
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

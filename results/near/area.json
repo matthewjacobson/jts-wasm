@@ -1,0 +1,30 @@
+{
+  "nearest": {
+    "tested": 6974,
+    "priorAreaError": 37482.51948782931,
+    "areaError": 31837.66712308977,
+    "improved": 3092,
+    "worse": 2091
+  },
+  "moved": {
+    "tested": 7909,
+    "priorAreaError": 58901.2980454092,
+    "areaError": 76436.50108793033,
+    "improved": 3172,
+    "worse": 3998
+  },
+  "refined": {
+    "tested": 77,
+    "priorAreaError": 702.6420978098322,
+    "areaError": 1059.8175013788932,
+    "improved": 22,
+    "worse": 51
+  },
+  "general": {
+    "tested": 40,
+    "priorAreaError": 221.25349991032635,
+    "areaError": 221.25349991032635,
+    "improved": 0,
+    "worse": 0
+  }
+}

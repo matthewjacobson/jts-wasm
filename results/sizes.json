@@ -1,0 +1,576 @@
+{
+  "node": "v24.24.0",
+  "baseline": {
+    "selected": [],
+    "raw": 835093,
+    "gzip": 289498,
+    "assets": [
+      {
+        "path": "index.js",
+        "raw": 415,
+        "gzip": 284
+      },
+      {
+        "path": "target/wasm/runtime.mjs",
+        "raw": 17549,
+        "gzip": 6062
+      },
+      {
+        "path": "target/wasm/jts.wasm",
+        "raw": 817129,
+        "gzip": 283152
+      }
+    ]
+  },
+  "rows": [
+    {
+      "name": "OverlayNG",
+      "isolatedRaw": 1461,
+      "isolatedGzip": -399,
+      "marginalRaw": 1461,
+      "marginalGzip": -399,
+      "totalRaw": 836554,
+      "totalGzip": 289099
+    },
+    {
+      "name": "OverlayNGRobust",
+      "isolatedRaw": 3216,
+      "isolatedGzip": 82,
+      "marginalRaw": 3202,
+      "marginalGzip": 373,
+      "totalRaw": 839756,
+      "totalGzip": 289472
+    },
+    {
+      "name": "GeometryFixer",
+      "isolatedRaw": 292,
+      "isolatedGzip": 28,
+      "marginalRaw": 288,
+      "marginalGzip": 47,
+      "totalRaw": 840044,
+      "totalGzip": 289519
+    },
+    {
+      "name": "CoverageSimplifier",
+      "isolatedRaw": 37012,
+      "isolatedGzip": 13785,
+      "marginalRaw": 37000,
+      "marginalGzip": 14137,
+      "totalRaw": 877044,
+      "totalGzip": 303656
+    },
+    {
+      "name": "CoverageValidator",
+      "isolatedRaw": 16554,
+      "isolatedGzip": 6116,
+      "marginalRaw": 15096,
+      "marginalGzip": 5148,
+      "totalRaw": 892140,
+      "totalGzip": 308804
+    },
+    {
+      "name": "STRtree",
+      "isolatedRaw": 3291,
+      "isolatedGzip": 1035,
+      "marginalRaw": 3085,
+      "marginalGzip": 1084,
+      "totalRaw": 895225,
+      "totalGzip": 309888
+    },
+    {
+      "name": "PreparedGeometry",
+      "isolatedRaw": 41683,
+      "isolatedGzip": 12661,
+      "marginalRaw": 43527,
+      "marginalGzip": 11637,
+      "totalRaw": 938752,
+      "totalGzip": 321525
+    },
+    {
+      "name": "ConcaveHull",
+      "isolatedRaw": 49248,
+      "isolatedGzip": 17038,
+      "marginalRaw": 45426,
+      "marginalGzip": 14340,
+      "totalRaw": 984178,
+      "totalGzip": 335865
+    },
+    {
+      "name": "RelateNG",
+      "isolatedRaw": 8570,
+      "isolatedGzip": 1986,
+      "marginalRaw": 677,
+      "marginalGzip": 9,
+      "totalRaw": 984855,
+      "totalGzip": 335874
+    }
+  ],
+  "builds": [
+    {
+      "selected": [],
+      "raw": 835093,
+      "gzip": 289498,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 817129,
+          "gzip": 283152
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG"
+      ],
+      "raw": 836554,
+      "gzip": 289099,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 818590,
+          "gzip": 282753
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNGRobust"
+      ],
+      "raw": 838309,
+      "gzip": 289580,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 820345,
+          "gzip": 283234
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust"
+      ],
+      "raw": 839756,
+      "gzip": 289472,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 821792,
+          "gzip": 283126
+        }
+      ]
+    },
+    {
+      "selected": [
+        "GeometryFixer"
+      ],
+      "raw": 835385,
+      "gzip": 289526,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 817421,
+          "gzip": 283180
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust",
+        "GeometryFixer"
+      ],
+      "raw": 840044,
+      "gzip": 289519,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 822080,
+          "gzip": 283173
+        }
+      ]
+    },
+    {
+      "selected": [
+        "CoverageSimplifier"
+      ],
+      "raw": 872105,
+      "gzip": 303283,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 567,
+          "gzip": 321
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 853989,
+          "gzip": 296900
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust",
+        "GeometryFixer",
+        "CoverageSimplifier"
+      ],
+      "raw": 877044,
+      "gzip": 303656,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 567,
+          "gzip": 321
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 858928,
+          "gzip": 297273
+        }
+      ]
+    },
+    {
+      "selected": [
+        "CoverageValidator"
+      ],
+      "raw": 851647,
+      "gzip": 295614,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 553,
+          "gzip": 319
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 833545,
+          "gzip": 289233
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust",
+        "GeometryFixer",
+        "CoverageSimplifier",
+        "CoverageValidator"
+      ],
+      "raw": 892140,
+      "gzip": 308804,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 705,
+          "gzip": 347
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 873886,
+          "gzip": 302395
+        }
+      ]
+    },
+    {
+      "selected": [
+        "STRtree"
+      ],
+      "raw": 838384,
+      "gzip": 290533,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 453,
+          "gzip": 298
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 820382,
+          "gzip": 284173
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust",
+        "GeometryFixer",
+        "CoverageSimplifier",
+        "CoverageValidator",
+        "STRtree"
+      ],
+      "raw": 895225,
+      "gzip": 309888,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 743,
+          "gzip": 364
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 876933,
+          "gzip": 303462
+        }
+      ]
+    },
+    {
+      "selected": [
+        "PreparedGeometry"
+      ],
+      "raw": 876776,
+      "gzip": 302159,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 858812,
+          "gzip": 295813
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust",
+        "GeometryFixer",
+        "CoverageSimplifier",
+        "CoverageValidator",
+        "STRtree",
+        "PreparedGeometry"
+      ],
+      "raw": 938752,
+      "gzip": 321525,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 743,
+          "gzip": 364
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 920460,
+          "gzip": 315099
+        }
+      ]
+    },
+    {
+      "selected": [
+        "ConcaveHull"
+      ],
+      "raw": 884341,
+      "gzip": 306536,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 866377,
+          "gzip": 300190
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust",
+        "GeometryFixer",
+        "CoverageSimplifier",
+        "CoverageValidator",
+        "STRtree",
+        "PreparedGeometry",
+        "ConcaveHull"
+      ],
+      "raw": 984178,
+      "gzip": 335865,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 743,
+          "gzip": 364
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 965886,
+          "gzip": 329439
+        }
+      ]
+    },
+    {
+      "selected": [
+        "RelateNG"
+      ],
+      "raw": 843663,
+      "gzip": 291484,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 415,
+          "gzip": 284
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 825699,
+          "gzip": 285138
+        }
+      ]
+    },
+    {
+      "selected": [
+        "OverlayNG",
+        "OverlayNGRobust",
+        "GeometryFixer",
+        "CoverageSimplifier",
+        "CoverageValidator",
+        "STRtree",
+        "PreparedGeometry",
+        "ConcaveHull",
+        "RelateNG"
+      ],
+      "raw": 984855,
+      "gzip": 335874,
+      "assets": [
+        {
+          "path": "index.js",
+          "raw": 743,
+          "gzip": 364
+        },
+        {
+          "path": "target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        },
+        {
+          "path": "target/wasm/jts.wasm",
+          "raw": 966563,
+          "gzip": 329448
+        }
+      ]
+    }
+  ]
+}

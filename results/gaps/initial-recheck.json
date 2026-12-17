@@ -1,0 +1,179 @@
+{
+  "node": "v24.24.0",
+  "baseline": "target/projection-gaps",
+  "candidate": ".",
+  "study": "gaps",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "workers": 3,
+  "jobs": [
+    [
+      "nearCopies",
+      18700000,
+      15000
+    ]
+  ],
+  "frames": {
+    "ordinary": {
+      "origin": 512,
+      "lattice": 8796093022208,
+      "steps": 8
+    },
+    "fixed": {
+      "origin": 512,
+      "lattice": 16,
+      "steps": 1,
+      "scale": 16
+    },
+    "translated": {
+      "origin": 1125899906842624,
+      "lattice": 4,
+      "steps": 1
+    }
+  },
+  "results": {
+    "nearCopies": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 6.096161087043583e-8,
+        "areaError": 6.096161087043583e-8,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 1,
+        "priorAreaError": 8523.754268561279,
+        "areaError": 8460.938561942057,
+        "areaBetter": 25,
+        "areaWorse": 1,
+        "changed": 26,
+        "newFlags": 0,
+        "resolved": 1,
+        "priorFlags": 1
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 14999,
+        "priorTopology": 0,
+        "priorContacts": 1,
+        "priorDistance": 0,
+        "priorAreaError": 39644.554665325144,
+        "areaError": 39199.428301330176,
+        "areaBetter": 50,
+        "areaWorse": 3,
+        "changed": 53,
+        "newFlags": 0,
+        "resolved": 1,
+        "priorFlags": 1
+      }
+    }
+  },
+  "total": {
+    "tested": 45000,
+    "errors": 0,
+    "invalid": 0,
+    "topology": 0,
+    "distance": 0,
+    "contacts": 0,
+    "flagged": 0,
+    "direct": 44999,
+    "priorTopology": 0,
+    "priorContacts": 1,
+    "priorDistance": 1,
+    "priorAreaError": 48168.30893394738,
+    "areaError": 47660.3668633332,
+    "areaBetter": 75,
+    "areaWorse": 4,
+    "changed": 79,
+    "newFlags": 0,
+    "resolved": 2,
+    "priorFlags": 2
+  },
+  "cases": [
+    {
+      "family": "nearCopies",
+      "seed": 18714614,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.1254715201321233,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 18726232,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.4477072158042574,
+        "missing": 4,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    }
+  ],
+  "seconds": 10.423205167
+}

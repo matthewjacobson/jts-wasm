@@ -1,0 +1,590 @@
+{
+  "start": 40000000,
+  "count": 10000,
+  "workers": 6,
+  "node": "v24.24.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "total": {
+    "tested": 30000,
+    "direct": 29974,
+    "changed": 17837,
+    "priorFlags": 2719,
+    "flagged": 26,
+    "newFlags": 0,
+    "priorErrors": 4,
+    "errors": 0,
+    "priorCounts": 2428,
+    "counts": 26,
+    "invalid": 0,
+    "contacts": 26,
+    "distance": 26,
+    "offGrid": 0,
+    "paired": 29996,
+    "priorArea": 1076036.7530916673,
+    "area": 838595.8787506059,
+    "better": 12586,
+    "worse": 4793
+  },
+  "results": {
+    "parity": {
+      "tenths": {
+        "tested": 10000,
+        "direct": 9987,
+        "changed": 6953,
+        "priorFlags": 1295,
+        "flagged": 13,
+        "newFlags": 0,
+        "priorErrors": 1,
+        "errors": 0,
+        "priorCounts": 1172,
+        "counts": 13,
+        "invalid": 0,
+        "contacts": 13,
+        "distance": 13,
+        "offGrid": 0,
+        "paired": 9999,
+        "priorArea": 525733.5490767529,
+        "area": 411293.79077155044,
+        "better": 4706,
+        "worse": 2052
+      },
+      "offset": {
+        "tested": 10000,
+        "direct": 9987,
+        "changed": 6953,
+        "priorFlags": 1295,
+        "flagged": 13,
+        "newFlags": 0,
+        "priorErrors": 3,
+        "errors": 0,
+        "priorCounts": 1156,
+        "counts": 13,
+        "invalid": 0,
+        "contacts": 13,
+        "distance": 13,
+        "offGrid": 0,
+        "paired": 9997,
+        "priorArea": 525992.4748380271,
+        "area": 411065.8004128282,
+        "better": 4693,
+        "worse": 2036
+      },
+      "fine": {
+        "tested": 10000,
+        "direct": 10000,
+        "changed": 3931,
+        "priorFlags": 129,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 100,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 10000,
+        "priorArea": 24310.729176887013,
+        "area": 16236.287566227173,
+        "better": 3187,
+        "worse": 705
+      }
+    }
+  },
+  "remaining": [
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40301440,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 7,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40301440,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 7,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40302276,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 14,
+        "contacts": 3,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40302276,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 14,
+        "contacts": 3,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40302820,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 18,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40302820,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 18,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40304542,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 17,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40304542,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 13,
+        "contacts": 2,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40305848,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 19,
+        "contacts": 3,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40305848,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 19,
+        "contacts": 3,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40306516,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 28,
+        "contacts": 2,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40306516,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 28,
+        "contacts": 2,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40306656,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 14,
+        "contacts": 3,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40306656,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 14,
+        "contacts": 3,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40307162,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 15,
+        "contacts": 2,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40307162,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 12,
+        "contacts": 1,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40312738,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 25,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40312738,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 25,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40316452,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 16,
+        "contacts": 2,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40316452,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 14,
+        "contacts": 3,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40317316,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 29,
+        "contacts": 5,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40317316,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 29,
+        "contacts": 5,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40317366,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 16,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40317366,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 16,
+        "contacts": 4,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 40318428,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 11,
+        "contacts": 1,
+        "offGrid": false
+      }
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 40318428,
+      "calls": 4,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 11,
+        "contacts": 1,
+        "offGrid": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Range · Service area planner</title>
+<style>/* styles */</style>
+</head>
+<body>
+<header>
+  <svg viewBox="0 0 40 40" width="37" height="37" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#5145df"/><g fill="none" stroke="white" stroke-width="2.3" stroke-linecap="round"><path d="M32 20A12 12 0 1 1 20 8" opacity=".65"/><path d="M27 20a7 7 0 1 1-7-7M20 20 30 10"/><circle cx="20" cy="20" r="2.6" fill="white"/></g></svg>
+  <strong class="brand">Range</strong><span id="tag">Service area planner</span>
+  <button class="plain" id="help" title="How Range works" aria-label="How Range works"><i data-icon="help"></i></button>
+  <button id="import" title="Import polygon GeoJSON"><i data-icon="upload"></i>Import<span class="wide"> GeoJSON</span></button>
+  <input type="file" hidden id="file" accept=".json,.geojson,application/geo+json,application/json">
+  <div class="pop"><button class="primary" id="export" aria-expanded="false" disabled><i data-icon="download"></i>Export<i data-icon="down"></i></button>
+    <div id="download" class="menu right" hidden><button id="geo">Clipped GeoJSON</button><button id="csv">Coverage CSV</button></div>
+  </div>
+</header>
+<main>
+  <aside>
+    <section class="settings">
+      <div class="row"><h1>Service area</h1><button class="link" id="reset" title="Restore starting center and radius"><i data-icon="reset"></i> Reset</button></div>
+      <label for="place">Center point</label>
+      <div class="pop">
+        <button id="place" aria-expanded="false"><i data-icon="pin"></i><span id="placeName">Loading…</span><i data-icon="down"></i></button>
+        <div id="locations" class="menu" hidden>
+          <input id="search" placeholder="City or latitude, longitude" aria-label="City or latitude, longitude" autocomplete="off">
+          <div id="choices"></div>
+        </div>
+      </div>
+      <div class="row radius"><label for="distance">Radius</label>
+        <div class="number"><input type="number" id="distance" value="350" min="0.1" max="1000" step="any"><select id="unit" aria-label="Distance unit"><option>mi</option><option>km</option></select></div>
+      </div>
+      <input type="range" id="slider" aria-label="Adjust radius" min="0" max="1000" value="350">
+      <div class="ends"><span id="min"></span><span id="max"></span></div>
+    </section>
+    <section class="summary" aria-live="polite">
+      <div><span>Covered area</span><strong id="area">—</strong><small id="areaUnit">mi²</small></div>
+      <div><span id="countLabel">States reached</span><strong id="count">—</strong></div>
+    </section>
+    <section class="breakdown">
+      <div class="row"><h2 id="heading">State coverage</h2>
+        <div class="pop"><button class="plain" id="sort" aria-label="Sort coverage" aria-expanded="false" title="Sort coverage"><i data-icon="sort"></i></button>
+          <div id="ordering" class="menu right" hidden><button data-sort="area">Covered area</button><button data-sort="share">Percent covered</button><button data-sort="name">Name</button></div>
+        </div>
+      </div>
+      <div class="colheads"><span id="regionLabel">State</span><span>Covered</span><span id="surface">Area (mi²)</span></div>
+      <div id="rows"></div>
+    </section>
+    <footer><span id="dot"></span><span id="status" role="status">Starting engine…</span><button id="credits" class="link">JTS Wasm</button></footer>
+  </aside>
+  <div id="map">
+    <canvas id="canvas" tabindex="0" aria-label="Service area map. Click to position the site. Drag to pan, scroll to zoom. Arrow keys move the site."></canvas>
+    <div class="pop" id="layers">
+      <button id="layer" aria-expanded="false"><i data-icon="layers"></i><span id="layerName">US states</span><i data-icon="down"></i></button>
+      <div class="menu" id="options" hidden>
+        <label><input type="checkbox" id="labels" checked> Region labels</label>
+        <label><input type="checkbox" id="boundary" checked> Radius outline</label>
+        <button id="restore">Restore US states</button>
+      </div>
+    </div>
+    <div class="tools">
+      <button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
+      <button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+      <button id="focus" title="Zoom to service area" aria-label="Zoom to service area"><i data-icon="focus"></i></button>
+      <button id="fit" title="Fit all regions" aria-label="Fit all regions"><i data-icon="fit"></i></button>
+    </div>
+    <div id="tip" hidden></div>
+    <div id="legend"><span class="swatch"></span>Covered<span class="swatch outside"></span>Outside radius</div>
+    <div id="hint"><i data-icon="cursor"></i> Click to move center <b>·</b> Drag to pan</div>
+    <div id="scale"></div>
+    <div id="loading">Loading map…</div>
+  </div>
+</main>
+<div id="toast" hidden role="alert"></div>
+<dialog id="info">
+  <div class="row"><h1>About Range</h1><button id="close" class="plain" aria-label="Close"><i data-icon="close"></i></button></div>
+  <p>Estimate how much of each region falls within a straight-line radius. Click the map or drag the center marker. Enter coordinates as latitude, longitude. Click a row to zoom to a region.</p>
+  <p>Import local GeoJSON polygons or multipolygons in longitude, latitude. Use regional data away from the dateline and poles. Files stay on this device.</p>
+  <p>The map uses a spherical equal-area projection and a 256-sided distance circle. Totals count overlaps once. Each row shows the percentage of that region covered. Exports contain per-region intersections.</p>
+  <p>US boundaries include the contiguous states and D.C. They come from JTS test data and are approximate. Areas are estimates, unsuitable for surveying or legal boundaries. Range does not estimate travel time.</p>
+  <details><summary>Engine and data notices</summary><pre id="notices"></pre></details>
+</dialog>
+<script type="module">/* code */</script>
+</body>
+</html>

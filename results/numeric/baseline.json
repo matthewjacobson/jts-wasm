@@ -1,0 +1,214 @@
+{
+  "version": "0.12.2",
+  "wasmSHA256": "7dd1432cafe38000e1308da0016d96fb29da38a35e3c601c243d7582b94998fe",
+  "referenceSHA256": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "node": "v24.24.0",
+  "seed": 348001,
+  "trials": 2000,
+  "families": {
+    "ordinary": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "decimal": {
+      "inputs": {
+        "changed": 45,
+        "same": 1955
+      },
+      "wkt": {
+        "coordinates": 45,
+        "exact": 1955
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "wide": {
+      "inputs": {
+        "same": 1908,
+        "changed": 92
+      },
+      "wkt": {
+        "exact": 1908,
+        "coordinates": 92
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "subnormal": {
+      "inputs": {
+        "same": 928,
+        "changed": 1072
+      },
+      "wkt": {
+        "exact": 928,
+        "coordinates": 1072
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "nearLine": {
+      "inputs": {
+        "same": 1979,
+        "changed": 21
+      },
+      "wkt": {
+        "exact": 1995,
+        "number": 5
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "extremeLine": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 498,
+        "hugeSign": 778,
+        "tinySign": 724
+      }
+    },
+    "nearEdges": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "largeEdges": {
+      "inputs": {
+        "same": 1842,
+        "changed": 158
+      },
+      "wkt": {
+        "exact": 1959,
+        "coordinates": 35,
+        "dimension": 6
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "crossing": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "halfGrid": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 1791,
+        "intermediate": 209
+      }
+    },
+    "largeGrid": {
+      "inputs": {
+        "same": 1973,
+        "changed": 27
+      },
+      "wkt": {
+        "exact": 1979,
+        "number": 21
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 494,
+        "intermediate": 916,
+        "longLimit": 590
+      }
+    },
+    "snapped": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "distance": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "oneUlp": 225,
+        "exact": 1775
+      },
+      "wkb": {
+        "oneUlp": 225,
+        "exact": 1775
+      },
+      "independent": {
+        "ok": 2000
+      }
+    }
+  },
+  "failures": 1415
+}

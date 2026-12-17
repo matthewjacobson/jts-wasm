@@ -1,0 +1,64 @@
+{
+  "version": "0.11.3-stock",
+  "node": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "count": 256,
+  "results": {
+    "decode": [
+      {
+        "collections": 14,
+        "bytesPerOperation": 2275890.3125
+      },
+      {
+        "collections": 14,
+        "bytesPerOperation": 2269419.96875
+      },
+      {
+        "collections": 14,
+        "bytesPerOperation": 2273725.625
+      }
+    ],
+    "stored": [
+      {
+        "collections": 8,
+        "bytesPerOperation": 610169
+      },
+      {
+        "collections": 5,
+        "bytesPerOperation": 609786.15625
+      },
+      {
+        "collections": 3,
+        "bytesPerOperation": 607229.28125
+      }
+    ],
+    "mixed": [
+      {
+        "collections": 13,
+        "bytesPerOperation": 786675.78125
+      },
+      {
+        "collections": 13,
+        "bytesPerOperation": 786602.03125
+      },
+      {
+        "collections": 13,
+        "bytesPerOperation": 786547.90625
+      }
+    ],
+    "scratch": [
+      {
+        "collections": 16,
+        "bytesPerOperation": 1048082.71875
+      },
+      {
+        "collections": 16,
+        "bytesPerOperation": 1048072.5
+      },
+      {
+        "collections": 16,
+        "bytesPerOperation": 1048060.78125
+      }
+    ]
+  }
+}

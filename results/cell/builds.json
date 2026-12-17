@@ -1,0 +1,62 @@
+{
+  "before": {
+    "bytes": 2913496,
+    "gzip": 850207,
+    "entrySha256": "a5550767c0612a836b94a81998681ce65cc877dadc605394c193aa42f0159ab7"
+  },
+  "area": {
+    "bytes": 2915093,
+    "gzip": 850639,
+    "entrySha256": "7b3f1dce5ec67e7d7c093099f1ce5b17c5016cf79078614a3df9f17aec5d92d8"
+  },
+  "search": {
+    "bytes": 2914660,
+    "gzip": 850632,
+    "entrySha256": "97058c62fc4ff6cb523f609eadd47364fb208722de5a0ca5e72408efe30e775b"
+  },
+  "pinch": {
+    "bytes": 2916257,
+    "gzip": 851038,
+    "entrySha256": "f656c6a8ca09b4c9453361436a9579b41a0f88fedb4902d6914b4d50308a0c9a"
+  },
+  "rings": {
+    "bytes": 2918355,
+    "gzip": 851629,
+    "entrySha256": "eb693dcd7ac4908bd248ac91b6767ae2317b5b43f4a8302c810a900bf3a2e3f6"
+  },
+  "gaps": {
+    "bytes": 2919910,
+    "gzip": 852108,
+    "entrySha256": "09f2cef38ebae7d4b9e75ca18a4fc995a944f95c670abe7b0df4e0706f8794ef"
+  },
+  "pinOnly": {
+    "bytes": 2919899,
+    "gzip": 852105,
+    "entrySha256": "16a2de5017143155402b215bc9390e530901f73c6c9bc7751b57af492bf4a048"
+  },
+  "initial": {
+    "bytes": 2921048,
+    "gzip": 852409,
+    "entrySha256": "4329f74f0cb359d54d72b402ec42b58d833dda02690b410799b3eb21bb6dc40a"
+  },
+  "expressions": {
+    "bytes": 2922171,
+    "gzip": 852725,
+    "entrySha256": "1a41d42a7890dfaa2feb85e68b74183ed3bc2d9a56f1f2092eae7cb2bc308f5a"
+  },
+  "xor": {
+    "bytes": 2929941,
+    "gzip": 854801,
+    "entrySha256": "0cd6be69d863a52d10dabeb34656c17a9eb028ae5ffc786bb2b13f4005505994"
+  },
+  "cell": {
+    "bytes": 2932733,
+    "gzip": 855641,
+    "entrySha256": "ab93926006f8e49e549bdc21e944f8457bf6e40ffbf7fe16618c38a7f8b92630"
+  },
+  "combined": {
+    "bytes": 2935277,
+    "gzip": 856342,
+    "entrySha256": "ae0fe730173781752170d6b4b9918c14dd9e5509733c37217e052b7fd8e8ad1a"
+  }
+}

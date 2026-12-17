@@ -1,0 +1,180 @@
+{
+  "start": 39000000,
+  "count": 2000,
+  "workers": 6,
+  "node": "v24.24.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "total": {
+    "tested": 12000,
+    "direct": 11999,
+    "changed": 12000,
+    "priorFlags": 2458,
+    "flagged": 1,
+    "newFlags": 0,
+    "priorErrors": 203,
+    "errors": 1,
+    "priorCounts": 790,
+    "counts": 0,
+    "invalid": 0,
+    "contacts": 0,
+    "distance": 0,
+    "offGrid": 0,
+    "paired": 11797,
+    "priorArea": 0.004109196034928431,
+    "area": 0.00408822960334021
+  },
+  "results": {
+    "restore": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 1,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 1,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 2000,
+        "priorArea": 0.000690082637447631,
+        "area": 0.000927964265429182
+      }
+    },
+    "majority": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 13,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 8,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1992,
+        "priorArea": 0.0007048357701933128,
+        "area": 0.0006675191898466437
+      }
+    },
+    "cut": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 1767,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 73,
+        "errors": 0,
+        "priorCounts": 752,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1927,
+        "priorArea": 0.0007381089990303735,
+        "area": 0.0007230988676383276
+      }
+    },
+    "parity": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 1999,
+        "changed": 2000,
+        "priorFlags": 636,
+        "flagged": 1,
+        "newFlags": 0,
+        "priorErrors": 109,
+        "errors": 1,
+        "priorCounts": 35,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1891,
+        "priorArea": 0.0011888349033277734,
+        "area": 0.0009961964514246802
+      }
+    },
+    "five": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 0,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 2000,
+        "priorArea": 1.8435457604937255e-9,
+        "area": 1.8435457604937255e-9
+      }
+    },
+    "six": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 41,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 13,
+        "errors": 0,
+        "priorCounts": 2,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1987,
+        "priorArea": 0.0007873318813835795,
+        "area": 0.0007734489854556159
+      }
+    }
+  },
+  "remaining": [
+    {
+      "name": "parity",
+      "frame": "geographic",
+      "seed": 39303176,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "after": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "calls": 2
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+[
+  {
+    "start": 953101,
+    "count": 100,
+    "inputs": 300,
+    "changed": 0,
+    "misses": 0,
+    "regressions": 0,
+    "cases": []
+  },
+  {
+    "start": 174201,
+    "count": 300,
+    "inputs": 900,
+    "changed": 0,
+    "misses": 0,
+    "regressions": 0,
+    "cases": []
+  },
+  {
+    "start": 648201,
+    "count": 500,
+    "inputs": 1500,
+    "changed": 0,
+    "misses": 0,
+    "regressions": 0,
+    "cases": []
+  },
+  {
+    "start": 357101,
+    "count": 500,
+    "inputs": 1500,
+    "changed": 6,
+    "misses": 0,
+    "regressions": 0,
+    "cases": [
+      {
+        "family": "translatedStars",
+        "seed": 357109,
+        "changed": true,
+        "expected": {
+          "holes": [
+            0,
+            5
+          ],
+          "area": 25138.788229581936
+        },
+        "before": {
+          "holes": [
+            0,
+            5
+          ],
+          "miss": false,
+          "areaError": 0.06947958193632076
+        },
+        "after": {
+          "holes": [
+            0,
+            5
+          ],
+          "miss": false,
+          "areaError": 2.4132295819363208
+        }
+      },
+      {
+        "family": "stars",
+        "seed": 357386,
+        "changed": true,
+        "expected": {
+          "holes": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "area": 24337.051301672564
+        },
+        "before": {
+          "holes": [
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "miss": true,
+          "areaError": 0
+        },
+        "after": {
+          "holes": [
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          "miss": false,
+          "areaError": 0
+        }
+      },
+      {
+        "family": "translatedStars",
+        "seed": 357404,
+        "changed": true,
+        "expected": {
+          "holes": [
+            0,
+            0,
+            3
+          ],
+          "area": 21778.265482168794
+        },
+        "before": {
+          "holes": [
+            0,
+            0,
+            3
+          ],
+          "miss": false,
+          "areaError": 4.859517831206176
+        },
+        "after": {
+          "holes": [
+            0,
+            0,
+            3
+          ],
+          "miss": false,
+          "areaError": 4.265767831206176
+        }
+      },
+      {
+        "family": "translatedStars",
+        "seed": 357439,
+        "changed": true,
+        "expected": {
+          "holes": [
+            0,
+            0,
+            4
+          ],
+          "area": 22499.88546110022
+        },
+        "before": {
+          "holes": [
+            0,
+            0,
+            0,
+            4
+          ],
+          "miss": true,
+          "areaError": 3.3229611002207093
+        },
+        "after": {
+          "holes": [
+            0,
+            0,
+            4
+          ],
+          "miss": false,
+          "areaError": 4.052038899779291
+        }
+      },
+      {
+        "family": "translatedStars",
+        "seed": 357448,
+        "changed": true,
+        "expected": {
+          "holes": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "area": 23441.04227921358
+        },
+        "before": {
+          "holes": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "miss": false,
+          "areaError": 12.073529213579604
+        },
+        "after": {
+          "holes": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "miss": false,
+          "areaError": 5.448529213579604
+        }
+      },
+      {
+        "family": "translatedStars",
+        "seed": 357558,
+        "changed": true,
+        "expected": {
+          "holes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "area": 22665.67676062156
+        },
+        "before": {
+          "holes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "miss": false,
+          "areaError": 7.698239378438302
+        },
+        "after": {
+          "holes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            4
+          ],
+          "miss": false,
+          "areaError": 4.979489378438302
+        }
+      }
+    ]
+  },
+  {
+    "start": 829101,
+    "count": 300,
+    "inputs": 900,
+    "changed": 1,
+    "misses": 0,
+    "regressions": 0,
+    "cases": [
+      {
+        "family": "translatedStars",
+        "seed": 829197,
+        "changed": true,
+        "expected": {
+          "holes": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "area": 23340.15380787247
+        },
+        "before": {
+          "holes": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "miss": false,
+          "areaError": 2.40869212753023
+        },
+        "after": {
+          "holes": [
+            0,
+            0,
+            0,
+            3
+          ],
+          "miss": false,
+          "areaError": 3.93994212753023
+        }
+      }
+    ]
+  }
+]

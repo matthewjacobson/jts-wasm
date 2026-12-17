@@ -1,0 +1,54 @@
+{
+  "previous": {
+    "offset": {
+      "count": 245,
+      "visits": 108373,
+      "maxVisits": 3292,
+      "maxDepth": 8,
+      "fallbacks": 245,
+      "errors": 1
+    },
+    "tenths": {
+      "count": 245,
+      "visits": 108373,
+      "maxVisits": 3292,
+      "maxDepth": 8,
+      "fallbacks": 245,
+      "errors": 1
+    },
+    "fine": {
+      "count": 32,
+      "visits": 5671,
+      "maxVisits": 513,
+      "maxDepth": 6,
+      "fallbacks": 32,
+      "errors": 0
+    }
+  },
+  "current": {
+    "offset": {
+      "count": 245,
+      "visits": 11895,
+      "maxVisits": 1653,
+      "maxDepth": 15,
+      "fallbacks": 2,
+      "errors": 0
+    },
+    "tenths": {
+      "count": 245,
+      "visits": 11895,
+      "maxVisits": 1653,
+      "maxDepth": 15,
+      "fallbacks": 2,
+      "errors": 0
+    },
+    "fine": {
+      "count": 32,
+      "visits": 350,
+      "maxVisits": 16,
+      "maxDepth": 5,
+      "fallbacks": 0,
+      "errors": 0
+    }
+  }
+}

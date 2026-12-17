@@ -1,0 +1,172 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -78,10 +78,7 @@
+     const factor=unit/step,joint=!!grid && (inputs.length===4 || !!trial?.factor)
+     // Start with the strict projection for every arity. Only a failed
+     // projection or an omitted cycle can trigger a finer joint search.
+-    if (trial) {
+-      trial.retry=true
+-      trial.data=data
+-    }
++    if (trial) trial.retry=true
+     // Axis-aligned subdivisions often need no rounding at all.
+     if (short && vertices.every(p=>Number.isInteger(p.u*factor)&&Number.isInteger(p.v*factor))) {
+       groups=reduced
+@@ -91,7 +88,7 @@
+       if (!vertices.some(p=>p.line)) return
+       for (const p of vertices) p.fixed=false
+       if (trial) groups=groups.map(group=>group.map(loop=>loop.slice()))
+-      if (!projectCycles(groups,factor,originalCount,{joint,trial,phase:2})) return
++      if (!projectCycles(groups,factor,originalCount,{joint,trial})) return
+     }
+   } else if (grid) return
+   const floating=!short && !coarse && !grid
+@@ -287,7 +284,7 @@
+ 
+ // All uses of a shared vertex refer to one grid assignment. Limit each
+ // movement to one cell per axis. Orientation signs use exact integers.
+-function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,trial,phase=1,proof}={}) {
++function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,trial}={}) {
+   const edges=[],cycles=[]
+   const outside=(p,i,j)=>merged?.get(p)?.some(q=>Math.abs(q.u*factor-i)>1||Math.abs(q.v*factor-j)>1)
+   for (const group of groups) for (const [k,loop] of group.entries()) {
+@@ -329,29 +326,6 @@
+     return Math.max(a.i,b.i)>=Math.min(c.i,d.i) && Math.max(c.i,d.i)>=Math.min(a.i,b.i) &&
+       Math.max(a.j,b.j)>=Math.min(c.j,d.j) && Math.max(c.j,d.j)>=Math.min(a.j,b.j) &&
+       crosses(a,b,c,d)
+-  }
+-  // Store conservative neighbors on the unchanged arrangement only.
+-  // All trial positions are within a cell of their unrounded endpoint.
+-  // A separated pair remains separated at every finer level.
+-  let neighbors
+-  if (trial && edges.length>48) {
+-    const data=trial.data.neighbors??=[]
+-    neighbors=data[phase]
+-    if (!neighbors || factor<neighbors.factor) {
+-      neighbors=data[phase]=[]
+-      neighbors.factor=factor
+-    }
+-  }
+-  function nearby(k,a,b) {
+-    const list=neighbors[k]=[],pad=2/neighbors.factor
+-    const lo=Math.min(a.u,b.u)-pad,hi=Math.max(a.u,b.u)+pad
+-    const bot=Math.min(a.v,b.v)-pad,top=Math.max(a.v,b.v)+pad
+-    for (let j=0;j<k;j++) {
+-      const c=edges[j][0],d=edges[j][1]
+-      if (c.u<lo&&d.u<lo||c.u>hi&&d.u>hi||c.v<bot&&d.v<bot||c.v>top&&d.v>top) continue
+-      list.push(j)
+-    }
+-    return list
+   }
+   let row,crossing
+   function conflict(moved,limit=0) {
+@@ -365,12 +339,8 @@
+       // Before the parent's first conflict only pairs incident on
+       // the moved vertex can have changed. Preserve the scan order.
+       const only=k<limit && a!==moved && b!==moved
+-      const list=!only && moved && neighbors && k>12 && (neighbors[k]??nearby(k,a,b))
+-      let index=0,j=only?start:list?list[0]:0
+-      while (j<k) {
++      for (let j=only?start:0;j<k;j=only?(edges[j][0]===moved?nextA[j]:nextB[j]):j+1) {
+         const c=edges[j][0],d=edges[j][1]
+-        if (only) j=c===moved?nextA[j]:nextB[j]
+-        else j=list?list[++index]:j+1
+         if (c.i<lo&&d.i<lo||c.i>hi&&d.i>hi||c.j<bot&&d.j<bot||c.j>top&&d.j>top) continue
+         // Moving the other ends cannot separate two coincident nodes.
+         if (joint) {
+@@ -452,14 +422,7 @@
+   // needed to explain it. An unrelated choice cannot repair this conflict.
+   function solve(depth,moved,limit) {
+     budget--
+-    // Edits such as supports and bends change the edge sequence.
+-    // Build a private list only once the branch is four moves deep.
+-    if (!neighbors && refine && depth===4 && edges.length>48) {
+-      neighbors=[]
+-      neighbors.factor=factor
+-    }
+     const points=conflict(moved,limit),stop=row
+-    if (proof && stop>proof.last) proof.last=stop
+     if (!points) return -1
+     const bit=1<<depth
+     // The depth cap alone proves nothing about a particular assignment.
+@@ -603,9 +566,7 @@
+       p.j=y
+     }
+   }
+-  // On the same grid the ordinary pass already tried the identical
+-  // nearest assignments. Reduced and full rings have separate bits.
+-  if (!protect && !(trial?.extend & phase) && solve(0)<0) {
++  if (!protect && solve(0)<0) {
+     if (!fine) balanceArea()
+     return true
+   }
+@@ -638,7 +599,7 @@
+ 
+   // Only this branch differs on the wider pass. Remember which
+   // grids actually reached it after failing the nearest search.
+-  if (trial?.factor && edges.length>48 && edges.length<=96) trial.wider|=phase
++  if (trial?.factor && edges.length>48 && edges.length<=96) trial.wider=true
+   if (fine || refine || edges.length>(trial?.extend?96:48)) {
+     // A final attempt can offset an off-grid intersection parallel to a
+     // grid line by one step. Never move source or fully aligned points.
+@@ -724,8 +685,7 @@
+       }
+     }
+   }
+-  const prefix=trial?.extend?{last:-1}:null
+-  if (projectCycles(groups,factor,originalCount,{refine:true,joint,merged,proof:prefix})) return true
++  if (projectCycles(groups,factor,originalCount,{refine:true,joint,merged})) return true
+   // Free junctions can use up the budget on a single ambiguous
+   // crossing. Retry with the previous nearest-cell pins and short tree.
+   if (merged) {
+@@ -817,10 +777,8 @@
+     // Slide one unshared turn along its incident edge. Its old site
+     // must remain within a cell of the new chord. This can retain a
+     // triangle even when two of its vertices round to the same corner.
+-    let left=12,offset=0
++    let left=12
+     for (const {loop} of cycles) {
+-      const start=offset
+-      offset+=loop.length
+       for (let k=0;k<loop.length;k++) {
+         const p=loop[k]
+         if (p.id<originalCount||counts.get(p)>1||merged?.has(p)||
+@@ -835,10 +793,6 @@
+           if (length<0.5) continue
+           const t=Math.min(0.5,1/length)
+           if (!left--) return false
+-          // A failed merged search saw only this prefix. A bend that
+-          // changes neither incident edge within it replays that same
+-          // failure under a smaller budget. Charge its retry slot.
+-          if (prefix && start+Math.min(k,(k+1)%loop.length)>prefix.last) continue
+           const b=loop[k]={u:p.u+t*dx,v:p.v+t*dy}
+           if (projectCycles(groups,factor,originalCount,{refine:true,joint,merged,bend:{a,b,p}})) return true
+           loop[k]=p
+--- a/overlay-sources.mjs
++++ b/overlay-sources.mjs
+@@ -51,14 +51,13 @@
+   function project(inputs,bits,adaptive) {
+     let result=smallRestore(api,inputs,x,y,grid,scale,bits,adaptive)
+     if (adaptive?.retry) {
+-      let best=Infinity
+-      const wider=[]
++      let best=Infinity,wider=0
+       function attempt(k,extend) {
+         const next=scale<0?scale/2**k:scale*2**k
+         if (!next || !Number.isFinite(next) || !Number.isFinite(1/next)) return
+         const model=new PrecisionModel(next),trial={factor:2**k,extend,plan:adaptive.plan}
+         const candidate=smallRestore(api,inputs,x,y,model,next,bits,trial)
+-        if (trial.wider) wider[k]=trial.wider
++        if (trial.wider) wider|=1<<k
+         if (candidate && trial.loss<best) {
+           result=candidate
+           best=trial.loss
+@@ -69,7 +68,7 @@
+       for (let k=1;k<=adaptive.limit && best;k++) attempt(k,false)
+       // The wider merge search can succeed on a coarser grid even
+       // when a finer one fails. Keep every allowed grid reachable.
+-      for (let k=adaptive.limit;k && best===Infinity;k--) if (wider[k]) attempt(k,wider[k])
++      for (let k=adaptive.limit;k && best===Infinity;k--) if (wider & (1<<k)) attempt(k,true)
+     }
+     return result
+   }

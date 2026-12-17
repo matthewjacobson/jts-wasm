@@ -1,0 +1,83 @@
+[
+  {
+    "version": "1.18.2",
+    "file": "jts-wasm-0.21.0-jts.1.18.2.tgz",
+    "sha256": "8a93ec0e5327646c5507a421a114a8ea27662e0b2bd5a8027b8f971768553f7a",
+    "browser": "chromium",
+    "engine": "151.0.7922.34",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.18.2",
+    "file": "jts-wasm-0.21.0-jts.1.18.2.tgz",
+    "sha256": "8a93ec0e5327646c5507a421a114a8ea27662e0b2bd5a8027b8f971768553f7a",
+    "browser": "firefox",
+    "engine": "153.0",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.18.2",
+    "file": "jts-wasm-0.21.0-jts.1.18.2.tgz",
+    "sha256": "8a93ec0e5327646c5507a421a114a8ea27662e0b2bd5a8027b8f971768553f7a",
+    "browser": "webkit",
+    "engine": "26.5",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.19.0",
+    "file": "jts-wasm-0.21.0-jts.1.19.0.tgz",
+    "sha256": "4b49d727c1a21934beb3f43a700e309ad1abc18c9b577ba63637beecd60bed4d",
+    "browser": "chromium",
+    "engine": "151.0.7922.34",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.19.0",
+    "file": "jts-wasm-0.21.0-jts.1.19.0.tgz",
+    "sha256": "4b49d727c1a21934beb3f43a700e309ad1abc18c9b577ba63637beecd60bed4d",
+    "browser": "firefox",
+    "engine": "153.0",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.19.0",
+    "file": "jts-wasm-0.21.0-jts.1.19.0.tgz",
+    "sha256": "4b49d727c1a21934beb3f43a700e309ad1abc18c9b577ba63637beecd60bed4d",
+    "browser": "webkit",
+    "engine": "26.5",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.20.0",
+    "file": "jts-wasm-0.21.0.tgz",
+    "sha256": "9778e043cc55254f93fcbe38a290d7dfe53533975d4c588d21e061f233598c30",
+    "browser": "chromium",
+    "engine": "151.0.7922.34",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.20.0",
+    "file": "jts-wasm-0.21.0.tgz",
+    "sha256": "9778e043cc55254f93fcbe38a290d7dfe53533975d4c588d21e061f233598c30",
+    "browser": "firefox",
+    "engine": "153.0",
+    "worker": true,
+    "pool": true
+  },
+  {
+    "version": "1.20.0",
+    "file": "jts-wasm-0.21.0.tgz",
+    "sha256": "9778e043cc55254f93fcbe38a290d7dfe53533975d4c588d21e061f233598c30",
+    "browser": "webkit",
+    "engine": "26.5",
+    "worker": true,
+    "pool": true
+  }
+]

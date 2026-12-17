@@ -1,0 +1,12 @@
+{
+  "version": "1.20.0",
+  "declarations": 3192,
+  "parameters": 3339,
+  "direct": 2218,
+  "inherited": 172,
+  "withoutMethodDoc": 802,
+  "classDocs": 406,
+  "overloads": 382,
+  "overloadSignatures": 953,
+  "sameArityGroups": 168
+}

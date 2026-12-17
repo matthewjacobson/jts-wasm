@@ -1,0 +1,98 @@
+--- a/small.mjs
++++ b/small.mjs
+@@ -229,62 +229,36 @@
+       if (!area || (area>0)!==shell) return loop
+     }
+   }
+-  let budget=refine?384:96,relax=false,canRelax=false
+-  // Return -1 on success. On failure return the set of locked choices
+-  // needed to explain it. An unrelated choice cannot repair this conflict.
++  let budget=refine?384:96,relax=false
+   function solve(depth) {
+     budget--
+     const points=conflict()
+-    if (!points) return -1
+-    const bit=1<<depth
+-    // The depth cap alone proves nothing about a particular assignment.
+-    if (depth>=6) return bit-1
+-    let blockers=0
++    if (!points) return true
++    if (depth>=6) return false
+     const choices=[]
+     for (const p of points) {
+-      if (p.locked) { blockers|=p.locked; continue }
+-      if (p.fixed) continue
++      if (p.locked||p.fixed) continue
+       const u=p.u*factor,v=p.v*factor
+-      const extra=p.id>=originalCount && Number.isInteger(u)!==Number.isInteger(v)
+-      if (extra) canRelax=true
+-      const free=relax && extra
++      const free=relax && p.id>=originalCount && !(Number.isInteger(u)&&Number.isInteger(v))
+       const dx=free && Number.isInteger(u)?1:0,dy=free && Number.isInteger(v)?1:0
+       for (let i=Math.floor(u)-dx;i<=Math.ceil(u)+dx;i++) for (let j=Math.floor(v)-dy;j<=Math.ceil(v)+dy;j++) {
+         if (i===p.i && j===p.j) continue
+-        // A failed assignment of the same point in another order
+-        // cannot fix this branch. Positions lie in a 3 by 3 window.
+-        const pos=1<<((i-p.i+1)*3+j-p.j+1)
+-        if (p.tried&pos) { blockers|=p.excluded; continue }
+-        choices.push({p,i,j,pos,cost:(i-u)**2+(j-v)**2-(p.i-u)**2-(p.j-v)**2})
++        choices.push({p,i,j,cost:(i-u)**2+(j-v)**2-(p.i-u)**2-(p.j-v)**2})
+       }
+     }
+     choices.sort((a,b)=>a.cost-b.cost)
+-    let tried=0
+-    for (const {p,i,j,pos} of choices) {
+-      if (budget<=0) { blockers=bit-1; break }
++    for (const {p,i,j} of choices) {
++      if (budget<=0) break
+       const x=p.i,y=p.j
+-      p.locked=bit
++      p.locked=true
+       p.i=i
+       p.j=j
+-      const failed=solve(depth+1)
+-      if (failed<0) return -1
++      if (solve(depth+1)) return true
+       p.i=x
+       p.j=y
+-      p.locked=0
+-      if (!(failed&bit)) { blockers=failed; break }
+-      blockers|=failed^bit
+-      p.tried|=pos
+-      p.excluded|=bit
+-      tried++
++      p.locked=false
+     }
+-    // Discard exclusions made at this depth only. An ancestor may
+-    // still have ruled out a different position for the same point.
+-    for (let k=0;k<tried;k++) {
+-      const {p,pos}=choices[k]
+-      p.tried&=~pos
+-      p.excluded&=~bit
+-    }
+-    return blockers
++    return false
+   }
+   // Optimize only intact loops. A collapsed subdivision would change
+   // the target area. Keep junctions fixed and stay inside the original
+@@ -328,18 +302,16 @@
+       p.j=y
+     }
+   }
+-  if (solve(0)<0) {
++  if (solve(0)) {
+     if (!refine) balanceArea()
+     return true
+   }
+   if (refine) {
+     // A final attempt can offset an off-grid intersection parallel to a
+     // grid line by one step. Never move source or fully aligned points.
+-    // Without a partly aligned crossing the same tree would repeat.
+-    if (!canRelax) return false
+     relax=true
+     budget=384
+-    return solve(0)<0
++    return solve(0)
+   }
+   if (edges.length>48) return false
+   const counts=new Map()

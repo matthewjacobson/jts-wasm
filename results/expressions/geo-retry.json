@@ -1,0 +1,251 @@
+{
+  "start": 37000000,
+  "count": 2000,
+  "workers": 6,
+  "node": "v24.24.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "total": {
+    "tested": 12000,
+    "direct": 12000,
+    "changed": 12000,
+    "priorFlags": 2449,
+    "flagged": 3,
+    "newFlags": 1,
+    "priorErrors": 192,
+    "errors": 0,
+    "priorCounts": 832,
+    "counts": 0,
+    "invalid": 0,
+    "contacts": 3,
+    "distance": 0,
+    "offGrid": 0,
+    "paired": 11808,
+    "priorArea": 4.634074325738691,
+    "area": 0.004067644995089381
+  },
+  "results": {
+    "restore": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 2,
+        "flagged": 1,
+        "newFlags": 1,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 1,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 2000,
+        "priorArea": 4.630601857541478,
+        "area": 0.0009057131501322147
+      }
+    },
+    "majority": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 16,
+        "flagged": 1,
+        "newFlags": 0,
+        "priorErrors": 7,
+        "errors": 0,
+        "priorCounts": 1,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 1,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1993,
+        "priorArea": 0.0007294659126273473,
+        "area": 0.0006899449645061395
+      }
+    },
+    "cut": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 1786,
+        "flagged": 1,
+        "newFlags": 0,
+        "priorErrors": 59,
+        "errors": 0,
+        "priorCounts": 787,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 1,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1941,
+        "priorArea": 0.0007434557501255767,
+        "area": 0.0007119576503100689
+      }
+    },
+    "parity": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 608,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 111,
+        "errors": 0,
+        "priorCounts": 43,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1889,
+        "priorArea": 0.0012036717470600422,
+        "area": 0.0010043009854285856
+      }
+    },
+    "five": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 0,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 2000,
+        "priorArea": 1.9749677448999137e-9,
+        "area": 1.9749677448999137e-9
+      }
+    },
+    "six": {
+      "geographic": {
+        "tested": 2000,
+        "direct": 2000,
+        "changed": 2000,
+        "priorFlags": 37,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 15,
+        "errors": 0,
+        "priorCounts": 1,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1985,
+        "priorArea": 0.0007958728124322079,
+        "area": 0.0007557262697446276
+      }
+    }
+  },
+  "remaining": [
+    {
+      "name": "restore",
+      "frame": "geographic",
+      "seed": 37003156,
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": null,
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 0,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "calls": 0
+    },
+    {
+      "name": "majority",
+      "frame": "geographic",
+      "seed": 37103064,
+      "expected": [
+        4
+      ],
+      "before": {
+        "holes": [
+          4
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 0,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          4
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 0,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "calls": 0
+    },
+    {
+      "name": "cut",
+      "frame": "geographic",
+      "seed": 37202814,
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          1
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 0,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          1
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 0,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "calls": 0
+    }
+  ]
+}

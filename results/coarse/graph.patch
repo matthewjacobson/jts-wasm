@@ -1,0 +1,17 @@
+--- a/graph.mjs
++++ b/graph.mjs
+@@ -191,10 +191,10 @@
+     ['      if (li.isInteriorIntersection()) {',`      if (grid != null && li.isProper()) {
+         Coordinate rounded = org.locationtech.jts.algorithm.CGAlgorithmsDD.exactIntersection(p00,p01,p10,p11,grid);
+         Coordinate hit = li.getIntersection(0);
+-        if (rounded != null) {
+-          // Keep proper crossings as pixels until both segments snap.
+-          // Splitting at even a correctly classified double can deflect
+-          // the remainder of the edge past another crossing pixel.
++        if (rounded != null && (grid.snap(hit.x) != rounded.x || grid.snap(hit.y) != rounded.y)) {
++          // An intermediate double put the crossing in the wrong cell.
++          // Node both original segments against the correct hot pixel in
++          // the snap pass. Never split them at the displaced grid center.
+           rounded.setZ(hit.getZ());
+           intersections.add(rounded);
+           return;

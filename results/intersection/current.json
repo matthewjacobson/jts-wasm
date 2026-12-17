@@ -1,0 +1,613 @@
+{
+  "seed": 381191,
+  "trials": 1000,
+  "version": "0.15.0",
+  "node": "v24.24.0",
+  "jts": "1.20.0",
+  "wasmSHA256": "d4fbe1afb1899df598a11bb8a402488857f0b7ab85d6a89a89ad957d5972c6a0",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "modes": {
+    "stock": {},
+    "orientation": {
+      "robustOrientation": true
+    },
+    "construction": {
+      "robustIntersection": true
+    },
+    "both": {
+      "robustOrientation": true,
+      "robustIntersection": true
+    }
+  },
+  "families": {
+    "ordinary": {
+      "stock": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "orientation": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "nearParallel": {
+      "stock": {
+        "line": {
+          "exact": 956,
+          "coordinates": 44
+        },
+        "segment": {
+          "exact": 956,
+          "coordinates": 44
+        },
+        "overlay": {
+          "exact": 956,
+          "coordinates": 44
+        }
+      },
+      "orientation": {
+        "line": {
+          "exact": 956,
+          "coordinates": 44
+        },
+        "segment": {
+          "exact": 956,
+          "coordinates": 44
+        },
+        "overlay": {
+          "exact": 956,
+          "coordinates": 44
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "translated": {
+      "stock": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "orientation": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "cancellation": {
+      "stock": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "orientation": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "huge": {
+      "stock": {
+        "line": {
+          "missing": 1000
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "coordinates": 733,
+          "dimension": 169,
+          "exception": 98
+        }
+      },
+      "orientation": {
+        "line": {
+          "missing": 1000
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "coordinates": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 343,
+          "coordinates": 657
+        },
+        "overlay": {
+          "exact": 343,
+          "dimension": 169,
+          "coordinates": 390,
+          "exception": 98
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "tiny": {
+      "stock": {
+        "line": {
+          "coordinates": 289,
+          "missing": 711
+        },
+        "segment": {
+          "coordinates": 380,
+          "missing": 620
+        },
+        "overlay": {
+          "coordinates": 827,
+          "missing": 81,
+          "dimension": 91,
+          "exception": 1
+        }
+      },
+      "orientation": {
+        "line": {
+          "coordinates": 289,
+          "missing": 711
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "coordinates": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 288,
+          "missing": 620,
+          "coordinates": 92
+        },
+        "overlay": {
+          "exact": 288,
+          "coordinates": 539,
+          "missing": 81,
+          "dimension": 91,
+          "exception": 1
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "mixed": {
+      "stock": {
+        "line": {
+          "missing": 1000
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "coordinates": 1000
+        }
+      },
+      "orientation": {
+        "line": {
+          "missing": 1000
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "coordinates": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "subnormal": {
+      "stock": {
+        "line": {
+          "missing": 1000
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "exception": 1000
+        }
+      },
+      "orientation": {
+        "line": {
+          "missing": 1000
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "coordinates": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "coordinates": 1000
+        },
+        "overlay": {
+          "exception": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "halfway": {
+      "stock": {
+        "line": {
+          "coordinates": 206,
+          "missing": 151,
+          "exact": 643
+        },
+        "segment": {
+          "coordinates": 357,
+          "exact": 643
+        },
+        "overlay": {
+          "coordinates": 357,
+          "exact": 643
+        }
+      },
+      "orientation": {
+        "line": {
+          "coordinates": 206,
+          "missing": 151,
+          "exact": 643
+        },
+        "segment": {
+          "coordinates": 357,
+          "exact": 643
+        },
+        "overlay": {
+          "coordinates": 357,
+          "exact": 643
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "distant": {
+      "stock": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "orientation": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "parallel": {
+      "stock": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 968,
+          "spurious": 32
+        },
+        "overlay": {
+          "exact": 968,
+          "dimension": 32
+        }
+      },
+      "orientation": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 968,
+          "spurious": 32
+        },
+        "overlay": {
+          "exact": 968,
+          "dimension": 32
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    },
+    "beyondRange": {
+      "stock": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "orientation": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "construction": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      },
+      "both": {
+        "line": {
+          "exact": 1000
+        },
+        "segment": {
+          "exact": 1000
+        },
+        "overlay": {
+          "exact": 1000
+        }
+      }
+    }
+  },
+  "failures": 0
+}

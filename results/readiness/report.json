@@ -1,0 +1,204 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "versions": {
+      "teavm": "0.21.0",
+      "wasmts": "0.1.0-alpha7",
+      "jsts": "2.12.1"
+    },
+    "chromium": "151.0.7922.34"
+  },
+  "comparison": {
+    "teavm": {
+      "bytes": 855028,
+      "pass": 430,
+      "skipped": 0,
+      "failed": 0,
+      "firstMs": 67.1474997997284,
+      "cachedMs": 28.490000009536743,
+      "parseAreaMs": 18.457499980926514,
+      "queryMs": 9.5625,
+      "intersectionMs": 0.5627238821627489,
+      "rssMiB": 35.7109375,
+      "retainedMiB": 43.78125
+    },
+    "standard": {
+      "bytes": 417737,
+      "pass": 430,
+      "skipped": 0,
+      "failed": 0,
+      "firstMs": 36.705000162124634,
+      "cachedMs": 15.009999752044678,
+      "parseAreaMs": 18.40000009536743,
+      "queryMs": 11.915000200271606,
+      "intersectionMs": 0.6176639365368202,
+      "rssMiB": 21.828125,
+      "retainedMiB": 34.5078125
+    },
+    "wasmts": {
+      "bytes": 5144306,
+      "pass": 430,
+      "skipped": 0,
+      "failed": 0,
+      "firstMs": 315.1100001335144,
+      "cachedMs": 170.64249992370605,
+      "parseAreaMs": 61.41249990463257,
+      "queryMs": 16.922499895095825,
+      "intersectionMs": 1.2027380958436027,
+      "rssMiB": 168.3046875,
+      "retainedMiB": 172.578125
+    },
+    "jsts": {
+      "bytes": 109402,
+      "pass": 425,
+      "skipped": 3,
+      "failed": 2,
+      "firstMs": 13.227499961853027,
+      "cachedMs": 5.4649999141693115,
+      "parseAreaMs": 28.56500005722046,
+      "queryMs": 17.99500012397766,
+      "intersectionMs": 0.9010820435683617,
+      "rssMiB": 8.1953125,
+      "retainedMiB": 16.078125
+    }
+  },
+  "profiles": {
+    "native": {
+      "signatures": 3192,
+      "owners": 427,
+      "wasm": 2532779,
+      "raw": 2933470,
+      "gzip": 854784,
+      "bundledJS": 275347,
+      "adapterAlone": 1297
+    },
+    "analysis": {
+      "signatures": 1718,
+      "owners": 192,
+      "wasm": 1775535,
+      "raw": 2043208,
+      "gzip": 617963,
+      "bundledJS": 175293,
+      "adapterAlone": 1297
+    },
+    "core": {
+      "signatures": 958,
+      "owners": 86,
+      "wasm": 1258410,
+      "raw": 1460818,
+      "gzip": 457294,
+      "bundledJS": 127185,
+      "adapterAlone": 1297
+    },
+    "standard": {
+      "signatures": 958,
+      "owners": 86,
+      "wasm": 1226023,
+      "raw": 1340550,
+      "gzip": 417737
+    },
+    "custom": {
+      "signatures": 962,
+      "owners": 87,
+      "wasm": 1246206,
+      "raw": 1361121,
+      "gzip": 424307
+    }
+  },
+  "bundles": {
+    "native": {
+      "area": 16,
+      "enhanced": true,
+      "workerArea": 16
+    },
+    "core": {
+      "area": 16,
+      "enhanced": true
+    },
+    "analysis": {
+      "area": 16,
+      "enhanced": true
+    },
+    "standard": {
+      "area": 16,
+      "enhanced": false
+    }
+  },
+  "compatibility": {
+    "available": 3192,
+    "matched": 1545,
+    "untested": 1647,
+    "owners": 427,
+    "ownersMatched": 204,
+    "setupOnly": 189,
+    "counts": {
+      "pass": 5653,
+      "tie": 4
+    },
+    "distinctPlans": 5657
+  },
+  "upstream": {
+    "standard": {
+      "total": 7803,
+      "wasmPassed": 7803
+    },
+    "core": {
+      "total": 2138,
+      "wasmPassed": 2086
+    }
+  },
+  "checks": {
+    "chromium": {
+      "version": "151.0.7922.34",
+      "rounding": 177,
+      "profiles": [
+        "standard",
+        "core",
+        "analysis",
+        "native"
+      ]
+    },
+    "firefox": {
+      "version": "153.0",
+      "rounding": 177,
+      "profiles": [
+        "standard",
+        "core",
+        "analysis",
+        "native"
+      ]
+    },
+    "webkit": {
+      "version": "26.5",
+      "rounding": 177,
+      "profiles": [
+        "standard",
+        "core",
+        "analysis",
+        "native"
+      ]
+    },
+    "android-layout": {
+      "version": "151.0.7922.34",
+      "rounding": 177,
+      "profiles": [
+        "standard",
+        "core",
+        "analysis",
+        "native"
+      ]
+    }
+  },
+  "api": {
+    "version": "1.20.0",
+    "before": 3192,
+    "after": 3192,
+    "added": [],
+    "removed": [],
+    "changed": []
+  }
+}

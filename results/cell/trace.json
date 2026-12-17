@@ -1,0 +1,1320 @@
+{
+  "total": {
+    "before": {
+      "visits": 165992,
+      "maxVisits": 5272,
+      "fallbacks": 100,
+      "meanAreaError": 43.86336040993879
+    },
+    "after": {
+      "visits": 106596,
+      "maxVisits": 8187,
+      "fallbacks": 2,
+      "meanAreaError": 38.332675318838284
+    },
+    "better": 55,
+    "worse": 43
+  },
+  "trace": {
+    "38300538": {
+      "tenths": {
+        "before": {
+          "visits": 1653,
+          "calls": 4,
+          "error": 15.590179204851808
+        },
+        "after": {
+          "visits": 1117,
+          "calls": 0,
+          "error": 17.090179204855872
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1653,
+          "calls": 4,
+          "error": 15.59088683113643
+        },
+        "after": {
+          "visits": 1117,
+          "calls": 0,
+          "error": 17.091089010113336
+        }
+      }
+    },
+    "38302116": {
+      "tenths": {
+        "before": {
+          "visits": 484,
+          "calls": 4,
+          "error": 120.97464824374495
+        },
+        "after": {
+          "visits": 177,
+          "calls": 0,
+          "error": 4.02535175624962
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 484,
+          "calls": 4,
+          "error": 120.97416377720953
+        },
+        "after": {
+          "visits": 177,
+          "calls": 0,
+          "error": 4.02425312338886
+        }
+      }
+    },
+    "40301440": {
+      "tenths": {
+        "before": {
+          "visits": 1453,
+          "calls": 4,
+          "error": 9.116826667241185
+        },
+        "after": {
+          "visits": 654,
+          "calls": 0,
+          "error": 97.88317333275853
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1453,
+          "calls": 4,
+          "error": 9.118060721872155
+        },
+        "after": {
+          "visits": 654,
+          "calls": 0,
+          "error": 97.88240276387472
+        }
+      }
+    },
+    "40302276": {
+      "tenths": {
+        "before": {
+          "visits": 1154,
+          "calls": 4,
+          "error": 38.375496323013664
+        },
+        "after": {
+          "visits": 231,
+          "calls": 0,
+          "error": 3.6245036769897183
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1154,
+          "calls": 4,
+          "error": 38.37556308031833
+        },
+        "after": {
+          "visits": 231,
+          "calls": 0,
+          "error": 3.6246429135086373
+        }
+      }
+    },
+    "40302820": {
+      "tenths": {
+        "before": {
+          "visits": 98,
+          "calls": 4,
+          "error": 35.20443138840221
+        },
+        "after": {
+          "visits": 106,
+          "calls": 0,
+          "error": 105.29556861159813
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 98,
+          "calls": 4,
+          "error": 35.203689429812414
+        },
+        "after": {
+          "visits": 106,
+          "calls": 0,
+          "error": 105.29645743618511
+        }
+      }
+    },
+    "40304542": {
+      "tenths": {
+        "before": {
+          "visits": 2159,
+          "calls": 4,
+          "error": 42.26895671623757
+        },
+        "after": {
+          "visits": 1202,
+          "calls": 0,
+          "error": 54.231043283762574
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2159,
+          "calls": 4,
+          "error": 39.76829868096496
+        },
+        "after": {
+          "visits": 1202,
+          "calls": 0,
+          "error": 54.23204654908665
+        }
+      }
+    },
+    "40305848": {
+      "tenths": {
+        "before": {
+          "visits": 638,
+          "calls": 4,
+          "error": 4.6802572049837465
+        },
+        "after": {
+          "visits": 894,
+          "calls": 0,
+          "error": 97.68025720498392
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 638,
+          "calls": 4,
+          "error": 4.680192355078958
+        },
+        "after": {
+          "visits": 894,
+          "calls": 0,
+          "error": 97.6805776394373
+        }
+      }
+    },
+    "40306516": {
+      "tenths": {
+        "before": {
+          "visits": 2324,
+          "calls": 4,
+          "error": 68.54351546776468
+        },
+        "after": {
+          "visits": 6553,
+          "calls": 4,
+          "error": 68.54351546776468
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2324,
+          "calls": 4,
+          "error": 68.5455372573164
+        },
+        "after": {
+          "visits": 6553,
+          "calls": 4,
+          "error": 68.5455372573164
+        }
+      }
+    },
+    "40306656": {
+      "tenths": {
+        "before": {
+          "visits": 2243,
+          "calls": 4,
+          "error": 31.52235923907432
+        },
+        "after": {
+          "visits": 538,
+          "calls": 0,
+          "error": 9.47764076092767
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2243,
+          "calls": 4,
+          "error": 31.52301155231595
+        },
+        "after": {
+          "visits": 538,
+          "calls": 0,
+          "error": 9.478235853668082
+        }
+      }
+    },
+    "40307162": {
+      "tenths": {
+        "before": {
+          "visits": 3100,
+          "calls": 4,
+          "error": 61.30858687371328
+        },
+        "after": {
+          "visits": 1791,
+          "calls": 0,
+          "error": 42.19141312628648
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3100,
+          "calls": 4,
+          "error": 75.80802039108545
+        },
+        "after": {
+          "visits": 1791,
+          "calls": 0,
+          "error": 42.19221230534589
+        }
+      }
+    },
+    "40312738": {
+      "tenths": {
+        "before": {
+          "visits": 4382,
+          "calls": 4,
+          "error": 29.70826767752628
+        },
+        "after": {
+          "visits": 217,
+          "calls": 0,
+          "error": 0.20826767752620867
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 4382,
+          "calls": 4,
+          "error": 29.708302009834455
+        },
+        "after": {
+          "visits": 217,
+          "calls": 0,
+          "error": 0.2089066393583323
+        }
+      }
+    },
+    "40316452": {
+      "tenths": {
+        "before": {
+          "visits": 1060,
+          "calls": 4,
+          "error": 47.80841913792975
+        },
+        "after": {
+          "visits": 316,
+          "calls": 0,
+          "error": 5.808419137931821
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1060,
+          "calls": 4,
+          "error": 39.80774965864816
+        },
+        "after": {
+          "visits": 316,
+          "calls": 0,
+          "error": 5.807518869441765
+        }
+      }
+    },
+    "40317316": {
+      "tenths": {
+        "before": {
+          "visits": 2243,
+          "calls": 4,
+          "error": 81.71519785389509
+        },
+        "after": {
+          "visits": 210,
+          "calls": 0,
+          "error": 52.78480214609911
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2243,
+          "calls": 4,
+          "error": 81.71526270376293
+        },
+        "after": {
+          "visits": 210,
+          "calls": 0,
+          "error": 52.783789344032044
+        }
+      }
+    },
+    "40317366": {
+      "tenths": {
+        "before": {
+          "visits": 660,
+          "calls": 4,
+          "error": 3.117538496228576
+        },
+        "after": {
+          "visits": 285,
+          "calls": 0,
+          "error": 49.61753849623284
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 660,
+          "calls": 4,
+          "error": 3.6179161512574183
+        },
+        "after": {
+          "visits": 285,
+          "calls": 0,
+          "error": 49.61790470718017
+        }
+      }
+    },
+    "40318428": {
+      "tenths": {
+        "before": {
+          "visits": 338,
+          "calls": 4,
+          "error": 4.656430041164697
+        },
+        "after": {
+          "visits": 121,
+          "calls": 0,
+          "error": 52.84356995883607
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 338,
+          "calls": 4,
+          "error": 4.655804430818904
+        },
+        "after": {
+          "visits": 121,
+          "calls": 0,
+          "error": 52.84441491427387
+        }
+      }
+    },
+    "42301742": {
+      "tenths": {
+        "before": {
+          "visits": 709,
+          "calls": 4,
+          "error": 64.39865107988973
+        },
+        "after": {
+          "visits": 103,
+          "calls": 0,
+          "error": 78.60134892011783
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 709,
+          "calls": 4,
+          "error": 64.39832492332303
+        },
+        "after": {
+          "visits": 103,
+          "calls": 0,
+          "error": 78.60159306065665
+        }
+      }
+    },
+    "42302156": {
+      "tenths": {
+        "before": {
+          "visits": 1090,
+          "calls": 4,
+          "error": 72.64928494354575
+        },
+        "after": {
+          "visits": 176,
+          "calls": 0,
+          "error": 79.85071505644379
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1090,
+          "calls": 4,
+          "error": 72.65103016735827
+        },
+        "after": {
+          "visits": 176,
+          "calls": 0,
+          "error": 79.84916056728673
+        }
+      }
+    },
+    "42304338": {
+      "tenths": {
+        "before": {
+          "visits": 219,
+          "calls": 4,
+          "error": 52.8194953461371
+        },
+        "after": {
+          "visits": 87,
+          "calls": 0,
+          "error": 14.180504653867814
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 219,
+          "calls": 4,
+          "error": 62.31933512891297
+        },
+        "after": {
+          "visits": 87,
+          "calls": 0,
+          "error": 14.180981491054666
+        }
+      }
+    },
+    "42305610": {
+      "tenths": {
+        "before": {
+          "visits": 3856,
+          "calls": 4,
+          "error": 70.68298036823325
+        },
+        "after": {
+          "visits": 2114,
+          "calls": 0,
+          "error": 37.31701963176937
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3856,
+          "calls": 4,
+          "error": 28.183224508634453
+        },
+        "after": {
+          "visits": 2114,
+          "calls": 0,
+          "error": 37.316579034208985
+        }
+      }
+    },
+    "42306828": {
+      "tenths": {
+        "before": {
+          "visits": 579,
+          "calls": 4,
+          "error": 91.92393398745074
+        },
+        "after": {
+          "visits": 242,
+          "calls": 0,
+          "error": 0.5760660125549748
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 579,
+          "calls": 4,
+          "error": 92.42362499689318
+        },
+        "after": {
+          "visits": 242,
+          "calls": 0,
+          "error": 0.5762739137093149
+        }
+      }
+    },
+    "42308002": {
+      "tenths": {
+        "before": {
+          "visits": 573,
+          "calls": 4,
+          "error": 2.1840305956047814
+        },
+        "after": {
+          "visits": 588,
+          "calls": 0,
+          "error": 6.184030595600916
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 573,
+          "calls": 4,
+          "error": 24.815492567350816
+        },
+        "after": {
+          "visits": 588,
+          "calls": 0,
+          "error": 6.184553209103683
+        }
+      }
+    },
+    "42308552": {
+      "tenths": {
+        "before": {
+          "visits": 1316,
+          "calls": 4,
+          "error": 20.277789848401454
+        },
+        "after": {
+          "visits": 239,
+          "calls": 0,
+          "error": 22.72221015160116
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1316,
+          "calls": 4,
+          "error": 92.77865578473072
+        },
+        "after": {
+          "visits": 239,
+          "calls": 0,
+          "error": 22.72187255081147
+        }
+      }
+    },
+    "42309150": {
+      "tenths": {
+        "before": {
+          "visits": 1739,
+          "calls": 4,
+          "error": 55.85487410970527
+        },
+        "after": {
+          "visits": 1552,
+          "calls": 0,
+          "error": 72.64512589029587
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1739,
+          "calls": 4,
+          "error": 55.85487410970527
+        },
+        "after": {
+          "visits": 1552,
+          "calls": 0,
+          "error": 72.64426567618503
+        }
+      }
+    },
+    "42309552": {
+      "tenths": {
+        "before": {
+          "visits": 882,
+          "calls": 4,
+          "error": 7.59576356318135
+        },
+        "after": {
+          "visits": 536,
+          "calls": 0,
+          "error": 120.59576356318749
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 882,
+          "calls": 4,
+          "error": 7.593888639304083
+        },
+        "after": {
+          "visits": 536,
+          "calls": 0,
+          "error": 120.59420716682408
+        }
+      }
+    },
+    "42310420": {
+      "tenths": {
+        "before": {
+          "visits": 3668,
+          "calls": 4,
+          "error": 60.920923832222506
+        },
+        "after": {
+          "visits": 1849,
+          "calls": 0,
+          "error": 19.07907616776984
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3668,
+          "calls": 4,
+          "error": 51.42087614854347
+        },
+        "after": {
+          "visits": 1849,
+          "calls": 0,
+          "error": 19.07835519000116
+        }
+      }
+    },
+    "42311188": {
+      "tenths": {
+        "before": {
+          "visits": 2081,
+          "calls": 4,
+          "error": 49.53028995653787
+        },
+        "after": {
+          "visits": 407,
+          "calls": 0,
+          "error": 1.9697100434727872
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2081,
+          "calls": 4,
+          "error": 49.530602761765465
+        },
+        "after": {
+          "visits": 407,
+          "calls": 0,
+          "error": 1.970648458959488
+        }
+      }
+    },
+    "42311282": {
+      "tenths": {
+        "before": {
+          "visits": 2434,
+          "calls": 4,
+          "error": 68.93990524743569
+        },
+        "after": {
+          "visits": 988,
+          "calls": 0,
+          "error": 48.56009475255968
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2434,
+          "calls": 4,
+          "error": 53.44029243916438
+        },
+        "after": {
+          "visits": 988,
+          "calls": 0,
+          "error": 48.55950347463377
+        }
+      }
+    },
+    "42311506": {
+      "tenths": {
+        "before": {
+          "visits": 2325,
+          "calls": 4,
+          "error": 50.61567968699612
+        },
+        "after": {
+          "visits": 309,
+          "calls": 0,
+          "error": 52.8843203130055
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2325,
+          "calls": 4,
+          "error": 92.11509413103528
+        },
+        "after": {
+          "visits": 309,
+          "calls": 0,
+          "error": 52.88460069318347
+        }
+      }
+    },
+    "42312544": {
+      "tenths": {
+        "before": {
+          "visits": 158,
+          "calls": 4,
+          "error": 43.33752971306451
+        },
+        "after": {
+          "visits": 53,
+          "calls": 0,
+          "error": 5.837529713065834
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 158,
+          "calls": 4,
+          "error": 43.3374896586802
+        },
+        "after": {
+          "visits": 53,
+          "calls": 0,
+          "error": 5.837480122082553
+        }
+      }
+    },
+    "42312620": {
+      "tenths": {
+        "before": {
+          "visits": 377,
+          "calls": 4,
+          "error": 39.89267250439603
+        },
+        "after": {
+          "visits": 170,
+          "calls": 0,
+          "error": 0.8926725043970123
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 377,
+          "calls": 4,
+          "error": 23.392207111354452
+        },
+        "after": {
+          "visits": 170,
+          "calls": 0,
+          "error": 0.8929223670553768
+        }
+      }
+    },
+    "42313578": {
+      "tenths": {
+        "before": {
+          "visits": 4661,
+          "calls": 4,
+          "error": 9.244239938815412
+        },
+        "after": {
+          "visits": 2585,
+          "calls": 0,
+          "error": 18.255760061186436
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 4661,
+          "calls": 4,
+          "error": 9.743559015278123
+        },
+        "after": {
+          "visits": 2585,
+          "calls": 0,
+          "error": 18.25644479939004
+        }
+      }
+    },
+    "42316918": {
+      "tenths": {
+        "before": {
+          "visits": 3336,
+          "calls": 4,
+          "error": 85.99467974663187
+        },
+        "after": {
+          "visits": 2109,
+          "calls": 0,
+          "error": 87.50532025336383
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3336,
+          "calls": 4,
+          "error": 85.99525004384796
+        },
+        "after": {
+          "visits": 2109,
+          "calls": 0,
+          "error": 87.5062071704493
+        }
+      }
+    },
+    "42317834": {
+      "tenths": {
+        "before": {
+          "visits": 1076,
+          "calls": 4,
+          "error": 28.660420013550493
+        },
+        "after": {
+          "visits": 182,
+          "calls": 0,
+          "error": 38.33957998645184
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1076,
+          "calls": 4,
+          "error": 28.660849167130067
+        },
+        "after": {
+          "visits": 182,
+          "calls": 0,
+          "error": 38.339347289917356
+        }
+      }
+    },
+    "42318436": {
+      "tenths": {
+        "before": {
+          "visits": 179,
+          "calls": 4,
+          "error": 5.836312043737294
+        },
+        "after": {
+          "visits": 188,
+          "calls": 0,
+          "error": 43.1636879562637
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 179,
+          "calls": 4,
+          "error": 18.336062181079825
+        },
+        "after": {
+          "visits": 188,
+          "calls": 0,
+          "error": 43.16420675520837
+        }
+      }
+    },
+    "42319014": {
+      "tenths": {
+        "before": {
+          "visits": 1353,
+          "calls": 4,
+          "error": 18.499964943110427
+        },
+        "after": {
+          "visits": 194,
+          "calls": 0,
+          "error": 11.499964943110314
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1353,
+          "calls": 4,
+          "error": 18.500260582295027
+        },
+        "after": {
+          "visits": 194,
+          "calls": 0,
+          "error": 11.4999592210728
+        }
+      }
+    },
+    "42319052": {
+      "tenths": {
+        "before": {
+          "visits": 268,
+          "calls": 4,
+          "error": 41.73511364417058
+        },
+        "after": {
+          "visits": 175,
+          "calls": 0,
+          "error": 70.26488635582874
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 268,
+          "calls": 4,
+          "error": 41.73470165688238
+        },
+        "after": {
+          "visits": 175,
+          "calls": 0,
+          "error": 70.2651896242019
+        }
+      }
+    },
+    "44301874": {
+      "tenths": {
+        "before": {
+          "visits": 406,
+          "calls": 4,
+          "error": 85.44691048614257
+        },
+        "after": {
+          "visits": 277,
+          "calls": 0,
+          "error": 0.4469104861454696
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 406,
+          "calls": 4,
+          "error": 85.44811783778286
+        },
+        "after": {
+          "visits": 277,
+          "calls": 0,
+          "error": 0.4480796908102036
+        }
+      }
+    },
+    "44304328": {
+      "tenths": {
+        "before": {
+          "visits": 618,
+          "calls": 4,
+          "error": 57.11301861860622
+        },
+        "after": {
+          "visits": 562,
+          "calls": 0,
+          "error": 15.386981381395884
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 618,
+          "calls": 4,
+          "error": 57.113983737039376
+        },
+        "after": {
+          "visits": 562,
+          "calls": 0,
+          "error": 15.386979474274852
+        }
+      }
+    },
+    "44308524": {
+      "tenths": {
+        "before": {
+          "visits": 3280,
+          "calls": 4,
+          "error": 8.338416277040693
+        },
+        "after": {
+          "visits": 2339,
+          "calls": 0,
+          "error": 122.33841627703137
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3280,
+          "calls": 4,
+          "error": 8.33848303412438
+        },
+        "after": {
+          "visits": 2339,
+          "calls": 0,
+          "error": 122.33859938244919
+        }
+      }
+    },
+    "44308838": {
+      "tenths": {
+        "before": {
+          "visits": 3893,
+          "calls": 4,
+          "error": 40.68309571129399
+        },
+        "after": {
+          "visits": 8187,
+          "calls": 0,
+          "error": 95.81690428870655
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3893,
+          "calls": 4,
+          "error": 41.18259980068592
+        },
+        "after": {
+          "visits": 8187,
+          "calls": 0,
+          "error": 95.81800673595376
+        }
+      }
+    },
+    "44309346": {
+      "tenths": {
+        "before": {
+          "visits": 770,
+          "calls": 4,
+          "error": 18.946335720210357
+        },
+        "after": {
+          "visits": 758,
+          "calls": 0,
+          "error": 8.55366427979311
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 770,
+          "calls": 4,
+          "error": 15.945988582718712
+        },
+        "after": {
+          "visits": 758,
+          "calls": 0,
+          "error": 8.554427219239585
+        }
+      }
+    },
+    "44310196": {
+      "tenths": {
+        "before": {
+          "visits": 5272,
+          "calls": 4,
+          "error": 78.19213041617868
+        },
+        "after": {
+          "visits": 3746,
+          "calls": 0,
+          "error": 18.19213041617465
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 5272,
+          "calls": 4,
+          "error": 60.69160589540945
+        },
+        "after": {
+          "visits": 3746,
+          "calls": 0,
+          "error": 18.191567748364037
+        }
+      }
+    },
+    "44311144": {
+      "tenths": {
+        "before": {
+          "visits": 2689,
+          "calls": 4,
+          "error": 43.5395835400592
+        },
+        "after": {
+          "visits": 2778,
+          "calls": 0,
+          "error": 30.460416459940404
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 2689,
+          "calls": 4,
+          "error": 33.038713789239296
+        },
+        "after": {
+          "visits": 2778,
+          "calls": 0,
+          "error": 30.461999559309447
+        }
+      }
+    },
+    "44312156": {
+      "tenths": {
+        "before": {
+          "visits": 3058,
+          "calls": 4,
+          "error": 84.22532430845936
+        },
+        "after": {
+          "visits": 1071,
+          "calls": 0,
+          "error": 64.77467569153305
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3058,
+          "calls": 4,
+          "error": 1.2756942156465243
+        },
+        "after": {
+          "visits": 1071,
+          "calls": 0,
+          "error": 64.7749865893183
+        }
+      }
+    },
+    "44313056": {
+      "tenths": {
+        "before": {
+          "visits": 1858,
+          "calls": 4,
+          "error": 27.326520852942792
+        },
+        "after": {
+          "visits": 209,
+          "calls": 0,
+          "error": 3.6734791470677237
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 1858,
+          "calls": 4,
+          "error": 27.325961999725905
+        },
+        "after": {
+          "visits": 209,
+          "calls": 0,
+          "error": 3.6746845912932713
+        }
+      }
+    },
+    "44317312": {
+      "tenths": {
+        "before": {
+          "visits": 3616,
+          "calls": 4,
+          "error": 85.66907169180989
+        },
+        "after": {
+          "visits": 3164,
+          "calls": 0,
+          "error": 11.330928308186827
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 3616,
+          "calls": 4,
+          "error": 85.66932536917108
+        },
+        "after": {
+          "visits": 3164,
+          "calls": 0,
+          "error": 11.3316531006339
+        }
+      }
+    },
+    "44317366": {
+      "tenths": {
+        "before": {
+          "visits": 140,
+          "calls": 4,
+          "error": 78.9496035699523
+        },
+        "after": {
+          "visits": 154,
+          "calls": 0,
+          "error": 0.4496035699482377
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 140,
+          "calls": 4,
+          "error": 78.94914580625039
+        },
+        "after": {
+          "visits": 154,
+          "calls": 0,
+          "error": 0.4484801414538424
+        }
+      }
+    },
+    "44317864": {
+      "tenths": {
+        "before": {
+          "visits": 200,
+          "calls": 4,
+          "error": 25.99375422016044
+        },
+        "after": {
+          "visits": 613,
+          "calls": 0,
+          "error": 32.006245779833534
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 200,
+          "calls": 4,
+          "error": 24.494116616508222
+        },
+        "after": {
+          "visits": 613,
+          "calls": 0,
+          "error": 32.0078117131269
+        }
+      }
+    },
+    "44318112": {
+      "tenths": {
+        "before": {
+          "visits": 222,
+          "calls": 4,
+          "error": 17.914767581798202
+        },
+        "after": {
+          "visits": 125,
+          "calls": 0,
+          "error": 8.414767581801186
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 222,
+          "calls": 4,
+          "error": 17.914698917229202
+        },
+        "after": {
+          "visits": 125,
+          "calls": 0,
+          "error": 8.41490300354019
+        }
+      }
+    },
+    "44319374": {
+      "tenths": {
+        "before": {
+          "visits": 106,
+          "calls": 4,
+          "error": 29.55198463763054
+        },
+        "after": {
+          "visits": 57,
+          "calls": 0,
+          "error": 12.551984637623718
+        }
+      },
+      "offset": {
+        "before": {
+          "visits": 106,
+          "calls": 4,
+          "error": 14.553287356772103
+        },
+        "after": {
+          "visits": 57,
+          "calls": 0,
+          "error": 12.553272097953936
+        }
+      }
+    }
+  }
+}

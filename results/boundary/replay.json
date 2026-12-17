@@ -1,0 +1,5815 @@
+[
+  {
+    "family": "translatedStars",
+    "seed": 2300028,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300158,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300186,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300326,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      191,
+      144
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300568,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300604,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2300830,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      115.4375,
+      164.125
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300840,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300936,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300952,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      143,
+      208
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2300998,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301136,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301170,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301250,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301292,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301404,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2301424,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301424,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301444,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301448,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301594,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2301610,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301610,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2301922,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      148,
+      262
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2302052,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2302384,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2302778,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2302788,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303048,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303062,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303264,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303594,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303674,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303754,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303766,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303778,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      126.75,
+      197.25
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303840,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2303980,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2304012,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2304016,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2304368,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      231,
+      82
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2304392,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2304754,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305290,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305292,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305510,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305634,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      116.5,
+      234.5
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305676,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305908,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305916,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305946,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305972,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2305992,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306216,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306326,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      219,
+      164
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306368,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 1,
+      "atMostSteps": 2
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      111,
+      167
+    ],
+    "finalFlags": [
+      "missing",
+      "gained"
+    ],
+    "stockFlags": [
+      "missing",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306442,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306456,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306534,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306538,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      164,
+      74.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306586,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306628,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306652,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      206,
+      81
+    ],
+    "finalFlags": [
+      "counts",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306770,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306896,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2306962,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2307106,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307106,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307302,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307364,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2307394,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307394,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2307424,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307424,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307478,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2307528,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307528,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307670,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2307812,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308106,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308118,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308442,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      112,
+      161
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308448,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308574,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308582,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308648,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2308662,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2308722,
+    "path": "direct",
+    "localFlags": [
+      "counts",
+      "lost"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "counts",
+      "lost"
+    ],
+    "stockFlags": [
+      "counts",
+      "lost"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309102,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309192,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2309350,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309350,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2309422,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309422,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309646,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309728,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309760,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309786,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309788,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309818,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2309872,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2309872,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2310362,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2310596,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2310656,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2310784,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2310802,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2310810,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2310810,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2310922,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2311006,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2311048,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2311048,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2311064,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2311176,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8,
+      "atMostSteps": 16
+    },
+    "localFlags": [
+      "missing"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2311250,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 1,
+      "atMostSteps": 2
+    },
+    "localFlags": [],
+    "projectionError": [
+      6,
+      197,
+      205
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2311256,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2311324,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8,
+      "atMostSteps": 16
+    },
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2311688,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2311716,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      9,
+      110.75,
+      182
+    ],
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312184,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2312238,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312238,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312250,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312264,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      160,
+      233
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312348,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      215,
+      162
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312522,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [
+      "counts",
+      "lost"
+    ],
+    "projectionError": [
+      9,
+      200,
+      53
+    ],
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312698,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312730,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      176,
+      71
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312746,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312822,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [
+      "counts",
+      "lost"
+    ],
+    "projectionError": [
+      6,
+      182,
+      132
+    ],
+    "finalFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2312850,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313016,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      176,
+      222
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313054,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313174,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2313300,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313300,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313550,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313686,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      9,
+      221,
+      111
+    ],
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313696,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2313706,
+    "path": "direct",
+    "localFlags": [
+      "lost"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "lost"
+    ],
+    "stockFlags": [
+      "lost"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313790,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313792,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313812,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313826,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      126,
+      190
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313852,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2313856,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2313856,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2314240,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2314424,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2314762,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2315034,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315034,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315036,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315142,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315152,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315290,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315602,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315768,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2315794,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316002,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316170,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316476,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316478,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316518,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316610,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      100,
+      151.5
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316696,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316700,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316798,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      109.25,
+      136.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316856,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316894,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316954,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316956,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2316996,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317004,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317046,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317054,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317074,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2317086,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317086,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317174,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      211.25,
+      162
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317234,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317252,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317264,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317394,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      116,
+      227
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317420,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      106.5,
+      139
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2317506,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8,
+      "atMostSteps": 16
+    },
+    "localFlags": [
+      "missing"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317838,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2317968,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2318130,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2318136,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2318314,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2318350,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      6,
+      107,
+      168
+    ],
+    "finalFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2318528,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2318592,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2318744,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      159,
+      242.75
+    ],
+    "finalFlags": [
+      "counts",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319092,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2319142,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319142,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319220,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319318,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319440,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319482,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      116,
+      71
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319554,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319706,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2319716,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      169.30864197530866,
+      232.37037037037032
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319866,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319960,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      141,
+      75.25
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319970,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2319984,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      97.75,
+      152.5
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2320014,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8796093022208
+    },
+    "localFlags": [
+      "extra",
+      "gained"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "extra",
+      "gained"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320014,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [
+      "extra",
+      "gained"
+    ],
+    "projectionError": [
+      5,
+      115,
+      138.25
+    ],
+    "finalFlags": [
+      "extra",
+      "gained"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320130,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320428,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320442,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320574,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320598,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320622,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320738,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2320812,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      204,
+      93.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321118,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321448,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2321502,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321502,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2321560,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321660,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321726,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321782,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      181,
+      64.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2321784,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321784,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321800,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2321840,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321840,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321876,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      147,
+      238
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2321898,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2322214,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2322590,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2322600,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2322700,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2322826,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2322870,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2322914,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2323226,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      139,
+      94
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2323234,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2323474,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2323520,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      9,
+      102.5,
+      132
+    ],
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2323620,
+    "path": "direct",
+    "localFlags": [
+      "lost"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "lost"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2323682,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2323854,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2323882,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2324108,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2324108,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2324172,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2324254,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2324526,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2324652,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2324800,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2324944,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2325358,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2325746,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      157,
+      68.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2325864,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2325990,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2326064,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      216.5,
+      231.375
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326064,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      216.75,
+      230.5
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326400,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      176.25,
+      235
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326422,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      157,
+      73.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326426,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326526,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326670,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326786,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2326952,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327040,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327170,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      6,
+      169,
+      216
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327194,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2327208,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327208,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327440,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327520,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      215,
+      90
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327708,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327890,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2327946,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2328226,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2328522,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      135,
+      232.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2328744,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      164,
+      60
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2328952,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      141,
+      228
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2328984,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2329012,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2329098,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2329312,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2329492,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2329742,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330034,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330072,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330076,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330086,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330098,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330374,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      159,
+      55
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330438,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      71.75,
+      124
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330694,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330802,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      118,
+      168
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330808,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330834,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330882,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330920,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2330998,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331136,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331168,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331210,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331286,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331574,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331604,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331672,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331828,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331854,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      189.75,
+      146
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331896,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      165,
+      227
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2331918,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332010,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332152,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332270,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332366,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332384,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      161,
+      256.75
+    ],
+    "finalFlags": [
+      "counts"
+    ],
+    "stockFlags": [
+      "counts"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332402,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332452,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332464,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332476,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332646,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      225,
+      134
+    ],
+    "finalFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332778,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      157.25,
+      64.5
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332876,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      186.5,
+      64.75
+    ],
+    "finalFlags": [
+      "counts",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332884,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      123.25,
+      101.5
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2332986,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2333014,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333014,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333082,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      9,
+      237,
+      131
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2333254,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 4,
+      "atMostSteps": 8
+    },
+    "localFlags": [
+      "counts",
+      "extra"
+    ],
+    "projectionError": [
+      9,
+      179,
+      253
+    ],
+    "finalFlags": [
+      "counts",
+      "extra"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "stars",
+    "seed": 2333254,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 2199023255552,
+      "atMostSteps": 4398046511104
+    },
+    "localFlags": [
+      "counts",
+      "extra"
+    ],
+    "projectionError": [
+      9,
+      179,
+      253
+    ],
+    "finalFlags": [
+      "counts",
+      "extra"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333254,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 1,
+      "atMostSteps": 2
+    },
+    "localFlags": [
+      "counts",
+      "extra"
+    ],
+    "projectionError": [
+      9,
+      179,
+      253
+    ],
+    "finalFlags": [
+      "counts",
+      "extra"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333294,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333352,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2333544,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333544,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2333588,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333588,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333596,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333760,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333764,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333808,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333822,
+    "path": "fallback",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      108.75,
+      136
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2333966,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334054,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334068,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      172,
+      132
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2334086,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334092,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334214,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      210,
+      98
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334348,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334382,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334414,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      206,
+      71.75
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2334442,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8,
+      "atMostSteps": 16
+    },
+    "localFlags": [
+      "extra"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "extra"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334480,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334752,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334762,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2334792,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8,
+      "atMostSteps": 16
+    },
+    "localFlags": [
+      "extra"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "extra"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334872,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      5,
+      137,
+      220
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2334904,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2335032,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      163.5,
+      128.25
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2335070,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2335328,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2335358,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2335760,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336008,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336020,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336054,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336158,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "stars",
+    "seed": 2336180,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8,
+      "atMostSteps": 16
+    },
+    "localFlags": [
+      "missing"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": [
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336252,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336436,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2336516,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336516,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336592,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336612,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      6,
+      223,
+      87
+    ],
+    "finalFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336626,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336726,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2336848,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337030,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2337214,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      187.29754204398444,
+      235.9521345407503
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337214,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337320,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      9,
+      205.25,
+      150.5
+    ],
+    "finalFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337454,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337586,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337750,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      5,
+      137.25,
+      239.5
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337838,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337910,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2337986,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338006,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338156,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      9,
+      115.75,
+      83.75
+    ],
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338272,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338374,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 1,
+      "atMostSteps": 2
+    },
+    "localFlags": [
+      "counts",
+      "lost"
+    ],
+    "projectionError": [
+      6,
+      117,
+      167
+    ],
+    "finalFlags": [
+      "missing"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "fixedStars",
+    "seed": 2338426,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338426,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338538,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338624,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": [
+      6,
+      234,
+      164
+    ],
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338656,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338824,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338842,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2338870,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      6,
+      85,
+      198
+    ],
+    "finalFlags": [
+      "missing",
+      "extra"
+    ],
+    "stockFlags": [
+      "missing",
+      "extra"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2339024,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2339174,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2339250,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  },
+  {
+    "family": "translatedStars",
+    "seed": 2339258,
+    "path": "direct",
+    "localFlags": [],
+    "projectionError": null,
+    "finalFlags": [
+      "gained"
+    ],
+    "stockFlags": [
+      "gained"
+    ]
+  }
+]

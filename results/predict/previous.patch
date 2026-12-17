@@ -1,0 +1,93 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -81,7 +81,6 @@
+     if (trial) {
+       trial.retry=true
+       trial.data=data
+-      if (trial.limit) trial.baseFactor=factor
+     }
+     // Axis-aligned subdivisions often need no rounding at all.
+     if (short && vertices.every(p=>Number.isInteger(p.u*factor)&&Number.isInteger(p.v*factor))) {
+--- a/overlay-sources.mjs
++++ b/overlay-sources.mjs
+@@ -66,32 +66,7 @@
+           adaptive.precisionScale=next
+         }
+       }
+-      const {limit,preferred}=adaptive
+-      for (let k=1;k<=preferred && best;k++) attempt(k,false)
+-      if (preferred<limit && best===Infinity) {
+-        let start=preferred+1
+-        // An extra precision allowance can avoid the wider merge tree.
+-        // Find a grid with at most three sub-cell boundary segments.
+-        // This only orders probes. Always validate the actual projection.
+-        if (wider.length && adaptive.plan) {
+-          levels: for (;start<limit;start++) {
+-            const cell=1/(adaptive.baseFactor*2**start)
+-            let short=0
+-            for (const group of adaptive.plan.groups) for (const loop of group) {
+-              let a=loop.at(-1)
+-              for (const b of loop) {
+-                if (Math.max(Math.abs(a.u-b.u),Math.abs(a.v-b.v))<cell && ++short>3)
+-                  continue levels
+-                a=b
+-              }
+-            }
+-            break
+-          }
+-        }
+-        // If the prediction misses, keep every skipped level reachable.
+-        for (let k=start;k<=limit && best===Infinity;k++) attempt(k,false)
+-        for (let k=preferred+1;k<start && best===Infinity;k++) attempt(k,false)
+-      }
++      for (let k=1;k<=adaptive.limit && best;k++) attempt(k,false)
+       // The wider merge search can succeed on a coarser grid even
+       // when a finer one fails. Keep every allowed grid reachable.
+       for (let k=adaptive.limit;k && best===Infinity;k--) if (wider[k]) attempt(k,wider[k])
+@@ -233,18 +208,16 @@
+     return result
+   }
+ 
+-  function adaptiveGeometry(bits,limit=3,{preferredRefinements:preferred=limit}={}) {
++  function adaptiveGeometry(bits,limit=3) {
+     if (!grid) throw TypeError('Adaptive grid requires an explicit precisionScale')
+     if (!Number.isInteger(limit) || limit<0 || limit>10)
+       throw RangeError('Expected maxRefinements from 0 to 10')
+-    if (preferred!==limit && (!Number.isInteger(preferred) || preferred<1 || preferred>limit))
+-      throw RangeError('Expected preferredRefinements from 1 to maxRefinements')
+     // Nested binary cuts always use the strict cache. Reserve negative
+     // keys for whole selections so a fine result cannot leak into them.
+-    const key=-1n-(bits<<8n)-BigInt(limit*16+preferred)
++    const key=-1n-(bits<<3n)-BigInt(limit)
+     let entry=cache.get(key)
+     if (!entry) {
+-      const trial={limit,preferred,precisionScale:scale,refinements:0}
++      const trial={limit,precisionScale:scale,refinements:0}
+       let geometry=evaluate(bits,sources.length,sources.length>=3?trial:undefined)
+       if (trial.probe && (trial.probe.getNumGeometries()>geometry.getNumGeometries() ||
+           (trial.probe.getNumGeometries()===geometry.getNumGeometries() &&
+@@ -270,7 +243,7 @@
+       difference: other => select(bits & ~mask(other)),
+       symDifference: other => select(bits ^ mask(other)),
+       toGeometry: () => evaluate(bits,sources.length).copy(),
+-      toAdaptiveGeometry: (limit,options) => adaptiveGeometry(bits,limit,options)
++      toAdaptiveGeometry: limit => adaptiveGeometry(bits,limit)
+     })
+     masks.set(selection,bits)
+     return selection
+--- a/bulk.d.ts
++++ b/bulk.d.ts
+@@ -41,11 +41,8 @@
+   /** Opt in to finer output grids for failed small polygon projections
+    * involving three to six sources, including results with holes.
+    * Requires an explicit scale. Inputs stay snapped to the requested grid.
+-   * Try up to maxRefinements halvings (0–10, default 3).
+-   * Optional preferredRefinements (1 to maxRefinements) limits the initial
+-   * area comparison. On failure, predict a finer grid before wider merges
+-   * and accept the first complete recovery. May change scale and area. */
+-  toAdaptiveGeometry(maxRefinements?: number, options?: {preferredRefinements?: number}): {
++   * Try up to maxRefinements halvings (0–10, default 3). */
++  toAdaptiveGeometry(maxRefinements?: number): {
+     geometry: Geometry
+     /** Effective output scale, retaining the negative cell-width convention. */
+     precisionScale: number

@@ -1,0 +1,82 @@
+{
+  "control": {
+    "teavm": "0.17.1",
+    "jvm": "pass",
+    "stock": "RuntimeError: illegal cast",
+    "plugin": "pass"
+  },
+  "releases": [
+    {
+      "version": "1.18.2",
+      "jar": "8cd3d3f31c990482b0a0ae2786fc3864ffa8a76303ccd1b6cbdaaba7dddd899b",
+      "before": "0d9783fec71e2d206a9febc25611e264c82c7b6e9f6c34f2d405658dd1ab7e27",
+      "after": "79529070b43d9a62a1d5cadd36bd4879427180df606cf3ab7aa42e881fbfb3e3",
+      "changedFiles": [
+        "package/target/engine/target/wasm/jts.wasm"
+      ],
+      "wasmByteChange": 94,
+      "runtimeGzipChange": 165,
+      "tarballChange": 88,
+      "jvmLength": 6,
+      "wasmLength": 6,
+      "sharedIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "version": "1.19.0",
+      "jar": "dbb8644cf324123d06c27aa982f570811e10b4cb1f2aef893b00de237d33efc0",
+      "before": "da2c3a9567fae08b10aa53c572e84c83dcbfa2784e95840f5b665fc4f89ab2da",
+      "after": "9352eb6c2f79d023f255732e86d03ec64cc6f94528c95519e24623b730b6977d",
+      "changedFiles": [
+        "package/target/engine/target/wasm/jts.wasm"
+      ],
+      "wasmByteChange": 91,
+      "runtimeGzipChange": 76,
+      "tarballChange": 140,
+      "jvmLength": 6,
+      "wasmLength": 6,
+      "sharedIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "version": "1.20.0",
+      "jar": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+      "before": "d872457614399ae24e1b6d766440f98d211a5f0f69b32b320654a863d124be42",
+      "after": "ed7d262890fc6bb93fb61e5e1fe3eaa9de3194c787c6566da01f7e5680f9b27e",
+      "changedFiles": [
+        "package/target/engine/target/wasm/jts.wasm"
+      ],
+      "wasmByteChange": 91,
+      "runtimeGzipChange": 89,
+      "tarballChange": 43,
+      "jvmLength": 6,
+      "wasmLength": 6,
+      "sharedIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "version": "1.21.0-SNAPSHOT",
+      "jar": "bceb35b2cf42cbbf04e88b78226485b2859c9a70a9d17eed2eb5a9dd64971de3",
+      "before": "5f641805cac1111d2063f72d5dd5e0cb08505a8ecefe7a52c038894b14101864",
+      "after": "95cfbd75db65a6447b6a7b75c673ec582ae0dac0f89812dc22ed2fd014443274",
+      "changedFiles": [
+        "package/target/engine/target/wasm/jts.wasm"
+      ],
+      "wasmByteChange": 180,
+      "runtimeGzipChange": 178,
+      "tarballChange": 177,
+      "jvmLength": 3,
+      "wasmLength": 3,
+      "sharedIndices": []
+    }
+  ]
+}

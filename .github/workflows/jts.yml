@@ -1,0 +1,149 @@
+name: JTS compatibility and npm packages
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+  schedule:
+    - cron: '35 8 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+      - run: npm ci
+      - run: npm run test:jts:review
+      - name: Rebuild and install the stock JTS release matrix
+        run: npm run test:jts:matrix
+      - run: npm run record:jts:aliases -- --check
+      - name: Verify byte-identical stock packages offline
+        if: github.event_name != 'pull_request'
+        run: npm run test:jts:matrix -- --offline --reproduce
+      - name: Verify bulk helpers against each JVM release
+        run: npm run test:jts:helpers
+      - name: Compare installed WKT readers with JVM binary64 conversion
+        run: npm run test:jts:decimal
+      - name: Run upstream XML and Core tests against each release
+        run: npm run test:jts:suite -- --strict
+      - name: Exercise the slow upstream cases with independent deadlines
+        if: github.event_name == 'schedule'
+        run: npm run test:jts:suite -- --slow-only --offline
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stock-jts
+          path: |
+            target/jts-tests/*/*.json
+            target/jts-build/review.json
+            target/jts-build/matrix.json
+            target/jts-build/helpers.json
+            target/jts-build/bulk.json
+            target/jts-build/decimal.json
+            target/jts-build/*/report.json
+            target/jts-build/*/api.json
+            target/jts-build/*/*.tgz
+      - run: npx playwright-core install --with-deps chromium firefox webkit
+      - run: npm run test:jts:browsers
+      - run: npm test
+      - run: npm run test:worker && npm run test:pool && npm run test:sharing && npm run test:buffers
+      - name: Verify the primary archive and test bundled consumers
+        id: primary
+        env:
+          NPM_PACKAGE: ${{ github.event_name == 'push' && github.ref_type == 'tag' && 'jts-wasm' || '' }}
+        run: |
+          npm run release:check
+          npm run test:packed
+          node -p "'file=' + require('./target/release/manifest.json').packages[0].file" >> "$GITHUB_OUTPUT"
+
+      - name: Rehearse npm staging offline without credentials
+        run: |
+          NPM_PACKAGE=jts-wasm node tools/release.mjs --rehearse
+          npm install --prefix "$RUNNER_TEMP/stage-cli" --ignore-scripts --no-audit --no-fund npm@12.2.3
+          PATH="$RUNNER_TEMP/stage-cli/node_modules/.bin:$PATH" node tools/stage-npm.mjs --dry-run target/rehearsal
+      - name: Exercise the primary upstream package in Range
+        run: npm run test:app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: distributions
+          if-no-files-found: error
+          path: |
+            target/release/${{ steps.primary.outputs.file }}
+            target/release/manifest.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: compatibility
+          path: |
+            target/jts-build/browsers.json
+            target/release/bundles.json
+            target/range-app/*.json
+            target/range-app/*.png
+  experimental:
+    # Historical source rewrites have independent dependencies. Their checks
+    # cannot stage a primary release or gate an upstream upgrade.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+      - run: npm ci
+      - run: npx playwright-core install --with-deps chromium
+      - run: npm run build:experimental
+      - run: npm run test:experimental
+      - run: npm run build:profiles && npm run check:api:experimental
+      - run: npm run test:placement && npm run test:modularity && npm run test:standard:decimal
+  stage:
+    needs: verify
+    if: >-
+      github.repository == 'matthewjacobson/jts-wasm' &&
+      github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') &&
+      vars.STAGE_JTS_WASM == 'true'
+    permissions:
+      contents: read
+      id-token: write
+    environment: npm-staging
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: tools/stage-npm.mjs
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        with:
+          name: distributions
+          path: verified
+      - name: Submit the verified archive for maintainer review
+        run: |
+          npm install --prefix "$RUNNER_TEMP/stage-cli" --ignore-scripts --no-audit --no-fund npm@12.2.3
+          PATH="$RUNNER_TEMP/stage-cli/node_modules/.bin:$PATH" node tools/stage-npm.mjs --stage verified

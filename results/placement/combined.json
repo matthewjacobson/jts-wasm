@@ -1,0 +1,81 @@
+{
+  "total": {
+    "tested": 219600,
+    "before": 13,
+    "after": 7,
+    "identical": 219594,
+    "checked": 36008,
+    "previousFlags": 13,
+    "flags": 7,
+    "invalid": 0,
+    "offGrid": 0,
+    "resolved": 6,
+    "rings": 74,
+    "oldError": 244.62949442744127,
+    "newError": 0.5662199582146741,
+    "areaBetter": 6,
+    "areaWorse": 0,
+    "level8": 6
+  },
+  "runs": {
+    "prior": {
+      "tested": 183600,
+      "before": 8,
+      "after": 4,
+      "identical": 183596,
+      "checked": 8,
+      "previousFlags": 8,
+      "flags": 4,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 4,
+      "rings": 48,
+      "oldError": 204.1741123617976,
+      "newError": 0.3752238312154077,
+      "areaBetter": 4,
+      "areaWorse": 0,
+      "level8": 4
+    },
+    "fresh": {
+      "tested": 30000,
+      "before": 4,
+      "after": 3,
+      "identical": 29999,
+      "checked": 30000,
+      "previousFlags": 4,
+      "flags": 3,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 1,
+      "rings": 15,
+      "oldError": 17.398070061899375,
+      "newError": 0.06265219519252696,
+      "areaBetter": 1,
+      "areaWorse": 0,
+      "level8": 1
+    },
+    "confirm": {
+      "tested": 6000,
+      "before": 1,
+      "after": 0,
+      "identical": 5999,
+      "checked": 6000,
+      "previousFlags": 1,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 1,
+      "rings": 11,
+      "oldError": 23.0573120037443,
+      "newError": 0.12834393180673942,
+      "areaBetter": 1,
+      "areaWorse": 0,
+      "level8": 1
+    }
+  },
+  "reasons": {
+    "capacity": 20,
+    "blocked": 2,
+    "corner": 16
+  }
+}

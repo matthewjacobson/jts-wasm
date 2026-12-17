@@ -1,0 +1,1310 @@
+{
+  "native/stock": [
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "windows",
+      "frame": "tenths",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "windows",
+      "frame": "offset",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    }
+  ],
+  "native/all": [
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "windows",
+      "frame": "tenths",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "windows",
+      "frame": "offset",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    }
+  ],
+  "analysis/stock": [
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "windows",
+      "frame": "tenths",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "windows",
+      "frame": "offset",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    }
+  ],
+  "analysis/all": [
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "windows",
+      "frame": "tenths",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "windows",
+      "frame": "offset",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    }
+  ],
+  "core/stock": [
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "windows",
+      "frame": "tenths",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "windows",
+      "frame": "offset",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    }
+  ],
+  "core/all": [
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401002,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 6
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401794,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300654,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 7
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300256,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 4,
+      "ordinary": 4
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 65300782,
+      "max": 6,
+      "preferred": 3,
+      "refinements": 3,
+      "ordinary": 3
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400108,
+      "max": 2,
+      "preferred": 1,
+      "refinements": 1,
+      "ordinary": 1
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300088,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 9,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300292,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300478,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 7,
+      "ordinary": 10
+    },
+    {
+      "name": "nested",
+      "frame": "tenths",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "nested",
+      "frame": "offset",
+      "seed": 68300720,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 9
+    },
+    {
+      "name": "windows",
+      "frame": "tenths",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "windows",
+      "frame": "offset",
+      "seed": 65200000,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 2,
+      "ordinary": 10
+    },
+    {
+      "name": "weave",
+      "frame": "tenths",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    },
+    {
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400456,
+      "max": 10,
+      "preferred": 3,
+      "refinements": 8,
+      "ordinary": 8
+    }
+  ]
+}

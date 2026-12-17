@@ -1,0 +1,1567 @@
+{
+  "node": "v24.24.0",
+  "baseline": "target/projection-rings",
+  "candidate": ".",
+  "study": "rings",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "workers": 5,
+  "jobs": [
+    [
+      "stars",
+      14100000,
+      10000
+    ],
+    [
+      "combs",
+      14300000,
+      15000
+    ],
+    [
+      "courtyards",
+      14400000,
+      15000
+    ],
+    [
+      "diamonds",
+      14600000,
+      15000
+    ],
+    [
+      "islands",
+      8800000,
+      10000
+    ]
+  ],
+  "frames": {
+    "ordinary": {
+      "origin": 512,
+      "lattice": 8796093022208,
+      "steps": 8
+    },
+    "fixed": {
+      "origin": 512,
+      "lattice": 16,
+      "steps": 1,
+      "scale": 16
+    },
+    "translated": {
+      "origin": 1125899906842624,
+      "lattice": 4,
+      "steps": 1
+    }
+  },
+  "results": {
+    "stars": {
+      "ordinary": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 10000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 1.6028934624046087e-8,
+        "areaError": 1.575608621351421e-8,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 10000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 10000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 6386.90702686835,
+        "areaError": 1126.6780572963617,
+        "areaBetter": 9772,
+        "areaWorse": 15,
+        "changed": 10000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 9996,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 25981.2059232994,
+        "areaError": 4758.735096960845,
+        "areaBetter": 9667,
+        "areaWorse": 146,
+        "changed": 9996,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "combs": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "courtyards": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "diamonds": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 1,
+        "priorAreaError": 3.9962287701200694e-8,
+        "areaError": 4.6606146497651935e-8,
+        "areaBetter": 0,
+        "areaWorse": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 1,
+        "priorFlags": 1
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 18397.467770005904,
+        "areaError": 2709.438650766667,
+        "areaBetter": 13766,
+        "areaWorse": 111,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 73045.96202804433,
+        "areaError": 10846.460500347686,
+        "areaBetter": 13693,
+        "areaWorse": 145,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "islands": {
+      "ordinary": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 10000,
+        "priorTopology": 3,
+        "priorContacts": 3,
+        "priorDistance": 27,
+        "priorAreaError": 335.2777309176122,
+        "areaError": 3.7077370507176965e-8,
+        "areaBetter": 3,
+        "areaWorse": 0,
+        "changed": 10000,
+        "newFlags": 0,
+        "resolved": 29,
+        "priorFlags": 29
+      },
+      "fixed": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 10000,
+        "priorTopology": 2,
+        "priorContacts": 2,
+        "priorDistance": 6,
+        "priorAreaError": 15882.519893784247,
+        "areaError": 2292.6850463848646,
+        "areaBetter": 9788,
+        "areaWorse": 87,
+        "changed": 10000,
+        "newFlags": 0,
+        "resolved": 6,
+        "priorFlags": 6
+      },
+      "translated": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 9999,
+        "priorTopology": 2,
+        "priorContacts": 2,
+        "priorDistance": 4,
+        "priorAreaError": 62313.74508160605,
+        "areaError": 9501.77810182966,
+        "areaBetter": 9749,
+        "areaWorse": 126,
+        "changed": 9999,
+        "newFlags": 0,
+        "resolved": 5,
+        "priorFlags": 5
+      }
+    }
+  },
+  "total": {
+    "tested": 195000,
+    "errors": 0,
+    "invalid": 0,
+    "topology": 0,
+    "distance": 0,
+    "contacts": 0,
+    "flagged": 0,
+    "direct": 194995,
+    "priorTopology": 7,
+    "priorContacts": 7,
+    "priorDistance": 38,
+    "priorAreaError": 202343.0854545819,
+    "areaError": 31235.77545368552,
+    "areaBetter": 66438,
+    "areaWorse": 630,
+    "changed": 194995,
+    "newFlags": 0,
+    "resolved": 41,
+    "priorFlags": 41
+  },
+  "cases": [
+    {
+      "family": "islands",
+      "seed": 8800230,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          2
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8800526,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 9.094947017729282e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8800610,
+      "frame": "fixed",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 91.57369395867318,
+        "missing": 3,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8800610,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 89.07132163510141,
+        "missing": 3,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8800610,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 80.95650645867318,
+        "missing": 3,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8801334,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 2.95161442974495,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8801334,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8801334,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 2.02690119525505,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8801898,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          2
+        ],
+        "areaError": 5.4569682106375694e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8802138,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.2732925824820995e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8803556,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 5.4569682106375694e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8805694,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8806972,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8807062,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          1
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 4,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8807654,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8808464,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8808770,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          1
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8809562,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 5.4569682106375694e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8809714,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8810906,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "areaError": 2.3749129275456653,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8810906,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 0,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8811436,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813148,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          1
+        ],
+        "areaError": 2.760324885704904,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813234,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813234,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          2
+        ],
+        "areaError": 12.463232417108884,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813388,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813926,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          1,
+          2
+        ],
+        "areaError": 56.47115721264163,
+        "missing": 4,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813926,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          1,
+          2
+        ],
+        "areaError": 57.693766874595894,
+        "missing": 4,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813926,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          1,
+          2
+        ],
+        "areaError": 60.87350096264163,
+        "missing": 4,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8813958,
+      "frame": "ordinary",
+      "expected": [
+        1,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1,
+          1
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8814196,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          2
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8814298,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1,
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8814488,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 188.96369351364046,
+        "missing": 3,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8814488,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 188.51264237282885,
+        "missing": 3,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8814488,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 190.85627163864046,
+        "missing": 3,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8814752,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          2
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8814884,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 9.094947017729282e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8817738,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8817950,
+      "frame": "ordinary",
+      "expected": [
+        1,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1,
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "islands",
+      "seed": 8818482,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 6.366462912410498e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "diamonds",
+      "seed": 14626302,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.000444171950221e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    }
+  ],
+  "seconds": 243.406086375
+}

@@ -1,0 +1,976 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "version": "0.11.0",
+    "shareModule": true,
+    "chromium": "151.0.7922.34"
+  },
+  "rounds": 1,
+  "protocol": {
+    "4-copy-partitioned": {
+      "active": false,
+      "stats": {
+        "store": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "query": {
+          "copied": 0,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "area": {
+          "copied": 0,
+          "shared": 0
+        }
+      }
+    },
+    "4-copy-encoded": {
+      "active": false,
+      "stats": {
+        "store": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "query": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 4340688,
+          "shared": 0
+        },
+        "area": {
+          "copied": 4209152,
+          "shared": 0
+        }
+      }
+    },
+    "4-sab-partitioned": {
+      "active": true,
+      "stats": {
+        "store": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "query": {
+          "copied": 0,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "area": {
+          "copied": 0,
+          "shared": 0
+        }
+      }
+    },
+    "4-sab-encoded": {
+      "active": true,
+      "stats": {
+        "store": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "query": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "pairs": {
+          "copied": 0,
+          "shared": 4340688
+        },
+        "area": {
+          "copied": 0,
+          "shared": 4209152
+        }
+      }
+    },
+    "nonIsolated": {
+      "active": false,
+      "stats": {
+        "store": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "query": {
+          "copied": 0,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "area": {
+          "copied": 0,
+          "shared": 0
+        }
+      }
+    }
+  },
+  "correctness": {
+    "fallback": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-copy-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-copy-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-sab-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-sab-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-copy-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-copy-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-sab-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-sab-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-copy-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-copy-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-sab-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-sab-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    }
+  },
+  "summary": {
+    "2-copy-partitioned": {
+      "ms": {
+        "cold ready": 67.28999996185303,
+        "cold first": 73.74000024795532,
+        "cached ready": 40.44499969482422,
+        "cached first": 41.125
+      }
+    },
+    "2-copy-encoded": {
+      "ms": {
+        "cold ready": 68.62000036239624,
+        "cold first": 75.16500043869019,
+        "cached ready": 42.46499967575073,
+        "cached first": 43.46499967575073
+      }
+    },
+    "2-sab-partitioned": {
+      "ms": {
+        "cold ready": 68.94000005722046,
+        "cold first": 75.66000032424927,
+        "cached ready": 44.18499994277954,
+        "cached first": 44.96500015258789
+      }
+    },
+    "2-sab-encoded": {
+      "ms": {
+        "cold ready": 61.670000076293945,
+        "cold first": 68.23499965667725,
+        "cached ready": 43.05500030517578,
+        "cached first": 43.77500009536743
+      }
+    },
+    "4-copy-partitioned": {
+      "ms": {
+        "cold ready": 79.54500007629395,
+        "cold first": 86.44000005722046,
+        "cached ready": 69.16499996185303,
+        "cached first": 75.63499975204468
+      }
+    },
+    "4-copy-encoded": {
+      "ms": {
+        "cold ready": 77.78000020980835,
+        "cold first": 84.51000022888184,
+        "cached ready": 51.864999771118164,
+        "cached first": 52.96500015258789
+      }
+    },
+    "4-sab-partitioned": {
+      "ms": {
+        "cold ready": 73.40500020980835,
+        "cold first": 80.75,
+        "cached ready": 63.08500003814697,
+        "cached first": 68.94000005722046
+      }
+    },
+    "4-sab-encoded": {
+      "ms": {
+        "cold ready": 80.04500007629395,
+        "cold first": 86.77500009536743,
+        "cached ready": 51.829999923706055,
+        "cached first": 52.950000286102295
+      }
+    },
+    "8-copy-partitioned": {
+      "ms": {
+        "cold ready": 104.47499990463257,
+        "cold first": 111.26000022888184,
+        "cached ready": 74.4249997138977,
+        "cached first": 75.21499967575073
+      }
+    },
+    "8-copy-encoded": {
+      "ms": {
+        "cold ready": 105.9500002861023,
+        "cold first": 113.01000022888184,
+        "cached ready": 85.71500015258789,
+        "cached first": 86.76999998092651
+      }
+    },
+    "8-sab-partitioned": {
+      "ms": {
+        "cold ready": 88.46499967575073,
+        "cold first": 95.23000001907349,
+        "cached ready": 77.57999992370605,
+        "cached first": 78.40500020980835
+      }
+    },
+    "8-sab-encoded": {
+      "ms": {
+        "cold ready": 103.32000017166138,
+        "cold first": 110.24500036239624,
+        "cached ready": 74.28999996185303,
+        "cached first": 75.34499979019165
+      }
+    }
+  },
+  "runs": {
+    "2-copy-partitioned": [
+      {
+        "cold": {
+          "ready": 67.28999996185303,
+          "first": 73.74000024795532
+        },
+        "cached": {
+          "ready": 40.44499969482422,
+          "first": 41.125
+        }
+      }
+    ],
+    "2-copy-encoded": [
+      {
+        "cold": {
+          "ready": 68.62000036239624,
+          "first": 75.16500043869019
+        },
+        "cached": {
+          "ready": 42.46499967575073,
+          "first": 43.46499967575073
+        }
+      }
+    ],
+    "2-sab-partitioned": [
+      {
+        "cold": {
+          "ready": 68.94000005722046,
+          "first": 75.66000032424927
+        },
+        "cached": {
+          "ready": 44.18499994277954,
+          "first": 44.96500015258789
+        }
+      }
+    ],
+    "2-sab-encoded": [
+      {
+        "cold": {
+          "ready": 61.670000076293945,
+          "first": 68.23499965667725
+        },
+        "cached": {
+          "ready": 43.05500030517578,
+          "first": 43.77500009536743
+        }
+      }
+    ],
+    "4-copy-partitioned": [
+      {
+        "cold": {
+          "ready": 79.54500007629395,
+          "first": 86.44000005722046
+        },
+        "cached": {
+          "ready": 69.16499996185303,
+          "first": 75.63499975204468
+        }
+      }
+    ],
+    "4-copy-encoded": [
+      {
+        "cold": {
+          "ready": 77.78000020980835,
+          "first": 84.51000022888184
+        },
+        "cached": {
+          "ready": 51.864999771118164,
+          "first": 52.96500015258789
+        }
+      }
+    ],
+    "4-sab-partitioned": [
+      {
+        "cold": {
+          "ready": 73.40500020980835,
+          "first": 80.75
+        },
+        "cached": {
+          "ready": 63.08500003814697,
+          "first": 68.94000005722046
+        }
+      }
+    ],
+    "4-sab-encoded": [
+      {
+        "cold": {
+          "ready": 80.04500007629395,
+          "first": 86.77500009536743
+        },
+        "cached": {
+          "ready": 51.829999923706055,
+          "first": 52.950000286102295
+        }
+      }
+    ],
+    "8-copy-partitioned": [
+      {
+        "cold": {
+          "ready": 104.47499990463257,
+          "first": 111.26000022888184
+        },
+        "cached": {
+          "ready": 74.4249997138977,
+          "first": 75.21499967575073
+        }
+      }
+    ],
+    "8-copy-encoded": [
+      {
+        "cold": {
+          "ready": 105.9500002861023,
+          "first": 113.01000022888184
+        },
+        "cached": {
+          "ready": 85.71500015258789,
+          "first": 86.76999998092651
+        }
+      }
+    ],
+    "8-sab-partitioned": [
+      {
+        "cold": {
+          "ready": 88.46499967575073,
+          "first": 95.23000001907349
+        },
+        "cached": {
+          "ready": 77.57999992370605,
+          "first": 78.40500020980835
+        }
+      }
+    ],
+    "8-sab-encoded": [
+      {
+        "cold": {
+          "ready": 103.32000017166138,
+          "first": 110.24500036239624
+        },
+        "cached": {
+          "ready": 74.28999996185303,
+          "first": 75.34499979019165
+        }
+      }
+    ]
+  }
+}

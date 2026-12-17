@@ -1,0 +1,126 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -23,7 +23,7 @@
+   // Map an explicit decimal precision model to local integer indices.
+   // Only accept a reversible representation of the snapped snapshots.
+   const decimal=grid && Math.abs(scale)!==2**Math.floor(Math.log2(Math.abs(scale)))
+-  let sx,sy,rate,magnitude=0,plan=trial?.plan
++  let sx,sy,rate,plan=trial?.plan
+   if (decimal) {
+     rate=scale<0?1/(-scale):scale
+     sx=Math.round(ox*rate)
+@@ -32,7 +32,6 @@
+       for (let j=0;j<2;j++) {
+         const v=xy[k+j],i=Math.round(v*rate)
+         if (!(Math.abs(i)<2**50)||grid.makePrecise(i/rate)!==v) return
+-        if (trial?.output && trial.tolerance!==undefined) magnitude=Math.max(magnitude,Math.abs(i))
+         xy[k+j]=i-(j?sy:sx)
+         if (plan && xy[k+j]!==plan.coords[index].xy[k+j]*trial.factor) plan=undefined
+       }
+@@ -53,10 +52,7 @@
+   // This only limits extra probes. Each candidate still checks its inputs.
+   if (decimal && trial?.tolerance!==undefined) {
+     trial.areaLimit=trial.limit
+-    // At large offsets the absolute index can run out of bits first.
+-    // Only redirect probes for output scoring. Keep legacy schedules.
+-    while (trial.areaLimit && (extent*2**trial.areaLimit>2**21 ||
+-        magnitude*2**trial.areaLimit>=2**50)) trial.areaLimit--
++    while (trial.areaLimit && extent*2**trial.areaLimit>2**21) trial.areaLimit--
+   }
+   const unit=decimal?(trial?.factor??1):2**(Math.floor(Math.log2(extent))-8)
+   if (!(unit>=2**-420 && unit<=2**420)) return
+@@ -164,15 +160,6 @@
+       // Hole cycles run clockwise. Subtract their area on both sides.
+       const target=shells.concat(holes).reduce((sum,r)=>sum+r.area,0)*(unit/step)**2
+       trial.loss=coarse?Math.abs(area-target)/target:0
+-      // The actual exported doubles may enclose a different area. Scale
+-      // their measured area back to twice the area in candidate cells.
+-      // Retain the grid score if the world measurement is out of range.
+-      if (trial.output && decimal) {
+-        trial.gridLoss=trial.loss
+-        const world=result.getArea()
+-        if (world>=2**-1022 && Number.isFinite(world))
+-          trial.loss=Math.abs(world*rate*rate*2-target)/target
+-      }
+     }
+   }
+   // Coarse binary cells larger than the normalization unit normally
+--- a/overlay-sources.mjs
++++ b/overlay-sources.mjs
+@@ -51,15 +51,14 @@
+   function project(inputs,bits,adaptive) {
+     let result=smallRestore(api,inputs,x,y,grid,scale,bits,adaptive)
+     if (adaptive?.retry) {
+-      let best=Infinity,gridBest=Infinity
++      let best=Infinity
+       const wider=[]
+       function attempt(k,extend) {
+         const next=scale<0?scale/2**k:scale*2**k
+         if (!next || !Number.isFinite(next) || !Number.isFinite(1/next)) return
+-        const model=new PrecisionModel(next),trial={factor:2**k,extend,plan:adaptive.plan,output:adaptive.output}
++        const model=new PrecisionModel(next),trial={factor:2**k,extend,plan:adaptive.plan}
+         const candidate=smallRestore(api,inputs,x,y,model,next,bits,trial)
+         if (trial.wider) wider[k]=trial.wider
+-        if (candidate && trial.gridLoss<gridBest) gridBest=trial.gridLoss
+         if (candidate && trial.loss<best) {
+           result=candidate
+           best=trial.loss
+@@ -100,10 +99,7 @@
+       // Keep the incumbent unless a complete projection scores better.
+       if (tolerance!==undefined && best<Infinity) {
+         const floor=Math.max(preferred,adaptive.refinements,ceiling-2)
+-        // Keep the original grid probes available even when output
+-        // error happens to reach the target sooner.
+-        for (let k=ceiling;k>floor && best && (best>tolerance || gridBest<Infinity && gridBest>tolerance);k--)
+-          attempt(k,false)
++        for (let k=ceiling;k>floor && best>tolerance;k--) attempt(k,false)
+       }
+       // The wider merge search can succeed on a coarser grid even
+       // when a finer one fails. Keep every allowed grid reachable.
+@@ -246,7 +242,7 @@
+     return result
+   }
+ 
+-  function adaptiveGeometry(bits,limit=3,{preferredRefinements:preferred=limit,relativeAreaTolerance:tolerance,areaScoring='grid'}={}) {
++  function adaptiveGeometry(bits,limit=3,{preferredRefinements:preferred=limit,relativeAreaTolerance:tolerance}={}) {
+     if (!grid) throw TypeError('Adaptive grid requires an explicit precisionScale')
+     if (!Number.isInteger(limit) || limit<0 || limit>10)
+       throw RangeError('Expected maxRefinements from 0 to 10')
+@@ -254,16 +250,13 @@
+       throw RangeError('Expected preferredRefinements from 1 to maxRefinements')
+     if (tolerance!==undefined && (!Number.isFinite(tolerance) || tolerance<0))
+       throw RangeError('Expected a nonnegative finite relativeAreaTolerance')
+-    if (areaScoring!=='grid' && areaScoring!=='output')
+-      throw RangeError("Expected areaScoring 'grid' or 'output'")
+-    const output=areaScoring==='output'
+     // Nested binary cuts always use the strict cache. Reserve negative
+     // keys for whole selections so a fine result cannot leak into them.
+     const id=-1n-(bits<<8n)-BigInt(limit*16+preferred)
+-    const key=output?id+'/output/'+tolerance:tolerance===undefined?id:id+'/'+tolerance
++    const key=tolerance===undefined?id:id+'/'+tolerance
+     let entry=cache.get(key)
+     if (!entry) {
+-      const trial={limit,preferred,tolerance,output,precisionScale:scale,refinements:0}
++      const trial={limit,preferred,tolerance,precisionScale:scale,refinements:0}
+       let geometry=evaluate(bits,sources.length,sources.length>=3?trial:undefined)
+       if (trial.probe && (trial.probe.getNumGeometries()>geometry.getNumGeometries() ||
+           (trial.probe.getNumGeometries()===geometry.getNumGeometries() &&
+--- a/bulk.d.ts
++++ b/bulk.d.ts
+@@ -46,14 +46,11 @@
+    * area comparison. On failure, predict a finer grid before wider merges
+    * and accept the first complete recovery. May change scale and area.
+    * With preferredRefinements below the limit, relativeAreaTolerance can
+-   * request up to two additional finer projections when relative area
+-   * error exceeds that fraction. This is a stopping target only. */
++   * request up to two additional finer projections when local relative
++   * area error exceeds that fraction. This is a stopping target only. */
+   toAdaptiveGeometry(maxRefinements?: number, options?: {
+     preferredRefinements?: number
+     relativeAreaTolerance?: number
+-    /** Rank decimal projections by grid area (default) or getArea() on
+-     * the returned doubles. Output scoring can change with translation. */
+-    areaScoring?: 'grid' | 'output'
+   }): {
+     geometry: Geometry
+     /** Effective output scale, retaining the negative cell-width convention. */

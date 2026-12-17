@@ -1,0 +1,823 @@
+{
+  "summary": {
+    "count": 29,
+    "offset": 29,
+    "localBetter": 29,
+    "stable": 29,
+    "maxIncrease": 0.005283044567477191
+  },
+  "cases": [
+    {
+      "tag": "pilot",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 65400238,
+      "initial": {
+        "depth": 9,
+        "local": 0.005121638870491552,
+        "world": 0.004513686402219719
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.004584381484733058,
+        "world": 0.004705047391894368
+      },
+      "nearby": {
+        "initial": {
+          "depth": 9,
+          "local": 0.005121638870491552,
+          "world": 0.005121638865546174
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.004584381484733058,
+          "world": 0.004584381491667955
+        }
+      }
+    },
+    {
+      "tag": "fresh",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 68400800,
+      "initial": {
+        "depth": 3,
+        "local": 0.0035679635575434077,
+        "world": 0.0030587013197873603
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.0023715200850347173,
+        "world": 0.0040241631113531184
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.0035679635575434077,
+          "world": 0.0035679635561791656
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.0023715200850347173,
+          "world": 0.0023715200862852726
+        }
+      }
+    },
+    {
+      "tag": "confirm",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 74300676,
+      "initial": {
+        "depth": 1,
+        "local": 0.02417497405258473,
+        "world": 0.024817750439979136
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.0240328765794402,
+        "world": 0.025348069713800214
+      },
+      "nearby": {
+        "initial": {
+          "depth": 1,
+          "local": 0.02417497405258473,
+          "world": 0.024174974067136645
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.0240328765794402,
+          "world": 0.024032876593992114
+        }
+      }
+    },
+    {
+      "tag": "confirm",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 74400662,
+      "initial": {
+        "depth": 3,
+        "local": 0.00396017265137516,
+        "world": 0.0033381383674964127
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.002643068315421715,
+        "world": 0.0037388736471370976
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.00396017265137516,
+          "world": 0.003960172635515846
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.002643068315421715,
+          "world": 0.0026430683167291136
+        }
+      }
+    },
+    {
+      "tag": "confirm",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 74400956,
+      "initial": {
+        "depth": 3,
+        "local": 0.01512116666356178,
+        "world": 0.01443928938181216
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.014495189232434313,
+        "world": 0.01663667246964451
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.01512116666356178,
+          "world": 0.01512116665941221
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.014495189232434313,
+          "world": 0.014495189235901762
+        }
+      }
+    },
+    {
+      "tag": "confirm",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 74401270,
+      "initial": {
+        "depth": 3,
+        "local": 0.00010563562125298631,
+        "world": 0.00010011948882038268
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.0000064211109247480636,
+        "world": 0.0008034776855083692
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.00010563562125298631,
+          "world": 0.00010563562796050974
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.0000064211109247480636,
+          "world": 0.000006421111265808577
+        }
+      }
+    },
+    {
+      "tag": "confirm",
+      "name": "islands",
+      "frame": "offset",
+      "seed": 74501114,
+      "initial": {
+        "depth": 1,
+        "local": 0.021911936788455932,
+        "world": 0.019848185487717274
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.021630448312862427,
+        "world": 0.025131230055194465
+      },
+      "nearby": {
+        "initial": {
+          "depth": 1,
+          "local": 0.021911936788455932,
+          "world": 0.021911936782998964
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.021630448312862427,
+          "world": 0.021630448311043438
+        }
+      }
+    },
+    {
+      "tag": "independent",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 80300836,
+      "initial": {
+        "depth": 8,
+        "local": 0.02195242496964056,
+        "world": 0.019943591993069276
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.019145216021570377,
+        "world": 0.021223086238023825
+      },
+      "nearby": {
+        "initial": {
+          "depth": 8,
+          "local": 0.02195242496964056,
+          "world": 0.02195242496964056
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.019145216021570377,
+          "world": 0.019145216021570377
+        }
+      }
+    },
+    {
+      "tag": "independent",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 80300946,
+      "initial": {
+        "depth": 9,
+        "local": 0.014413586162845604,
+        "world": 0.01212776658940129
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.011759528613765724,
+        "world": 0.013318361394340172
+      },
+      "nearby": {
+        "initial": {
+          "depth": 9,
+          "local": 0.014413586162845604,
+          "world": 0.014413586148293689
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.011759528613765724,
+          "world": 0.011759528613765724
+        }
+      }
+    },
+    {
+      "tag": "independent",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 80301546,
+      "initial": {
+        "depth": 3,
+        "local": 0.026728491444373503,
+        "world": 0.025415043492102996
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.026115755696082488,
+        "world": 0.02625536621781066
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.026728491444373503,
+          "world": 0.026728491444373503
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.026115755696082488,
+          "world": 0.026115755710634403
+        }
+      }
+    },
+    {
+      "tag": "independent",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 80400618,
+      "initial": {
+        "depth": 3,
+        "local": 0.00020915822670986017,
+        "world": 0.00014870803141775468
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.00004512624428798517,
+        "world": 0.0007734877814868923
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.00020915822670986017,
+          "world": 0.00020915821630751452
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.00004512624428798517,
+          "world": 0.000045126241730031325
+        }
+      }
+    },
+    {
+      "tag": "independent",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 80401440,
+      "initial": {
+        "depth": 8,
+        "local": 0.003186630231880372,
+        "world": 0.0028006304868313237
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.0030550231762163094,
+        "world": 0.0032706802679740576
+      },
+      "nearby": {
+        "initial": {
+          "depth": 8,
+          "local": 0.003186630231880372,
+          "world": 0.003186630231198251
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.0030550231762163094,
+          "world": 0.00305502317007722
+        }
+      }
+    },
+    {
+      "tag": "independent",
+      "name": "islands",
+      "frame": "offset",
+      "seed": 80500736,
+      "initial": {
+        "depth": 3,
+        "local": 0.0014013203272043029,
+        "world": 0.0006762894936400698
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.0013681498876394471,
+        "world": 0.003377426253791782
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.0014013203272043029,
+          "world": 0.0014013203199283453
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.0013681498876394471,
+          "world": 0.0013681498985533835
+        }
+      }
+    },
+    {
+      "tag": "independent",
+      "name": "islands",
+      "frame": "offset",
+      "seed": 80501602,
+      "initial": {
+        "depth": 2,
+        "local": 0.0032068049786175834,
+        "world": 0.00027234915796725545
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.0002890384075726615,
+        "world": 0.0021884861180296866
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.0032068049786175834,
+          "world": 0.0032068049786175834
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.0002890384075726615,
+          "world": 0.00028903840939165093
+        }
+      }
+    },
+    {
+      "tag": "holdout",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 84300014,
+      "initial": {
+        "depth": 8,
+        "local": 0.018170305644162,
+        "world": 0.01823691361641977
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.016581484233029187,
+        "world": 0.01871675356233027
+      },
+      "nearby": {
+        "initial": {
+          "depth": 8,
+          "local": 0.018170305644162,
+          "world": 0.018170305629610084
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.016581484233029187,
+          "world": 0.01658148421847727
+        }
+      }
+    },
+    {
+      "tag": "holdout",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 84300454,
+      "initial": {
+        "depth": 3,
+        "local": 0.018190684815635905,
+        "world": 0.014718833743245341
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.015312370756873861,
+        "world": 0.016637054024613462
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.018190684815635905,
+          "world": 0.01819068483018782
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.015312370756873861,
+          "world": 0.015312370756873861
+        }
+      }
+    },
+    {
+      "tag": "holdout",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 84400708,
+      "initial": {
+        "depth": 7,
+        "local": 0.014188671328497549,
+        "world": 0.012657547526373492
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.012994861386346201,
+        "world": 0.014019036930790207
+      },
+      "nearby": {
+        "initial": {
+          "depth": 7,
+          "local": 0.014188671328497549,
+          "world": 0.014188671328042801
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.012994861386346201,
+          "world": 0.01299486137384065
+        }
+      }
+    },
+    {
+      "tag": "blind",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90400740,
+      "initial": {
+        "depth": 3,
+        "local": 0.011773985154206912,
+        "world": 0.010024469344273257
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.010806638472502073,
+        "world": 0.01144757260925644
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.011773985154206912,
+          "world": 0.011773985152331079
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.010806638472502073,
+          "world": 0.01080663848210861
+        }
+      }
+    },
+    {
+      "tag": "blind",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401080,
+      "initial": {
+        "depth": 3,
+        "local": 0.019431941220716453,
+        "world": 0.018017165488743103
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.01753794402833364,
+        "world": 0.018214190599280755
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.019431941220716453,
+          "world": 0.01943194121963643
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.01753794402833364,
+          "world": 0.017537944024923036
+        }
+      }
+    },
+    {
+      "tag": "blind",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 90401216,
+      "initial": {
+        "depth": 2,
+        "local": 0.01198205259322549,
+        "world": 0.008971302936402026
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.010057360858922948,
+        "world": 0.012021862771803171
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.01198205259322549,
+          "world": 0.011982052600274073
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.010057360858922948,
+          "world": 0.0100573608554555
+        }
+      }
+    },
+    {
+      "tag": "blind",
+      "name": "islands",
+      "frame": "offset",
+      "seed": 90500830,
+      "initial": {
+        "depth": 2,
+        "local": 0.005930101717240177,
+        "world": 0.0022441503751906566
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.0014546753518516198,
+        "world": 0.0038997529991320334
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.005930101717240177,
+          "world": 0.005930101704507251
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.0014546753518516198,
+          "world": 0.0014546753554895986
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 96300580,
+      "initial": {
+        "depth": 2,
+        "local": 0.013187922348151915,
+        "world": 0.012635744977160357
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.012391127456794493,
+        "world": 0.013563567466917448
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.013187922348151915,
+          "world": 0.013187922348151915
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.012391127456794493,
+          "world": 0.012391127471346408
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "nested",
+      "frame": "offset",
+      "seed": 96301812,
+      "initial": {
+        "depth": 2,
+        "local": 0.013648152322275564,
+        "world": 0.011859536170959473
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.012061238259775564,
+        "world": 0.01194532570661977
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.013648152322275564,
+          "world": 0.013648152322275564
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.012061238259775564,
+          "world": 0.01206123827432748
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 96400372,
+      "initial": {
+        "depth": 6,
+        "local": 0.002131180977528402,
+        "world": 0.0020809642825838637
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.0007660815957137856,
+        "world": 0.0035032536964649807
+      },
+      "nearby": {
+        "initial": {
+          "depth": 6,
+          "local": 0.002131180977528402,
+          "world": 0.0021311809709914087
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.0007660815957137856,
+          "world": 0.000766081614756331
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 96400482,
+      "initial": {
+        "depth": 2,
+        "local": 0.005160933036222559,
+        "world": 0.005525236683297408
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.0050298028177167,
+        "world": 0.005643672902351682
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.005160933036222559,
+          "world": 0.005160933025990744
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.0050298028177167,
+          "world": 0.005029802811463924
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "weave",
+      "frame": "offset",
+      "seed": 96400748,
+      "initial": {
+        "depth": 2,
+        "local": 0.004186926738043439,
+        "world": 0.003123102914400988
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.002540291889886248,
+        "world": 0.003597268579028423
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.004186926738043439,
+          "world": 0.004186926729175866
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.002540291889886248,
+          "world": 0.0025402918882946324
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "islands",
+      "frame": "offset",
+      "seed": 96500124,
+      "initial": {
+        "depth": 3,
+        "local": 0.005060793779193773,
+        "world": 0.002485634917320567
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.003113625623882399,
+        "world": 0.002813789893480134
+      },
+      "nearby": {
+        "initial": {
+          "depth": 3,
+          "local": 0.005060793779193773,
+          "world": 0.0050607937591848895
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.003113625623882399,
+          "world": 0.0031136256275203777
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "islands",
+      "frame": "offset",
+      "seed": 96501570,
+      "initial": {
+        "depth": 2,
+        "local": 0.009507155467872508,
+        "world": 0.00786349786358187
+      },
+      "selected": {
+        "depth": 9,
+        "local": 0.00751974577724468,
+        "world": 0.008853038219967857
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.009507155467872508,
+          "world": 0.009507155469691497
+        },
+        "selected": {
+          "depth": 9,
+          "local": 0.00751974577724468,
+          "world": 0.00751974577542569
+        }
+      }
+    },
+    {
+      "tag": "unseen",
+      "name": "islands",
+      "frame": "offset",
+      "seed": 96501860,
+      "initial": {
+        "depth": 2,
+        "local": 0.0025789284372876864,
+        "world": 0.0020525000836641993
+      },
+      "selected": {
+        "depth": 10,
+        "local": 0.0013545012807298917,
+        "world": 0.002950370701000793
+      },
+      "nearby": {
+        "initial": {
+          "depth": 2,
+          "local": 0.0025789284372876864,
+          "world": 0.00257892842637375
+        },
+        "selected": {
+          "depth": 10,
+          "local": 0.0013545012807298917,
+          "world": 0.0013545012825488811
+        }
+      }
+    }
+  ]
+}

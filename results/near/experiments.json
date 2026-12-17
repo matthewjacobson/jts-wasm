@@ -1,0 +1,62 @@
+{
+  "1": {
+    "tested": 45000,
+    "invalid": 0,
+    "topology": 43,
+    "distance": 94,
+    "contacts": 67,
+    "flagged": 125,
+    "newFlags": 3,
+    "resolved": 92
+  },
+  "2": {
+    "tested": 45000,
+    "invalid": 0,
+    "topology": 37,
+    "distance": 79,
+    "contacts": 62,
+    "flagged": 105,
+    "newFlags": 0,
+    "resolved": 109
+  },
+  "3": {
+    "tested": 45000,
+    "invalid": 0,
+    "topology": 28,
+    "distance": 53,
+    "contacts": 52,
+    "flagged": 79,
+    "newFlags": 0,
+    "resolved": 135
+  },
+  "4": {
+    "tested": 45000,
+    "invalid": 0,
+    "topology": 29,
+    "distance": 55,
+    "contacts": 33,
+    "flagged": 62,
+    "newFlags": 0,
+    "resolved": 152
+  },
+  "5": {
+    "tested": 45000,
+    "invalid": 0,
+    "topology": 21,
+    "distance": 46,
+    "contacts": 25,
+    "flagged": 48,
+    "newFlags": 0,
+    "resolved": 166
+  },
+  "6": {
+    "tested": 45000,
+    "invalid": 0,
+    "topology": 6,
+    "distance": 12,
+    "contacts": 11,
+    "flagged": 13,
+    "newFlags": 0,
+    "resolved": 201
+  }
+}

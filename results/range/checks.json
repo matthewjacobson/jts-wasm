@@ -1,0 +1,1022 @@
+{
+  "native/stock": [
+    {
+      "name": "nested",
+      "seed": 102300104,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102300520,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301510,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301646,
+      "atSeven": 7,
+      "depths": {
+        "output": 7,
+        "grid": 7,
+        "predict": 7,
+        "full": 7
+      },
+      "widthDepth": 7
+    },
+    {
+      "name": "weave",
+      "seed": 102400248,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400906,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400930,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 9
+    },
+    {
+      "name": "weave",
+      "seed": 102400948,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401156,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401272,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401290,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401628,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 108300488,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 108400068,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    }
+  ],
+  "native/all": [
+    {
+      "name": "nested",
+      "seed": 102300104,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102300520,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301510,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301646,
+      "atSeven": 7,
+      "depths": {
+        "output": 7,
+        "grid": 7,
+        "predict": 7,
+        "full": 7
+      },
+      "widthDepth": 7
+    },
+    {
+      "name": "weave",
+      "seed": 102400248,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400906,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400930,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 9
+    },
+    {
+      "name": "weave",
+      "seed": 102400948,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401156,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401272,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401290,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401628,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 108300488,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 108400068,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    }
+  ],
+  "analysis/stock": [
+    {
+      "name": "nested",
+      "seed": 102300104,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102300520,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301510,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301646,
+      "atSeven": 7,
+      "depths": {
+        "output": 7,
+        "grid": 7,
+        "predict": 7,
+        "full": 7
+      },
+      "widthDepth": 7
+    },
+    {
+      "name": "weave",
+      "seed": 102400248,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400906,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400930,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 9
+    },
+    {
+      "name": "weave",
+      "seed": 102400948,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401156,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401272,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401290,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401628,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 108300488,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 108400068,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    }
+  ],
+  "analysis/all": [
+    {
+      "name": "nested",
+      "seed": 102300104,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102300520,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301510,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301646,
+      "atSeven": 7,
+      "depths": {
+        "output": 7,
+        "grid": 7,
+        "predict": 7,
+        "full": 7
+      },
+      "widthDepth": 7
+    },
+    {
+      "name": "weave",
+      "seed": 102400248,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400906,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400930,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 9
+    },
+    {
+      "name": "weave",
+      "seed": 102400948,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401156,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401272,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401290,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401628,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 108300488,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 108400068,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    }
+  ],
+  "core/stock": [
+    {
+      "name": "nested",
+      "seed": 102300104,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102300520,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301510,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301646,
+      "atSeven": 7,
+      "depths": {
+        "output": 7,
+        "grid": 7,
+        "predict": 7,
+        "full": 7
+      },
+      "widthDepth": 7
+    },
+    {
+      "name": "weave",
+      "seed": 102400248,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400906,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400930,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 9
+    },
+    {
+      "name": "weave",
+      "seed": 102400948,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401156,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401272,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401290,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401628,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 108300488,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 108400068,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    }
+  ],
+  "core/all": [
+    {
+      "name": "nested",
+      "seed": 102300104,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102300520,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301510,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 102301646,
+      "atSeven": 7,
+      "depths": {
+        "output": 7,
+        "grid": 7,
+        "predict": 7,
+        "full": 7
+      },
+      "widthDepth": 7
+    },
+    {
+      "name": "weave",
+      "seed": 102400248,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400906,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102400930,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 9
+    },
+    {
+      "name": "weave",
+      "seed": 102400948,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401156,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401272,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401290,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 102401628,
+      "atSeven": 0,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "nested",
+      "seed": 108300488,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    },
+    {
+      "name": "weave",
+      "seed": 108400068,
+      "atSeven": 7,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      },
+      "widthDepth": 8
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+{
+  "native/stock": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101006,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    }
+  ],
+  "native/all": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101006,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    }
+  ],
+  "analysis/stock": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101006,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    }
+  ],
+  "analysis/all": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101006,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    }
+  ],
+  "core/stock": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101006,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    }
+  ],
+  "core/all": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120001874,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120002048,
+      "depths": {
+        "output": 8,
+        "grid": 8,
+        "predict": 8,
+        "full": 8
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101006,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 126101686,
+      "depths": {
+        "output": 0,
+        "grid": 0,
+        "predict": 0,
+        "full": 0
+      }
+    }
+  ]
+}

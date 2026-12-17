@@ -1,0 +1,38 @@
+{
+  "previous": {
+    "bytes": 2937649,
+    "gzip": 857212,
+    "hashes": {
+      "target/native/index.js": {
+        "bytes": 362784,
+        "sha256": "c6d039eb94cb5e09ab000e0b452799eeafdcfd25289020f152aff8883d82f3ea"
+      },
+      "target/native/target/wasm/jts.wasm": {
+        "bytes": 2532828,
+        "sha256": "6963f88fc82eb3144c19f366b9004494cf3931028c1ad003683c6e63cc781c43"
+      },
+      "target/native/target/wasm/runtime.mjs": {
+        "bytes": 17593,
+        "sha256": "c8c416b29171a29bd94911c1380a9d22ab40806b89ba364875f24d34098904c5"
+      }
+    }
+  },
+  "current": {
+    "bytes": 2940170,
+    "gzip": 857971,
+    "hashes": {
+      "target/native/index.js": {
+        "bytes": 365354,
+        "sha256": "2a88cdc4496457b916991280839af02884f57a88d413d6d60d6f32f1ccf7821e"
+      },
+      "target/native/target/wasm/jts.wasm": {
+        "bytes": 2532779,
+        "sha256": "3e0753e38c72ae068432084d63fef47fb8e7ca3835d9f6e6b7b65360fd450a74"
+      },
+      "target/native/target/wasm/runtime.mjs": {
+        "bytes": 17593,
+        "sha256": "c8c416b29171a29bd94911c1380a9d22ab40806b89ba364875f24d34098904c5"
+      }
+    }
+  }
+}

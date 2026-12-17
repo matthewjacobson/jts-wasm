@@ -1,0 +1,325 @@
+{
+  "signatures": {
+    "BulkGeometryFactory.createLineStringFlat": "createLineStringFlat(data: Float64Array, layout?: CoordinateLayout): Jts_geom_LineString",
+    "BulkGeometryFactory.createLinearRingFlat": "createLinearRingFlat(data: Float64Array, layout?: CoordinateLayout): Jts_geom_LinearRing",
+    "BulkGeometryFactory.createMultiPointFlat": "createMultiPointFlat(data: Float64Array, layout?: CoordinateLayout): Jts_geom_MultiPoint",
+    "BulkGeometryFactory.createPointFlat": "createPointFlat(data: Float64Array, layout?: CoordinateLayout): Jts_geom_Point",
+    "BulkGeometryFactory.createPolygonFlat": "createPolygonFlat(shell: Float64Array, holes?: Float64Array[], layout?: CoordinateLayout): Jts_geom_Polygon",
+    "BulkGeometryFactory.fromGeoJSON": "fromGeoJSON(geometry: GeoJSONGeometry): Geometry",
+    "Engine.createSTRtree": "createSTRtree(items: Geometry[]): SpatialIndex",
+    "Engine.read": "read(wkt: string): Geometry",
+    "Engine.readWKB": "readWKB(bytes: Uint8Array | Int8Array): Geometry",
+    "Geometry.area": "area(): number",
+    "Geometry.fix": "fix(): Geometry",
+    "Geometry.prepare": "prepare(): PreparedGeometry",
+    "Geometry.toFloat64Array": "toFloat64Array(layout?: CoordinateLayout): Float64Array",
+    "Geometry.toGeoJSON": "toGeoJSON(layout?: 'XY' | 'XYZ'): GeoJSONGeometry",
+    "Geometry.toWKB": "toWKB(): Uint8Array",
+    "Geometry.write": "write(): string",
+    "SpatialIndex.query": "query(search: Geometry): Int32Array",
+    "module.init": "export function init(url?: URL | WebAssembly.Module): Promise<Engine>",
+    "module.isOverloadError": "export function isOverloadError(error: unknown): error is OverloadError",
+    "values.asGeometry": "asGeometry(value: JtsHandle<\"java.lang.Object\">): Geometry",
+    "values.asInt": "asInt(value: JtsHandle<\"java.lang.Object\">): number",
+    "values.boundablePair": "boundablePair(first: Jts_index_strtree_Boundable, second: Jts_index_strtree_Boundable, distance: Jts_index_strtree_ItemDistance): JtsHandle<\"index.strtree.BoundablePair\" | \"java.lang.Object\">",
+    "values.boxGeometry": "boxGeometry(value: Geometry): JtsHandle<\"java.lang.Object\">",
+    "values.boxInt": "boxInt(value: number): JtsHandle<\"java.lang.Object\">",
+    "values.bytes": "bytes(value: JtsHandle<\"java.io.OutputStream\">): Int8Array",
+    "values.connectedElementLocationFilter": "connectedElementLocationFilter(output: JtsHandle<\"java.util.List\">): Jts_operation_distance_ConnectedElementLocationFilter",
+    "values.connectedElementPointFilter": "connectedElementPointFilter(output: JtsHandle<\"java.util.List\">): Jts_operation_distance_ConnectedElementPointFilter",
+    "values.deleteFile": "deleteFile(file: JtsHandle<\"java.io.File\">): boolean",
+    "values.geometryClass": "geometryClass(value: Geometry): JtsHandle<\"java.lang.Class\" | \"java.lang.Object\">",
+    "values.hasNext": "hasNext(value: JtsHandle<\"java.util.Iterator\">): boolean",
+    "values.inputStream": "inputStream(value: Int8Array): JtsHandle<\"java.io.InputStream\" | \"java.lang.Object\">",
+    "values.lineSegmentIndex": "lineSegmentIndex(): JtsHandle<\"simplify.LineSegmentIndex\" | \"java.lang.Object\">",
+    "values.listOfCoordinates": "listOfCoordinates(value: (Jts_geom_Coordinate)[]): JtsHandle<\"java.util.List\" | \"java.util.Collection\" | \"java.lang.Object\">",
+    "values.listOfGeometries": "listOfGeometries(value: (Geometry)[]): JtsHandle<\"java.util.List\" | \"java.util.Collection\" | \"java.lang.Object\">",
+    "values.listOfObjects": "listOfObjects(value: (JtsHandle<\"java.lang.Object\">)[]): JtsHandle<\"java.util.List\" | \"java.util.Collection\" | \"java.lang.Object\">",
+    "values.next": "next(value: JtsHandle<\"java.util.Iterator\">): JtsHandle<\"java.lang.Object\"> | null",
+    "values.outputStream": "outputStream(value: number): JtsHandle<\"java.io.OutputStream\" | \"java.lang.Object\">",
+    "values.printStream": "printStream(value: JtsHandle<\"java.io.OutputStream\">): JtsHandle<\"java.io.PrintStream\" | \"java.lang.Object\">",
+    "values.reader": "reader(value: string): JtsHandle<\"java.io.Reader\" | \"java.lang.Object\">",
+    "values.size": "size(value: JtsHandle<\"java.util.Collection\">): number",
+    "values.strTreeRoot": "strTreeRoot(tree: Jts_index_strtree_STRtree): JtsHandle<\"index.strtree.STRtree$STRtreeNode\" | \"java.lang.Object\">",
+    "values.stringBuffer": "stringBuffer(value: string): JtsHandle<\"java.lang.StringBuffer\" | \"java.lang.Object\">",
+    "values.stringValue": "stringValue(value: JtsHandle<\"java.lang.StringBuffer\">): string",
+    "values.text": "text(value: JtsHandle<\"java.io.Writer\">): string",
+    "values.toCoordinates": "toCoordinates(value: JtsHandle<\"java.util.Collection\">): (Jts_geom_Coordinate | null)[]",
+    "values.toGeometries": "toGeometries(value: JtsHandle<\"java.util.Collection\">): (Geometry | null)[]",
+    "values.toObjects": "toObjects(value: JtsHandle<\"java.util.Collection\">): (JtsHandle<\"java.lang.Object\"> | null)[]",
+    "values.writeTextFile": "writeTextFile(path: string, text: string): JtsHandle<\"java.io.File\" | \"java.lang.Object\">",
+    "values.writer": "writer(value: string): JtsHandle<\"java.io.Writer\" | \"java.lang.Object\">",
+    "values.cubicBezierCurve": "cubicBezierCurve(geometry: Geometry, alpha: number): Jts_shape_CubicBezierCurve",
+    "values.componentJumpChecker": "componentJumpChecker(lines: JtsHandle<\"java.util.Collection\">): JtsHandle<\"simplify.ComponentJumpChecker\" | \"java.lang.Object\">"
+  },
+  "releases": [
+    {
+      "version": "1.18.2",
+      "sha256": "8a93ec0e5327646c5507a421a114a8ea27662e0b2bd5a8027b8f971768553f7a",
+      "helperCount": 49,
+      "added": [
+        "BulkGeometryFactory.createLineStringFlat",
+        "BulkGeometryFactory.createLinearRingFlat",
+        "BulkGeometryFactory.createMultiPointFlat",
+        "BulkGeometryFactory.createPointFlat",
+        "BulkGeometryFactory.createPolygonFlat",
+        "BulkGeometryFactory.fromGeoJSON",
+        "Engine.createSTRtree",
+        "Engine.read",
+        "Engine.readWKB",
+        "Geometry.area",
+        "Geometry.fix",
+        "Geometry.prepare",
+        "Geometry.toFloat64Array",
+        "Geometry.toGeoJSON",
+        "Geometry.toWKB",
+        "Geometry.write",
+        "SpatialIndex.query",
+        "module.init",
+        "module.isOverloadError",
+        "values.asGeometry",
+        "values.asInt",
+        "values.boundablePair",
+        "values.boxGeometry",
+        "values.boxInt",
+        "values.bytes",
+        "values.connectedElementLocationFilter",
+        "values.connectedElementPointFilter",
+        "values.deleteFile",
+        "values.geometryClass",
+        "values.hasNext",
+        "values.inputStream",
+        "values.lineSegmentIndex",
+        "values.listOfCoordinates",
+        "values.listOfGeometries",
+        "values.listOfObjects",
+        "values.next",
+        "values.outputStream",
+        "values.printStream",
+        "values.reader",
+        "values.size",
+        "values.strTreeRoot",
+        "values.stringBuffer",
+        "values.stringValue",
+        "values.text",
+        "values.toCoordinates",
+        "values.toGeometries",
+        "values.toObjects",
+        "values.writeTextFile",
+        "values.writer"
+      ],
+      "contracts": [
+        {
+          "name": "boundablePair",
+          "type": "index.strtree.BoundablePair",
+          "hidden": true,
+          "dependency": "public index.strtree.BoundablePair(index.strtree.Boundable,index.strtree.Boundable,index.strtree.ItemDistance)",
+          "users": [
+            "instance index.strtree.BoundablePairDistanceComparator.compare(index.strtree.BoundablePair,index.strtree.BoundablePair)"
+          ]
+        },
+        {
+          "name": "strTreeRoot",
+          "type": "index.strtree.STRtree$STRtreeNode",
+          "hidden": true,
+          "dependency": "index.strtree.AbstractSTRtree.getRoot() -> index.strtree.AbstractNode",
+          "users": [
+            "new index.strtree.STRtree.newInstance(int,index.strtree.STRtree$STRtreeNode)"
+          ]
+        },
+        {
+          "name": "lineSegmentIndex",
+          "type": "simplify.LineSegmentIndex",
+          "hidden": true,
+          "dependency": "public simplify.LineSegmentIndex()",
+          "users": [
+            "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex)"
+          ]
+        },
+        {
+          "name": "connectedElementLocationFilter",
+          "type": "operation.distance.ConnectedElementLocationFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementLocationFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementLocationFilter.filter(geom.Geometry)"
+          ]
+        },
+        {
+          "name": "connectedElementPointFilter",
+          "type": "operation.distance.ConnectedElementPointFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementPointFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementPointFilter.filter(geom.Geometry)"
+          ]
+        }
+      ],
+      "direct": 3124,
+      "adapted": 10,
+      "platform": [
+        "new io.WKBHexFileReader.newInstance(java.io.File,io.WKBReader)",
+        "new io.WKBHexFileReader.newInstance(java.lang.String,io.WKBReader)",
+        "new io.WKTFileReader.newInstance(java.io.File,io.WKTReader)",
+        "new io.WKTFileReader.newInstance(java.lang.String,io.WKTReader)",
+        "static util.StringUtil.getStackTrace(java.lang.Throwable,int)"
+      ]
+    },
+    {
+      "version": "1.19.0",
+      "sha256": "4b49d727c1a21934beb3f43a700e309ad1abc18c9b577ba63637beecd60bed4d",
+      "helperCount": 50,
+      "added": [
+        "values.cubicBezierCurve"
+      ],
+      "contracts": [
+        {
+          "name": "boundablePair",
+          "type": "index.strtree.BoundablePair",
+          "hidden": true,
+          "dependency": "public index.strtree.BoundablePair(index.strtree.Boundable,index.strtree.Boundable,index.strtree.ItemDistance)",
+          "users": [
+            "instance index.strtree.BoundablePairDistanceComparator.compare(index.strtree.BoundablePair,index.strtree.BoundablePair)"
+          ]
+        },
+        {
+          "name": "strTreeRoot",
+          "type": "index.strtree.STRtree$STRtreeNode",
+          "hidden": true,
+          "dependency": "index.strtree.AbstractSTRtree.getRoot() -> index.strtree.AbstractNode",
+          "users": [
+            "new index.strtree.STRtree.newInstance(int,index.strtree.STRtree$STRtreeNode)"
+          ]
+        },
+        {
+          "name": "lineSegmentIndex",
+          "type": "simplify.LineSegmentIndex",
+          "hidden": true,
+          "dependency": "public simplify.LineSegmentIndex()",
+          "users": [
+            "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex)"
+          ]
+        },
+        {
+          "name": "connectedElementLocationFilter",
+          "type": "operation.distance.ConnectedElementLocationFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementLocationFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementLocationFilter.filter(geom.Geometry)"
+          ]
+        },
+        {
+          "name": "connectedElementPointFilter",
+          "type": "operation.distance.ConnectedElementPointFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementPointFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementPointFilter.filter(geom.Geometry)"
+          ]
+        },
+        {
+          "name": "cubicBezierCurve",
+          "type": "shape.CubicBezierCurve",
+          "hidden": false,
+          "dependency": "package shape.CubicBezierCurve(geom.Geometry,double)",
+          "users": [
+            "instance shape.CubicBezierCurve.getResult()"
+          ]
+        }
+      ],
+      "direct": 3250,
+      "adapted": 11,
+      "platform": [
+        "new io.WKBHexFileReader.newInstance(java.io.File,io.WKBReader)",
+        "new io.WKBHexFileReader.newInstance(java.lang.String,io.WKBReader)",
+        "new io.WKTFileReader.newInstance(java.io.File,io.WKTReader)",
+        "new io.WKTFileReader.newInstance(java.lang.String,io.WKTReader)",
+        "static util.StringUtil.getStackTrace(java.lang.Throwable,int)"
+      ]
+    },
+    {
+      "version": "1.20.0",
+      "sha256": "9778e043cc55254f93fcbe38a290d7dfe53533975d4c588d21e061f233598c30",
+      "helperCount": 51,
+      "added": [
+        "values.componentJumpChecker"
+      ],
+      "contracts": [
+        {
+          "name": "boundablePair",
+          "type": "index.strtree.BoundablePair",
+          "hidden": true,
+          "dependency": "public index.strtree.BoundablePair(index.strtree.Boundable,index.strtree.Boundable,index.strtree.ItemDistance)",
+          "users": [
+            "instance index.strtree.BoundablePairDistanceComparator.compare(index.strtree.BoundablePair,index.strtree.BoundablePair)"
+          ]
+        },
+        {
+          "name": "strTreeRoot",
+          "type": "index.strtree.STRtree$STRtreeNode",
+          "hidden": true,
+          "dependency": "index.strtree.AbstractSTRtree.getRoot() -> index.strtree.AbstractNode",
+          "users": [
+            "new index.strtree.STRtree.newInstance(int,index.strtree.STRtree$STRtreeNode)"
+          ]
+        },
+        {
+          "name": "lineSegmentIndex",
+          "type": "simplify.LineSegmentIndex",
+          "hidden": true,
+          "dependency": "public simplify.LineSegmentIndex()",
+          "users": [
+            "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex,simplify.ComponentJumpChecker)"
+          ]
+        },
+        {
+          "name": "componentJumpChecker",
+          "type": "simplify.ComponentJumpChecker",
+          "hidden": true,
+          "dependency": "public simplify.ComponentJumpChecker(java.util.Collection<simplify.TaggedLineString>)",
+          "users": [
+            "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex,simplify.ComponentJumpChecker)"
+          ]
+        },
+        {
+          "name": "connectedElementLocationFilter",
+          "type": "operation.distance.ConnectedElementLocationFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementLocationFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementLocationFilter.filter(geom.Geometry)"
+          ]
+        },
+        {
+          "name": "connectedElementPointFilter",
+          "type": "operation.distance.ConnectedElementPointFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementPointFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementPointFilter.filter(geom.Geometry)"
+          ]
+        },
+        {
+          "name": "cubicBezierCurve",
+          "type": "shape.CubicBezierCurve",
+          "hidden": false,
+          "dependency": "package shape.CubicBezierCurve(geom.Geometry,double)",
+          "users": [
+            "instance shape.CubicBezierCurve.getResult()"
+          ]
+        }
+      ],
+      "direct": 3371,
+      "adapted": 11,
+      "platform": [
+        "new io.WKBHexFileReader.newInstance(java.io.File,io.WKBReader)",
+        "new io.WKBHexFileReader.newInstance(java.lang.String,io.WKBReader)",
+        "new io.WKTFileReader.newInstance(java.io.File,io.WKTReader)",
+        "new io.WKTFileReader.newInstance(java.lang.String,io.WKTReader)",
+        "static util.StringUtil.getStackTrace(java.lang.Throwable,int)"
+      ]
+    }
+  ],
+  "issues": []
+}

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JTS • Main thread and Web Worker</title>
+<style>
+  * { box-sizing:border-box }
+  body { margin:0 auto; padding:5vh 20px; max-width:760px; font:16px/1.55 system-ui; color:#192b31; background:#f6f7f4 }
+  h1 { margin:4px 0; font-size:clamp(28px,5vw,42px); letter-spacing:-.04em; line-height:1.2 }
+  p { margin:12px 0 20px }
+  small { color:#126954; font:bold 13px monospace; letter-spacing:.12em }
+  .plot { position:relative; overflow:hidden; background:#142d34; border-radius:12px }
+  svg { display:block; width:100%; height:clamp(164px,30vh,262px) }
+  polygon { fill-opacity:.38; stroke-width:1.5 }
+  #marker { position:absolute; top:0; bottom:0; width:3px; background:#ffe184 }
+  nav { display:flex; flex-wrap:wrap; gap:10px; margin-top:16px }
+  button { background:#245563; font:inherit; font-weight:600; color:white; border:none; padding:10px 16px; border-radius:7px; cursor:pointer }
+  #worker { background:#126954 }
+  select { border:1px solid #92aaa5; border-radius:7px; background:white; padding:8px; font:inherit }
+  #tap { margin-left:auto; background:#ffe184; color:#192b31 }
+  button:disabled { opacity:.6; cursor:wait }
+  output { display:block; margin:14px 0; min-height:1.6em }
+  table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums }
+  th,td { text-align:right; border-bottom:1px solid #ced9d6; padding:9px 0 }
+  th:first-child { text-align:left }
+  footer { font-size:14px; color:#516469; margin-top:16px }
+</style>
+<small>JTS / WASMGC</small>
+<h1>Can the page keep up?</h1>
+<p>Run 1,200 intersections on the same two 10,000-vertex polygons. Watch the yellow line and tap the counter while the engine works.</p>
+<div class="plot">
+  <svg viewBox="-126 -124 306 248" aria-label="Two overlapping lobed polygons">
+    <polygon id="left" stroke="#8ce5ce" fill="#42e3b9"/>
+    <polygon id="right" stroke="#a0cfff" fill="#66a8ff"/>
+  </svg>
+  <div id="marker"></div>
+</div>
+<nav>
+  <button id="main" disabled>Run on main thread</button>
+  <select id="size" aria-label="Worker configuration" disabled>
+    <option value="0">Single worker</option>
+    <option value="1">Pool of 1</option>
+    <option value="2">Pool of 2</option>
+    <option value="4">Pool of 4</option>
+    <option value="6">Pool of 6</option>
+    <option value="8">Pool of 8</option>
+    <option value="10">Pool of 10</option>
+  </select>
+  <button id="worker" disabled>Run selection</button>
+  <button id="tap">Taps · 0</button>
+</nav>
+<output>Loading engines…</output>
+<table>
+  <thead><tr><th>Last run</th><th>Work time</th><th>Frames</th><th>Longest gap</th></tr></thead>
+  <tbody>
+    <tr id="mainRow"><th>Main thread</th><td>—</td><td>—</td><td>—</td></tr>
+    <tr id="workerRow"><th>Single worker</th><td>—</td><td>—</td><td>—</td></tr>
+  </tbody>
+</table>
+<footer>Change the selection to replace the active workers. The main engine stays loaded. Run twice to compare warm timings. Frames count animation callbacks during the batch. The longest gap includes the first callback after it finishes.</footer>
+<script type="module">
+  import { denseA, denseB } from './bench/cases.js'
+  import { init } from './index.js'
+  import { geometryTasks } from './worker-tasks.js'
+  import { createWorker } from './worker.js'
+  import { createWorkerPool } from './worker-pool.js'
+
+  const get = id => document.getElementById(id)
+  const status = document.querySelector('output')
+  const size = get('size')
+  const buttons = [get('main'),get('worker'),size]
+  const marker = get('marker')
+  let taps = 0, last, active
+  get('tap').onclick = () => get('tap').textContent = 'Taps · '+(++taps)
+  function draw() {
+    const now = performance.now()
+    if (active) {
+      active.gap = Math.max(active.gap, now-last)
+      active.frames++
+    }
+    last = now
+    marker.style.left = (50+49*Math.sin(now/500))+'%'
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+  // Downsample only the preview. Both engines receive every vertex.
+  function preview(id,wkt) {
+    const ring = wkt.slice(wkt.indexOf('((')+2,-2).split(', ')
+    get(id).setAttribute('points',ring.filter((_,i)=>i%20===0).join(' '))
+  }
+  preview('left',denseA)
+  preview('right',denseB)
+  const frame = () => new Promise(resolve=>requestAnimationFrame(resolve))
+  async function run(row,compute) {
+    buttons.forEach(b=>b.disabled=true)
+    status.textContent = 'Computing…'
+    try {
+      await frame()
+      await frame()
+      active = {gap:0,frames:0}
+      const start = performance.now()
+      const values = await compute()
+      const ms = performance.now()-start
+      const frames = active.frames
+      await frame()
+      const cells = row.cells
+      cells[1].textContent = ms.toFixed(1)+' ms'
+      cells[2].textContent = frames
+      cells[3].textContent = active.gap.toFixed(1)+' ms'
+      status.textContent = values.length.toLocaleString()+' results · overlap area '+values[0].toFixed(4)
+    } catch (error) {
+      status.textContent = error.message
+    } finally {
+      active = undefined
+      buttons.forEach(b=>b.disabled=false)
+    }
+  }
+  try {
+    const local = geometryTasks(await init())
+    const jobs = (a,b) => Array.from({length:1200},()=>({op:'intersection',a,b,format:'area'}))
+    const direct = jobs({ref:local.store(denseA)},{ref:local.store(denseB)})
+    get('main').onclick = () => run(get('mainRow'),()=>direct.map(task=>local.run(task)))
+    let worker
+    size.onchange = async () => {
+      buttons.forEach(b=>b.disabled=true)
+      worker?.terminate()
+      const count = Number(size.value)
+      const label = size.selectedOptions[0].textContent
+      status.textContent = 'Loading '+label.toLowerCase()+'…'
+      try {
+        const start = performance.now()
+        worker = count ? await createWorkerPool({size:count}) : await createWorker()
+        const ready = performance.now()-start
+        const remote = jobs(await worker.store(denseA),await worker.store(denseB))
+        const id = count ? 'pool'+count : 'workerRow'
+        const row = get(id) ?? get('workerRow').cloneNode(true)
+        if (!get(id)) {
+          row.id = id
+          for (const cell of row.cells) cell.textContent = '—'
+          row.cells[0].textContent = label
+          document.querySelector('tbody').append(row)
+        }
+        get('worker').onclick = () => run(row,()=>worker.batch(remote))
+        get('worker').disabled = false
+        status.textContent = label+' initialized in '+ready.toFixed(1)+' ms · Inputs loaded'
+      } catch (error) {
+        worker?.terminate()
+        status.textContent = error.message
+      } finally {
+        size.disabled = get('main').disabled = false
+      }
+    }
+    await size.onchange()
+  } catch (error) {
+    status.textContent = error.message
+  }
+</script>
+</html>

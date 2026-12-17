@@ -1,0 +1,57 @@
+[
+  {
+    "name": "boundablePair",
+    "type": "index.strtree.BoundablePair",
+    "hidden": true,
+    "params": {
+      "first": "index.strtree.Boundable",
+      "second": "index.strtree.Boundable",
+      "distance": "index.strtree.ItemDistance"
+    }
+  },
+  {
+    "name": "strTreeRoot",
+    "type": "index.strtree.STRtree$STRtreeNode",
+    "hidden": true,
+    "params": {
+      "tree": "index.strtree.STRtree"
+    },
+    "root": true
+  },
+  {
+    "name": "lineSegmentIndex",
+    "type": "simplify.LineSegmentIndex",
+    "hidden": true,
+    "params": {}
+  },
+  {
+    "name": "componentJumpChecker",
+    "type": "simplify.ComponentJumpChecker",
+    "hidden": true,
+    "params": {
+      "lines": "java.util.Collection<simplify.TaggedLineString>"
+    }
+  },
+  {
+    "name": "connectedElementLocationFilter",
+    "type": "operation.distance.ConnectedElementLocationFilter",
+    "params": {
+      "output": "java.util.List"
+    }
+  },
+  {
+    "name": "connectedElementPointFilter",
+    "type": "operation.distance.ConnectedElementPointFilter",
+    "params": {
+      "output": "java.util.List"
+    }
+  },
+  {
+    "name": "cubicBezierCurve",
+    "type": "shape.CubicBezierCurve",
+    "params": {
+      "geometry": "geom.Geometry",
+      "alpha": "double"
+    }
+  }
+]

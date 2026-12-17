@@ -1,0 +1,87 @@
+{
+  "node": "v24.24.0",
+  "start": 3100000,
+  "count": 10000,
+  "stride": 2,
+  "workers": 6,
+  "frames": {
+    "stars": {
+      "scale": 8796093022208,
+      "steps": 8
+    },
+    "fixedStars": {
+      "scale": 16,
+      "steps": 1
+    },
+    "translatedStars": {
+      "scale": 4,
+      "steps": 1
+    }
+  },
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "referenceSegments": 1790218,
+  "referenceContacts": 1350,
+  "stats": {
+    "stars": {
+      "tested": 10000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 0,
+      "boundary": 0,
+      "missing": 0,
+      "extra": 0,
+      "contacts": 0,
+      "lost": 0,
+      "gained": 0,
+      "flagged": 0,
+      "segments": 1605411,
+      "retries": 8,
+      "fallbacks": 0
+    },
+    "fixedStars": {
+      "tested": 10000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 0,
+      "boundary": 0,
+      "missing": 0,
+      "extra": 0,
+      "contacts": 0,
+      "lost": 0,
+      "gained": 0,
+      "flagged": 0,
+      "segments": 1605223,
+      "retries": 8,
+      "fallbacks": 0
+    },
+    "translatedStars": {
+      "tested": 10000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 0,
+      "boundary": 0,
+      "missing": 0,
+      "extra": 0,
+      "contacts": 0,
+      "lost": 0,
+      "gained": 0,
+      "flagged": 0,
+      "segments": 1602363,
+      "retries": 8,
+      "fallbacks": 0
+    }
+  },
+  "cases": [],
+  "elapsedSeconds": 59.920629292,
+  "summary": {
+    "uniqueSeeds": 0,
+    "countDifferences": 0,
+    "distanceWithoutCountChange": 0,
+    "contactsAlone": 0
+  }
+}

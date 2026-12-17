@@ -1,0 +1,114 @@
+{
+  "sizes": {
+    "standard": {
+      "signatures": 958,
+      "owners": 86,
+      "wasm": 1226023,
+      "raw": 1340550,
+      "gzip": 417737
+    },
+    "custom": {
+      "signatures": 962,
+      "owners": 87,
+      "wasm": 1246206,
+      "raw": 1361121,
+      "gzip": 424307
+    }
+  },
+  "correctness": {
+    "standard": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "custom": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    }
+  }
+}

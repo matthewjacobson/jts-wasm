@@ -1,0 +1,38 @@
+{
+  "version": "1.20.0",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "upstream": {
+    "bytesPerOperation": 326450,
+    "sampleWeights": {
+      "geomgraph.index.SimpleMCSweepLineIntersector.addEdge": 184275808,
+      "geomgraph.EdgeRing.addPoints": 110516576,
+      "geomgraph.EdgeIntersectionList.createSplitEdge": 61705152,
+      "index.chain.MonotoneChain.getEnvelope": 46835088,
+      "util.IntArrayList.<init>": 38140240,
+      "geomgraph.EdgeRing.computeRing": 32893728,
+      "index.hprtree.HPRtree.insert": 23226448,
+      "index.chain.MonotoneChainBuilder.getChains": 14288936,
+      "algorithm.LineIntersector.<init>": 7070360,
+      "geomgraph.Depth.<init>": 6341288,
+      "geomgraph.TopologyLocation.init": 5991504,
+      "geomgraph.EdgeNodingValidator.toSegmentStrings": 5024296
+    }
+  },
+  "modified": {
+    "bytesPerOperation": 162681,
+    "sampleWeights": {
+      "algorithm.CGAlgorithmsDD.intersection": 94764992,
+      "geomgraph.index.SimpleMCSweepLineIntersector.addEdge": 61055464,
+      "geomgraph.EdgeIntersectionList.createSplitEdge": 49609528,
+      "index.chain.MonotoneChainBuilder.getChains": 24665168,
+      "index.chain.MonotoneChain.getEnvelope": 17091368,
+      "geomgraph.Depth.<init>": 14512728,
+      "index.hprtree.HPRtree.insert": 11142368,
+      "geomgraph.EdgeNodingValidator.toSegmentStrings": 9912656,
+      "geomgraph.TopologyLocation.init": 6295920,
+      "noding.MCIndexNoder.add": 5256360,
+      "geomgraph.Label.<init>": 3426304,
+      "geom.Coordinate.copy": 2769688
+    }
+  }
+}

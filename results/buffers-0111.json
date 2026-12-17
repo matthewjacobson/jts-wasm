@@ -1,0 +1,2301 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "version": "0.11.1",
+    "shareModule": true,
+    "chromium": "151.0.7922.34"
+  },
+  "rounds": 3,
+  "protocol": {
+    "4-copy-partitioned": {
+      "active": false,
+      "stats": {
+        "store": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "query": {
+          "copied": 0,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "area": {
+          "copied": 0,
+          "shared": 0
+        }
+      }
+    },
+    "4-copy-encoded": {
+      "active": false,
+      "stats": {
+        "store": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "query": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 4340688,
+          "shared": 0
+        },
+        "area": {
+          "copied": 4209152,
+          "shared": 0
+        }
+      }
+    },
+    "4-sab-partitioned": {
+      "active": true,
+      "stats": {
+        "store": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "query": {
+          "copied": 0,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "area": {
+          "copied": 0,
+          "shared": 0
+        }
+      }
+    },
+    "4-sab-encoded": {
+      "active": true,
+      "stats": {
+        "store": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "query": {
+          "copied": 0,
+          "shared": 4209152
+        },
+        "pairs": {
+          "copied": 0,
+          "shared": 4340688
+        },
+        "area": {
+          "copied": 0,
+          "shared": 4209152
+        }
+      }
+    },
+    "nonIsolated": {
+      "active": false,
+      "stats": {
+        "store": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "query": {
+          "copied": 0,
+          "shared": 0
+        },
+        "pairs": {
+          "copied": 4209152,
+          "shared": 0
+        },
+        "area": {
+          "copied": 0,
+          "shared": 0
+        }
+      }
+    }
+  },
+  "correctness": {
+    "fallback": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-copy-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-copy-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-sab-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "2-sab-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-copy-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-copy-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-sab-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "4-sab-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-copy-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-copy-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-sab-partitioned": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "8-sab-encoded": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    }
+  },
+  "batchChecks": {
+    "query": 512,
+    "pairs": 512,
+    "area": 512
+  },
+  "summary": {
+    "2-copy-partitioned": {
+      "ms": {
+        "cold ready": 95.71500015258789,
+        "cold first": 101.38500022888184,
+        "cached ready": 72.45499992370605,
+        "cached first": 73.2999997138977,
+        "store": 8.025000095367432,
+        "query": 28.229999542236328,
+        "pairs": 73.89000034332275,
+        "area": 1.440000057220459
+      },
+      "perSecond": {
+        "query": 18136.73426504917,
+        "pairs": 6929.219077291128,
+        "area": 355555.54142704775
+      },
+      "rss": {
+        "first": 63651840,
+        "stored": 91865088,
+        "warm": 170049536,
+        "released": 170409984
+      }
+    },
+    "2-copy-encoded": {
+      "ms": {
+        "cold ready": 98.04499959945679,
+        "cold first": 103.41499996185303,
+        "cached ready": 72.71500015258789,
+        "cached first": 73.40000009536743,
+        "store": 9.514999866485596,
+        "query": 36.579999923706055,
+        "pairs": 84.82999992370605,
+        "area": 4.695000171661377
+      },
+      "perSecond": {
+        "query": 13996.719548055356,
+        "pairs": 6035.600618418953,
+        "area": 109052.17918635842
+      },
+      "rss": {
+        "first": 62357504,
+        "stored": 91586560,
+        "warm": 170377216,
+        "released": 170459136
+      }
+    },
+    "2-sab-partitioned": {
+      "ms": {
+        "cold ready": 96.3600001335144,
+        "cold first": 101.47499990463257,
+        "cached ready": 78.09000015258789,
+        "cached first": 78.87000036239624,
+        "store": 7.465000152587891,
+        "query": 30.324999809265137,
+        "pairs": 75.43499994277954,
+        "area": 1.4750003814697266
+      },
+      "perSecond": {
+        "query": 16883.759380719588,
+        "pairs": 6787.300329931364,
+        "area": 347118.5542947661
+      },
+      "rss": {
+        "first": 63356928,
+        "stored": 81395712,
+        "warm": 156319744,
+        "released": 156663808
+      }
+    },
+    "2-sab-encoded": {
+      "ms": {
+        "cold ready": 97.13000011444092,
+        "cold first": 102.4850001335144,
+        "cached ready": 71.18499994277954,
+        "cached first": 71.69000005722046,
+        "store": 8.679999828338623,
+        "query": 34.450000286102295,
+        "pairs": 77.0149998664856,
+        "area": 4.150000095367432
+      },
+      "perSecond": {
+        "query": 14862.11888963465,
+        "pairs": 6648.055585114733,
+        "area": 123373.49114076796
+      },
+      "rss": {
+        "first": 62570496,
+        "stored": 81477632,
+        "warm": 154157056,
+        "released": 154288128
+      }
+    },
+    "4-copy-partitioned": {
+      "ms": {
+        "cold ready": 152.25999975204468,
+        "cold first": 157.92000007629395,
+        "cached ready": 129.03500032424927,
+        "cached first": 129.7200002670288,
+        "store": 7.295000076293945,
+        "query": 15.84499979019165,
+        "pairs": 47.90999984741211,
+        "area": 0.880000114440918
+      },
+      "perSecond": {
+        "query": 32313.03293023314,
+        "pairs": 10686.704271147186,
+        "area": 581818.1061547748
+      },
+      "rss": {
+        "first": 94814208,
+        "stored": 123158528,
+        "warm": 212795392,
+        "released": 213417984
+      }
+    },
+    "4-copy-encoded": {
+      "ms": {
+        "cold ready": 152.3550000190735,
+        "cold first": 157.9650001525879,
+        "cached ready": 129.5750002861023,
+        "cached first": 130.7150001525879,
+        "store": 6.919999599456787,
+        "query": 23.40500020980835,
+        "pairs": 43.53000020980835,
+        "area": 3.059999942779541
+      },
+      "perSecond": {
+        "query": 21875.66739629576,
+        "pairs": 11762.003159481588,
+        "area": 167320.2645667132
+      },
+      "rss": {
+        "first": 92340224,
+        "stored": 120881152,
+        "warm": 211828736,
+        "released": 211910656
+      }
+    },
+    "4-sab-partitioned": {
+      "ms": {
+        "cold ready": 157.7300000190735,
+        "cold first": 163.2699999809265,
+        "cached ready": 132.71000003814697,
+        "cached first": 133.55999994277954,
+        "store": 5.444999694824219,
+        "query": 17.06500005722046,
+        "pairs": 38.99499988555908,
+        "area": 0.880000114440918
+      },
+      "perSecond": {
+        "query": 30002.92987302775,
+        "pairs": 13129.888485769881,
+        "area": 581818.1061547748
+      },
+      "rss": {
+        "first": 92848128,
+        "stored": 110804992,
+        "warm": 198443008,
+        "released": 198885376
+      }
+    },
+    "4-sab-encoded": {
+      "ms": {
+        "cold ready": 155.9650001525879,
+        "cold first": 161.94500017166138,
+        "cached ready": 127.01999998092651,
+        "cached first": 127.80499982833862,
+        "store": 7.489999771118164,
+        "query": 21.114999771118164,
+        "pairs": 42.25,
+        "area": 2.9549999237060547
+      },
+      "perSecond": {
+        "query": 24248.165074589844,
+        "pairs": 12118.343195266272,
+        "area": 173265.6559117159
+      },
+      "rss": {
+        "first": 93192192,
+        "stored": 110985216,
+        "warm": 197902336,
+        "released": 198098944
+      }
+    },
+    "8-copy-partitioned": {
+      "ms": {
+        "cold ready": 281.8049998283386,
+        "cold first": 287.26000022888184,
+        "cached ready": 255.8600001335144,
+        "cached first": 256.67000007629395,
+        "store": 8.674999713897705,
+        "query": 14.224999904632568,
+        "pairs": 33.84999990463257,
+        "area": 0.8249998092651367
+      },
+      "perSecond": {
+        "query": 35992.97036432739,
+        "pairs": 15125.553956941956,
+        "area": 620606.2040863509
+      },
+      "rss": {
+        "first": 179109888,
+        "stored": 213139456,
+        "warm": 339640320,
+        "released": 341426176
+      }
+    },
+    "8-copy-encoded": {
+      "ms": {
+        "cold ready": 280.29500007629395,
+        "cold first": 286.25,
+        "cached ready": 259.1300001144409,
+        "cached first": 259.78000020980835,
+        "store": 9.825000286102295,
+        "query": 17.78499984741211,
+        "pairs": 34.33500003814697,
+        "area": 2.9800000190734863
+      },
+      "perSecond": {
+        "query": 28788.30499818649,
+        "pairs": 14911.89746413736,
+        "area": 171812.07943722975
+      },
+      "rss": {
+        "first": 178946048,
+        "stored": 213614592,
+        "warm": 337133568,
+        "released": 338083840
+      }
+    },
+    "8-sab-partitioned": {
+      "ms": {
+        "cold ready": 270.77500009536743,
+        "cold first": 276.28000020980835,
+        "cached ready": 257.7200002670288,
+        "cached first": 258.5199999809265,
+        "store": 6.34499979019165,
+        "query": 15.679999828338623,
+        "pairs": 27.05999994277954,
+        "area": 0.945000171661377
+      },
+      "perSecond": {
+        "query": 32653.06158196872,
+        "pairs": 18920.91652190183,
+        "area": 541798.8433799625
+      },
+      "rss": {
+        "first": 178585600,
+        "stored": 203309056,
+        "warm": 320290816,
+        "released": 322011136
+      }
+    },
+    "8-sab-encoded": {
+      "ms": {
+        "cold ready": 271.5349998474121,
+        "cold first": 277.2350001335144,
+        "cached ready": 249.29500007629395,
+        "cached first": 250.2350001335144,
+        "store": 6.980000019073486,
+        "query": 14.900000095367432,
+        "pairs": 31.679999828338623,
+        "area": 2
+      },
+      "perSecond": {
+        "query": 34362.415887445946,
+        "pairs": 16161.616249189561,
+        "area": 256000
+      },
+      "rss": {
+        "first": 179290112,
+        "stored": 202784768,
+        "warm": 322306048,
+        "released": 323469312
+      }
+    }
+  },
+  "runs": {
+    "2-copy-partitioned": [
+      {
+        "cold": {
+          "ready": 98.02500009536743,
+          "first": 103.63500022888184
+        },
+        "store": 7.549999713897705,
+        "samples": {
+          "query": [
+            32.42500019073486,
+            28.229999542236328,
+            27.72499990463257
+          ],
+          "pairs": [
+            74.43499994277954,
+            72.2999997138977,
+            74.15000009536743
+          ],
+          "area": [
+            1.515000343322754,
+            1.4099998474121094,
+            1.4250001907348633
+          ]
+        },
+        "cached": {
+          "ready": 88.68000030517578,
+          "first": 94.22499990463257
+        },
+        "memory": {
+          "empty": 99237888,
+          "first": 162201600,
+          "stored": 190283776,
+          "warm": 267026432,
+          "released": 267354112
+        }
+      },
+      {
+        "cold": {
+          "ready": 94.63500022888184,
+          "first": 100.10500001907349
+        },
+        "store": 8.025000095367432,
+        "samples": {
+          "pairs": [
+            83.41499996185303,
+            74.44000005722046,
+            73.23999977111816
+          ],
+          "area": [
+            1.440000057220459,
+            1.489999771118164,
+            1.3899998664855957
+          ],
+          "query": [
+            27.0600004196167,
+            27.039999961853027,
+            28.005000114440918
+          ]
+        },
+        "cached": {
+          "ready": 72.45499992370605,
+          "first": 73.2999997138977
+        },
+        "memory": {
+          "empty": 99041280,
+          "first": 162693120,
+          "stored": 190906368,
+          "warm": 269090816,
+          "released": 269451264
+        }
+      },
+      {
+        "cold": {
+          "ready": 95.71500015258789,
+          "first": 101.38500022888184
+        },
+        "store": 8.349999904632568,
+        "samples": {
+          "area": [
+            1.5,
+            1.5300002098083496,
+            1.3399996757507324
+          ],
+          "query": [
+            32.53000020980835,
+            29.28000020980835,
+            28.949999809265137
+          ],
+          "pairs": [
+            73.89000034332275,
+            72.99499988555908,
+            71.40500020980835
+          ]
+        },
+        "cached": {
+          "ready": 70.53500032424927,
+          "first": 71.34500026702881
+        },
+        "memory": {
+          "empty": 99172352,
+          "first": 162856960,
+          "stored": 191709184,
+          "warm": 278380544,
+          "released": 278708224
+        }
+      }
+    ],
+    "2-copy-encoded": [
+      {
+        "cold": {
+          "ready": 98.04499959945679,
+          "first": 103.41499996185303
+        },
+        "store": 9.514999866485596,
+        "samples": {
+          "query": [
+            36.579999923706055,
+            46.49499988555908,
+            38.52500009536743
+          ],
+          "pairs": [
+            84.72499990463257,
+            81.71500015258789,
+            84.82999992370605
+          ],
+          "area": [
+            4.695000171661377,
+            6.320000171661377,
+            4.095000267028809
+          ]
+        },
+        "cached": {
+          "ready": 72.71500015258789,
+          "first": 73.40000009536743
+        },
+        "memory": {
+          "empty": 99172352,
+          "first": 162758656,
+          "stored": 191774720,
+          "warm": 269549568,
+          "released": 269631488
+        }
+      },
+      {
+        "cold": {
+          "ready": 98.44999980926514,
+          "first": 104.33499956130981
+        },
+        "store": 11.945000171661377,
+        "samples": {
+          "pairs": [
+            98.90499973297119,
+            89.15500020980835,
+            84.70500040054321
+          ],
+          "area": [
+            6.039999961853027,
+            3.5550003051757812,
+            4.5
+          ],
+          "query": [
+            34.989999771118164,
+            34.22500038146973,
+            36.56500005722046
+          ]
+        },
+        "cached": {
+          "ready": 71.61999988555908,
+          "first": 72.40999984741211
+        },
+        "memory": {
+          "empty": 99106816,
+          "first": 161464320,
+          "stored": 190627840,
+          "warm": 265551872,
+          "released": 265682944
+        }
+      },
+      {
+        "cold": {
+          "ready": 95.26999998092651,
+          "first": 100.53000020980835
+        },
+        "store": 8.400000095367432,
+        "samples": {
+          "area": [
+            5.180000305175781,
+            6.630000114440918,
+            3.7849998474121094
+          ],
+          "query": [
+            35.075000286102295,
+            42.86500024795532,
+            40.480000019073486
+          ],
+          "pairs": [
+            91.10000038146973,
+            75.45499992370605,
+            85.17000007629395
+          ]
+        },
+        "cached": {
+          "ready": 73.88499975204468,
+          "first": 74.79500007629395
+        },
+        "memory": {
+          "empty": 99090432,
+          "first": 161447936,
+          "stored": 190676992,
+          "warm": 277479424,
+          "released": 277643264
+        }
+      }
+    ],
+    "2-sab-partitioned": [
+      {
+        "cold": {
+          "ready": 97.17999982833862,
+          "first": 102.82999992370605
+        },
+        "store": 7.949999809265137,
+        "samples": {
+          "query": [
+            37.165000438690186,
+            30.925000190734863,
+            29.28499984741211
+          ],
+          "pairs": [
+            73.21999979019165,
+            73.50499963760376,
+            75.43499994277954
+          ],
+          "area": [
+            1.4300003051757812,
+            1.4750003814697266,
+            1.380000114440918
+          ]
+        },
+        "cached": {
+          "ready": 85.26000022888184,
+          "first": 90.63500022888184
+        },
+        "memory": {
+          "empty": 99024896,
+          "first": 162070528,
+          "stored": 180224000,
+          "warm": 255344640,
+          "released": 255557632
+        }
+      },
+      {
+        "cold": {
+          "ready": 90.59999990463257,
+          "first": 95.60500001907349
+        },
+        "store": 7.130000114440918,
+        "samples": {
+          "pairs": [
+            86.19500017166138,
+            83.78500032424927,
+            73.67500019073486
+          ],
+          "area": [
+            1.4700002670288086,
+            1.6650004386901855,
+            1.8600001335144043
+          ],
+          "query": [
+            30.730000019073486,
+            30.324999809265137,
+            29.869999885559082
+          ]
+        },
+        "cached": {
+          "ready": 78.09000015258789,
+          "first": 78.87000036239624
+        },
+        "memory": {
+          "empty": 99123200,
+          "first": 162758656,
+          "stored": 180518912,
+          "warm": 260079616,
+          "released": 260374528
+        }
+      },
+      {
+        "cold": {
+          "ready": 96.3600001335144,
+          "first": 101.47499990463257
+        },
+        "store": 7.465000152587891,
+        "samples": {
+          "area": [
+            1.434999942779541,
+            1.494999885559082,
+            2.0850000381469727
+          ],
+          "query": [
+            32.78000020980835,
+            29.03499984741211,
+            28.09499979019165
+          ],
+          "pairs": [
+            75.71500015258789,
+            75.71000003814697,
+            73.0750002861023
+          ]
+        },
+        "cached": {
+          "ready": 71.08499956130981,
+          "first": 71.80499982833862
+        },
+        "memory": {
+          "empty": 99237888,
+          "first": 162594816,
+          "stored": 180961280,
+          "warm": 255508480,
+          "released": 255901696
+        }
+      }
+    ],
+    "2-sab-encoded": [
+      {
+        "cold": {
+          "ready": 98.1399998664856,
+          "first": 103.53999996185303
+        },
+        "store": 9.190000057220459,
+        "samples": {
+          "query": [
+            47.00500011444092,
+            34.40499973297119,
+            38.44999980926514
+          ],
+          "pairs": [
+            87.15999984741211,
+            75.46999979019165,
+            77.0149998664856
+          ],
+          "area": [
+            5.595000267028809,
+            4.150000095367432,
+            3.869999885559082
+          ]
+        },
+        "cached": {
+          "ready": 71.18499994277954,
+          "first": 71.69000005722046
+        },
+        "memory": {
+          "empty": 99090432,
+          "first": 162906112,
+          "stored": 181338112,
+          "warm": 268369920,
+          "released": 268451840
+        }
+      },
+      {
+        "cold": {
+          "ready": 96.94999980926514,
+          "first": 102.15499973297119
+        },
+        "store": 8.509999752044678,
+        "samples": {
+          "pairs": [
+            85.78000020980835,
+            76.22000026702881,
+            84.49499988555908
+          ],
+          "area": [
+            3.7049999237060547,
+            3.5899996757507324,
+            3.7899999618530273
+          ],
+          "query": [
+            32.09500026702881,
+            34.21000003814697,
+            36.02999973297119
+          ]
+        },
+        "cached": {
+          "ready": 67.32999992370605,
+          "first": 68.08999967575073
+        },
+        "memory": {
+          "empty": 99139584,
+          "first": 161710080,
+          "stored": 180617216,
+          "warm": 253296640,
+          "released": 253427712
+        }
+      },
+      {
+        "cold": {
+          "ready": 97.13000011444092,
+          "first": 102.4850001335144
+        },
+        "store": 8.679999828338623,
+        "samples": {
+          "area": [
+            4.375,
+            6.714999675750732,
+            4.224999904632568
+          ],
+          "query": [
+            34.62000036239624,
+            34.450000286102295,
+            32.97500038146973
+          ],
+          "pairs": [
+            76.76000022888184,
+            76.22499990463257,
+            86.29500007629395
+          ]
+        },
+        "cached": {
+          "ready": 72.81999969482422,
+          "first": 73.53999996185303
+        },
+        "memory": {
+          "empty": 99024896,
+          "first": 161398784,
+          "stored": 179765248,
+          "warm": 248053760,
+          "released": 248135680
+        }
+      }
+    ],
+    "4-copy-partitioned": [
+      {
+        "cold": {
+          "ready": 155.55999994277954,
+          "first": 161.1749997138977
+        },
+        "store": 5.809999942779541,
+        "samples": {
+          "query": [
+            17.739999771118164,
+            15.84499979019165,
+            15.789999961853027
+          ],
+          "pairs": [
+            49.64500045776367,
+            48.72499990463257,
+            35.875
+          ],
+          "area": [
+            0.9049997329711914,
+            0.8550000190734863,
+            0.8299999237060547
+          ]
+        },
+        "cached": {
+          "ready": 141.7300000190735,
+          "first": 147.05499982833862
+        },
+        "memory": {
+          "empty": 99057664,
+          "first": 193871872,
+          "stored": 222216192,
+          "warm": 311853056,
+          "released": 312475648
+        }
+      },
+      {
+        "cold": {
+          "ready": 151.6599998474121,
+          "first": 157.05999994277954
+        },
+        "store": 7.295000076293945,
+        "samples": {
+          "pairs": [
+            49.22500038146973,
+            38.34999990463257,
+            47.90999984741211
+          ],
+          "area": [
+            0.9250001907348633,
+            0.7900004386901855,
+            0.7699999809265137
+          ],
+          "query": [
+            15.489999771118164,
+            16.019999980926514,
+            15.434999942779541
+          ]
+        },
+        "cached": {
+          "ready": 125.94500017166138,
+          "first": 126.625
+        },
+        "memory": {
+          "empty": 99319808,
+          "first": 191250432,
+          "stored": 219938816,
+          "warm": 311099392,
+          "released": 311459840
+        }
+      },
+      {
+        "cold": {
+          "ready": 152.25999975204468,
+          "first": 157.92000007629395
+        },
+        "store": 8.900000095367432,
+        "samples": {
+          "area": [
+            0.9749999046325684,
+            0.880000114440918,
+            1.375
+          ],
+          "query": [
+            17.545000076293945,
+            15.255000114440918,
+            16.5649995803833
+          ],
+          "pairs": [
+            48.32000017166138,
+            43.97500038146973,
+            37.22000026702881
+          ]
+        },
+        "cached": {
+          "ready": 129.03500032424927,
+          "first": 129.7200002670288
+        },
+        "memory": {
+          "empty": 99172352,
+          "first": 194150400,
+          "stored": 222822400,
+          "warm": 313982976,
+          "released": 314359808
+        }
+      }
+    ],
+    "4-copy-encoded": [
+      {
+        "cold": {
+          "ready": 152.3550000190735,
+          "first": 157.9650001525879
+        },
+        "store": 8.059999942779541,
+        "samples": {
+          "query": [
+            25.075000286102295,
+            20.644999980926514,
+            27.360000133514404
+          ],
+          "pairs": [
+            42.69999980926514,
+            40.67500019073486,
+            50.769999980926514
+          ],
+          "area": [
+            6.005000114440918,
+            2.8450002670288086,
+            2.7799997329711914
+          ]
+        },
+        "cached": {
+          "ready": 143.1050000190735,
+          "first": 148.6100001335144
+        },
+        "memory": {
+          "empty": 99123200,
+          "first": 193462272,
+          "stored": 221937664,
+          "warm": 311443456,
+          "released": 311508992
+        }
+      },
+      {
+        "cold": {
+          "ready": 151.70499992370605,
+          "first": 157.61500024795532
+        },
+        "store": 6.919999599456787,
+        "samples": {
+          "pairs": [
+            44.61500024795532,
+            55.200000286102295,
+            39.5600004196167
+          ],
+          "area": [
+            3.2100000381469727,
+            3.0250000953674316,
+            2.7799997329711914
+          ],
+          "query": [
+            20.294999599456787,
+            23.40500020980835,
+            17.09500026702881
+          ]
+        },
+        "cached": {
+          "ready": 125.00500011444092,
+          "first": 125.75
+        },
+        "memory": {
+          "empty": 99270656,
+          "first": 191610880,
+          "stored": 220151808,
+          "warm": 308772864,
+          "released": 308871168
+        }
+      },
+      {
+        "cold": {
+          "ready": 159.75500011444092,
+          "first": 165.23499965667725
+        },
+        "store": 6.799999713897705,
+        "samples": {
+          "area": [
+            4.264999866485596,
+            3.369999885559082,
+            3.059999942779541
+          ],
+          "query": [
+            23.875,
+            19.514999866485596,
+            30.84999990463257
+          ],
+          "pairs": [
+            43.53000020980835,
+            41.80500030517578,
+            50.55000019073486
+          ]
+        },
+        "cached": {
+          "ready": 129.5750002861023,
+          "first": 130.7150001525879
+        },
+        "memory": {
+          "empty": 99205120,
+          "first": 190922752,
+          "stored": 218890240,
+          "warm": 311033856,
+          "released": 311115776
+        }
+      }
+    ],
+    "4-sab-partitioned": [
+      {
+        "cold": {
+          "ready": 157.7300000190735,
+          "first": 163.2699999809265
+        },
+        "store": 5.380000114440918,
+        "samples": {
+          "query": [
+            17.94000005722046,
+            15.705000400543213,
+            16.644999980926514
+          ],
+          "pairs": [
+            38.790000438690186,
+            52.83500003814697,
+            36.80999994277954
+          ],
+          "area": [
+            1.119999885559082,
+            0.9199995994567871,
+            0.8050003051757812
+          ]
+        },
+        "cached": {
+          "ready": 147.27500009536743,
+          "first": 153.0149998664856
+        },
+        "memory": {
+          "empty": 99123200,
+          "first": 191954944,
+          "stored": 209666048,
+          "warm": 297091072,
+          "released": 297402368
+        }
+      },
+      {
+        "cold": {
+          "ready": 152.7799997329712,
+          "first": 158.2300000190735
+        },
+        "store": 5.444999694824219,
+        "samples": {
+          "pairs": [
+            41.519999980926514,
+            39,
+            37.635000228881836
+          ],
+          "area": [
+            0.8499999046325684,
+            0.7150001525878906,
+            0.7099995613098145
+          ],
+          "query": [
+            17.835000038146973,
+            26.264999866485596,
+            14.154999732971191
+          ]
+        },
+        "cached": {
+          "ready": 127.09499979019165,
+          "first": 127.79500007629395
+        },
+        "memory": {
+          "empty": 99188736,
+          "first": 192036864,
+          "stored": 209993728,
+          "warm": 297631744,
+          "released": 298074112
+        }
+      },
+      {
+        "cold": {
+          "ready": 160.67999982833862,
+          "first": 166.38499975204468
+        },
+        "store": 5.644999980926514,
+        "samples": {
+          "area": [
+            1.3299999237060547,
+            0.8899998664855957,
+            0.880000114440918
+          ],
+          "query": [
+            17.639999866485596,
+            15.724999904632568,
+            17.06500005722046
+          ],
+          "pairs": [
+            38.99499988555908,
+            52.71500015258789,
+            36.54499959945679
+          ]
+        },
+        "cached": {
+          "ready": 132.71000003814697,
+          "first": 133.55999994277954
+        },
+        "memory": {
+          "empty": 99090432,
+          "first": 193249280,
+          "stored": 211107840,
+          "warm": 301236224,
+          "released": 301662208
+        }
+      }
+    ],
+    "4-sab-encoded": [
+      {
+        "cold": {
+          "ready": 154.7849998474121,
+          "first": 160.34999990463257
+        },
+        "store": 6.300000190734863,
+        "samples": {
+          "query": [
+            20.97499990463257,
+            21.114999771118164,
+            31.144999980926514
+          ],
+          "pairs": [
+            47.46999979019165,
+            41.41499996185303,
+            40.17999982833862
+          ],
+          "area": [
+            2.7149996757507324,
+            5.175000190734863,
+            2.2199997901916504
+          ]
+        },
+        "cached": {
+          "ready": 142.3949999809265,
+          "first": 147.84999990463257
+        },
+        "memory": {
+          "empty": 99270656,
+          "first": 191905792,
+          "stored": 210255872,
+          "warm": 297172992,
+          "released": 297369600
+        }
+      },
+      {
+        "cold": {
+          "ready": 155.9650001525879,
+          "first": 161.94500017166138
+        },
+        "store": 7.489999771118164,
+        "samples": {
+          "pairs": [
+            45.105000019073486,
+            55.30999994277954,
+            40.59999990463257
+          ],
+          "area": [
+            2.9599995613098145,
+            2.8949999809265137,
+            2.4549999237060547
+          ],
+          "query": [
+            18.839999675750732,
+            16.80999994277954,
+            17.4350004196167
+          ]
+        },
+        "cached": {
+          "ready": 126.73999977111816,
+          "first": 127.44499969482422
+        },
+        "memory": {
+          "empty": 99188736,
+          "first": 192380928,
+          "stored": 210010112,
+          "warm": 296255488,
+          "released": 296321024
+        }
+      },
+      {
+        "cold": {
+          "ready": 159.7350001335144,
+          "first": 165.6749997138977
+        },
+        "store": 7.684999942779541,
+        "samples": {
+          "area": [
+            6.615000247955322,
+            3.9549999237060547,
+            2.9549999237060547
+          ],
+          "query": [
+            23.25,
+            22.22499990463257,
+            21.65999984741211
+          ],
+          "pairs": [
+            48.71000003814697,
+            39.489999771118164,
+            42.25
+          ]
+        },
+        "cached": {
+          "ready": 127.01999998092651,
+          "first": 127.80499982833862
+        },
+        "memory": {
+          "empty": 99270656,
+          "first": 193216512,
+          "stored": 211189760,
+          "warm": 297566208,
+          "released": 297664512
+        }
+      }
+    ],
+    "8-copy-partitioned": [
+      {
+        "cold": {
+          "ready": 276.414999961853,
+          "first": 282.6150002479553
+        },
+        "store": 8.96999979019165,
+        "samples": {
+          "query": [
+            17.355000019073486,
+            14.049999713897705,
+            15.03000020980835
+          ],
+          "pairs": [
+            34.355000019073486,
+            35.860000133514404,
+            35.19500017166138
+          ],
+          "area": [
+            0.8249998092651367,
+            0.8799996376037598,
+            0.755000114440918
+          ]
+        },
+        "cached": {
+          "ready": 268.79500007629395,
+          "first": 274.1300001144409
+        },
+        "memory": {
+          "empty": 99090432,
+          "first": 277250048,
+          "stored": 312147968,
+          "warm": 437764096,
+          "released": 439402496
+        }
+      },
+      {
+        "cold": {
+          "ready": 281.90000009536743,
+          "first": 287.26000022888184
+        },
+        "store": 8.674999713897705,
+        "samples": {
+          "pairs": [
+            38.90499973297119,
+            30.5,
+            33.84999990463257
+          ],
+          "area": [
+            0.8299999237060547,
+            1.065000057220459,
+            0.8199996948242188
+          ],
+          "query": [
+            17.454999923706055,
+            10.989999771118164,
+            14.224999904632568
+          ]
+        },
+        "cached": {
+          "ready": 255.8600001335144,
+          "first": 256.67000007629395
+        },
+        "memory": {
+          "empty": 99237888,
+          "first": 278347776,
+          "stored": 312377344,
+          "warm": 438878208,
+          "released": 440664064
+        }
+      },
+      {
+        "cold": {
+          "ready": 281.8049998283386,
+          "first": 287.5699996948242
+        },
+        "store": 7.860000133514404,
+        "samples": {
+          "area": [
+            0.9050002098083496,
+            0.7649998664855957,
+            0.7150001525878906
+          ],
+          "query": [
+            23.34000015258789,
+            14.140000343322754,
+            13.980000019073486
+          ],
+          "pairs": [
+            27.355000019073486,
+            31.84499979019165,
+            31.40999984741211
+          ]
+        },
+        "cached": {
+          "ready": 248.83999967575073,
+          "first": 249.75
+        },
+        "memory": {
+          "empty": 99155968,
+          "first": 280444928,
+          "stored": 315162624,
+          "warm": 441057280,
+          "released": 443072512
+        }
+      }
+    ],
+    "8-copy-encoded": [
+      {
+        "cold": {
+          "ready": 280.29500007629395,
+          "first": 286.25
+        },
+        "store": 6.739999771118164,
+        "samples": {
+          "query": [
+            24.725000381469727,
+            16.539999961853027,
+            15.21500015258789
+          ],
+          "pairs": [
+            34.33500003814697,
+            32.52999973297119,
+            27.72499990463257
+          ],
+          "area": [
+            2.5099997520446777,
+            3.0149998664855957,
+            2.434999942779541
+          ]
+        },
+        "cached": {
+          "ready": 269.94000005722046,
+          "first": 275.6150002479553
+        },
+        "memory": {
+          "empty": 99123200,
+          "first": 278036480,
+          "stored": 312737792,
+          "warm": 442466304,
+          "released": 443875328
+        }
+      },
+      {
+        "cold": {
+          "ready": 283.9450001716614,
+          "first": 289.69000005722046
+        },
+        "store": 9.90999984741211,
+        "samples": {
+          "pairs": [
+            37.67999982833862,
+            35.49499988555908,
+            40.885000228881836
+          ],
+          "area": [
+            2.625,
+            2.9800000190734863,
+            6.450000286102295
+          ],
+          "query": [
+            16.085000038146973,
+            14.610000133514404,
+            17.78499984741211
+          ]
+        },
+        "cached": {
+          "ready": 259.1300001144409,
+          "first": 259.78000020980835
+        },
+        "memory": {
+          "empty": 99024896,
+          "first": 278085632,
+          "stored": 311918592,
+          "warm": 435503104,
+          "released": 436469760
+        }
+      },
+      {
+        "cold": {
+          "ready": 279.05000019073486,
+          "first": 284.585000038147
+        },
+        "store": 9.825000286102295,
+        "samples": {
+          "area": [
+            6.444999694824219,
+            3.6949996948242188,
+            2.5799999237060547
+          ],
+          "query": [
+            18.56999969482422,
+            24.450000286102295,
+            19.585000038146973
+          ],
+          "pairs": [
+            32.140000343322754,
+            39.09499979019165,
+            25.449999809265137
+          ]
+        },
+        "cached": {
+          "ready": 246.72999954223633,
+          "first": 247.49499988555908
+        },
+        "memory": {
+          "empty": 99221504,
+          "first": 278167552,
+          "stored": 313114624,
+          "warm": 436355072,
+          "released": 437305344
+        }
+      }
+    ],
+    "8-sab-partitioned": [
+      {
+        "cold": {
+          "ready": 269.1549997329712,
+          "first": 274.4800000190735
+        },
+        "store": 5.509999752044678,
+        "samples": {
+          "query": [
+            21.795000076293945,
+            11.954999923706055,
+            14.099999904632568
+          ],
+          "pairs": [
+            27.855000019073486,
+            27.05999994277954,
+            29.325000286102295
+          ],
+          "area": [
+            0.7100000381469727,
+            0.6999998092651367,
+            0.630000114440918
+          ]
+        },
+        "cached": {
+          "ready": 262.81500005722046,
+          "first": 268.20499992370605
+        },
+        "memory": {
+          "empty": 99074048,
+          "first": 277512192,
+          "stored": 302383104,
+          "warm": 419364864,
+          "released": 421085184
+        }
+      },
+      {
+        "cold": {
+          "ready": 272.48999977111816,
+          "first": 277.95499992370605
+        },
+        "store": 8.025000095367432,
+        "samples": {
+          "pairs": [
+            34.864999771118164,
+            27.045000076293945,
+            30.230000019073486
+          ],
+          "area": [
+            1.1150002479553223,
+            0.945000171661377,
+            1.2099995613098145
+          ],
+          "query": [
+            16.695000171661377,
+            11.34000015258789,
+            15.105000019073486
+          ]
+        },
+        "cached": {
+          "ready": 257.7200002670288,
+          "first": 258.5199999809265
+        },
+        "memory": {
+          "empty": 99254272,
+          "first": 278675456,
+          "stored": 302792704,
+          "warm": 427540480,
+          "released": 429228032
+        }
+      },
+      {
+        "cold": {
+          "ready": 270.77500009536743,
+          "first": 276.28000020980835
+        },
+        "store": 6.34499979019165,
+        "samples": {
+          "area": [
+            1.054999828338623,
+            1.440000057220459,
+            0.7300000190734863
+          ],
+          "query": [
+            21.895000457763672,
+            15.679999828338623,
+            17.384999752044678
+          ],
+          "pairs": [
+            26.884999752044678,
+            26.864999771118164,
+            26.994999885559082
+          ]
+        },
+        "cached": {
+          "ready": 251.7300000190735,
+          "first": 252.57999992370605
+        },
+        "memory": {
+          "empty": 99155968,
+          "first": 277741568,
+          "stored": 301383680,
+          "warm": 417251328,
+          "released": 418971648
+        }
+      }
+    ],
+    "8-sab-encoded": [
+      {
+        "cold": {
+          "ready": 270.5700001716614,
+          "first": 276.19000005722046
+        },
+        "store": 6.599999904632568,
+        "samples": {
+          "query": [
+            16.644999980926514,
+            17.34999990463257,
+            14.410000324249268
+          ],
+          "pairs": [
+            36.30000019073486,
+            32.59499979019165,
+            26.99500036239624
+          ],
+          "area": [
+            1.9800000190734863,
+            2.3650002479553223,
+            2
+          ]
+        },
+        "cached": {
+          "ready": 271.16000032424927,
+          "first": 276.81500005722046
+        },
+        "memory": {
+          "empty": 99123200,
+          "first": 277397504,
+          "stored": 301006848,
+          "warm": 424181760,
+          "released": 428605440
+        }
+      },
+      {
+        "cold": {
+          "ready": 271.5349998474121,
+          "first": 277.2350001335144
+        },
+        "store": 6.980000019073486,
+        "samples": {
+          "pairs": [
+            31.679999828338623,
+            31.085000038146973,
+            34.36999988555908
+          ],
+          "area": [
+            5.025000095367432,
+            1.9850001335144043,
+            1.7750000953674316
+          ],
+          "query": [
+            14.579999923706055,
+            13.03000020980835,
+            14.575000286102295
+          ]
+        },
+        "cached": {
+          "ready": 246.96499967575073,
+          "first": 247.73999977111816
+        },
+        "memory": {
+          "empty": 99221504,
+          "first": 278511616,
+          "stored": 302006272,
+          "warm": 420741120,
+          "released": 421396480
+        }
+      },
+      {
+        "cold": {
+          "ready": 271.9299998283386,
+          "first": 277.46499967575073
+        },
+        "store": 8.914999961853027,
+        "samples": {
+          "area": [
+            1.9300003051757812,
+            9.095000267028809,
+            7.489999771118164
+          ],
+          "query": [
+            17.105000019073486,
+            15.255000114440918,
+            14.900000095367432
+          ],
+          "pairs": [
+            36.71000003814697,
+            31.15000009536743,
+            30.77500009536743
+          ]
+        },
+        "cached": {
+          "ready": 249.29500007629395,
+          "first": 250.2350001335144
+        },
+        "memory": {
+          "empty": 99188736,
+          "first": 278659072,
+          "stored": 302022656,
+          "warm": 421494784,
+          "released": 422658048
+        }
+      }
+    ]
+  }
+}

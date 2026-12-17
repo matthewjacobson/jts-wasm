@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="366" viewBox="0 0 960 366" font-family="Arial, sans-serif" text-anchor="middle" fill="#182b43">
+<title>Topology-preserving simplification at tolerance 16, seed 712809</title>
+<desc>The old Wasm build straightened both lines. JVM and the current Wasm build keep a bend in the lower line.</desc>
+<rect width="960" height="366" rx="14" fill="#f6f8fb"/>
+<path d="M320 36V330M640 36V330" stroke="#c9d3df"/>
+<g transform="translate(40 88)">
+  <text x="120" y="-29" font-size="19" font-weight="bold">Input</text>
+  <polyline stroke="#325d9f" stroke-linejoin="round" stroke-width="3.5" fill="none" points="0,128 80,56 160,152 240,0"/>
+<circle cx="0" cy="128" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<circle cx="80" cy="56" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<circle cx="160" cy="152" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<circle cx="240" cy="0" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<polyline stroke="#b44719" stroke-linejoin="round" stroke-width="3.5" fill="none" points="0,176 80,104 160,200 240,48"/>
+<circle cx="0" cy="176" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+<circle cx="80" cy="104" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+<circle cx="160" cy="200" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+<circle cx="240" cy="48" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+
+  <text x="120" y="242" font-size="16">Two lines, eight vertices</text>
+</g>
+<g transform="translate(360 88)">
+  <text x="120" y="-29" font-size="19" font-weight="bold">Wasm 0.12.1</text>
+  <polyline stroke="#325d9f" stroke-linejoin="round" stroke-width="3.5" fill="none" points="0,128 240,0"/>
+<circle cx="0" cy="128" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<circle cx="240" cy="0" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<polyline stroke="#b44719" stroke-linejoin="round" stroke-width="3.5" fill="none" points="0,176 240,48"/>
+<circle cx="0" cy="176" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+<circle cx="240" cy="48" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+
+  <text x="120" y="242" font-size="16">Both lines straightened</text>
+</g>
+<g transform="translate(680 88)">
+  <text x="120" y="-29" font-size="19" font-weight="bold">JVM and Wasm 0.12.2</text>
+  <polyline stroke="#325d9f" stroke-linejoin="round" stroke-width="3.5" fill="none" points="0,128 240,0"/>
+<circle cx="0" cy="128" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<circle cx="240" cy="0" r="4.5" stroke="white" stroke-width="1.5" fill="#325d9f"/>
+<polyline stroke="#b44719" stroke-linejoin="round" stroke-width="3.5" fill="none" points="0,176 160,200 240,48"/>
+<circle cx="0" cy="176" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+<circle cx="160" cy="200" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+<circle cx="240" cy="48" r="4.5" stroke="white" stroke-width="1.5" fill="#b44719"/>
+
+  <text x="120" y="242" font-size="16">Lower bend retained at (91, 209)</text>
+</g>
+</svg>

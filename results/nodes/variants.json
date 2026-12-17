@@ -1,0 +1,22 @@
+{
+  "previous": {
+    "bytes": 2887042,
+    "gzip": 841860,
+    "entrySha256": "d4a7903f9b7a670a22d94465a0a58e2e29c5d6d95591f404cb77034a738f4710"
+  },
+  "nodes": {
+    "bytes": 2895572,
+    "gzip": 844721,
+    "entrySha256": "db8c534c6a159dd99321f80cef1b0ebc1caef7ed4d0ff852a371663c7a0c7181"
+  },
+  "grid": {
+    "bytes": 2890911,
+    "gzip": 843035,
+    "entrySha256": "d5047af5b7a419cae500b493aa2b5f04766b48156f1bd4cf90aa3407dd3c6217"
+  },
+  "combined": {
+    "bytes": 2899441,
+    "gzip": 845855,
+    "entrySha256": "3c5e656bf11e0f8324b776e34e8af429f18c27bcd158ea354bc38aff05b82f76"
+  }
+}

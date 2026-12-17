@@ -1,0 +1,100 @@
+[
+  {
+    "version": "0.17.0",
+    "wasmSHA256": "6963f88fc82eb3144c19f366b9004494cf3931028c1ad003683c6e63cc781c43",
+    "tarball": 1246814,
+    "raw": 2868936,
+    "gzip": 835598,
+    "sizes": [
+      {
+        "name": "index.js",
+        "raw": 48,
+        "gzip": 68
+      },
+      {
+        "name": "target/native/index.js",
+        "raw": 296545,
+        "gzip": 55153
+      },
+      {
+        "name": "target/native/target/wasm/jts.wasm",
+        "raw": 2532828,
+        "gzip": 766251
+      },
+      {
+        "name": "target/native/target/wasm/runtime.mjs",
+        "raw": 17593,
+        "gzip": 6071
+      },
+      {
+        "name": "worker.js",
+        "raw": 3769,
+        "gzip": 1371
+      },
+      {
+        "name": "worker-runtime.js",
+        "raw": 1728,
+        "gzip": 852
+      },
+      {
+        "name": "worker-tasks.js",
+        "raw": 4893,
+        "gzip": 1836
+      },
+      {
+        "name": "worker-pool.js",
+        "raw": 11532,
+        "gzip": 3996
+      }
+    ]
+  },
+  {
+    "version": "0.18.0",
+    "wasmSHA256": "6963f88fc82eb3144c19f366b9004494cf3931028c1ad003683c6e63cc781c43",
+    "tarball": 1248509,
+    "raw": 2872745,
+    "gzip": 836865,
+    "sizes": [
+      {
+        "name": "index.js",
+        "raw": 48,
+        "gzip": 68
+      },
+      {
+        "name": "target/native/index.js",
+        "raw": 300354,
+        "gzip": 56420
+      },
+      {
+        "name": "target/native/target/wasm/jts.wasm",
+        "raw": 2532828,
+        "gzip": 766251
+      },
+      {
+        "name": "target/native/target/wasm/runtime.mjs",
+        "raw": 17593,
+        "gzip": 6071
+      },
+      {
+        "name": "worker.js",
+        "raw": 3769,
+        "gzip": 1371
+      },
+      {
+        "name": "worker-runtime.js",
+        "raw": 1728,
+        "gzip": 852
+      },
+      {
+        "name": "worker-tasks.js",
+        "raw": 4893,
+        "gzip": 1836
+      },
+      {
+        "name": "worker-pool.js",
+        "raw": 11532,
+        "gzip": 3996
+      }
+    ]
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "next-nested-wide": {
+    "timing": "3.3648 → 2.4487 (-27.2%)",
+    "metrics": [
+      {
+        "meanDepth": 6.125,
+        "meanAreaError": 0.3355180547314376
+      },
+      {
+        "meanDepth": 8.125,
+        "meanAreaError": 0.26633201464755984
+      }
+    ]
+  },
+  "next-weave-wide": {
+    "timing": "3.7210 → 2.4668 (-33.7%)",
+    "metrics": [
+      {
+        "meanDepth": 5.875,
+        "meanAreaError": 0.6555512629753864
+      },
+      {
+        "meanDepth": 7.75,
+        "meanAreaError": 0.1329583002713406
+      }
+    ]
+  },
+  "ceiling-nested-wide": {
+    "timing": "2.3302 → 2.4130 (3.6%)",
+    "metrics": [
+      {
+        "meanDepth": 10,
+        "meanAreaError": 0.03329227130961954
+      },
+      {
+        "meanDepth": 8.125,
+        "meanAreaError": 0.26633201464755984
+      }
+    ]
+  },
+  "ceiling-weave-wide": {
+    "timing": "2.4318 → 2.5050 (3.0%)",
+    "metrics": [
+      {
+        "meanDepth": 10,
+        "meanAreaError": 0.017010156396864318
+      },
+      {
+        "meanDepth": 7.75,
+        "meanAreaError": 0.1329583002713406
+      }
+    ]
+  }
+}

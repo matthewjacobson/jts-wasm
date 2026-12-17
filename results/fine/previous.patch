@@ -1,0 +1,84 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -383,15 +383,6 @@
+     }
+     return blockers
+   }
+-  // After a merge the visible chord may cut across several source
+-  // segments. Interpolate on the segment that actually joins the runs.
+-  function supportEdge(a,b) {
+-    if (!merged || !(merged.has(a)||merged.has(b))) return [a,b]
+-    if (a.to) return [a,a.to]
+-    if (b.from) return [b.from,b]
+-    return merged.edges.find(([x,y])=>(x===a||merged.get(a)?.includes(x)) &&
+-      (y===b||merged.get(b)?.includes(y)))??[a,b]
+-  }
+   // Keep junctions and retained vertices fixed and stay inside the
+   // bracketing cells. Signed double areas include negative hole areas.
+   function balanceArea() {
+@@ -408,9 +399,6 @@
+     }
+     if (Math.abs(error)<=0.5) return
+     const moves=[]
+-    // Reserve denser sampling for retries with both collapsed vertices
+-    // and added supports. The usual projection still tries seven sites.
+-    const step=merged && edges.some(([v])=>v.from)?1/32:1/8
+     const shifted=p=>p.i!==Math.round(p.u*factor)||p.j!==Math.round(p.v*factor)
+     for (const {loop,delta} of cycles) {
+       if (delta*error<=0) continue
+@@ -419,9 +407,8 @@
+         // On a long edge a one-step repair can displace a large area.
+         // Try a single nearest-grid support along the original segment.
+         if (!bend && !corner && (refine||joint) && (shifted(a)||shifted(p)) && Math.max(Math.abs(a.i-p.i),Math.abs(a.j-p.j))>=8) {
+-          const [from,to]=supportEdge(a,p)
+-          for (let t=step;t<1;t+=step) {
+-            const i=Math.round((from.u+t*(to.u-from.u))*factor),j=Math.round((from.v+t*(to.v-from.v))*factor)
++          for (let t=1/8;t<1;t+=1/8) {
++            const i=Math.round((a.u+t*(p.u-a.u))*factor),j=Math.round((a.v+t*(p.v-a.v))*factor)
+             const change=side(a,{i,j},p),loss=Math.abs(error+change)
+             if (loss<Math.abs(error) && Math.abs(delta+change)<Math.abs(delta))
+               moves.push({loop,k,i,j,loss,cost:3})
+@@ -510,7 +497,6 @@
+           if (!full) {
+             full=copy()
+             merged=new Map()
+-            merged.edges=edges
+           }
+           const run=merged.get(keep)??[]
+           run.push(p,...(merged.get(p)??[]))
+@@ -528,7 +514,7 @@
+   // crossing. Retry with the previous nearest-cell pins and short tree.
+   if (merged) {
+     for (const p of merged.keys()) p.fixed=true
+-    if (projectCycles(groups,factor,originalCount,{refine:true,merged})) return true
++    if (projectCycles(groups,factor,originalCount,{refine:true})) return true
+     for (const p of merged.keys()) p.fixed=false
+   }
+   // Keep an intact copy for the corner retry if the protected search
+@@ -565,8 +551,7 @@
+     let added=false
+     for (const group of trial) for (const loop of group) {
+       for (let k=loop.length-1;k>=0;k--) {
+-        const a=loop[k],b=loop[(k+1)%loop.length]
+-        const dx=b.u-a.u,dy=b.v-a.v
++        const a=loop[k],b=loop[(k+1)%loop.length],dx=b.u-a.u,dy=b.v-a.v
+         const length=Math.hypot(dx,dy)*factor
+         if (length<4 || sparse && (a.id>=originalCount || b.id>=originalCount)) continue
+         const sites=[]
+@@ -577,14 +562,8 @@
+           const s=Math.min(1-1.5/length,Math.max(1.5/length,t))
+           if (!sites.some(v=>Math.abs(s-v)*length<1)) sites.push(s)
+         }
+-        if (!sites.length) continue
+-        added=true
+-        // Locate pinches on the projected chord but place supports
+-        // at the corresponding fractions of the original segment.
+-        const [from,to]=supportEdge(a,b)
+-        for (const t of sites.sort((a,b)=>b-a)) loop.splice(k+1,0,{
+-          u:from.u+t*(to.u-from.u),v:from.v+t*(to.v-from.v),from,to
+-        })
++        if (sites.length) added=true
++        for (const t of sites.sort((a,b)=>b-a)) loop.splice(k+1,0,{u:a.u+t*dx,v:a.v+t*dy})
+       }
+     }
+     if (added && projectCycles(trial,factor,originalCount,{refine:true,joint,merged})) {

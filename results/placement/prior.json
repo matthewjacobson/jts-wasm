@@ -1,0 +1,1008 @@
+{
+  "node": "v24.24.0",
+  "policy": {
+    "preferredRefinements": 3,
+    "relativeAreaTolerance": 1e-7,
+    "areaScoring": "output"
+  },
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "batches": [
+    {
+      "blocks": [
+        [
+          65000000,
+          300
+        ],
+        [
+          68000000,
+          750
+        ],
+        [
+          74000000,
+          750
+        ],
+        [
+          80000000,
+          1000
+        ],
+        [
+          84000000,
+          1000
+        ],
+        [
+          90000000,
+          1000
+        ],
+        [
+          96000000,
+          1000
+        ]
+      ],
+      "labels": [
+        "offset"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          102000000,
+          1000
+        ]
+      ],
+      "labels": [
+        "tenths",
+        "offset",
+        "negative",
+        "far",
+        "extreme",
+        "farFine"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          108000000,
+          250
+        ]
+      ],
+      "labels": [
+        "extreme",
+        "farFine"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          114000000,
+          500
+        ]
+      ],
+      "labels": [
+        "extreme",
+        "minusTrillion",
+        "halfTrillion",
+        "doubleTrillion"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          120000000,
+          1500
+        ]
+      ],
+      "labels": [
+        "extreme",
+        "minusTrillion"
+      ],
+      "only": [
+        "nested",
+        "weave"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          126000000,
+          1000
+        ]
+      ],
+      "labels": [
+        "extreme",
+        "minusTrillion",
+        "doubleTrillion"
+      ],
+      "only": [
+        "nested",
+        "weave"
+      ]
+    }
+  ],
+  "total": {
+    "tested": 183600,
+    "before": 8,
+    "after": 4,
+    "identical": 183596,
+    "checked": 8,
+    "previousFlags": 8,
+    "flags": 4,
+    "invalid": 0,
+    "offGrid": 0,
+    "resolved": 4,
+    "rings": 48,
+    "oldError": 204.1741123617976,
+    "newError": 0.3752238312154077,
+    "areaBetter": 4,
+    "areaWorse": 0,
+    "level8": 4
+  },
+  "frames": {
+    "offset": {
+      "tested": 81600,
+      "before": 0,
+      "after": 0,
+      "identical": 81600
+    },
+    "tenths": {
+      "tested": 12000,
+      "before": 0,
+      "after": 0,
+      "identical": 12000
+    },
+    "negative": {
+      "tested": 12000,
+      "before": 0,
+      "after": 0,
+      "identical": 12000
+    },
+    "far": {
+      "tested": 12000,
+      "before": 0,
+      "after": 0,
+      "identical": 12000
+    },
+    "extreme": {
+      "tested": 26000,
+      "before": 3,
+      "after": 1,
+      "identical": 25998,
+      "checked": 3,
+      "previousFlags": 3,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 2,
+      "rings": 24,
+      "oldError": 102.0870561808988,
+      "newError": 0.18761191560770385,
+      "areaBetter": 2,
+      "areaWorse": 0,
+      "level8": 2
+    },
+    "farFine": {
+      "tested": 15000,
+      "before": 0,
+      "after": 0,
+      "identical": 15000
+    },
+    "minusTrillion": {
+      "tested": 11000,
+      "before": 3,
+      "after": 1,
+      "identical": 10998,
+      "checked": 3,
+      "previousFlags": 3,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 2,
+      "rings": 24,
+      "oldError": 102.0870561808988,
+      "newError": 0.18761191560770385,
+      "areaBetter": 2,
+      "areaWorse": 0,
+      "level8": 2
+    },
+    "halfTrillion": {
+      "tested": 6000,
+      "before": 0,
+      "after": 0,
+      "identical": 6000
+    },
+    "doubleTrillion": {
+      "tested": 8000,
+      "before": 2,
+      "after": 2,
+      "identical": 8000,
+      "checked": 2,
+      "previousFlags": 2,
+      "flags": 2,
+      "invalid": 0,
+      "offGrid": 0
+    }
+  },
+  "rows": {
+    "voids/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "pierce/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "windows/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "nested/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "weave/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "islands/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "restore/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "majority/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "cut/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "parity/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "five/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "six/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "voids/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "voids/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "voids/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "voids/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "voids/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "pierce/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "pierce/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "pierce/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "pierce/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "pierce/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "windows/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "windows/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "windows/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "windows/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "windows/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "nested/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "nested/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "nested/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "nested/extreme": {
+      "tested": 4250,
+      "before": 2,
+      "after": 0,
+      "identical": 4248,
+      "checked": 2,
+      "previousFlags": 2,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 2,
+      "rings": 24,
+      "oldError": 102.0870561808988,
+      "newError": 0.18761191560770385,
+      "areaBetter": 2,
+      "areaWorse": 0,
+      "level8": 2
+    },
+    "nested/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "weave/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "weave/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "weave/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "weave/extreme": {
+      "tested": 4250,
+      "before": 1,
+      "after": 1,
+      "identical": 4250,
+      "checked": 1,
+      "previousFlags": 1,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "weave/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "islands/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "islands/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "islands/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "islands/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "islands/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "restore/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "restore/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "restore/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "restore/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "restore/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "majority/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "majority/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "majority/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "majority/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "majority/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "cut/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "cut/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "cut/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "cut/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "cut/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "parity/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "parity/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "parity/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "parity/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "parity/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "five/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "five/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "five/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "five/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "five/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "six/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "six/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "six/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "six/extreme": {
+      "tested": 1750,
+      "before": 0,
+      "after": 0,
+      "identical": 1750
+    },
+    "six/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "voids/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "voids/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "voids/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "pierce/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "pierce/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "pierce/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "windows/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "windows/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "windows/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "nested/minusTrillion": {
+      "tested": 3000,
+      "before": 2,
+      "after": 0,
+      "identical": 2998,
+      "checked": 2,
+      "previousFlags": 2,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 2,
+      "rings": 24,
+      "oldError": 102.0870561808988,
+      "newError": 0.18761191560770385,
+      "areaBetter": 2,
+      "areaWorse": 0,
+      "level8": 2
+    },
+    "nested/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "nested/doubleTrillion": {
+      "tested": 1500,
+      "before": 0,
+      "after": 0,
+      "identical": 1500
+    },
+    "weave/minusTrillion": {
+      "tested": 3000,
+      "before": 1,
+      "after": 1,
+      "identical": 3000,
+      "checked": 1,
+      "previousFlags": 1,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "weave/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "weave/doubleTrillion": {
+      "tested": 1500,
+      "before": 2,
+      "after": 2,
+      "identical": 1500,
+      "checked": 2,
+      "previousFlags": 2,
+      "flags": 2,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "islands/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "islands/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "islands/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "restore/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "restore/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "restore/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "majority/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "majority/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "majority/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "cut/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "cut/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "cut/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "parity/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "parity/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "parity/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "five/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "five/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "five/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "six/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "six/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    },
+    "six/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500
+    }
+  },
+  "cases": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120001874,
+      "changed": true,
+      "depth": 8,
+      "previousError": 72.43023881266708,
+      "error": 0.13334521601791494,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120001874,
+      "changed": true,
+      "depth": 8,
+      "previousError": 72.43023881266708,
+      "error": 0.13334521601791494,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 120002048,
+      "changed": true,
+      "depth": 8,
+      "previousError": 29.656817368231714,
+      "error": 0.054266699589788914,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "nested",
+      "frame": "minusTrillion",
+      "seed": 120002048,
+      "changed": true,
+      "depth": 8,
+      "previousError": 29.656817368231714,
+      "error": 0.054266699589788914,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101006,
+      "changed": false,
+      "depth": 0,
+      "previousError": 69.40947044393505,
+      "error": 69.40947044393505,
+      "previousFlag": true,
+      "flag": true
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 126101686,
+      "changed": false,
+      "depth": 0,
+      "previousError": 99.5254599230081,
+      "error": 99.5254599230081,
+      "previousFlag": true,
+      "flag": true
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 126101686,
+      "changed": false,
+      "depth": 0,
+      "previousError": 99.56086061165632,
+      "error": 99.56086061165632,
+      "previousFlag": true,
+      "flag": true
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 126101686,
+      "changed": false,
+      "depth": 0,
+      "previousError": 99.56086061165632,
+      "error": 99.56086061165632,
+      "previousFlag": true,
+      "flag": true
+    }
+  ]
+}

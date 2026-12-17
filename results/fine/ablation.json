@@ -1,0 +1,106 @@
+{
+  "previous-off": {
+    "48309228": {
+      "extra": 2,
+      "outside": [
+        {
+          "grid": [
+            3187,
+            1540
+          ],
+          "cells": 1.1444444444444881
+        }
+      ],
+      "areaError": 7.8361981385197055,
+      "vertices": 48,
+      "visits": 562
+    },
+    "48331226": {
+      "extra": 0,
+      "outside": [],
+      "areaError": 0.6265086012717234,
+      "vertices": 46,
+      "visits": 267
+    }
+  },
+  "previous-on": {
+    "48309228": {
+      "extra": 2,
+      "outside": [
+        {
+          "grid": [
+            3187,
+            1540
+          ],
+          "cells": 1.1444444444444881
+        }
+      ],
+      "areaError": 0.72380186148024,
+      "vertices": 49,
+      "visits": 562
+    },
+    "48331226": {
+      "extra": 2,
+      "outside": [
+        {
+          "grid": [
+            3205,
+            1530
+          ],
+          "cells": 1.2116402116402794
+        }
+      ],
+      "areaError": 0.08650860127175974,
+      "vertices": 46,
+      "visits": 267
+    }
+  },
+  "current-off": {
+    "48309228": {
+      "extra": 0,
+      "outside": [],
+      "areaError": 0.8988018614811608,
+      "vertices": 46,
+      "visits": 1457
+    },
+    "48331226": {
+      "extra": 0,
+      "outside": [],
+      "areaError": 0.6265086012717234,
+      "vertices": 46,
+      "visits": 267
+    }
+  },
+  "current-seven": {
+    "48309228": {
+      "extra": 0,
+      "outside": [],
+      "areaError": 0.17880186148079247,
+      "vertices": 47,
+      "visits": 1457
+    },
+    "48331226": {
+      "extra": 0,
+      "outside": [],
+      "areaError": 0.11650860127127771,
+      "vertices": 47,
+      "visits": 267
+    }
+  },
+  "current-on": {
+    "48309228": {
+      "extra": 0,
+      "outside": [],
+      "areaError": 0.0011981385187027627,
+      "vertices": 47,
+      "visits": 1457
+    },
+    "48331226": {
+      "extra": 0,
+      "outside": [],
+      "areaError": 0.011508601272112173,
+      "vertices": 47,
+      "visits": 267
+    }
+  }
+}

@@ -1,0 +1,131 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -232,7 +232,7 @@
+ 
+ // All uses of a shared vertex refer to one grid assignment. Limit each
+ // movement to one cell per axis. Orientation signs use exact integers.
+-function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false}={}) {
++function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false}={}) {
+   const edges=[],cycles=[]
+   const outside=(p,i,j)=>merged?.get(p)?.some(q=>Math.abs(q.u*factor-i)>1||Math.abs(q.v*factor-j)>1)
+   for (const group of groups) for (const [k,loop] of group.entries()) {
+@@ -273,15 +273,6 @@
+         } else if (side(a,b,c)*side(a,b,d)<=0 && side(c,d,a)*side(c,d,b)<=0) return [a,b,c,d]
+       }
+     }
+-    if (bend) {
+-      // The chord intersects the one-cell square around p iff the
+-      // projections overlap on X, Y and the segment normal.
+-      const {a,b,p}=bend,x=p.u*factor,y=p.v*factor
+-      if (x<Math.min(a.i,b.i)-1||x>Math.max(a.i,b.i)+1||
+-          y<Math.min(a.j,b.j)-1||y>Math.max(a.j,b.j)+1||
+-          Math.abs((x-a.i)*(b.j-a.j)-(y-a.j)*(b.i-a.i))>Math.abs(b.i-a.i)+Math.abs(b.j-a.j))
+-        return [a,b]
+-    }
+     for (const {loop,shell} of cycles) {
+       let area=fine?0n:0,a=loop.at(-1)
+       for (const b of loop) {
+@@ -320,7 +311,7 @@
+   }
+   // Try the nearest assignments briefly before collapsing short runs.
+   // Only rings eligible for that retry get a shorter first pass.
+-  let budget=bend?128:refine?384:joint && edges.length<=48?8:96,relax=false,canRelax=false
++  let budget=refine?384:joint && edges.length<=48?8:96,relax=false,canRelax=false
+   // Every earlier edge pair was clear before the move. Recheck
+   // from the first edge that can possibly have changed.
+   if (joint) for (let k=edges.length-1;k>=0;k--) edges[k][0].first=edges[k][1].first=k
+@@ -406,7 +397,7 @@
+         const p=loop[k],a=loop.at(k-1)
+         // On a long edge a one-step repair can displace a large area.
+         // Try a single nearest-grid support along the original segment.
+-        if (!bend && !corner && (refine||joint) && (shifted(a)||shifted(p)) && Math.max(Math.abs(a.i-p.i),Math.abs(a.j-p.j))>=8) {
++        if ((refine||joint) && (shifted(a)||shifted(p)) && Math.max(Math.abs(a.i-p.i),Math.abs(a.j-p.j))>=8) {
+           for (let t=1/8;t<1;t+=1/8) {
+             const i=Math.round((a.u+t*(p.u-a.u))*factor),j=Math.round((a.v+t*(p.v-a.v))*factor)
+             const change=side(a,{i,j},p),loss=Math.abs(error+change)
+@@ -460,7 +451,7 @@
+     // Without a partly aligned crossing the same tree would repeat.
+     if (!canRelax) return false
+     relax=true
+-    budget=bend?128:384
++    budget=384
+     if (solve(0)>=0) return false
+     if (!fine) balanceArea()
+     return true
+@@ -472,7 +463,7 @@
+     for (const b of loop) {area+=a.u*b.v-a.v*b.u; a=b}
+     loop.target=area*factor*factor
+   }
+-  const copy=(source=groups)=>source.map(g=>g.map(loop=>Object.assign(loop.slice(),{target:loop.target})))
++  const copy=()=>groups.map(g=>g.map(loop=>Object.assign(loop.slice(),{target:loop.target})))
+   let full,retry=false
+   const counts=new Map()
+   for (const [a] of edges) counts.set(a,(counts.get(a)??0)+1)
+@@ -517,9 +508,8 @@
+     if (projectCycles(groups,factor,originalCount,{refine:true})) return true
+     for (const p of merged.keys()) p.fixed=false
+   }
+-  // Keep an intact copy for the corner retry if the protected search
+-  // removes subdivisions from its input.
+-  const corners=retry && !protect?copy(full):full
++  // A collapsed run may have no legal common destination. Restore
++  // its individual degrees of freedom before trying chords or supports.
+   if (full && !protect && (projectCycles(full,factor,originalCount,{refine:true,joint}) ||
+       (retry && projectCycles(full,factor,originalCount,{joint,protect:true})))) {
+     groups.splice(0,groups.length,...full)
+@@ -567,55 +557,9 @@
+       }
+     }
+     if (added && projectCycles(trial,factor,originalCount,{refine:true,joint,merged})) {
+-      groups.splice(0,groups.length,...trial)
+-      return true
+-    }
+-  }
+-  if (joint && !protect) {
+-    // Absorb only unshared intersections within a cell of a source
+-    // corner. The corner is stationary, even when a whole run maps to it.
+-    const trial=corners??copy()
+-    let changed=false
+-    for (const group of trial) for (const loop of group) {
+-      for (let k=0;k<loop.length&&loop.length>3;k++) {
+-        const p=loop[k]
+-        if (p.id<originalCount||counts.get(p)>1) continue
+-        if ([loop.at(k-1),loop[(k+1)%loop.length]].some(a=>a.id<originalCount&&
+-            Math.max(Math.abs(a.u-p.u),Math.abs(a.v-p.v))*factor<1)) {
+-          loop.splice(k--,1)
+-          changed=true
+-        }
+-      }
+-    }
+-    if (changed && projectCycles(trial,factor,originalCount,{refine:true,joint,corner:true})) {
+       groups.splice(0,groups.length,...trial)
+       return true
+     }
+-    // Slide one unshared turn along its incident edge. Its old site
+-    // must remain within a cell of the new chord. This can retain a
+-    // triangle even when two of its vertices round to the same corner.
+-    let left=12
+-    for (const {loop} of cycles) {
+-      for (let k=0;k<loop.length;k++) {
+-        const p=loop[k]
+-        if (p.id<originalCount||counts.get(p)>1||merged?.has(p)||
+-            Number.isInteger(p.u*factor)&&Number.isInteger(p.v*factor)) continue
+-        for (const dir of [1,-1]) {
+-          const a=loop.at((k-dir)%loop.length)
+-          if (Math.max(Math.abs(p.u-a.u),Math.abs(p.v-a.v))*factor>1.5) continue
+-          // Use the original edge even if its far end was merged.
+-          const end=dir>0?edges.find(e=>e[0]===p)[1]:edges.find(e=>e[1]===p)[0]
+-          const dx=end.u-p.u,dy=end.v-p.v
+-          const length=Math.max(Math.abs(dx),Math.abs(dy))*factor
+-          if (length<0.5) continue
+-          const t=Math.min(0.5,1/length)
+-          if (!left--) return false
+-          const b=loop[k]={u:p.u+t*dx,v:p.v+t*dy}
+-          if (projectCycles(groups,factor,originalCount,{refine:true,joint,merged,bend:{a,b,p}})) return true
+-          loop[k]=p
+-        }
+-      }
+-    }
+   }
+   return false
+ }

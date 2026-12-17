@@ -1,0 +1,418 @@
+{
+  "node": "v24.24.0",
+  "version": "0.19.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "baseline": "0.18.0",
+  "witnesses": [
+    {
+      "family": "translatedStars",
+      "seed": 953108,
+      "expected": {
+        "holes": [
+          0,
+          7
+        ],
+        "area": 26582.02129323326
+      },
+      "sequential": {
+        "holes": [
+          0,
+          6
+        ],
+        "area": 26584.875
+      },
+      "before": {
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "area": 26579,
+        "mismatch": true
+      },
+      "after": {
+        "holes": [
+          0,
+          7
+        ],
+        "area": 26579.46875,
+        "mismatch": false
+      }
+    },
+    {
+      "family": "translatedStars",
+      "seed": 953110,
+      "expected": {
+        "holes": [
+          6
+        ],
+        "area": 25973.025375048295
+      },
+      "sequential": {
+        "holes": [
+          7
+        ],
+        "area": 25979.25
+      },
+      "before": {
+        "holes": [
+          6
+        ],
+        "area": 25975.5625,
+        "mismatch": false
+      },
+      "after": {
+        "holes": [
+          6
+        ],
+        "area": 25971.53125,
+        "mismatch": false
+      }
+    },
+    {
+      "family": "translatedStars",
+      "seed": 953114,
+      "expected": {
+        "holes": [
+          7
+        ],
+        "area": 25472.688876658423
+      },
+      "sequential": {
+        "holes": [
+          7
+        ],
+        "area": 25469.25
+      },
+      "before": {
+        "holes": [
+          0,
+          6
+        ],
+        "area": 25461.125,
+        "mismatch": true
+      },
+      "after": {
+        "holes": [
+          7
+        ],
+        "area": 25470.34375,
+        "mismatch": false
+      }
+    },
+    {
+      "family": "fixedStars",
+      "seed": 953172,
+      "expected": {
+        "holes": [
+          0,
+          4
+        ],
+        "area": 20957.11935555326
+      },
+      "sequential": {
+        "holes": [
+          0,
+          4
+        ],
+        "area": 20958.884765625
+      },
+      "before": {
+        "holes": [
+          0,
+          5
+        ],
+        "area": 20958.384765625,
+        "mismatch": true
+      },
+      "after": {
+        "holes": [
+          0,
+          4
+        ],
+        "area": 20957.296875,
+        "mismatch": false
+      }
+    },
+    {
+      "family": "translatedStars",
+      "seed": 953186,
+      "expected": {
+        "holes": [
+          0,
+          0,
+          3
+        ],
+        "area": 23809.08860385202
+      },
+      "sequential": {
+        "holes": [
+          0,
+          0,
+          3
+        ],
+        "area": 23815.71875
+      },
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          3
+        ],
+        "area": 23812,
+        "mismatch": true
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          3
+        ],
+        "area": 23812.28125,
+        "mismatch": false
+      }
+    }
+  ],
+  "runs": [
+    {
+      "seed": 953101,
+      "trials": 100,
+      "families": {
+        "stars": {
+          "previous": {
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.491571310907603e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "current": {
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.5643308870494374e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "fallback": 0,
+          "fallbackSeeds": [],
+          "remaining": [],
+          "improved": [],
+          "regressed": []
+        },
+        "fixedStars": {
+          "previous": {
+            "mismatches": 4,
+            "meanAbsoluteAreaError": 0.8405023690018784,
+            "maxAbsoluteAreaError": 2.6082609016775677
+          },
+          "current": {
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 0.6537334318697323,
+            "maxAbsoluteAreaError": 2.3279665243899217
+          },
+          "fallback": 0,
+          "fallbackSeeds": [],
+          "remaining": [],
+          "improved": [
+            953101,
+            953138,
+            953145,
+            953172
+          ],
+          "regressed": []
+        },
+        "translatedStars": {
+          "previous": {
+            "mismatches": 15,
+            "meanAbsoluteAreaError": 3.317777959886262,
+            "maxAbsoluteAreaError": 11.563876658423396
+          },
+          "current": {
+            "mismatches": 5,
+            "meanAbsoluteAreaError": 2.560613832726994,
+            "maxAbsoluteAreaError": 11.471913282490277
+          },
+          "fallback": 5,
+          "fallbackSeeds": [
+            953104,
+            953113,
+            953138,
+            953144,
+            953172
+          ],
+          "remaining": [
+            953104,
+            953113,
+            953138,
+            953144,
+            953172
+          ],
+          "improved": [
+            953108,
+            953114,
+            953129,
+            953135,
+            953137,
+            953139,
+            953145,
+            953173,
+            953182,
+            953186
+          ],
+          "regressed": []
+        }
+      }
+    },
+    {
+      "seed": 174201,
+      "trials": 300,
+      "families": {
+        "stars": {
+          "previous": {
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.3217989665766571e-12,
+            "maxAbsoluteAreaError": 1.0913936421275139e-11
+          },
+          "current": {
+            "mismatches": 0,
+            "meanAbsoluteAreaError": 1.7462298274040258e-12,
+            "maxAbsoluteAreaError": 7.275957614183426e-12
+          },
+          "fallback": 1,
+          "fallbackSeeds": [
+            174500
+          ],
+          "remaining": [],
+          "improved": [],
+          "regressed": []
+        },
+        "fixedStars": {
+          "previous": {
+            "mismatches": 5,
+            "meanAbsoluteAreaError": 0.8787300259763166,
+            "maxAbsoluteAreaError": 3.040788075697492
+          },
+          "current": {
+            "mismatches": 1,
+            "meanAbsoluteAreaError": 0.6905412268347213,
+            "maxAbsoluteAreaError": 2.554627488254482
+          },
+          "fallback": 3,
+          "fallbackSeeds": [
+            174207,
+            174456,
+            174500
+          ],
+          "remaining": [
+            174207
+          ],
+          "improved": [
+            174270,
+            174369,
+            174408,
+            174453
+          ],
+          "regressed": []
+        },
+        "translatedStars": {
+          "previous": {
+            "mismatches": 51,
+            "meanAbsoluteAreaError": 3.2379453317482354,
+            "maxAbsoluteAreaError": 12.114733477716072
+          },
+          "current": {
+            "mismatches": 18,
+            "meanAbsoluteAreaError": 2.5220504084495174,
+            "maxAbsoluteAreaError": 12.384175782233797
+          },
+          "fallback": 25,
+          "fallbackSeeds": [
+            174207,
+            174212,
+            174247,
+            174275,
+            174279,
+            174284,
+            174295,
+            174310,
+            174317,
+            174320,
+            174321,
+            174339,
+            174369,
+            174372,
+            174408,
+            174420,
+            174423,
+            174438,
+            174443,
+            174448,
+            174456,
+            174459,
+            174464,
+            174485,
+            174500
+          ],
+          "remaining": [
+            174207,
+            174247,
+            174275,
+            174279,
+            174295,
+            174310,
+            174317,
+            174321,
+            174339,
+            174372,
+            174408,
+            174420,
+            174423,
+            174438,
+            174443,
+            174448,
+            174459,
+            174464
+          ],
+          "improved": [
+            174217,
+            174223,
+            174226,
+            174227,
+            174234,
+            174236,
+            174250,
+            174260,
+            174264,
+            174268,
+            174270,
+            174290,
+            174311,
+            174314,
+            174325,
+            174327,
+            174342,
+            174379,
+            174380,
+            174387,
+            174402,
+            174404,
+            174432,
+            174435,
+            174446,
+            174450,
+            174451,
+            174453,
+            174460,
+            174473,
+            174477,
+            174479,
+            174488
+          ],
+          "regressed": []
+        }
+      }
+    }
+  ]
+}

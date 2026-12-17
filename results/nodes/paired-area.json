@@ -1,0 +1,29 @@
+{
+  "stars": {
+    "tested": 1700,
+    "changed": 459,
+    "better": 12,
+    "worse": 11,
+    "same": 436,
+    "changedMeanAbsoluteErrorBefore": 1.5931018305565017e-12,
+    "changedMeanAbsoluteErrorAfter": 1.5851759508024894e-12
+  },
+  "fixedStars": {
+    "tested": 1700,
+    "changed": 417,
+    "better": 40,
+    "worse": 54,
+    "same": 323,
+    "changedMeanAbsoluteErrorBefore": 0.657844119808458,
+    "changedMeanAbsoluteErrorAfter": 0.6598713747668628
+  },
+  "translatedStars": {
+    "tested": 1700,
+    "changed": 438,
+    "better": 49,
+    "worse": 64,
+    "same": 325,
+    "changedMeanAbsoluteErrorBefore": 2.6706721087168397,
+    "changedMeanAbsoluteErrorAfter": 2.689524781426795
+  }
+}

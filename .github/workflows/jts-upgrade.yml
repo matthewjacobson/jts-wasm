@@ -1,0 +1,122 @@
+name: Propose stable JTS upgrades
+on:
+  schedule:
+    - cron: '17 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: stable-jts-upgrade
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      needed: ${{ steps.pr.outputs.needed }}
+      pin: ${{ steps.release.outputs.pin }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - id: release
+        run: node tools/watch-jts.mjs --discover
+      - id: pr
+        if: steps.release.outputs.update == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          JTS_PIN: ${{ steps.release.outputs.pin }}
+        run: node tools/upgrade-pr.mjs --check
+
+  candidate:
+    needs: discover
+    if: needs.discover.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      attempt: ${{ github.run_attempt }}
+      evidence: ${{ steps.evidence.outputs.artifact-id }}
+      package: ${{ steps.package.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - run: npm run test:jts:review
+      - run: npx playwright-core install --with-deps chromium firefox webkit
+      - name: Compare APIs, rebuild offline and verify the candidate
+        env:
+          JTS_PIN: ${{ needs.discover.outputs.pin }}
+        run: node tools/upgrade-candidate.mjs
+      - id: evidence
+        if: always() && hashFiles('target/jts-proposal/evidence/pin.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: jts-reports-${{ github.run_attempt }}
+          path: target/jts-proposal/evidence/
+          if-no-files-found: error
+          retention-days: 30
+      - id: package
+        uses: actions/upload-artifact@v4
+        with:
+          name: jts-package-${{ github.run_attempt }}
+          path: target/jts-proposal/packages/
+          if-no-files-found: error
+          retention-days: 30
+
+  propose:
+    needs: [discover, candidate]
+    if: >-
+      !cancelled() && needs.discover.result == 'success' &&
+      needs.discover.outputs.needed == 'true' &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - uses: actions/download-artifact@v4
+        if: needs.candidate.outputs.evidence != ''
+        with:
+          name: jts-reports-${{ needs.candidate.outputs.attempt }}
+          path: target/download/evidence
+      - uses: actions/download-artifact@v4
+        if: needs.candidate.result == 'success' && needs.candidate.outputs.package != ''
+        with:
+          name: jts-package-${{ needs.candidate.outputs.attempt }}
+          path: target/download/packages
+      - name: Create a versioned draft from the trusted checkout
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          JTS_PIN: ${{ needs.discover.outputs.pin }}
+          BUILD_RESULT: ${{ needs.candidate.result }}
+          PACKAGE_ID: ${{ needs.candidate.outputs.package }}
+          EVIDENCE_ID: ${{ needs.candidate.outputs.evidence }}
+        run: node tools/upgrade-pr.mjs

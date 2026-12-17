@@ -1,0 +1,64 @@
+{
+  "version": "0.11.3",
+  "node": "v24.24.0",
+  "v8": "13.6.233.17-node.66",
+  "count": 256,
+  "results": {
+    "decode": [
+      {
+        "collections": 13,
+        "bytesPerOperation": 2015020.40625
+      },
+      {
+        "collections": 13,
+        "bytesPerOperation": 2013378.375
+      },
+      {
+        "collections": 13,
+        "bytesPerOperation": 2021968.15625
+      }
+    ],
+    "stored": [
+      {
+        "collections": 5,
+        "bytesPerOperation": 349659.875
+      },
+      {
+        "collections": 4,
+        "bytesPerOperation": 349589.21875
+      },
+      {
+        "collections": 2,
+        "bytesPerOperation": 349338.46875
+      }
+    ],
+    "mixed": [
+      {
+        "collections": 15,
+        "bytesPerOperation": 523973.96875
+      },
+      {
+        "collections": 9,
+        "bytesPerOperation": 523913.3125
+      },
+      {
+        "collections": 9,
+        "bytesPerOperation": 523856.6875
+      }
+    ],
+    "scratch": [
+      {
+        "collections": 17,
+        "bytesPerOperation": 788203.6875
+      },
+      {
+        "collections": 13,
+        "bytesPerOperation": 787220.75
+      },
+      {
+        "collections": 13,
+        "bytesPerOperation": 787207.78125
+      }
+    ]
+  }
+}

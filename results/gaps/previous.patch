@@ -1,0 +1,126 @@
+--- a/small.mjs
++++ b/small.mjs
+@@ -266,31 +266,6 @@
+       for (const b of loop) { area+=a.i*b.j-a.j*b.i; a=b }
+       if (!area || (area>0)!==shell) return loop
+     }
+-    // A tiny component can move entirely inside a neighbor without
+-    // crossing its edges. Test a stationary shell vertex against the
+-    // other polygons, including holes. Shared vertices are contacts.
+-    if (relax && groups.length>1) for (const [shell] of groups) {
+-      const p=shell.find(v=>v.id<originalCount)
+-      if (!p) continue
+-      for (const group of groups) {
+-        if (group[0]===shell || group.some(r=>r.includes(p))) continue
+-        let inside=false
+-        for (const loop of group) {
+-          let a=loop.at(-1)
+-          for (const b of loop) {
+-            if ((a.j>p.j)!==(b.j>p.j) && (side(a,b,p)>0)===(b.j>a.j)) inside=!inside
+-            a=b
+-          }
+-        }
+-        // Each endpoint can move by at most two cells between
+-        // assignments. Only nearby edges can sweep across p.
+-        if (inside) return group.flatMap(loop=>loop.filter((v,k)=>{
+-          const near=q=>Math.max(Math.min(v.i,q.i)-p.i,p.i-Math.max(v.i,q.i),
+-            Math.min(v.j,q.j)-p.j,p.j-Math.max(v.j,q.j))<=2
+-          return near(loop.at(k-1))||near(loop[(k+1)%loop.length])
+-        }))
+-      }
+-    }
+   }
+   let budget=refine?384:96,relax=false,canRelax=false
+   // Return -1 on success. On failure return the set of locked choices
+@@ -301,7 +276,7 @@
+     if (!points) return -1
+     const bit=1<<depth
+     // The depth cap alone proves nothing about a particular assignment.
+-    if (depth>=(refine||relax?8:6)) return bit-1
++    if (depth>=6) return bit-1
+     let blockers=0
+     const choices=[]
+     for (const p of points) {
+@@ -365,23 +340,12 @@
+     }
+     if (Math.abs(error)<=0.5) return
+     const moves=[]
+-    const shifted=p=>p.i!==Math.round(p.u*factor)||p.j!==Math.round(p.v*factor)
+     for (const {loop,delta} of cycles) {
+       if (delta*error<=0) continue
+       for (let k=0;k<loop.length;k++) {
+-        const p=loop[k],a=loop.at(k-1)
+-        // On a long edge a one-step repair can displace a large area.
+-        // Try a single nearest-grid support along the original segment.
+-        if (refine && (shifted(a)||shifted(p)) && Math.max(Math.abs(a.i-p.i),Math.abs(a.j-p.j))>=8) {
+-          for (let t=1/8;t<1;t+=1/8) {
+-            const i=Math.round((a.u+t*(p.u-a.u))*factor),j=Math.round((a.v+t*(p.v-a.v))*factor)
+-            const change=side(a,{i,j},p),loss=Math.abs(error+change)
+-            if (loss<Math.abs(error) && Math.abs(delta+change)<Math.abs(delta))
+-              moves.push({loop,k,i,j,loss,cost:3})
+-          }
+-        }
++        const p=loop[k]
+         if (p.fixed || p.id<originalCount || cycles.some(c=>c.loop!==loop && c.loop.includes(p))) continue
+-        const b=loop[(k+1)%loop.length]
++        const a=loop.at(k-1),b=loop[(k+1)%loop.length]
+         const x=p.u*factor,y=p.v*factor
+         for (let i=Math.floor(x);i<=Math.ceil(x);i++) for (let j=Math.floor(y);j<=Math.ceil(y);j++) {
+           // Only the two edges incident on p contribute to this change.
+@@ -394,20 +358,7 @@
+     }
+     moves.sort((a,b)=>a.loss-b.loss||a.cost-b.cost)
+     for (let k=0;k<Math.min(4,moves.length);k++) {
+-      const {p,i,j,loop,k:index}=moves[k]
+-      if (loop) {
+-        const a=loop.at(index-1),b=loop[index],v={i,j}
+-        const edge=edges.find(e=>e[0]===a&&e[1]===b)
+-        edge[1]=v
+-        edges.push([v,b])
+-        loop.splice(index,0,v)
+-        if (!conflict()) return
+-        loop.splice(index,1)
+-        edges.pop()
+-        edge[1]=b
+-        continue
+-      }
+-      const x=p.i,y=p.j
++      const {p,i,j}=moves[k],x=p.i,y=p.j
+       p.i=i
+       p.j=j
+       if (!conflict()) return
+@@ -419,17 +370,16 @@
+     balanceArea()
+     return true
+   }
+-  if (refine || edges.length>48) {
++  if (refine) {
+     // A final attempt can offset an off-grid intersection parallel to a
+     // grid line by one step. Never move source or fully aligned points.
+     // Without a partly aligned crossing the same tree would repeat.
+     if (!canRelax) return false
+     relax=true
+     budget=384
+-    if (solve(0)>=0) return false
+-    balanceArea()
+-    return true
++    return solve(0)<0
+   }
++  if (edges.length>48) return false
+   // Retain each original target before removing any subdivisions.
+   for (const {loop} of cycles) {
+     let a=loop.at(-1),area=0
+@@ -443,10 +393,9 @@
+     // occupies the same cell, retaining source corners and junctions.
+     for (let k=loop.length-1;k>=0 && loop.length>3;k--) {
+       const p=loop[k],a=loop.at(k-1),b=loop[(k+1)%loop.length]
+-      if (p.id<originalCount || counts.get(p)!==1) continue
+-      // A pin belongs to the grid position. Transfer it along the run,
+-      // even if p was pinned by a previous merge. Otherwise a source
+-      // corner and its neighbor can both be locked to the same cell.
++      if (p.id<originalCount || p.fixed || counts.get(p)!==1) continue
++      // In a run of three, prefer an already pinned neighbor. Locking
++      // a second vertex to the same position makes repair impossible.
+       const prev=a.i===p.i&&a.j===p.j,next=b.i===p.i&&b.j===p.j
+       const keep=next&&(!prev||b.id<originalCount||b.fixed||counts.get(b)>1)?b:prev?a:null
+       if (keep) {

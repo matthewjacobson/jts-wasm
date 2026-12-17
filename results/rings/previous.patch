@@ -1,0 +1,163 @@
+--- a/small.mjs
++++ b/small.mjs
+@@ -2,28 +2,13 @@
+ // before constructing an output and keep the general two-cut path intact.
+ function smallRestore(api,inputs,ox,oy,grid,scale) {
+   const {Polygon}=api.jts.geom
+-  for (const g of inputs) if (g.getNumPoints()>120 || g.isEmpty()) return
++  for (const g of inputs)
++    if (!(g instanceof Polygon) || g.getNumPoints()>9 || g.getNumInteriorRing() || g.isEmpty()) return
+   // Non-binary precision models retain the general JTS rounding path.
+   if (grid && Math.abs(scale)!==2**Math.floor(Math.log2(Math.abs(scale)))) return
+-  // The caller has validated the polygonal sources. Preserve ring
+-  // boundaries and roles even if the input windings are inconsistent.
+-  const coords=[]
+-  for (let i=0;i<3;i++) {
+-    const g=inputs[i],single=g instanceof Polygon
+-    const count=single?1:g.getNumGeometries()
+-    if (count>10) return
+-    for (let k=0;k<count;k++) {
+-      const p=single?g:g.getGeometryN(k)
+-      if (!single && p.isEmpty()) continue
+-      const holes=p.getNumInteriorRing()
+-      for (let j=-1;j<holes;j++) {
+-        const r=holes===0?p:j<0?p.getExteriorRing():p.getInteriorRingN(j)
+-        coords.push({xy:r.toFloat64Array('XYZM'),bit:1<<i,hole:j>=0})
+-      }
+-    }
+-  }
++  const coords=inputs.map(g=>g.toFloat64Array('XYZM'))
+   let extent=0
+-  for (const {xy:a} of coords) for (let i=0;i<a.length;i+=4) {
++  for (const a of coords) for (let i=0;i<a.length;i+=4) {
+     if (!Number.isNaN(a[i+2]) || !Number.isNaN(a[i+3])) return
+     extent=Math.max(extent,Math.abs(a[i]-ox),Math.abs(a[i+1]-oy))
+   }
+@@ -45,7 +30,7 @@
+     }
+     return p
+   }
+-  for (const {xy:a,bit,hole} of coords) {
++  for (const a of coords) {
+     const ring=[]
+     let prev,area=0
+     for (let k=0;k<a.length;k+=4) {
+@@ -59,17 +44,13 @@
+       prev=p
+     }
+     if (!area) return
+-    ring.bit=bit
+-    ring.insideLeft=(area>0)!==hole
++    ring.ccw=area>0
+     rings.push(ring)
+   }
+   const originalCount=vertices.length
+-  // Include ring pairs from the same source. A valid point contact
+-  // may land inside an edge of another component or its shell.
+-  for (let i=1;i<rings.length;i++) for (let j=0;j<i;j++)
++  // Node each pair once, before any segment has been shortened.
++  for (let i=1;i<3;i++) for (let j=0;j<i;j++)
+     for (const a of rings[i]) for (const b of rings[j]) {
+-      if (Math.max(a.x,a.x+a.dx)<Math.min(b.x,b.x+b.dx)||Math.max(b.x,b.x+b.dx)<Math.min(a.x,a.x+a.dx)||
+-          Math.max(a.y,a.y+a.dy)<Math.min(b.y,b.y+b.dy)||Math.max(b.y,b.y+b.dy)<Math.min(a.y,a.y+a.dy)) continue
+       const x=b.x-a.x,y=b.y-a.y
+       const d=a.dx*b.dy-b.dx*a.dy
+       const n=x*b.dy-y*b.dx,m=x*a.dy-y*a.dx
+@@ -77,8 +58,6 @@
+         const t=n/d,s=m/d
+         if (t<0||t>1||s<0||s>1) continue
+         const p=point((a.x*d+n*a.dx)*Math.sign(d),(a.y*d+n*a.dy)*Math.sign(d),Math.abs(d))
+-        // Limit the arrangement before allocating and classifying arcs.
+-        if (vertices.length>512) return
+         if (t>0&&t<1) a.points.push(p)
+         if (s>0&&s<1) b.points.push(p)
+       } else if (!n) {
+@@ -92,7 +71,7 @@
+   // Merge coincident intervals by their two vertex IDs. Each input
+   // contributes a winding label to the incident face on its inside.
+   const arcs=new Map()
+-  for (const ring of rings) for (const edge of ring) {
++  for (let i=0;i<3;i++) for (const edge of rings[i]) {
+     const pts=edge.points
+     if (pts.length>2) pts.sort((a,b)=>(a.u-b.u)*edge.dx+(a.v-b.v)*edge.dy)
+     let p=pts[0]
+@@ -102,8 +81,8 @@
+       const key=Math.min(p.id,q.id)*vertices.length+Math.max(p.id,q.id)
+       let arc=arcs.get(key)
+       if (!arc) arcs.set(key,arc={p,q,edge,left:0,right:0})
+-      if ((arc.p===p)===ring.insideLeft) arc.left|=ring.bit
+-      else arc.right|=ring.bit
++      if ((arc.p===p)===rings[i].ccw) arc.left|=1<<i
++      else arc.right|=1<<i
+       p=q
+     }
+   }
+@@ -113,12 +92,11 @@
+     // and products here are bounded by 2^43, including the direction test.
+     const x=p.x+q.x,y=p.y+q.y,d=p.d+q.d
+     let mask=0
+-    // Crossings toggle parity across all rings of the same source.
+-    for (const ring of rings) {
+-      if ((left|right)&ring.bit) continue
+-      for (const e of ring) {
++    for (let i=0;i<3;i++) {
++      if ((left|right)&(1<<i)) continue
++      for (const e of rings[i]) {
+         const u=x-e.x*d
+-        if ((u<0)!==(u<e.dx*d) && ((e.dy*u-e.dx*(y-e.y*d)>0)===(e.dx>0))) mask^=ring.bit
++        if ((u<0)!==(u<e.dx*d) && ((e.dy*u-e.dx*(y-e.y*d)>0)===(e.dx>0))) mask^=1<<i
+       }
+     }
+     // Selection is true for inside masks 1, 5, 7.
+@@ -150,7 +128,7 @@
+           last=v
+         }
+         if (Math.abs(area)<=1e-12*sum) return
+-        if (area>0) { cycle.area=area; shells.push(cycle) }
++        if (area>0) shells.push(cycle)
+         else holes.push(cycle)
+         if (!path.length) break
+       }
+@@ -183,14 +161,13 @@
+         }
+         return inside
+       })
+-      // An island inside a hole can itself have holes.
+-      if (!owners.length) return
+-      owners.reduce((a,b)=>a[0].area<b[0].area?a:b).push(hole)
++      if (owners.length!==1) return
++      owners[0].push(hole)
+     }
+   }
+   const ulp=v=>2**(Math.floor(Math.log2(Math.abs(v)))-52)
+   const step=grid?(scale<0?-scale:1/scale):Math.max(ulp(ox),ulp(oy))
+-  let coarse=step>unit/8192
++  const coarse=step>unit/8192
+   if (coarse) {
+     if (step!==2**Math.floor(Math.log2(step)) || step>unit ||
+         !Number.isSafeInteger(ox/step)||!Number.isSafeInteger(oy/step)) return
+@@ -199,12 +176,7 @@
+     // Rounding an unnecessary subdivision bends a straight edge. Try
+     // the reduced rings first, retaining the full set for tight gaps.
+     const reduced=groups.map(group=>group.map(loop=>loop.filter(p=>!p.line)))
+-    // Axis-aligned subdivisions often need no rounding at all.
+-    const factor=unit/step
+-    if (vertices.every(p=>Number.isInteger(p.u*factor)&&Number.isInteger(p.v*factor))) {
+-      groups=reduced
+-      coarse=false
+-    } else if (projectCycles(reduced,factor,originalCount)) groups=reduced
++    if (projectCycles(reduced,unit/step,originalCount)) groups=reduced
+     else {
+       if (!vertices.some(p=>p.line)) return
+       for (const p of vertices) p.fixed=false
+@@ -241,9 +213,7 @@
+       a=b
+     }
+   }
+-  // |ordinate| <= 2^22. Even summing 240 signed cross products
+-  // of magnitude at most 2^45 stays within exact integer range.
+-  if (edges.length>240) return false
++  if (edges.length>96) return false
+   function side(a,b,c) {
+     return (b.i-a.i)*(c.j-a.j)-(b.j-a.j)*(c.i-a.i)
+   }

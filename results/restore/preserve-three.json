@@ -1,0 +1,170 @@
+{
+  "seed": 953101,
+  "trials": 100,
+  "rounds": 8,
+  "families": {
+    "stars": {
+      "robust": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 93,
+        "topologyChanged": 1,
+        "maxAreaChange": 3.637978807091713e-12
+      },
+      "sources": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 0,
+        "topologyChanged": 0,
+        "maxAreaChange": 0
+      },
+      "firstRoundDifferences": 100,
+      "firstTopologyDifferences": 0,
+      "maxFirstAreaDifference": 7.275957614183426e-12,
+      "firstComparedWithLocal": {
+        "robust": 0,
+        "sources": 0
+      },
+      "differences": []
+    },
+    "fixedStars": {
+      "robust": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 90,
+        "topologyChanged": 1,
+        "maxAreaChange": 1.09375
+      },
+      "sources": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 0,
+        "topologyChanged": 0,
+        "maxAreaChange": 0
+      },
+      "firstRoundDifferences": 100,
+      "firstTopologyDifferences": 3,
+      "maxFirstAreaDifference": 1.587890625,
+      "firstComparedWithLocal": {
+        "robust": 3,
+        "sources": 0
+      },
+      "differences": [
+        {
+          "seed": 953101,
+          "robust": "1,1,1,10",
+          "sources": "1,1,1,9",
+          "local": "1,1,1,9"
+        },
+        {
+          "seed": 953138,
+          "robust": "1,2,8",
+          "sources": "1,9",
+          "local": "1,9"
+        },
+        {
+          "seed": 953145,
+          "robust": "1,1,1,5",
+          "sources": "1,1,5",
+          "local": "1,1,5"
+        }
+      ]
+    },
+    "translatedStars": {
+      "robust": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 94,
+        "topologyChanged": 1,
+        "maxAreaChange": 4.875
+      },
+      "sources": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 0,
+        "topologyChanged": 0,
+        "maxAreaChange": 0
+      },
+      "firstRoundDifferences": 100,
+      "firstTopologyDifferences": 9,
+      "maxFirstAreaDifference": 7.71875,
+      "firstComparedWithLocal": {
+        "robust": 14,
+        "sources": 5
+      },
+      "differences": [
+        {
+          "seed": 953108,
+          "robust": "1,7",
+          "sources": "1,8",
+          "local": "1,8"
+        },
+        {
+          "seed": 953110,
+          "robust": "8",
+          "sources": "7",
+          "local": "7"
+        },
+        {
+          "seed": 953129,
+          "robust": "9",
+          "sources": "8",
+          "local": "8"
+        },
+        {
+          "seed": 953135,
+          "robust": "1,8",
+          "sources": "8",
+          "local": "8"
+        },
+        {
+          "seed": 953137,
+          "robust": "1,1,1,1,5",
+          "sources": "1,1,1,1,6",
+          "local": "1,1,1,1,6"
+        },
+        {
+          "seed": 953139,
+          "robust": "1,8",
+          "sources": "1,9",
+          "local": "1,9"
+        },
+        {
+          "seed": 953145,
+          "robust": "1,1,1,5",
+          "sources": "1,1,5",
+          "local": "1,1,5"
+        },
+        {
+          "seed": 953173,
+          "robust": "1,1,9",
+          "sources": "1,1,1,9",
+          "local": "1,1,1,9"
+        },
+        {
+          "seed": 953182,
+          "robust": "1,1,1,1,1,1,3",
+          "sources": "1,1,1,1,1,1,1,3",
+          "local": "1,1,1,1,1,1,1,3"
+        }
+      ]
+    }
+  },
+  "corridors": {
+    "ulp": {
+      "bridge": 20,
+      "gap": 20,
+      "cycles": 16
+    },
+    "fixed": {
+      "bridge": 20,
+      "gap": 20,
+      "cycles": 16
+    },
+    "translated": {
+      "bridge": 20,
+      "gap": 20,
+      "cycles": 16
+    }
+  }
+}

@@ -1,0 +1,96 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -251,32 +251,14 @@
+   function side(a,b,c) {
+     if (fine) return Number(BigInt(b.i-a.i)*BigInt(c.j-a.j)-BigInt(b.j-a.j)*BigInt(c.i-a.i))
+     return (b.i-a.i)*(c.j-a.j)-(b.j-a.j)*(c.i-a.i)
+-  }
+-  function crosses(a,b,c,d) {
+-    return side(a,b,c)*side(a,b,d)<=0 && side(c,d,a)*side(c,d,b)<=0
+-  }
+-  // A trial move can also separate collinear segments. Check their
+-  // extents again before using the orientation tests to reject a move.
+-  function stillCrosses([a,b,c,d]) {
+-    return Math.max(a.i,b.i)>=Math.min(c.i,d.i) && Math.max(c.i,d.i)>=Math.min(a.i,b.i) &&
+-      Math.max(a.j,b.j)>=Math.min(c.j,d.j) && Math.max(c.j,d.j)>=Math.min(a.j,b.j) &&
+-      crosses(a,b,c,d)
+   }
+-  let row,crossing
+-  function conflict(moved,limit=0) {
+-    crossing=false
+-    const start=moved?moved.first:0
+-    for (row=start;row<edges.length;row++) {
+-      const k=row
+-      const a=edges[k][0],b=edges[k][1]
++  function conflict(start=0) {
++    for (let k=start;k<edges.length;k++) {
++      const [a,b]=edges[k]
+       if (a.i===b.i&&a.j===b.j) return [a,b]
+       const lo=Math.min(a.i,b.i),hi=Math.max(a.i,b.i),bot=Math.min(a.j,b.j),top=Math.max(a.j,b.j)
+-      // Before the parent's first conflict only pairs incident on
+-      // the moved vertex can have changed. Preserve the scan order.
+-      const only=k<limit && a!==moved && b!==moved
+-      for (let j=only?start:0;j<k;j++) {
+-        if (only && edges[j][0]!==moved && edges[j][1]!==moved) continue
+-        const c=edges[j][0],d=edges[j][1]
++      for (let j=0;j<k;j++) {
++        const [c,d]=edges[j]
+         if (c.i<lo&&d.i<lo||c.i>hi&&d.i>hi||c.j<bot&&d.j<bot||c.j>top&&d.j>top) continue
+         // Moving the other ends cannot separate two coincident nodes.
+         if (joint) {
+@@ -288,10 +270,7 @@
+         if (a===c||a===d||b===c||b===d) {
+           const v=a===c||a===d?a:b,w=v===a?b:a,z=v===c?d:c
+           if (!side(v,w,z) && (w.i-v.i)*(z.i-v.i)+(w.j-v.j)*(z.j-v.j)>0) return [v,w,z]
+-        } else if (crosses(a,b,c,d)) {
+-          crossing=true
+-          return [a,b,c,d]
+-        }
++        } else if (side(a,b,c)*side(a,b,d)<=0 && side(c,d,a)*side(c,d,b)<=0) return [a,b,c,d]
+       }
+     }
+     if (bend) {
+@@ -344,15 +323,12 @@
+   let budget=bend?128:refine?384:joint && edges.length<=48?8:96,relax=false,canRelax=false
+   // Every earlier edge pair was clear before the move. Recheck
+   // from the first edge that can possibly have changed.
+-  for (let k=edges.length-1;k>=0;k--) {
+-    const edge=edges[k],a=edge[0],b=edge[1]
+-    a.first=b.first=k
+-  }
++  if (joint) for (let k=edges.length-1;k>=0;k--) edges[k][0].first=edges[k][1].first=k
+   // Return -1 on success. On failure return the set of locked choices
+   // needed to explain it. An unrelated choice cannot repair this conflict.
+-  function solve(depth,moved,limit) {
++  function solve(depth,start) {
+     budget--
+-    const points=conflict(moved,limit),stop=row
++    const points=conflict(start)
+     if (!points) return -1
+     const bit=1<<depth
+     // The depth cap alone proves nothing about a particular assignment.
+@@ -379,10 +355,6 @@
+         choices.push({p,i,j,pos,cost:(i-u)**2+(j-v)**2-(p.i-u)**2-(p.j-v)**2})
+       }
+     }
+-    // If all legal moves affect just one of the four endpoints, a
+-    // crossing that survives that move cannot be fixed deeper down.
+-    // Keep the short initial pass and its retry order unchanged.
+-    const last=refine && crossing && choices.length && choices.every(c=>c.p===choices[0].p)
+     choices.sort((a,b)=>a.cost-b.cost)
+     let tried=0
+     for (const {p,i,j,pos} of choices) {
+@@ -391,12 +363,7 @@
+       p.locked=bit
+       p.i=i
+       p.j=j
+-      let failed
+-      if (last && stillCrosses(points)) {
+-        // Count the rejected move against the same retry budget.
+-        budget--
+-        failed=bit
+-      } else failed=solve(depth+1,p,stop)
++      const failed=solve(depth+1,joint?p.first:0)
+       if (failed<0) return -1
+       p.i=x
+       p.j=y

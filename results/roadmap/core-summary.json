@@ -1,0 +1,279 @@
+{
+  "jts": "1.20.0",
+  "suite": "core",
+  "total": 2138,
+  "inventorySHA256": "e591797e229b46be4fcb658b98e8c0f97be1340d848969e01bfd072f891c1fa3",
+  "classes": 230,
+  "jvmPassed": 2138,
+  "wasmPassed": 2086,
+  "exclusions": {
+    "external resource": 2,
+    "Java2D": 2,
+    "Java object serialization": 7,
+    "Locale.forLanguageTag": 1,
+    "XML parser": 40
+  },
+  "skipped": [
+    {
+      "id": "org.locationtech.jts.algorithm.InteriorPointTest#testAll",
+      "jvm": "pass",
+      "skip": "external resource"
+    },
+    {
+      "id": "org.locationtech.jts.awt.PolygonShapeTest#testEmptyHole",
+      "jvm": "pass",
+      "skip": "Java2D"
+    },
+    {
+      "id": "org.locationtech.jts.awt.PolygonShapeTest#testFlatness",
+      "jvm": "pass",
+      "skip": "Java2D"
+    },
+    {
+      "id": "org.locationtech.jts.geom.impl.CoordinateArraySequenceTest#testSerializable",
+      "jvm": "pass",
+      "skip": "Java object serialization"
+    },
+    {
+      "id": "org.locationtech.jts.geom.impl.PackedCoordinateSequenceDoubleTest#testSerializable",
+      "jvm": "pass",
+      "skip": "Java object serialization"
+    },
+    {
+      "id": "org.locationtech.jts.geom.impl.PackedCoordinateSequenceFloatTest#testSerializable",
+      "jvm": "pass",
+      "skip": "Java object serialization"
+    },
+    {
+      "id": "org.locationtech.jts.geom.impl.PackedCoordinateSequenceTest#testSerializable",
+      "jvm": "pass",
+      "skip": "Java object serialization"
+    },
+    {
+      "id": "org.locationtech.jts.index.quadtree.QuadtreeTest#testSerialization",
+      "jvm": "pass",
+      "skip": "Java object serialization"
+    },
+    {
+      "id": "org.locationtech.jts.index.strtree.STRtreeTest#testSerialization",
+      "jvm": "pass",
+      "skip": "Java object serialization"
+    },
+    {
+      "id": "org.locationtech.jts.io.SerializabilityTest#testSerializable",
+      "jvm": "pass",
+      "skip": "Java object serialization"
+    },
+    {
+      "id": "org.locationtech.jts.io.WKTReaderTest#testTurkishLocale",
+      "jvm": "pass",
+      "skip": "Locale.forLanguageTag"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testLineStringWithCoordSepSpace",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testLineStringWithManySpaces",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPoint",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointNoNamespace",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointSRIDColon",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointSRIDHash",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointSRIDInt",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointSRIDSlash",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointWithCoordSepMultiSpaceAfter",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointWithCoordSepMultiSpaceBefore",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointWithCoordSepMultiSpaceBoth",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.GMLReaderTest#testPointWithCoordSepSpace",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticLineStringTest#testSingleLineStringManyPointRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticLineStringTest#testSingleLineStringRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiLineStringTest#testSingleMultiLineStringManyPointRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiLineStringTest#testSingleMultiLineStringRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiPointTest#testSingleMultiPointRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiPolygonTest#testSingleMultiPolygonHolesRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiPolygonTest#testSingleMultiPolygonManyPointsHolesRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiPolygonTest#testSingleMultiPolygonManyPointsManyHolesRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiPolygonTest#testSingleMultiPolygonManyPointsNoHoleRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticMultiPolygonTest#testSingleMultiPolygonNoHoleRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticPointTest#testSinglePointRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticPolygonTest#testSinglePolygonHolesRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticPolygonTest#testSinglePolygonManyPointsHolesRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticPolygonTest#testSinglePolygonManyPointsManyHolesRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticPolygonTest#testSinglePolygonManyPointsNoHoleRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.gml2.StaticPolygonTest#testSinglePolygonNoHoleRoundTrip",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testCoordinatesErrors",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testCoordinatesWithWhitespace",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testLineString",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testMultiGeometry",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testMultiGeometryWithAllLines",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testMultiGeometryWithAllPoints",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testMultiGeometryWithAllPolygons",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testPoint",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testPolygon",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testPrecisionAndSRID",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testUnknownGeometryType",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.io.kml.KMLReaderTest#testZ",
+      "jvm": "pass",
+      "skip": "XML parser"
+    },
+    {
+      "id": "org.locationtech.jts.operation.union.CascadedPolygonUnionFileTest#testAfrica2",
+      "jvm": "pass",
+      "skip": "external resource"
+    }
+  ],
+  "failures": []
+}

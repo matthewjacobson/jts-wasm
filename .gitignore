@@ -1,0 +1,17 @@
+node_modules/
+target/
+*.tgz
+.DS_Store
+
+# Local credentials, editor state and tool output
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.log
+.idea/
+.vscode/
+.codex/
+.aws/

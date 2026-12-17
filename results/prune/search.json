@@ -1,0 +1,158 @@
+{
+  "first": {
+    "count": 1,
+    "changed": [],
+    "freeChanges": [
+      48309228
+    ],
+    "vertices": [
+      47,
+      47
+    ],
+    "previous": {
+      "visits": 1457,
+      "pairs": 202826,
+      "pruned": 0,
+      "checked": 0
+    },
+    "incremental": {
+      "visits": 1457,
+      "pairs": 88435,
+      "pruned": 0,
+      "checked": 0
+    },
+    "free": {
+      "visits": 571,
+      "pairs": 43098,
+      "pruned": 363,
+      "checked": 0
+    },
+    "current": {
+      "visits": 954,
+      "pairs": 69218,
+      "pruned": 503,
+      "checked": 939
+    }
+  },
+  "second": {
+    "count": 1,
+    "changed": [],
+    "freeChanges": [],
+    "vertices": [
+      47,
+      47
+    ],
+    "previous": {
+      "visits": 267,
+      "pairs": 4289,
+      "pruned": 0,
+      "checked": 0
+    },
+    "incremental": {
+      "visits": 267,
+      "pairs": 3828,
+      "pruned": 0,
+      "checked": 0
+    },
+    "free": {
+      "visits": 191,
+      "pairs": 3188,
+      "pruned": 76,
+      "checked": 0
+    },
+    "current": {
+      "visits": 191,
+      "pairs": 3188,
+      "pruned": 76,
+      "checked": 182
+    }
+  },
+  "archived": {
+    "count": 50,
+    "changed": [],
+    "freeChanges": [],
+    "previous": {
+      "visits": 52390,
+      "pairs": 5070758,
+      "pruned": 0,
+      "checked": 0
+    },
+    "incremental": {
+      "visits": 52390,
+      "pairs": 2042605,
+      "pruned": 0,
+      "checked": 0
+    },
+    "free": {
+      "visits": 47372,
+      "pairs": 1959570,
+      "pruned": 9865,
+      "checked": 0
+    },
+    "current": {
+      "visits": 43456,
+      "pairs": 1745793,
+      "pruned": 8566,
+      "checked": 42636
+    }
+  },
+  "offset": {
+    "count": 50,
+    "changed": [],
+    "freeChanges": [],
+    "previous": {
+      "visits": 52390,
+      "pairs": 5070758,
+      "pruned": 0,
+      "checked": 0
+    },
+    "incremental": {
+      "visits": 52390,
+      "pairs": 2042605,
+      "pruned": 0,
+      "checked": 0
+    },
+    "free": {
+      "visits": 47372,
+      "pairs": 1959570,
+      "pruned": 9865,
+      "checked": 0
+    },
+    "current": {
+      "visits": 43456,
+      "pairs": 1745793,
+      "pruned": 8566,
+      "checked": 42636
+    }
+  },
+  "routine": {
+    "count": 128,
+    "changed": [],
+    "freeChanges": [],
+    "previous": {
+      "visits": 527,
+      "pairs": 105881,
+      "pruned": 0,
+      "checked": 0
+    },
+    "incremental": {
+      "visits": 527,
+      "pairs": 98617,
+      "pruned": 0,
+      "checked": 0
+    },
+    "free": {
+      "visits": 522,
+      "pairs": 98563,
+      "pruned": 5,
+      "checked": 0
+    },
+    "current": {
+      "visits": 522,
+      "pairs": 98563,
+      "pruned": 5,
+      "checked": 374
+    }
+  },
+  "segmentPairs": 57600
+}

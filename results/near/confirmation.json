@@ -1,0 +1,6532 @@
+{
+  "node": "v24.24.0",
+  "baseline": "target/nodes-near-before",
+  "candidate": ".",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "workers": 6,
+  "jobs": [
+    [
+      "stars",
+      12100000,
+      10000
+    ],
+    [
+      "parcels",
+      12200000,
+      15000
+    ],
+    [
+      "combs",
+      12300000,
+      15000
+    ],
+    [
+      "courtyards",
+      12400000,
+      15000
+    ],
+    [
+      "needles",
+      12500000,
+      15000
+    ],
+    [
+      "diamonds",
+      12600000,
+      15000
+    ],
+    [
+      "nearCopies",
+      12700000,
+      15000
+    ]
+  ],
+  "frames": {
+    "ordinary": {
+      "origin": 512,
+      "lattice": 8796093022208,
+      "steps": 8
+    },
+    "fixed": {
+      "origin": 512,
+      "lattice": 16,
+      "steps": 1,
+      "scale": 16
+    },
+    "translated": {
+      "origin": 1125899906842624,
+      "lattice": 4,
+      "steps": 1
+    }
+  },
+  "results": {
+    "stars": {
+      "ordinary": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 1.6549165593460202e-8,
+        "areaError": 1.6549165593460202e-8,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 6433.215282278015,
+        "areaError": 6433.215282278015,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 10000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 25803.82906330215,
+        "areaError": 25803.82906330215,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "parcels": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "combs": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "courtyards": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 0,
+        "areaError": 0,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "needles": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 50,
+        "priorAreaError": 9.305261983172386e-8,
+        "areaError": 7.866270834711031e-8,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 50,
+        "priorFlags": 50
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 37855.97836719657,
+        "areaError": 29834.901218781677,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 15000,
+        "priorTopology": 0,
+        "priorContacts": 1,
+        "priorDistance": 0,
+        "priorAreaError": 152656.5587597294,
+        "areaError": 119641.50248042776,
+        "changed": 15000,
+        "newFlags": 0,
+        "resolved": 1,
+        "priorFlags": 1
+      }
+    },
+    "diamonds": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 2,
+        "contacts": 0,
+        "flagged": 2,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 2,
+        "priorAreaError": 3.952845872845501e-8,
+        "areaError": 3.952845872845501e-8,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 2
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 18389.76207789014,
+        "areaError": 18389.76207789014,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 0,
+        "priorTopology": 0,
+        "priorContacts": 0,
+        "priorDistance": 0,
+        "priorAreaError": 73854.53260871764,
+        "areaError": 73854.53260871764,
+        "changed": 0,
+        "newFlags": 0,
+        "resolved": 0,
+        "priorFlags": 0
+      }
+    },
+    "nearCopies": {
+      "ordinary": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 0,
+        "contacts": 0,
+        "flagged": 0,
+        "direct": 14977,
+        "priorTopology": 1,
+        "priorContacts": 1,
+        "priorDistance": 76,
+        "priorAreaError": 4.148330345000431,
+        "areaError": 6.042682798579335e-8,
+        "changed": 14977,
+        "newFlags": 0,
+        "resolved": 77,
+        "priorFlags": 77
+      },
+      "fixed": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 0,
+        "distance": 3,
+        "contacts": 2,
+        "flagged": 3,
+        "direct": 14975,
+        "priorTopology": 16,
+        "priorContacts": 26,
+        "priorDistance": 32,
+        "priorAreaError": 25206.77308829449,
+        "areaError": 25554.859889280517,
+        "changed": 14975,
+        "newFlags": 0,
+        "resolved": 35,
+        "priorFlags": 38
+      },
+      "translated": {
+        "tested": 15000,
+        "errors": 0,
+        "invalid": 0,
+        "topology": 8,
+        "distance": 11,
+        "contacts": 8,
+        "flagged": 11,
+        "direct": 14963,
+        "priorTopology": 39,
+        "priorContacts": 57,
+        "priorDistance": 60,
+        "priorAreaError": 95878.30975612755,
+        "areaError": 107597.28833358361,
+        "changed": 14963,
+        "newFlags": 0,
+        "resolved": 71,
+        "priorFlags": 82
+      }
+    }
+  },
+  "total": {
+    "tested": 300000,
+    "errors": 0,
+    "invalid": 0,
+    "topology": 8,
+    "distance": 16,
+    "contacts": 10,
+    "flagged": 16,
+    "direct": 134915,
+    "priorTopology": 56,
+    "priorContacts": 85,
+    "priorDistance": 220,
+    "priorAreaError": 436083.1073340301,
+    "areaError": 407109.89095445664,
+    "changed": 134915,
+    "newFlags": 0,
+    "resolved": 234,
+    "priorFlags": 250
+  },
+  "cases": [
+    {
+      "family": "needles",
+      "seed": 12502188,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.0459189070388675e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12502614,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 0.9317384061473604,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12504726,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12505142,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12505214,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 2.319211489520967e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12505648,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12506192,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.3642420526593924e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12506334,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 4.092726157978177e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12506370,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.3642420526593924e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12506576,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 4.092726157978177e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12506804,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12507710,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12507868,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.1368683772161603e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12509800,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 5.4569682106375694e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12509874,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 9.094947017729282e-13,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12509936,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 2.2737367544323206e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12510248,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12511292,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.7280399333685637e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12511476,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.2278178473934531e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12512208,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.0459189070388675e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12512864,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 4.092726157978177e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12513608,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 1.1823431123048067e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12513746,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 6.366462912410498e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12513916,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.546140993013978e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12514894,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.3642420526593924e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12516274,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 4.092726157978177e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12516652,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.2732925824820995e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12516832,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.432454155292362e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12517148,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.000444171950221e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12517464,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 4.320099833421409e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12518068,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 9.094947017729282e-13,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12518092,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 5.9117155615240335e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12518602,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 9.094947017729282e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12518876,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 2.5011104298755527e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12520154,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 9.094947017729282e-13,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12521476,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 2.7853275241795927e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12521550,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.6825651982799172e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12521710,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.0913936421275139e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12521938,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 2.2737367544323206e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12522584,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.546140993013978e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12522978,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 4.547473508864641e-13,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12524086,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 8.185452315956354e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12525828,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.183231456205249e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12526672,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.0459189070388675e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12526844,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 6.821210263296962e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12526952,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.318767317570746e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12527378,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 1.4551915228366852e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12527852,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.2732925824820995e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12528822,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 2.0463630789890885e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12529752,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "needles",
+      "seed": 12529988,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.5916157281026244e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "diamonds",
+      "seed": 12606258,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.8189894035458565e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "calls": 3
+    },
+    {
+      "family": "diamonds",
+      "seed": 12607964,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 2.7284841053187847e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "calls": 3
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12700088,
+      "frame": "translated",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 12.614233941811108,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12700104,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12700482,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 9.026318886801164,
+        "missing": 5,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12700738,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 1.5250164394674357,
+        "missing": 7,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12700826,
+      "frame": "fixed",
+      "expected": [
+        0,
+        1
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 5.7600988262856845,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 1
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12700826,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 10.767244923714316,
+        "missing": 4,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12700996,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 4.246507879655837,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12701132,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12701140,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 2.0585638051961723,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12701204,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12701422,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 1.2227518239487836,
+        "missing": 0,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12701794,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 0.6853090160657302,
+        "missing": 7,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12701810,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12702142,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 10.46284690668108,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12702182,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 0.3595605436275946,
+        "missing": 5,
+        "extra": 1,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12703082,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 6.150680038481369,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12703988,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 18.9872733910197,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12704600,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12704982,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12705572,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 14.460777615262487,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12705578,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.5774813934986014,
+        "missing": 6,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12705872,
+      "frame": "fixed",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 6.063230492141884,
+        "missing": 4,
+        "extra": 2,
+        "lost": 1,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12705872,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 11.077394507858116,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 1
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706010,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706030,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 0.15854801281966502,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706030,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 8.312844887819665,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706138,
+      "frame": "translated",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 16.18511874023534,
+        "missing": 7,
+        "extra": 2,
+        "lost": 1,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706308,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "areaError": 9.142427608665457,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706454,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 0.9197869177041866,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706518,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706704,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 6.190628361142444,
+        "missing": 2,
+        "extra": 4,
+        "lost": 2,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12706940,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 1.5580078985331056,
+        "missing": 4,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707182,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.2833118532507797,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707182,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 20.19151497825078,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707242,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707340,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707384,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707650,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707670,
+      "frame": "fixed",
+      "expected": [
+        3
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 1.4386756610583689,
+        "missing": 6,
+        "extra": 2,
+        "lost": 2,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707670,
+      "frame": "translated",
+      "expected": [
+        3
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 2.522261838941631,
+        "missing": 11,
+        "extra": 2,
+        "lost": 2,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707798,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 3.763880678492569,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707798,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 14.17013067849257,
+        "missing": 6,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707866,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 0.020165105950582074,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12707904,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 13.446361940295901,
+        "missing": 2,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12708250,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 13.131965414249862,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12708374,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0.05295493181984057,
+        "missing": 5,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12708374,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.9357674318198406,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12708716,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12708752,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12709004,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 2.201203463566344,
+        "missing": 4,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12709866,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.4063349993193697,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12709866,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 9.37508499931937,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12710774,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 5.304600953950285,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711004,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 16.302483462521195,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711176,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 2.4745667226561636,
+        "missing": 4,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711176,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 2.7168395273438364,
+        "missing": 5,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711404,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.2179320899085724,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711404,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 17.721521035091428,
+        "missing": 5,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711594,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711770,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 0.3110443022706022,
+        "missing": 7,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711850,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 6.28506434546216,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12711994,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 6.556601074018545,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12712134,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          2
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12712304,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 5.060340132800775,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12712304,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 18.556433882800775,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12712318,
+      "frame": "translated",
+      "expected": [
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          2
+        ],
+        "areaError": 0.9330077375925612,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12712576,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 2.003837869520794,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 2
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12712576,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 2.316337869520794,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 2
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12712638,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 5.325549758195848,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713238,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 8.515705422127212,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713246,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 2.166619111900218,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713246,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 4.100959013099782,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713402,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713678,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713692,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 5.120491635865619,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713798,
+      "frame": "ordinary",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          2
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713816,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713822,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.0913936421275139e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713946,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12713966,
+      "frame": "translated",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 3.7133224872704886,
+        "missing": 4,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12714568,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12714572,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 2.2383504811550665,
+        "missing": 3,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12714592,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 0.7261006625631126,
+        "missing": 2,
+        "extra": 2,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12714592,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 0.6488993374368874,
+        "missing": 4,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12714834,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 2.688879568955599,
+        "missing": 4,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12714834,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 13.096276681044401,
+        "missing": 2,
+        "extra": 4,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715036,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 0.509528853919619,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715036,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 8.540778853919619,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715134,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 5.741913477282651,
+        "missing": 5,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715176,
+      "frame": "ordinary",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          2
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715368,
+      "frame": "fixed",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          2
+        ],
+        "areaError": 2.820200620277319,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715368,
+      "frame": "translated",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          2
+        ],
+        "areaError": 6.724721254722681,
+        "missing": 2,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715674,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.0913936421275139e-11,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715754,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 15.681931335526315,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715792,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12715936,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12716000,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12716180,
+      "frame": "translated",
+      "expected": [
+        3
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 6.009346135993837,
+        "missing": 9,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12716638,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.0796785059937974,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12716638,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 9.773837119006203,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12716684,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12716970,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717398,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717468,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717588,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717676,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717776,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 16.428044385458634,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717908,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717956,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 2.2297854996213573,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12717956,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 3.2063479996213573,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718286,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718382,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718580,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 3.1780076084978646,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 1
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718580,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 13.909883016502135,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 1
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718626,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718642,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 1.0913936421275139e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718704,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 5.382328714498726,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12718932,
+      "frame": "ordinary",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          2
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719076,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 2.2785697523540875,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719214,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719372,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719422,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719804,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719842,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719910,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 5.385824350705661,
+        "missing": 7,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719934,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 1.1333895956959168,
+        "missing": 4,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12719934,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 10.416592720695917,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12720618,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12720684,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12720834,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 5.305112233883847,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 2
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12720910,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12721658,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12721666,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12721692,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 0.42298305686199456,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12721692,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 11.639516943138005,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12721922,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12721986,
+      "frame": "translated",
+      "expected": [
+        0,
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 1.014180362730258,
+        "missing": 6,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12722406,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.33608475937217,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12722724,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.1305412479341612,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12722724,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 4.974291247934161,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723136,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723214,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 0.042966575874743285,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723214,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 14.574216575874743,
+        "missing": 2,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723406,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0.6002174372879381,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723406,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 4.854860687712062,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723506,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723670,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723818,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 2.5106192626190023,
+        "missing": 2,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723818,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 4.148330289826845,
+        "missing": 2,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723818,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 18.246947387619002,
+        "missing": 2,
+        "extra": 1,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723820,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723870,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 12.620104983710917,
+        "missing": 5,
+        "extra": 2,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723878,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723896,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.0913936421275139e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12723988,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.1119639951939462,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724016,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 2.9500023938053346,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724016,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 18.412893018805335,
+        "missing": 0,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724302,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724376,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 7.275957614183426e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724548,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724620,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 1.1601013174440595,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724692,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724766,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.0913936421275139e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12724934,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725064,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725218,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.6923261722404277,
+        "missing": 2,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725280,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.2129923518186843,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725280,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 7.650492351818684,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725622,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.2801548830502725,
+        "missing": 6,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "calls": 5
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725718,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725980,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 1.4551915228366852e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725988,
+      "frame": "fixed",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 1.4496908787696157,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12725988,
+      "frame": "translated",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 2.2807778712303843,
+        "missing": 2,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726070,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 10.757822423296602,
+        "missing": 4,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726176,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 4.190968224986136,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726250,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 26.3512460083075,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726266,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726402,
+      "frame": "fixed",
+      "expected": [
+        2
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 0.41155504136986565,
+        "missing": 4,
+        "extra": 0,
+        "lost": 1,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726648,
+      "frame": "fixed",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.4297864097825368,
+        "missing": 4,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726648,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 4.199119840217463,
+        "missing": 4,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726650,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726726,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 11.353118829862069,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12726974,
+      "frame": "ordinary",
+      "expected": [
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12727516,
+      "frame": "fixed",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          1
+        ],
+        "areaError": 0.3210956228431314,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12727516,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12727516,
+      "frame": "translated",
+      "expected": [
+        0,
+        1
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 8.354298747843131,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12727700,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12728248,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12728660,
+      "frame": "translated",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 9.379779101112945,
+        "missing": 4,
+        "extra": 0,
+        "lost": 1,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12728766,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12728806,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12728842,
+      "frame": "ordinary",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12728902,
+      "frame": "translated",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 7.59522625640966,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12728916,
+      "frame": "ordinary",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": false,
+        "holes": [
+          0,
+          0
+        ],
+        "areaError": 1.0913936421275139e-11,
+        "missing": 0,
+        "extra": 2,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12729560,
+      "frame": "fixed",
+      "expected": [
+        0,
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          0
+        ],
+        "areaError": 2.4874234345224977,
+        "missing": 4,
+        "extra": 3,
+        "lost": 0,
+        "gained": 0
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12729992,
+      "frame": "fixed",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 0.5490059722105798,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    },
+    {
+      "family": "nearCopies",
+      "seed": 12729992,
+      "frame": "translated",
+      "expected": [
+        0
+      ],
+      "after": null,
+      "calls": 0,
+      "before": {
+        "invalid": false,
+        "topology": true,
+        "holes": [
+          1
+        ],
+        "areaError": 6.97674034721058,
+        "missing": 2,
+        "extra": 0,
+        "lost": 0,
+        "gained": 1
+      },
+      "changed": true
+    }
+  ],
+  "seconds": 309.11182575000004
+}

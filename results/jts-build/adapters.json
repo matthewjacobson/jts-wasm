@@ -1,0 +1,236 @@
+[
+  {
+    "version": "1.18.2",
+    "sha256": "0d9783fec71e2d206a9febc25611e264c82c7b6e9f6c34f2d405658dd1ab7e27",
+    "bulk": {
+      "fixtures": 354,
+      "wkbOutputs": 354,
+      "wkbInputs": 708,
+      "geoJSON": 354,
+      "flat": 354,
+      "layouts": [
+        "XY",
+        "XYZ",
+        "XYM",
+        "XYZM"
+      ]
+    },
+    "arrays": {
+      "arrayParameters": 148,
+      "voidReturns": 18,
+      "byteReads": 3,
+      "matrixSolve": {
+        "jvm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          [
+            5,
+            0.5
+          ]
+        ],
+        "wasm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "workers": [
+      {
+        "browser": "chromium",
+        "version": "151.0.7922.34"
+      },
+      {
+        "browser": "firefox",
+        "version": "153.0"
+      },
+      {
+        "browser": "webkit",
+        "version": "26.5"
+      }
+    ]
+  },
+  {
+    "version": "1.19.0",
+    "sha256": "c8cacdbb6d740f37bef26ea3289826a978dd52f69bc6f128c65583c79db993b1",
+    "bulk": {
+      "fixtures": 354,
+      "wkbOutputs": 354,
+      "wkbInputs": 708,
+      "geoJSON": 354,
+      "flat": 354,
+      "layouts": [
+        "XY",
+        "XYZ",
+        "XYM",
+        "XYZM"
+      ]
+    },
+    "arrays": {
+      "arrayParameters": 150,
+      "voidReturns": 18,
+      "byteReads": 3,
+      "matrixSolve": {
+        "jvm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          [
+            5,
+            0.5
+          ]
+        ],
+        "wasm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "workers": [
+      {
+        "browser": "chromium",
+        "version": "151.0.7922.34"
+      },
+      {
+        "browser": "firefox",
+        "version": "153.0"
+      },
+      {
+        "browser": "webkit",
+        "version": "26.5"
+      }
+    ]
+  },
+  {
+    "version": "1.20.0",
+    "sha256": "f9828ba2b7355db094ce5f61cb37beacbb12f78a0d3e8652990a6c70a72278d2",
+    "bulk": {
+      "fixtures": 354,
+      "wkbOutputs": 354,
+      "wkbInputs": 708,
+      "geoJSON": 354,
+      "flat": 354,
+      "layouts": [
+        "XY",
+        "XYZ",
+        "XYM",
+        "XYZM"
+      ]
+    },
+    "arrays": {
+      "arrayParameters": 168,
+      "voidReturns": 18,
+      "byteReads": 3,
+      "matrixSolve": {
+        "jvm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          [
+            5,
+            0.5
+          ]
+        ],
+        "wasm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "workers": [
+      {
+        "browser": "chromium",
+        "version": "151.0.7922.34"
+      },
+      {
+        "browser": "firefox",
+        "version": "153.0"
+      },
+      {
+        "browser": "webkit",
+        "version": "26.5"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8023 @@
+{
+  "node": "v24.24.0",
+  "start": 3100000,
+  "count": 10000,
+  "stride": 2,
+  "workers": 6,
+  "frames": {
+    "stars": {
+      "scale": 8796093022208,
+      "steps": 8
+    },
+    "fixedStars": {
+      "scale": 16,
+      "steps": 1
+    },
+    "translatedStars": {
+      "scale": 4,
+      "steps": 1
+    }
+  },
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "referenceSegments": 1790218,
+  "referenceContacts": 1350,
+  "stats": {
+    "stars": {
+      "tested": 10000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 2,
+      "boundary": 1,
+      "missing": 1,
+      "extra": 0,
+      "contacts": 2,
+      "lost": 2,
+      "gained": 0,
+      "flagged": 3,
+      "segments": 1602646,
+      "retries": 3,
+      "fallbacks": 2
+    },
+    "fixedStars": {
+      "tested": 10000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 1,
+      "boundary": 1,
+      "missing": 0,
+      "extra": 1,
+      "contacts": 19,
+      "lost": 1,
+      "gained": 18,
+      "flagged": 20,
+      "segments": 1602469,
+      "retries": 3,
+      "fallbacks": 3
+    },
+    "translatedStars": {
+      "tested": 10000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 14,
+      "boundary": 17,
+      "missing": 16,
+      "extra": 1,
+      "contacts": 190,
+      "lost": 1,
+      "gained": 189,
+      "flagged": 200,
+      "segments": 1600043,
+      "retries": 3,
+      "fallbacks": 25
+    }
+  },
+  "cases": [
+    {
+      "seed": 3100270,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 0.6726728778994584,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            175.25,
+            69
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 135
+    },
+    {
+      "seed": 3100452,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        6
+      ],
+      "areaError": 3.871633777511306,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            239.25,
+            165.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 147
+    },
+    {
+      "seed": 3100488,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        8
+      ],
+      "holes": [
+        8
+      ],
+      "areaError": 5.7597335708123865,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            79.5,
+            135
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 162
+    },
+    {
+      "seed": 3100566,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 2.212434415687312,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            170.5,
+            238.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 184
+    },
+    {
+      "seed": 3100594,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        8
+      ],
+      "areaError": 4.704455518949544,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            157.5,
+            240.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 152
+    },
+    {
+      "seed": 3100596,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 1.643361170165008,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            229.5,
+            140.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3100598,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 2.1675283611402847,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            170.25,
+            238.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 168
+    },
+    {
+      "seed": 3100602,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        4
+      ],
+      "areaError": 1.4495867267251015,
+      "missing": {
+        "count": 3,
+        "first": {
+          "edge": [
+            [
+              190.6060606060606,
+              248.87878787878788
+            ],
+            [
+              191,
+              250
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            124,
+            228
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 215
+    },
+    {
+      "seed": 3100718,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 6.924618999946688,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            117,
+            194
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3100916,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 1.3340213055162167,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            115,
+            168
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3100940,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 2.49815392675373,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            119,
+            136.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 183
+    },
+    {
+      "seed": 3100972,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 0.25134697146495455,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            90.25,
+            191
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 156
+    },
+    {
+      "seed": 3101014,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 1.5198542900725442,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            128,
+            41
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 170
+    },
+    {
+      "seed": 3101080,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 7.456536727997445,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            130,
+            259
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 128
+    },
+    {
+      "seed": 3101376,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        0,
+        9
+      ],
+      "areaError": 0.8210657759154856,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            178,
+            64.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 199
+    },
+    {
+      "seed": 3101498,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        9
+      ],
+      "holes": [
+        8
+      ],
+      "areaError": 2.415312119785085,
+      "missing": {
+        "count": 5,
+        "first": {
+          "edge": [
+            [
+              93.52233676975945,
+              214.8762886597938
+            ],
+            [
+              119.125,
+              208.8125
+            ]
+          ],
+          "firstGapAfter": 0.9658238679261111
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 158
+    },
+    {
+      "seed": 3101526,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 1.13921671555363,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            90,
+            75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3101532,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        14
+      ],
+      "holes": [
+        0,
+        14
+      ],
+      "areaError": 9.564087289065355,
+      "missing": {
+        "count": 5,
+        "first": {
+          "edge": [
+            [
+              111,
+              160
+            ],
+            [
+              111.03076923076924,
+              160.02692307692308
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            116,
+            45.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 223
+    },
+    {
+      "seed": 3101570,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        9
+      ],
+      "holes": [
+        9
+      ],
+      "areaError": 6.036382489168318,
+      "missing": {
+        "count": 5,
+        "first": {
+          "edge": [
+            [
+              176.96428571428572,
+              257.67857142857144
+            ],
+            [
+              177,
+              258
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 186
+    },
+    {
+      "seed": 3101586,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 0.6909276617843716,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            134,
+            77
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 196
+    },
+    {
+      "seed": 3101728,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        10
+      ],
+      "holes": [
+        0,
+        10
+      ],
+      "areaError": 0.8855289883285877,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            229,
+            214.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 197
+    },
+    {
+      "seed": 3102016,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 1.8315462644131912,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            175.25,
+            132.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 171
+    },
+    {
+      "seed": 3102200,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        12
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        12
+      ],
+      "areaError": 3.4865083161166694,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            116.75,
+            185
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 186
+    },
+    {
+      "seed": 3102206,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 0.7564409208862344,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            169.25,
+            235.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 187
+    },
+    {
+      "seed": 3102222,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 3.7912610204002704,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            98,
+            80
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 174
+    },
+    {
+      "seed": 3102512,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        8
+      ],
+      "areaError": 1.2328831170561898,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            152.3125,
+            60.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3102512,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        8
+      ],
+      "areaError": 3.91946063294381,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            152.25,
+            60.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3102528,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 4.004478005903366,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            102,
+            211
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 171
+    },
+    {
+      "seed": 3102936,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 1.2181385101357591,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            130,
+            61.9375
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 170
+    },
+    {
+      "seed": 3102936,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 2.403685385135759,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            130,
+            62
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 170
+    },
+    {
+      "seed": 3103008,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 3.224856344622822,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            90,
+            66
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 168
+    },
+    {
+      "seed": 3103128,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        7
+      ],
+      "areaError": 2.4881429640299757,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            214.25,
+            73.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 178
+    },
+    {
+      "seed": 3103132,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 4.170463413149264,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            103.25,
+            163.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3103212,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 5.959504048139934,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            99,
+            203
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 180
+    },
+    {
+      "seed": 3103252,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 0.8486993558690301,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            108.75,
+            131.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 143
+    },
+    {
+      "seed": 3103252,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 0.18658998086903011,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            108.75,
+            131.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 142
+    },
+    {
+      "seed": 3103498,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        6
+      ],
+      "areaError": 0.642418580071535,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            158.5,
+            242
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 146
+    },
+    {
+      "seed": 3103514,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 4.2147298897689325,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            115,
+            138
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 178
+    },
+    {
+      "seed": 3103518,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        3
+      ],
+      "areaError": 1.9197038068341499,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            105.25,
+            141.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3103732,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 10.299009976515663,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            198,
+            226.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 189
+    },
+    {
+      "seed": 3103746,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        8
+      ],
+      "holes": [
+        8
+      ],
+      "areaError": 2.184481461019459,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            118,
+            225
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 160
+    },
+    {
+      "seed": 3103830,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 0.2662953124890919,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            210.875,
+            239.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 164
+    },
+    {
+      "seed": 3103834,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        4
+      ],
+      "areaError": 0.9297352998255519,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            110,
+            167
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 170
+    },
+    {
+      "seed": 3103950,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 1.347761221244582,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            178.625,
+            51.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 147
+    },
+    {
+      "seed": 3103950,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 4.234479971244582,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            178.5,
+            51.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 147
+    },
+    {
+      "seed": 3104002,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 2.938447029235249,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            133,
+            75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 206
+    },
+    {
+      "seed": 3104052,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        8
+      ],
+      "holes": [
+        8
+      ],
+      "areaError": 4.477290152521164,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            191,
+            50
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 150
+    },
+    {
+      "seed": 3104068,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 5.887873943131126,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            99,
+            227
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 158
+    },
+    {
+      "seed": 3104378,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 6.830513332926785,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              184.6206896551724,
+              61.206896551724135
+            ],
+            [
+              177,
+              87
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 193
+    },
+    {
+      "seed": 3104384,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 6.842638231031742,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            123.25,
+            231.25
+          ],
+          "degree": 4
+        },
+        {
+          "point": [
+            123.75,
+            241
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 209
+    },
+    {
+      "seed": 3104476,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 2.661085529023694,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            159,
+            262
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 181
+    },
+    {
+      "seed": 3104524,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 5.7380885168786335,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            228,
+            126
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 193
+    },
+    {
+      "seed": 3104652,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 1.3653296236225287,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            202,
+            62.25
+          ],
+          "degree": 4
+        },
+        {
+          "point": [
+            103.25,
+            94.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 203
+    },
+    {
+      "seed": 3104848,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        7
+      ],
+      "holes": [
+        5
+      ],
+      "areaError": 1.3669531262785313,
+      "missing": {
+        "count": 9,
+        "first": {
+          "edge": [
+            [
+              115.55813953488372,
+              134.95348837209303
+            ],
+            [
+              116.14487632508833,
+              135.32508833922262
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 195
+    },
+    {
+      "seed": 3104864,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 3.0237936679986888,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            152,
+            238
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 164
+    },
+    {
+      "seed": 3104898,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 0.9567475637377356,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            78.25,
+            107
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3104910,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 5.483864948535484,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            120.5,
+            138.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 153
+    },
+    {
+      "seed": 3104988,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 1.654111506195477,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            106,
+            76
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 162
+    },
+    {
+      "seed": 3105210,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 1.4290260119341838,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            245,
+            148.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 149
+    },
+    {
+      "seed": 3105456,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 0.7658699741004966,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            134,
+            57
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 167
+    },
+    {
+      "seed": 3105466,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 3.4848612075038545,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            114.25,
+            161.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 169
+    },
+    {
+      "seed": 3105606,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        10
+      ],
+      "holes": [
+        10
+      ],
+      "areaError": 0.7264946672366932,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            225.75,
+            107.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 140
+    },
+    {
+      "seed": 3105730,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 8.13549795878862,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            189,
+            257
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 150
+    },
+    {
+      "seed": 3105824,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 0.573858177580405,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            144,
+            43.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 180
+    },
+    {
+      "seed": 3105886,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 2.7745239360847336,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            117,
+            220
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 142
+    },
+    {
+      "seed": 3105972,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        9
+      ],
+      "areaError": 0.7079927142876841,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            103.25,
+            159.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 155
+    },
+    {
+      "seed": 3105986,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        7
+      ],
+      "areaError": 5.568298908823635,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            180.75,
+            44.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 136
+    },
+    {
+      "seed": 3106138,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 2.074497487032204,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            132,
+            244
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 186
+    },
+    {
+      "seed": 3106186,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 1.4883252388681285,
+      "missing": {
+        "count": 1,
+        "first": {
+          "edge": [
+            [
+              146,
+              58
+            ],
+            [
+              158.40776699029126,
+              69.37378640776699
+            ]
+          ],
+          "firstGapAfter": 0.8572343149807938
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 160
+    },
+    {
+      "seed": 3106246,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 9.785418081093667,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            201,
+            230.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 218
+    },
+    {
+      "seed": 3106386,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 9.415344008102693,
+      "missing": {
+        "count": 4,
+        "first": {
+          "edge": [
+            [
+              160.08941877794337,
+              234.8703427719821
+            ],
+            [
+              159.93617021276594,
+              234.5212765957447
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 194
+    },
+    {
+      "seed": 3106422,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 2.7035296493413625,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            165.75,
+            77.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 184
+    },
+    {
+      "seed": 3106512,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 8.471523429387162,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            215,
+            224
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 207
+    },
+    {
+      "seed": 3106534,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 2.7302756290737307,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            93,
+            127
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 192
+    },
+    {
+      "seed": 3106702,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 0.47637769590801327,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            133,
+            41
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 140
+    },
+    {
+      "seed": 3106938,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 3.797082506647712,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            122,
+            58
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 148
+    },
+    {
+      "seed": 3106940,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        7
+      ],
+      "areaError": 1.1275066827583942,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            147.1875,
+            140.8125
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 153
+    },
+    {
+      "seed": 3106940,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        7
+      ],
+      "areaError": 0.28180355775839416,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            147.25,
+            140.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 152
+    },
+    {
+      "seed": 3107058,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 3.624830761076737,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            207.5,
+            228
+          ],
+          "degree": 4
+        },
+        {
+          "point": [
+            114.25,
+            134.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 166
+    },
+    {
+      "seed": 3107154,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 5.1095277292552055,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            110.5,
+            167.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 176
+    },
+    {
+      "seed": 3107408,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        8
+      ],
+      "areaError": 0.1582884063536767,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            226,
+            227
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 180
+    },
+    {
+      "seed": 3107520,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "areaError": 0.395553484584525,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            189.5,
+            70.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 182
+    },
+    {
+      "seed": 3107520,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "areaError": 2.920852765415475,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            189.5,
+            70.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 182
+    },
+    {
+      "seed": 3107738,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 2.570320315349818,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            152,
+            70.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 155
+    },
+    {
+      "seed": 3107760,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        5
+      ],
+      "holes": [
+        5
+      ],
+      "areaError": 0.9321808875793067,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            134,
+            93
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 147
+    },
+    {
+      "seed": 3107774,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        6
+      ],
+      "areaError": 2.1167672550182033,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            146,
+            52
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 189
+    },
+    {
+      "seed": 3107790,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 3.6266895086082513,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            162,
+            43.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 165
+    },
+    {
+      "seed": 3107818,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 6.6090871066408,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            130,
+            244
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3107874,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        9
+      ],
+      "areaError": 0.7744407906648121,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            103,
+            97
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 179
+    },
+    {
+      "seed": 3107892,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 4.713383192269248,
+      "missing": {
+        "count": 5,
+        "first": {
+          "edge": [
+            [
+              180.4,
+              137.6
+            ],
+            [
+              179.65,
+              135.85
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            166,
+            56
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 189
+    },
+    {
+      "seed": 3108036,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        8
+      ],
+      "areaError": 7.355726038207649,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            183.25,
+            62.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 178
+    },
+    {
+      "seed": 3108334,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 1.1549907089865883,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            178.75,
+            54.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 162
+    },
+    {
+      "seed": 3108410,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 0.8410711680371605,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [
+        {
+          "point": [
+            122,
+            139
+          ],
+          "degree": 4
+        }
+      ],
+      "gained": [],
+      "segments": 163
+    },
+    {
+      "seed": 3108410,
+      "family": "stars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 3.637978807091713e-12,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [
+        {
+          "point": [
+            122,
+            139
+          ],
+          "degree": 4
+        }
+      ],
+      "gained": [],
+      "segments": 163
+    },
+    {
+      "seed": 3108410,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 4.9870538319628395,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [
+        {
+          "point": [
+            122,
+            139
+          ],
+          "degree": 4
+        }
+      ],
+      "gained": [],
+      "segments": 163
+    },
+    {
+      "seed": 3108440,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        4
+      ],
+      "holes": [
+        4
+      ],
+      "areaError": 0.5063191162953444,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            166,
+            240.9375
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 179
+    },
+    {
+      "seed": 3108440,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        4
+      ],
+      "holes": [
+        4
+      ],
+      "areaError": 3.9106159912953444,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            166,
+            241
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 179
+    },
+    {
+      "seed": 3108502,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        0,
+        9
+      ],
+      "areaError": 2.339005300131248,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            118,
+            223
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 150
+    },
+    {
+      "seed": 3108530,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 0.6338868081729743,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            210.5,
+            228
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 165
+    },
+    {
+      "seed": 3108642,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        12
+      ],
+      "holes": [
+        12
+      ],
+      "areaError": 0.2958356080962403,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            65.25,
+            138
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 189
+    },
+    {
+      "seed": 3108816,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 0.5008226570753322,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            228,
+            108
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 175
+    },
+    {
+      "seed": 3108836,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "areaError": 2.8831155819898413,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            104.5,
+            167.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3108992,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        3
+      ],
+      "areaError": 1.41103726404981,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            87,
+            208
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 149
+    },
+    {
+      "seed": 3109140,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        4
+      ],
+      "areaError": 7.964001294694754,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            136,
+            49
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3109148,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 4.395164261801256,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            131,
+            69
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3109160,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        8
+      ],
+      "areaError": 2.9910891287108825,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            227,
+            147
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 160
+    },
+    {
+      "seed": 3109176,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        0,
+        9
+      ],
+      "areaError": 2.2858352054972784,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            111.25,
+            235.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 159
+    },
+    {
+      "seed": 3109430,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        11
+      ],
+      "holes": [
+        0,
+        11
+      ],
+      "areaError": 2.202623559445783,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            98,
+            69
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 189
+    },
+    {
+      "seed": 3109440,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 1.502474552278727,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            151,
+            130.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 156
+    },
+    {
+      "seed": 3109472,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        9
+      ],
+      "areaError": 2.8918248609043076,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            230.5,
+            225
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 182
+    },
+    {
+      "seed": 3109494,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        7
+      ],
+      "holes": [
+        7
+      ],
+      "areaError": 1.9012738449964672,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            93,
+            98
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 177
+    },
+    {
+      "seed": 3109500,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 6.088914329840918,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            161,
+            62
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 174
+    },
+    {
+      "seed": 3109606,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        9
+      ],
+      "holes": [
+        9
+      ],
+      "areaError": 0.177703735029354,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            183,
+            245
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 177
+    },
+    {
+      "seed": 3109616,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        11
+      ],
+      "holes": [
+        0,
+        11
+      ],
+      "areaError": 0.2844094507599948,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            96.75,
+            151
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 195
+    },
+    {
+      "seed": 3109752,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 0.2710640838085965,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            135.1875,
+            41.0625
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 180
+    },
+    {
+      "seed": 3109752,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 2.2328421661914035,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            135.25,
+            41
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 180
+    },
+    {
+      "seed": 3109804,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        10
+      ],
+      "holes": [
+        0,
+        0,
+        10
+      ],
+      "areaError": 0.667897110019112,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            111,
+            69
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3109840,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        11
+      ],
+      "holes": [
+        0,
+        11
+      ],
+      "areaError": 1.605998867406015,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            179,
+            140.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 199
+    },
+    {
+      "seed": 3109872,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        3
+      ],
+      "areaError": 1.3911402328049007,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            164,
+            245
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 183
+    },
+    {
+      "seed": 3109896,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 0.8691619861820072,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            218.5,
+            145.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 170
+    },
+    {
+      "seed": 3109988,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 2.685436806623329,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            133.25,
+            62.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 160
+    },
+    {
+      "seed": 3110032,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        5
+      ],
+      "holes": [
+        5
+      ],
+      "areaError": 3.6971460026688874,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            239,
+            141
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 141
+    },
+    {
+      "seed": 3110204,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 4.28424254813217,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            141,
+            103
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 173
+    },
+    {
+      "seed": 3110250,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "areaError": 6.720472016670101,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            123.5,
+            240.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 175
+    },
+    {
+      "seed": 3110254,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 3.4874398039173684,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            108.5,
+            163
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 177
+    },
+    {
+      "seed": 3110340,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        6
+      ],
+      "areaError": 4.254067387799296,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            95.25,
+            139
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 152
+    },
+    {
+      "seed": 3110470,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        9
+      ],
+      "holes": [
+        9
+      ],
+      "areaError": 0.03276470503624296,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            110,
+            168
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 176
+    },
+    {
+      "seed": 3110472,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        8
+      ],
+      "holes": [
+        8
+      ],
+      "areaError": 0.17523170162530732,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            191.4375,
+            235.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 148
+    },
+    {
+      "seed": 3110772,
+      "family": "fixedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        8
+      ],
+      "areaError": 0.906205521296215,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              88.8125,
+              202.375
+            ],
+            [
+              91.375,
+              200.75
+            ]
+          ],
+          "firstGapAfter": 0.9893617021276596
+        }
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 187
+    },
+    {
+      "seed": 3110772,
+      "family": "stars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        7
+      ],
+      "areaError": 3.637978807091713e-12,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [
+        {
+          "point": [
+            221,
+            148.66666666666666
+          ],
+          "degree": 4
+        }
+      ],
+      "gained": [],
+      "segments": 161
+    },
+    {
+      "seed": 3110772,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        8
+      ],
+      "areaError": 16.396528853703785,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              91.32978723404256,
+              200.82978723404256
+            ],
+            [
+              88.82914572864321,
+              202.3819095477387
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 187
+    },
+    {
+      "seed": 3110902,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 0.26523941299819853,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            199.625,
+            77.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 168
+    },
+    {
+      "seed": 3111010,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        8
+      ],
+      "areaError": 2.9997997991631564,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            115.25,
+            55
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3111190,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        6
+      ],
+      "holes": [
+        6
+      ],
+      "areaError": 0.21329329206128023,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            159,
+            226
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 149
+    },
+    {
+      "seed": 3111660,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 6.26255021437828,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            177,
+            254.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 160
+    },
+    {
+      "seed": 3111668,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 0.08339142264958355,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            174.625,
+            60
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 175
+    },
+    {
+      "seed": 3111668,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 0.22206329764958355,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            174.75,
+            60
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 175
+    },
+    {
+      "seed": 3111758,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        4
+      ],
+      "areaError": 2.7071197282093635,
+      "missing": {
+        "count": 5,
+        "first": {
+          "edge": [
+            [
+              135,
+              196
+            ],
+            [
+              135.57142857142858,
+              195.76190476190476
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            175.5,
+            151
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3111764,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 0.038362710420187796,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            222.75,
+            226.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 156
+    },
+    {
+      "seed": 3111852,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 3.287589777231915,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            121.25,
+            237.75
+          ],
+          "degree": 4
+        },
+        {
+          "point": [
+            108,
+            166
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 178
+    },
+    {
+      "seed": 3111888,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        8
+      ],
+      "holes": [
+        8
+      ],
+      "areaError": 3.6443429181235842,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            134,
+            240
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 143
+    },
+    {
+      "seed": 3111926,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 1.4015382284705993,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            182.75,
+            60.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 139
+    },
+    {
+      "seed": 3112022,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        4
+      ],
+      "areaError": 3.7620919861838047,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            165,
+            228.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 147
+    },
+    {
+      "seed": 3112056,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        10
+      ],
+      "areaError": 6.28692879978189,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            247.5,
+            157.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 193
+    },
+    {
+      "seed": 3112072,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        6
+      ],
+      "areaError": 0.4630394412197347,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              101.34210526315789,
+              158.8421052631579
+            ],
+            [
+              106.3157894736842,
+              160.31578947368422
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 156
+    },
+    {
+      "seed": 3112126,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 5.173482127960597,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            211.25,
+            141
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 171
+    },
+    {
+      "seed": 3112128,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 0.025577422231435776,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            233.5,
+            94.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 169
+    },
+    {
+      "seed": 3112228,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        0,
+        9
+      ],
+      "areaError": 2.2761104224118753,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            115,
+            237
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 159
+    },
+    {
+      "seed": 3112244,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        7
+      ],
+      "holes": [
+        7
+      ],
+      "areaError": 0.31205360023886897,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            207,
+            155
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 142
+    },
+    {
+      "seed": 3112246,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 5.588652603637456,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            146,
+            63
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 178
+    },
+    {
+      "seed": 3112302,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 6.984134099449875,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            223.25,
+            147.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 188
+    },
+    {
+      "seed": 3112426,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 7.778554018012073,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            183,
+            232.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 162
+    },
+    {
+      "seed": 3112468,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 1.100653714107466,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            134,
+            225.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 166
+    },
+    {
+      "seed": 3112640,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 0.416198354014341,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            151,
+            223
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 154
+    },
+    {
+      "seed": 3112772,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        11
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        11
+      ],
+      "areaError": 7.664305055237492,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            148,
+            154.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 202
+    },
+    {
+      "seed": 3112954,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 5.29250050288465,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            215,
+            71
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 178
+    },
+    {
+      "seed": 3113220,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        3
+      ],
+      "areaError": 0.2196292519911367,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            127.6875,
+            246.625
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3113220,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        3
+      ],
+      "areaError": 1.8018551230088633,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            127.75,
+            246.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3113244,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 1.545325494280405,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            78.25,
+            148
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 170
+    },
+    {
+      "seed": 3113248,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        8
+      ],
+      "areaError": 5.605344868698012,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            154.25,
+            70.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 149
+    },
+    {
+      "seed": 3113300,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 5.811460916160286,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            97.75,
+            138.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 159
+    },
+    {
+      "seed": 3113410,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 0.7832487652813143,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            170,
+            234
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 169
+    },
+    {
+      "seed": 3113442,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 1.4933198059225106,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            182,
+            245.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 169
+    },
+    {
+      "seed": 3113594,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 0.352668289669964,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            218,
+            167
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 173
+    },
+    {
+      "seed": 3113726,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 0.752220704962383,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            217,
+            64
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 146
+    },
+    {
+      "seed": 3113858,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      "areaError": 3.465524860584992,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            233.75,
+            160.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 162
+    },
+    {
+      "seed": 3113964,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 2.521447222763527,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            115,
+            252
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 152
+    },
+    {
+      "seed": 3114060,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        4
+      ],
+      "areaError": 0.9814677674148697,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            224.25,
+            71.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 143
+    },
+    {
+      "seed": 3114092,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 0.6971443823240406,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            167.25,
+            258.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3114134,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 0.6193286041780084,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            181.625,
+            249.5625
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3114134,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 1.4861401458219916,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            181.75,
+            249.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3114194,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 1.1641652118050843,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            108,
+            230
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 147
+    },
+    {
+      "seed": 3114620,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        6
+      ],
+      "holes": [
+        6
+      ],
+      "areaError": 1.9450523059458646,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              198.57894736842104,
+              242.89473684210526
+            ],
+            [
+              199.27272727272728,
+              238.45454545454547
+            ]
+          ],
+          "firstGapAfter": 0.7638565686481913
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 182
+    },
+    {
+      "seed": 3114714,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 1.6550216607829498,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            164,
+            64.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 147
+    },
+    {
+      "seed": 3114756,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 1.0032033630377555,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            108,
+            80
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 165
+    },
+    {
+      "seed": 3114884,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        3
+      ],
+      "areaError": 1.5146877984007006,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            176,
+            129.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 148
+    },
+    {
+      "seed": 3114884,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        3
+      ],
+      "areaError": 4.575155951599299,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            176,
+            129.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 148
+    },
+    {
+      "seed": 3115230,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 1.5285000883341127,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            217,
+            131
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 124
+    },
+    {
+      "seed": 3115238,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 6.2270357291381515,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            130.75,
+            163
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3115378,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        4
+      ],
+      "areaError": 0.7174825600741315,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            190.375,
+            230.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 168
+    },
+    {
+      "seed": 3115378,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        4
+      ],
+      "areaError": 0.9635763100741315,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            190.25,
+            230.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 167
+    },
+    {
+      "seed": 3115484,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 1.5694716476536996,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            175,
+            37.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 171
+    },
+    {
+      "seed": 3115540,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        4
+      ],
+      "areaError": 7.797783023517695,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            238,
+            166
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 195
+    },
+    {
+      "seed": 3115670,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        11
+      ],
+      "holes": [
+        0,
+        11
+      ],
+      "areaError": 1.6068907059452613,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            143,
+            67.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 164
+    },
+    {
+      "seed": 3115712,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 4.169926709349966,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            224,
+            112
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 123
+    },
+    {
+      "seed": 3115748,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 1.4741510360727261,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            183.25,
+            246.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 151
+    },
+    {
+      "seed": 3115820,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "areaError": 5.010222625413007,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            106,
+            221.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 157
+    },
+    {
+      "seed": 3115876,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 4.914577501745953,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            230.75,
+            155.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 195
+    },
+    {
+      "seed": 3116166,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 0.2107758170714078,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            174.25,
+            160
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 165
+    },
+    {
+      "seed": 3116282,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 5.376234441911947,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            175.75,
+            238.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 144
+    },
+    {
+      "seed": 3116290,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        7
+      ],
+      "holes": [
+        7
+      ],
+      "areaError": 0.8013701858217246,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            113.5,
+            70
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 139
+    },
+    {
+      "seed": 3116326,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 6.749571809701592,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            144.25,
+            230.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 210
+    },
+    {
+      "seed": 3116388,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        9
+      ],
+      "holes": [
+        0,
+        9
+      ],
+      "areaError": 2.043016695359256,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            140.25,
+            49.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 155
+    },
+    {
+      "seed": 3116512,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 1.2737256935579353,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            189.5625,
+            55.3125
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 156
+    },
+    {
+      "seed": 3116512,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "areaError": 2.4045850685579353,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            189.5,
+            55.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 155
+    },
+    {
+      "seed": 3116528,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 3.424803845307906,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            230,
+            101
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 163
+    },
+    {
+      "seed": 3116734,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 1.3322261915309355,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            131,
+            44
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 171
+    },
+    {
+      "seed": 3116918,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 5.573650207239552,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            132,
+            234
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 166
+    },
+    {
+      "seed": 3117000,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 5.09487495245412,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            178.75,
+            233.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 131
+    },
+    {
+      "seed": 3117088,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "areaError": 0.9450417898333399,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            233,
+            113
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 160
+    },
+    {
+      "seed": 3117300,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 0.543379205151723,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            113,
+            218.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 207
+    },
+    {
+      "seed": 3117356,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 2.1678916254022624,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            149,
+            256
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 164
+    },
+    {
+      "seed": 3117430,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 1.0352249241841491,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            121.25,
+            67.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 158
+    },
+    {
+      "seed": 3117478,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        7
+      ],
+      "holes": [
+        0,
+        8
+      ],
+      "areaError": 0.06747376124985749,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              216.70731707317074,
+              233.21951219512195
+            ],
+            [
+              216.89473684210526,
+              233.46315789473684
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            173,
+            241.75
+          ],
+          "degree": 4
+        },
+        {
+          "point": [
+            166,
+            122
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 172
+    },
+    {
+      "seed": 3117570,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 0.5078724216691626,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            119.75,
+            135.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 155
+    },
+    {
+      "seed": 3117798,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 2.2950864405320317,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            130.5,
+            236.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 183
+    },
+    {
+      "seed": 3117836,
+      "family": "stars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "areaError": 0,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              148,
+              228
+            ],
+            [
+              145.71428571428572,
+              244
+            ]
+          ],
+          "firstGapAfter": 0.999999999999929
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 177
+    },
+    {
+      "seed": 3118182,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        7
+      ],
+      "areaError": 3.788765301640524,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            105,
+            186
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 170
+    },
+    {
+      "seed": 3118326,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        5
+      ],
+      "areaError": 2.038042915362894,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              147,
+              151
+            ],
+            [
+              146.21428571428572,
+              154.92857142857142
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            147,
+            63
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 200
+    },
+    {
+      "seed": 3118556,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        7
+      ],
+      "holes": [
+        8
+      ],
+      "areaError": 5.640365165119874,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              162.5,
+              234.5
+            ],
+            [
+              165,
+              231
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            146,
+            69
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 199
+    },
+    {
+      "seed": 3118732,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 2.2174227606665227,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            199.5,
+            230.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 144
+    },
+    {
+      "seed": 3118914,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "areaError": 6.998546195572999,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            135,
+            229
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 180
+    },
+    {
+      "seed": 3118994,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 0.4561214654786454,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            131,
+            78.9375
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 188
+    },
+    {
+      "seed": 3118994,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 3.9813785345213546,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            131,
+            79
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 188
+    },
+    {
+      "seed": 3119304,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        8
+      ],
+      "holes": [
+        0,
+        0,
+        8
+      ],
+      "areaError": 2.1228472934599267,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            139,
+            53
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 184
+    },
+    {
+      "seed": 3119312,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 10.603644101443933,
+      "missing": {
+        "count": 3,
+        "first": {
+          "edge": [
+            [
+              219.96688741721854,
+              65.94701986754967
+            ],
+            [
+              220,
+              66
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 179
+    },
+    {
+      "seed": 3119450,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        3
+      ],
+      "holes": [
+        0,
+        0,
+        3
+      ],
+      "areaError": 4.816157113378722,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            116.25,
+            135.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 161
+    },
+    {
+      "seed": 3119518,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "areaError": 3.1395646254823077,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            90,
+            69
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 152
+    },
+    {
+      "seed": 3119600,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        5
+      ],
+      "areaError": 0.5523688327630225,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            94.25,
+            198
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 164
+    },
+    {
+      "seed": 3119608,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        7
+      ],
+      "holes": [
+        0,
+        0,
+        7
+      ],
+      "areaError": 2.5667477381466597,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            166,
+            158.75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 165
+    },
+    {
+      "seed": 3119778,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "areaError": 4.392391043671523,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            98.5,
+            156.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 168
+    },
+    {
+      "seed": 3119832,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        5
+      ],
+      "holes": [
+        5
+      ],
+      "areaError": 0.29800888590398245,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            104,
+            163.25
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 138
+    },
+    {
+      "seed": 3119894,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "areaError": 0.6356240536661062,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            96.25,
+            150.5
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 183
+    }
+  ],
+  "elapsedSeconds": 30.01006575,
+  "summary": {
+    "uniqueSeeds": 204,
+    "countDifferences": 17,
+    "distanceWithoutCountChange": 9,
+    "contactsAlone": 197
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "version": "0.12.1",
+  "wasmSHA256": "a48890cceff9535d99e392c368dbbfb330caf42b1998d710999f77997a9710ed",
+  "reference": "patched",
+  "referenceSHA256": "e79f7de7e8e5690b8f88bdb2d058958337545b51efbd921e9732c6f1a5b01c4a",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "node": "v24.24.0",
+  "seed": 712380,
+  "trials": 500,
+  "families": {
+    "simplifyFan": {
+      "parity": {
+        "exact": 1000
+      },
+      "jvmPermutation": {
+        "shape": 320,
+        "order": 180
+      },
+      "wasmPermutation": {
+        "shape": 320,
+        "order": 180
+      },
+      "jvmRepeat": {
+        "exact": 1000
+      },
+      "wasmRepeat": {
+        "exact": 1000
+      },
+      "issues": {}
+    },
+    "simplifyTracks": {
+      "parity": {
+        "exact": 1000
+      },
+      "jvmPermutation": {
+        "order": 292,
+        "shape": 208
+      },
+      "wasmPermutation": {
+        "order": 292,
+        "shape": 208
+      },
+      "jvmRepeat": {
+        "exact": 1000
+      },
+      "wasmRepeat": {
+        "exact": 1000
+      },
+      "issues": {}
+    },
+    "simplifyRings": {
+      "parity": {
+        "exact": 1000
+      },
+      "jvmPermutation": {
+        "order": 500
+      },
+      "wasmPermutation": {
+        "order": 500
+      },
+      "jvmRepeat": {
+        "exact": 1000
+      },
+      "wasmRepeat": {
+        "exact": 1000
+      },
+      "issues": {}
+    },
+    "simplifyCrowded": {
+      "parity": {
+        "exact": 1000
+      },
+      "jvmPermutation": {
+        "shape": 344,
+        "order": 156
+      },
+      "wasmPermutation": {
+        "shape": 344,
+        "order": 156
+      },
+      "jvmRepeat": {
+        "exact": 1000
+      },
+      "wasmRepeat": {
+        "exact": 1000
+      },
+      "issues": {}
+    }
+  },
+  "failures": 0
+}

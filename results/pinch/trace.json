@@ -1,0 +1,381 @@
+[
+  {
+    "family": "nearCopies",
+    "seed": 8703522,
+    "frame": "translated",
+    "expected": [
+      0,
+      0
+    ],
+    "before": {
+      "visits": 1041,
+      "cuts": 5,
+      "holes": [
+        0
+      ],
+      "areaError": 0.8859763171567465
+    },
+    "after": {
+      "visits": 12,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 19.926523682843253
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 8703692,
+    "frame": "fixed",
+    "expected": [
+      0,
+      0,
+      0
+    ],
+    "before": {
+      "visits": 29,
+      "rejected": "Interior is disconnected at or near point (610.0, 783.0)",
+      "cuts": 5,
+      "holes": [
+        0,
+        0,
+        0
+      ],
+      "areaError": 0.16177741800856893
+    },
+    "after": {
+      "visits": 14,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0,
+        0,
+        0
+      ],
+      "areaError": 1.174160081991431
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 8703692,
+    "frame": "translated",
+    "expected": [
+      0,
+      0,
+      0
+    ],
+    "before": {
+      "visits": 39,
+      "rejected": "Interior is disconnected at or near point (1.125899906842722E15, 1.125899906842895E15)",
+      "cuts": 5,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 0.6422461680085689
+    },
+    "after": {
+      "visits": 22,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0,
+        0,
+        0
+      ],
+      "areaError": 0.6390038319914311
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 8709304,
+    "frame": "translated",
+    "expected": [
+      2
+    ],
+    "before": {
+      "visits": 1588,
+      "cuts": 5,
+      "holes": [
+        0
+      ],
+      "areaError": 4.782839472794876
+    },
+    "after": {
+      "visits": 14,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        2
+      ],
+      "areaError": 7.439089472794876
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 8713204,
+    "frame": "translated",
+    "expected": [
+      1
+    ],
+    "before": {
+      "visits": 1205,
+      "cuts": 5,
+      "holes": [
+        0
+      ],
+      "areaError": 0.3871645625331439
+    },
+    "after": {
+      "visits": 11,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        1
+      ],
+      "areaError": 18.699664562533144
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 8723530,
+    "frame": "translated",
+    "expected": [
+      1
+    ],
+    "before": {
+      "visits": 897,
+      "cuts": 5,
+      "holes": [
+        0
+      ],
+      "areaError": 0.4092464316418045
+    },
+    "after": {
+      "visits": 35,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        1
+      ],
+      "areaError": 11.997003568358195
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 8727368,
+    "frame": "translated",
+    "expected": [
+      0,
+      0
+    ],
+    "before": {
+      "visits": 1149,
+      "cuts": 5,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 6.200144881287997
+    },
+    "after": {
+      "visits": 14,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 27.674855118712003
+    }
+  },
+  {
+    "family": "needles",
+    "seed": 14529914,
+    "frame": "translated",
+    "expected": [
+      0,
+      0
+    ],
+    "before": {
+      "visits": 840,
+      "cuts": 2,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 0.40787860099680984
+    },
+    "after": {
+      "visits": 59,
+      "chord": true,
+      "cuts": 0,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 1.6578786009968098
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14702324,
+    "frame": "translated",
+    "expected": [
+      0,
+      0
+    ],
+    "before": {
+      "visits": 1556,
+      "cuts": 5,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 0.647472094718978
+    },
+    "after": {
+      "visits": 16,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 7.772472094718978
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14705980,
+    "frame": "fixed",
+    "expected": [
+      0
+    ],
+    "before": {
+      "visits": 40,
+      "cuts": 5,
+      "holes": [
+        0
+      ],
+      "areaError": 4.1563324651215225
+    },
+    "after": {
+      "visits": 15,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0
+      ],
+      "areaError": 0.14249565987847745
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14707452,
+    "frame": "translated",
+    "expected": [
+      0,
+      0
+    ],
+    "before": {
+      "visits": 1556,
+      "cuts": 5,
+      "holes": [
+        1
+      ],
+      "areaError": 7.060461598037364
+    },
+    "after": {
+      "visits": 16,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 5.408288401962636
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14710260,
+    "frame": "translated",
+    "expected": [
+      2
+    ],
+    "before": {
+      "visits": 1199,
+      "cuts": 5,
+      "holes": [
+        0
+      ],
+      "areaError": 8.115940821895492
+    },
+    "after": {
+      "visits": 12,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        2
+      ],
+      "areaError": 15.584690821895492
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14714412,
+    "frame": "fixed",
+    "expected": [
+      2
+    ],
+    "before": {
+      "visits": 112,
+      "cuts": 5,
+      "holes": [
+        1
+      ],
+      "areaError": 1.4034040028091113
+    },
+    "after": {
+      "visits": 20,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        2
+      ],
+      "areaError": 3.0557477528091113
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14727826,
+    "frame": "fixed",
+    "expected": [
+      0,
+      1
+    ],
+    "before": {
+      "visits": 110,
+      "cuts": 5,
+      "holes": [
+        0,
+        0
+      ],
+      "areaError": 2.39163390599424
+    },
+    "after": {
+      "visits": 18,
+      "support": "sparse",
+      "cuts": 0,
+      "holes": [
+        0,
+        1
+      ],
+      "areaError": 3.64554015599424
+    }
+  }
+]

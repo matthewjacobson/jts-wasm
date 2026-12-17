@@ -1,0 +1,26 @@
+{
+  "node": "v24.24.0",
+  "jts": "1.20.0",
+  "build": {
+    "pkg": {
+      "profile": "standard",
+      "signatures": 958,
+      "name": "jts-teavm-poc-standard",
+      "private": true,
+      "file": "jts-teavm-poc-standard-0.21.0.tgz",
+      "bytes": 558291,
+      "runtimeGzip": 417737,
+      "sha256": "b360778cc6ba962676780f4adad66f3aa4526765a65b0b246dff9ebc2e6d8d70"
+    },
+    "jts": "1.20.0",
+    "bytes": 2004252,
+    "sha256": "ed22fcddc23f3c5195c90f39cfe579cb41e731f2da7619efce1ec13348dca349"
+  },
+  "cases": 251,
+  "comparisons": 12111,
+  "positiveClips": 2993,
+  "maxAreaErrorKm2": 1.11758708954e-8,
+  "maxSymDifferenceKm2": 0,
+  "medianMs": 1.9947080000000028,
+  "p95Ms": 12.074499999999944
+}

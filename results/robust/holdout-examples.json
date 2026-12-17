@@ -1,0 +1,98 @@
+{
+  "extremeLine/same/exact/exact/exact/exact/jvmSign": {
+    "family": "extremeLine",
+    "seed": 910240,
+    "a": "LINESTRING (0 0,2.3672088008856723e-204 -4.983597475548784e-206,1.1836044004428361e-204 -2.4917987377743916e-206)",
+    "b": "",
+    "scale": 1,
+    "jvm": "0",
+    "robustText": "1",
+    "robustBinary": "1",
+    "wasmText": "0",
+    "wasmBinary": "0"
+  },
+  "mixedLine/same/exact/exact/exact/exact/jvmSign": {
+    "family": "mixedLine",
+    "seed": 910239,
+    "a": "LINESTRING (6.527188e-317 0,-4.1604177177319766e+260 -4.1604177177319766e+260,4.1604177177319766e+260 4.1604177177319766e+260)",
+    "b": "",
+    "scale": 1,
+    "jvm": "0",
+    "robustText": "-1",
+    "robustBinary": "-1",
+    "wasmText": "0",
+    "wasmBinary": "0"
+  },
+  "subnormalLine/same/exact/exact/exact/exact/jvmSign": {
+    "family": "subnormalLine",
+    "seed": 910238,
+    "a": "LINESTRING (-7.713288e-317 -1.7383194e-316,-1.43290584e-316 1.58622646e-316,-3.21600214e-316 3.22929517e-316)",
+    "b": "",
+    "scale": 1,
+    "jvm": "0",
+    "robustText": "1",
+    "robustBinary": "1",
+    "wasmText": "0",
+    "wasmBinary": "0"
+  },
+  "translatedLine/same/exact/exact/exact/exact/jvmSign": {
+    "family": "translatedLine",
+    "seed": 910239,
+    "a": "LINESTRING (-6.823528023303331e+118 6.979392146235285e+276,-6.823528023303151e+118 6.979392146235108e+276,-6.823528023303241e+118 6.979392146235198e+276)",
+    "b": "",
+    "scale": 1,
+    "jvm": "0",
+    "robustText": "1",
+    "robustBinary": "1",
+    "wasmText": "0",
+    "wasmBinary": "0"
+  },
+  "halfGrid/same/exact/exact/exact/exact/intermediate": {
+    "family": "halfGrid",
+    "seed": 910238,
+    "a": "POINT (-0.05 1)",
+    "b": "",
+    "scale": 10,
+    "jvm": "0.0",
+    "robustText": "0",
+    "robustBinary": "0",
+    "wasmText": "0",
+    "wasmBinary": "0"
+  },
+  "largeGrid/same/exact/exact/exact/exact/intermediate": {
+    "family": "largeGrid",
+    "seed": 910238,
+    "a": "POINT (-19220032234531556 1)",
+    "b": "",
+    "scale": 10,
+    "jvm": "-1.9220032234531556E16",
+    "robustText": "-19220032234531556",
+    "robustBinary": "-19220032234531556",
+    "wasmText": "-19220032234531556",
+    "wasmBinary": "-19220032234531556"
+  },
+  "largeGrid/same/exact/exact/exact/exact/longLimit": {
+    "family": "largeGrid",
+    "seed": 910239,
+    "a": "POINT (12981774656486304000 1)",
+    "b": "",
+    "scale": 10,
+    "jvm": "9.223372036854776E17",
+    "robustText": "922337203685477600",
+    "robustBinary": "922337203685477600",
+    "wasmText": "922337203685477600",
+    "wasmBinary": "922337203685477600"
+  },
+  "distance/same/oneUlp/oneUlp/oneUlp/oneUlp/ok": {
+    "family": "distance",
+    "seed": 910254,
+    "a": "POINT (1.9143088949604885e+294 -1.6024958129671238e+294)",
+    "b": "POINT (-1.7579529578460454e+294 1.5100690258121677e+294)",
+    "scale": 1,
+    "jvm": "4.813893122118857E294",
+    "robustText": "4.8138931221188563e+294",
+    "robustBinary": "4.8138931221188563e+294",
+    "wasmText": "4.8138931221188563e+294",
+    "wasmBinary": "4.8138931221188563e+294"
+  }
+}

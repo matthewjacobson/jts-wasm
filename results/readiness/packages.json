@@ -1,0 +1,47 @@
+{
+  "jts": "1.20.0",
+  "teavm": "0.17.1",
+  "version": "0.21.0",
+  "packages": [
+    {
+      "profile": "native",
+      "signatures": 3192,
+      "name": "jts-teavm-poc",
+      "private": true,
+      "file": "jts-teavm-poc-0.21.0.tgz",
+      "bytes": 1271477,
+      "runtimeGzip": 863966,
+      "sha256": "29ae05465f2cc2005cd3837428d1f137b5a37f8b8a669105f560f6113ad4bb99"
+    },
+    {
+      "profile": "core",
+      "signatures": 958,
+      "name": "jts-teavm-poc-core",
+      "private": true,
+      "file": "jts-teavm-poc-core-0.21.0.tgz",
+      "bytes": 598510,
+      "runtimeGzip": 457294,
+      "sha256": "0f3338d2f2ad9ff157e147256e3e07248d1284d68461d93ae1a92971b1ae0a46"
+    },
+    {
+      "profile": "analysis",
+      "signatures": 1718,
+      "name": "jts-teavm-poc-analysis",
+      "private": true,
+      "file": "jts-teavm-poc-analysis-0.21.0.tgz",
+      "bytes": 854010,
+      "runtimeGzip": 617963,
+      "sha256": "d9e722dfe2a1c748ba103a83f4a790b911a80ee9841a0b627ed1eaab2d806d61"
+    },
+    {
+      "profile": "standard",
+      "signatures": 958,
+      "name": "jts-teavm-poc-standard",
+      "private": true,
+      "file": "jts-teavm-poc-standard-0.21.0.tgz",
+      "bytes": 558291,
+      "runtimeGzip": 417737,
+      "sha256": "b360778cc6ba962676780f4adad66f3aa4526765a65b0b246dff9ebc2e6d8d70"
+    }
+  ]
+}

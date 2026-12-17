@@ -1,0 +1,445 @@
+{
+  "restore/65600060/tenths": {
+    "holes": [
+      0,
+      0
+    ],
+    "precisionScale": 80,
+    "areaError": 2.275966546993004,
+    "strictHoles": [
+      0,
+      0
+    ]
+  },
+  "restore/65600060/offset": {
+    "holes": [
+      0,
+      0
+    ],
+    "precisionScale": 80,
+    "areaError": 2.2760883788578212,
+    "strictHoles": [
+      0
+    ]
+  },
+  "pierce/65100050/tenths": {
+    "holes": [
+      0,
+      2
+    ],
+    "precisionScale": 80,
+    "areaError": 1.90415118697274,
+    "strictHoles": [
+      6
+    ]
+  },
+  "pierce/65100050/offset": {
+    "holes": [
+      0,
+      2
+    ],
+    "precisionScale": 80,
+    "areaError": 1.9039819098397857,
+    "strictHoles": [
+      5
+    ]
+  },
+  "windows/65200000/tenths": {
+    "holes": [
+      12
+    ],
+    "precisionScale": 40,
+    "areaError": 0.3847066021844512,
+    "strictHoles": [
+      7
+    ]
+  },
+  "windows/65200000/offset": {
+    "holes": [
+      12
+    ],
+    "precisionScale": 40,
+    "areaError": 0.3855291462823516,
+    "strictHoles": [
+      7
+    ]
+  },
+  "nested/65300000/tenths": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "precisionScale": 80,
+    "areaError": 2.4773554136336315,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      4
+    ]
+  },
+  "nested/65300000/offset": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "precisionScale": 80,
+    "areaError": 2.4791840844991384,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      4
+    ]
+  },
+  "nested/65300014/tenths": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "precisionScale": 160,
+    "areaError": 0.13897230042493902,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      3
+    ]
+  },
+  "nested/65300014/offset": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "precisionScale": 160,
+    "areaError": 0.13910188082081731,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      3
+    ]
+  },
+  "weave/65400108/tenths": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "precisionScale": 80,
+    "areaError": 0.08943278734045634,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "weave/65400108/offset": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "precisionScale": 80,
+    "areaError": 0.08901507802090691,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "weave/65400456/tenths": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "precisionScale": 2560,
+    "areaError": 0.033024443317970054,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "weave/65400456/offset": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "precisionScale": 2560,
+    "areaError": 0.03159050451256462,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "nested/68300478/tenths": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "precisionScale": 10240,
+    "areaError": 0.048967184469802305,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      3
+    ]
+  },
+  "nested/68300478/offset": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      2
+    ],
+    "precisionScale": 10240,
+    "areaError": 0.051359035263885744,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      3
+    ]
+  },
+  "islands/65500008/tenths": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "precisionScale": 20,
+    "areaError": 0.02069918621054967,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "islands/65500008/offset": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "precisionScale": 20,
+    "areaError": 0.021337194433726836,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "islands/65500342/tenths": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "precisionScale": 80,
+    "areaError": 0.0431860394000978,
+    "strictError": "Robust overlay rejected: Ring edge missing at [ (75.6, 73.1, NaN) ]"
+  },
+  "islands/65500342/offset": {
+    "holes": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "precisionScale": 80,
+    "areaError": 0.042522043480857974,
+    "strictHoles": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

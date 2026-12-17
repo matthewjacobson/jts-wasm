@@ -1,0 +1,26 @@
+{
+  "pilot": {
+    "changed": 117,
+    "rings": 1412
+  },
+  "fresh": {
+    "changed": 321,
+    "rings": 4033
+  },
+  "confirm": {
+    "changed": 349,
+    "rings": 4340
+  },
+  "independent": {
+    "changed": 413,
+    "rings": 5241
+  },
+  "holdout": {
+    "changed": 398,
+    "rings": 4825
+  },
+  "blind": {
+    "changed": 407,
+    "rings": 5111
+  }
+}

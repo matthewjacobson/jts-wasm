@@ -1,0 +1,551 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -1,12 +1,14 @@
+-// Evaluate a bounded truth table in one arrangement. Decline unsupported inputs
++// Evaluate A - (B - C) in one arrangement. Decline unsupported inputs
+ // before constructing an output and keep the general two-cut path intact.
+-function smallRestore(api,inputs,ox,oy,grid,scale,bits) {
++function smallRestore(api,inputs,ox,oy,grid,scale) {
+   const {Polygon}=api.jts.geom
+   for (const g of inputs) if (g.getNumPoints()>120 || g.isEmpty()) return
++  // Non-binary precision models retain the general JTS rounding path.
++  if (grid && Math.abs(scale)!==2**Math.floor(Math.log2(Math.abs(scale)))) return
+   // The caller has validated the polygonal sources. Preserve ring
+   // boundaries and roles even if the input windings are inconsistent.
+   const coords=[]
+-  for (let i=0;i<inputs.length;i++) {
++  for (let i=0;i<3;i++) {
+     const g=inputs[i],single=g instanceof Polygon
+     const count=single?1:g.getNumGeometries()
+     if (count>10) return
+@@ -20,46 +22,79 @@
+       }
+     }
+   }
+-  // Map an explicit decimal precision model to local integer indices.
+-  // Only accept a reversible representation of the snapped snapshots.
+-  const decimal=grid && Math.abs(scale)!==2**Math.floor(Math.log2(Math.abs(scale)))
+-  let sx,sy,rate
+-  if (decimal) {
+-    rate=scale<0?1/(-scale):scale
+-    sx=Math.round(ox*rate)
+-    sy=Math.round(oy*rate)
+-    for (const {xy} of coords) for (let k=0;k<xy.length;k+=4) {
+-      for (let j=0;j<2;j++) {
+-        const v=xy[k+j],i=Math.round(v*rate)
+-        if (!(Math.abs(i)<2**50)||grid.makePrecise(i/rate)!==v) return
+-        xy[k+j]=i-(j?sy:sx)
+-      }
+-    }
+-    ox=oy=0
+-    scale=1
+-  }
+   let extent=0
+   for (const {xy:a} of coords) for (let i=0;i<a.length;i+=4) {
+     if (!Number.isNaN(a[i+2]) || !Number.isNaN(a[i+3])) return
+     extent=Math.max(extent,Math.abs(a[i]-ox),Math.abs(a[i+1]-oy))
+   }
+-  const unit=decimal?1:2**(Math.floor(Math.log2(extent))-8)
++  const unit=2**(Math.floor(Math.log2(extent))-8)
+   if (!(unit>=2**-420 && unit<=2**420)) return
+-  const short=shortNodes(coords,ox,oy,unit)
+-  const nodes=short??wideNodes(coords,ox,oy,unit)
+-  if (!nodes) return
+-  const {rings,vertices,originalCount}=nodes
+-  const low=bits===undefined?0xa2:Number(bits&0xffffffffn)
+-  const high=inputs.length===6?Number(bits>>32n):0
++  // On this lattice |x|, |y| < 512. Intersection denominators are
++  // <= 2^21, so distinct ordinates differ by at least 2^-42, more
++  // than a double step. Use doubles as keys, rationals for predicates.
++  const vertices=[],byX=new Map(),rings=[]
++  function point(x,y,d=1) {
++    const u=x/d,v=y/d
++    let col=byX.get(u)
++    if (!col) byX.set(u,col=new Map())
++    let p=col.get(v)
++    if (!p) {
++      p={id:vertices.length,x,y,d,u,v,next:[],at:-1}
++      vertices.push(p)
++      col.set(v,p)
++    }
++    return p
++  }
++  for (const {xy:a,bit,hole} of coords) {
++    const ring=[]
++    let prev,area=0
++    for (let k=0;k<a.length;k+=4) {
++      const x=(a[k]-ox)/unit,y=(a[k+1]-oy)/unit
++      if (!Number.isInteger(x)||!Number.isInteger(y)||Math.abs(x)>=512||Math.abs(y)>=512) return
++      const p=point(x,y)
++      if (prev && prev!==p) {
++        area+=prev.x*y-prev.y*x
++        ring.push({x:prev.x,y:prev.y,dx:x-prev.x,dy:y-prev.y,points:[prev,p]})
++      }
++      prev=p
++    }
++    if (!area) return
++    ring.bit=bit
++    ring.insideLeft=(area>0)!==hole
++    rings.push(ring)
++  }
++  const originalCount=vertices.length
++  // Include ring pairs from the same source. A valid point contact
++  // may land inside an edge of another component or its shell.
++  for (let i=1;i<rings.length;i++) for (let j=0;j<i;j++)
++    for (const a of rings[i]) for (const b of rings[j]) {
++      if (Math.max(a.x,a.x+a.dx)<Math.min(b.x,b.x+b.dx)||Math.max(b.x,b.x+b.dx)<Math.min(a.x,a.x+a.dx)||
++          Math.max(a.y,a.y+a.dy)<Math.min(b.y,b.y+b.dy)||Math.max(b.y,b.y+b.dy)<Math.min(a.y,a.y+a.dy)) continue
++      const x=b.x-a.x,y=b.y-a.y
++      const d=a.dx*b.dy-b.dx*a.dy
++      const n=x*b.dy-y*b.dx,m=x*a.dy-y*a.dx
++      if (d) {
++        const t=n/d,s=m/d
++        if (t<0||t>1||s<0||s>1) continue
++        const p=point((a.x*d+n*a.dx)*Math.sign(d),(a.y*d+n*a.dy)*Math.sign(d),Math.abs(d))
++        // Limit the arrangement before allocating and classifying arcs.
++        if (vertices.length>512) return
++        if (t>0&&t<1) a.points.push(p)
++        if (s>0&&s<1) b.points.push(p)
++      } else if (!n) {
++        for (let k=0;k<2;k++) {
++          const p=a.points[k],q=b.points[k]
++          if ((p.x-b.x)*(p.x-b.x-b.dx)+(p.y-b.y)*(p.y-b.y-b.dy)<0) b.points.push(p)
++          if ((q.x-a.x)*(q.x-a.x-a.dx)+(q.y-a.y)*(q.y-a.y-a.dy)<0) a.points.push(q)
++        }
++      }
++    }
+   // Merge coincident intervals by their two vertex IDs. Each input
+   // contributes a winding label to the incident face on its inside.
+   const arcs=new Map()
+   for (const ring of rings) for (const edge of ring) {
+     const pts=edge.points
+-    if (!short && pts.length>2) {
+-      const k=edge.dx?'x':'y',sign=(edge.dx||edge.dy)>0n?1:-1
+-      pts.sort((a,b)=>sign*Number(a[k]*b.d-b[k]*a.d))
+-    } else if (pts.length>2) pts.sort((a,b)=>(a.u-b.u)*edge.dx+(a.v-b.v)*edge.dy)
++    if (pts.length>2) pts.sort((a,b)=>(a.u-b.u)*edge.dx+(a.v-b.v)*edge.dy)
+     let p=pts[0]
+     for (let k=1;k<pts.length;k++) {
+       const q=pts[k]
+@@ -74,11 +109,22 @@
+   }
+   let junctions=0
+   for (const {p,q,edge,left,right} of arcs.values()) {
+-    const mask=short?shortMask(rings,p,q,left|right):wideMask(rings,p,q,left|right)
+-    const l=mask|left,r=mask|right
+-    const takeLeft=((l<32?low:high)>>>l)&1,takeRight=((r<32?low:high)>>>r)&1
+-    if (takeLeft!==takeRight) {
+-      if ((takeLeft?p:q).next.push(takeLeft?q:p)===2) junctions++
++    // Vertical ray from a strictly interior rational point. Numerators
++    // and products here are bounded by 2^43, including the direction test.
++    const x=p.x+q.x,y=p.y+q.y,d=p.d+q.d
++    let mask=0
++    // Crossings toggle parity across all rings of the same source.
++    for (const ring of rings) {
++      if ((left|right)&ring.bit) continue
++      for (const e of ring) {
++        const u=x-e.x*d
++        if ((u<0)!==(u<e.dx*d) && ((e.dy*u-e.dx*(y-e.y*d)>0)===(e.dx>0))) mask^=ring.bit
++      }
++    }
++    // Selection is true for inside masks 1, 5, 7.
++    const l=(0xa2>>(mask|left))&1,r=(0xa2>>(mask|right))&1
++    if (l!==r) {
++      if ((l?p:q).next.push(l?q:p)===2) junctions++
+       // Mark a subdivision only if every selected incident arc comes
+       // from the same original segment. A junction always has a turn.
+       if (p.id>=originalCount) p.line=p.line===undefined||p.line===edge?edge:null
+@@ -155,7 +201,7 @@
+     const reduced=groups.map(group=>group.map(loop=>loop.filter(p=>!p.line)))
+     // Axis-aligned subdivisions often need no rounding at all.
+     const factor=unit/step
+-    if (short && vertices.every(p=>Number.isInteger(p.u*factor)&&Number.isInteger(p.v*factor))) {
++    if (vertices.every(p=>Number.isInteger(p.u*factor)&&Number.isInteger(p.v*factor))) {
+       groups=reduced
+       coarse=false
+     } else if (projectCycles(reduced,factor,originalCount)) groups=reduced
+@@ -165,72 +211,25 @@
+       if (!projectCycles(groups,unit/step,originalCount)) return
+     }
+   } else if (grid) return
+-  const floating=!short && !coarse && !grid
+-  // Even valid polygons can gain a point contact when a distinct
+-  // rounded vertex lands inside a segment. Screen for these as well
+-  // as vertex collisions. Endpoints shared by identity are intentional.
+-  function collision() {
+-    const loops=groups.flat(),points=loops.flat()
+-    for (const p of points) {
+-      p.wx=ox+p.u*unit
+-      p.wy=oy+p.v*unit
+-    }
+-    for (const loop of loops) {
+-      let a=loop.at(-1)
+-      for (const b of loop) {
+-        if (a.wx===b.wx && a.wy===b.wy) return true
+-        const lo=Math.min(a.wx,b.wx),hi=Math.max(a.wx,b.wx)
+-        const bot=Math.min(a.wy,b.wy),top=Math.max(a.wy,b.wy)
+-        for (const p of points) {
+-          if (p===a||p===b||p.wx<lo||p.wx>hi||p.wy<bot||p.wy>top) continue
+-          const l=(b.wx-a.wx)*(p.wy-a.wy),r=(b.wy-a.wy)*(p.wx-a.wx)
+-          if (Math.abs(l-r)<=8*Number.EPSILON*(Math.abs(l)+Math.abs(r))) return true
+-        }
+-        a=b
+-      }
+-    }
+-  }
+   function flat(loop) {
+     const data=new Float64Array((loop.length+1)*2)
+     let j=0
+     for (const p of loop) {
+-      const x=ox+(coarse?p.i*step:p.u*unit),y=oy+(coarse?p.j*step:p.v*unit)
+-      data[j++]=decimal?grid.makePrecise((sx+x)/rate):x
+-      data[j++]=decimal?grid.makePrecise((sy+y)/rate):y
++      data[j++]=ox+(coarse?p.i*step:p.u*unit)
++      data[j++]=oy+(coarse?p.j*step:p.v*unit)
+     }
+     data[j++]=data[0]
+     data[j]=data[1]
+     return data
+   }
+-  function materialize() {
+-    const polys=groups.map(([shell,...inner])=>factory.createPolygonFlat(flat(shell),inner.map(flat)))
+-    const result=polys.length===1?polys[0]:factory.createMultiPolygon(polys)
+-    if (result.isValid()) return result
+-  }
+-  const result=!(floating && collision()) && materialize()
+-  if (result) return result
+-  if (!floating) return
+-  // A fine local gap can vanish at a large offset. Normalize each axis
+-  // by its own world spacing and retry using exact integer predicates.
+-  const sxStep=ulp(ox),syStep=ulp(oy)
+-  if (!sxStep||!syStep) return
+-  for (const p of vertices) {
+-    if (ulp(ox+p.u*unit)!==sxStep || ulp(oy+p.v*unit)!==syStep) return
+-    p.u*=unit/sxStep
+-    p.v*=unit/syStep
+-    if (!(Math.abs(p.u)<2**52&&Math.abs(p.v)<2**52)) return
+-  }
+-  if (!projectCycles(groups,1,originalCount,false,true)) return
+-  for (const p of vertices) if (p.i!==undefined) {
+-    p.u=p.i*(sxStep/unit)
+-    p.v=p.j*(syStep/unit)
+-  }
+-  return materialize()
++  const polys=groups.map(([shell,...inner])=>factory.createPolygonFlat(flat(shell),inner.map(flat)))
++  const result=polys.length===1?polys[0]:factory.createMultiPolygon(polys)
++  if (result.isValid()) return result
+ }
+ 
+ // All uses of a shared vertex refer to one grid assignment. Limit each
+ // movement to one cell per axis. Orientation signs use exact integers.
+-function projectCycles(groups,factor,originalCount,refine=false,fine=false) {
++function projectCycles(groups,factor,originalCount,refine=false) {
+   const edges=[],cycles=[]
+   for (const group of groups) for (const [k,loop] of group.entries()) {
+     cycles.push({loop,shell:k===0})
+@@ -246,7 +245,6 @@
+   // of magnitude at most 2^45 stays within exact integer range.
+   if (edges.length>240) return false
+   function side(a,b,c) {
+-    if (fine) return Number(BigInt(b.i-a.i)*BigInt(c.j-a.j)-BigInt(b.j-a.j)*BigInt(c.i-a.i))
+     return (b.i-a.i)*(c.j-a.j)-(b.j-a.j)*(c.i-a.i)
+   }
+   function conflict() {
+@@ -264,11 +262,8 @@
+       }
+     }
+     for (const {loop,shell} of cycles) {
+-      let area=fine?0n:0,a=loop.at(-1)
+-      for (const b of loop) {
+-        area+=fine?BigInt(a.i)*BigInt(b.j)-BigInt(a.j)*BigInt(b.i):a.i*b.j-a.j*b.i
+-        a=b
+-      }
++      let area=0,a=loop.at(-1)
++      for (const b of loop) { area+=a.i*b.j-a.j*b.i; a=b }
+       if (!area || (area>0)!==shell) return loop
+     }
+     // A tiny component can move entirely inside a neighbor without
+@@ -421,10 +416,10 @@
+     }
+   }
+   if (solve(0)<0) {
+-    if (!fine) balanceArea()
++    balanceArea()
+     return true
+   }
+-  if (fine || refine || edges.length>48) {
++  if (refine || edges.length>48) {
+     // A final attempt can offset an off-grid intersection parallel to a
+     // grid line by one step. Never move source or fully aligned points.
+     // Without a partly aligned crossing the same tree would repeat.
+@@ -432,7 +427,7 @@
+     relax=true
+     budget=384
+     if (solve(0)>=0) return false
+-    if (!fine) balanceArea()
++    balanceArea()
+     return true
+   }
+   // Retain each original target before removing any subdivisions.
+@@ -509,187 +504,3 @@
+   }
+   return false
+ }
+-
+-function shortNodes(coords,ox,oy,unit) {
+-  // On this lattice |x|, |y| < 512. Intersection denominators are
+-  // <= 2^21, so distinct ordinates differ by at least 2^-42, more
+-  // than a double step. Use doubles as keys, rationals for predicates.
+-  const vertices=[],byX=new Map(),rings=[]
+-  function point(x,y,d=1) {
+-    const u=x/d,v=y/d
+-    let col=byX.get(u)
+-    if (!col) byX.set(u,col=new Map())
+-    let p=col.get(v)
+-    if (!p) {
+-      p={id:vertices.length,x,y,d,u,v,next:[],at:-1}
+-      vertices.push(p)
+-      col.set(v,p)
+-    }
+-    return p
+-  }
+-  for (const {xy:a,bit,hole} of coords) {
+-    const ring=[]
+-    let prev,area=0
+-    for (let k=0;k<a.length;k+=4) {
+-      const x=(a[k]-ox)/unit,y=(a[k+1]-oy)/unit
+-      if (!Number.isInteger(x)||!Number.isInteger(y)||Math.abs(x)>=512||Math.abs(y)>=512||
+-          x*unit+ox!==a[k]||y*unit+oy!==a[k+1]) return
+-      const p=point(x,y)
+-      if (prev && prev!==p) {
+-        area+=prev.x*y-prev.y*x
+-        ring.push({x:prev.x,y:prev.y,dx:x-prev.x,dy:y-prev.y,points:[prev,p]})
+-      }
+-      prev=p
+-    }
+-    if (!area) return
+-    ring.bit=bit
+-    ring.insideLeft=(area>0)!==hole
+-    rings.push(ring)
+-  }
+-  const originalCount=vertices.length
+-  if (originalCount>512) return
+-  // Include ring pairs from the same source. A valid point contact
+-  // may land inside an edge of another component or its shell.
+-  for (let i=1;i<rings.length;i++) for (let j=0;j<i;j++)
+-    for (const a of rings[i]) for (const b of rings[j]) {
+-      if (Math.max(a.x,a.x+a.dx)<Math.min(b.x,b.x+b.dx)||Math.max(b.x,b.x+b.dx)<Math.min(a.x,a.x+a.dx)||
+-          Math.max(a.y,a.y+a.dy)<Math.min(b.y,b.y+b.dy)||Math.max(b.y,b.y+b.dy)<Math.min(a.y,a.y+a.dy)) continue
+-      const x=b.x-a.x,y=b.y-a.y
+-      const d=a.dx*b.dy-b.dx*a.dy
+-      const n=x*b.dy-y*b.dx,m=x*a.dy-y*a.dx
+-      if (d) {
+-        const t=n/d,s=m/d
+-        if (t<0||t>1||s<0||s>1) continue
+-        const p=point((a.x*d+n*a.dx)*Math.sign(d),(a.y*d+n*a.dy)*Math.sign(d),Math.abs(d))
+-        // Limit the arrangement before allocating and classifying arcs.
+-        if (vertices.length>512) return
+-        if (t>0&&t<1) a.points.push(p)
+-        if (s>0&&s<1) b.points.push(p)
+-      } else if (!n) {
+-        for (let k=0;k<2;k++) {
+-          const p=a.points[k],q=b.points[k]
+-          if ((p.x-b.x)*(p.x-b.x-b.dx)+(p.y-b.y)*(p.y-b.y-b.dy)<0) b.points.push(p)
+-          if ((q.x-a.x)*(q.x-a.x-a.dx)+(q.y-a.y)*(q.y-a.y-a.dy)<0) a.points.push(q)
+-        }
+-      }
+-    }
+-  return {rings,vertices,originalCount}
+-}
+-
+-function shortMask(rings,p,q,incident) {
+-  // Vertical ray from a strictly interior rational point. Numerators
+-  // and products here are bounded by 2^43, including the direction test.
+-  const x=p.x+q.x,y=p.y+q.y,d=p.d+q.d
+-  let mask=0
+-  // Crossings toggle parity across all rings of the same source.
+-  for (const ring of rings) {
+-    if (incident&ring.bit) continue
+-    for (const e of ring) {
+-      const u=x-e.x*d
+-      if ((u<0)!==(u<e.dx*d) && ((e.dy*u-e.dx*(y-e.y*d)>0)===(e.dx>0))) mask^=ring.bit
+-    }
+-  }
+-  return mask
+-}
+-
+-// Exact intersections for binary64 coordinates which cannot be represented
+-// on the short integer lattice. Keep exact rational identities until output.
+-function wideNodes(coords,ox,oy,unit) {
+-  let shift=1,count=0
+-  for (const {xy} of coords) {
+-    count+=xy.length/4
+-    if (count>96) return
+-    for (let k=0;k<xy.length;k+=4) for (let j=k;j<k+2;j++) {
+-      const origin=j===k?ox:oy,v=(xy[j]-origin)/unit
+-      if (v*unit+origin!==xy[j]) return
+-      if (!Number.isFinite(v)||Math.abs(v)>2**21) return
+-      while (!Number.isInteger(v*shift)) {
+-        shift*=2**16
+-        if (shift>2**160) return
+-      }
+-    }
+-  }
+-  const rings=[],vertices=[],keys=new Map()
+-  function point(x,y,d=1n) {
+-    if (d<0n) {x=-x;y=-y;d=-d}
+-    // The quotient only picks a bucket. Cross products establish
+-    // identity even if different edges use different denominators.
+-    const key=(x/d)+','+(y/d),first=keys.get(key)
+-    for (let p=first;p;p=p.other) if (p.x*d===x*p.d && p.y*d===y*p.d) return p
+-    const den=Number(d)*shift
+-    const p={id:vertices.length,x,y,d,u:Number(x)/den,v:Number(y)/den,next:[],at:-1,other:first}
+-    vertices.push(p)
+-    keys.set(key,p)
+-    return p
+-  }
+-  for (const {xy,bit,hole} of coords) {
+-    const ring=[]
+-    let a,area=0n
+-    for (let k=0;k<xy.length;k+=4) {
+-      const p=point(BigInt((xy[k]-ox)/unit*shift),BigInt((xy[k+1]-oy)/unit*shift))
+-      if (a && p!==a) {
+-        area+=a.x*p.y-a.y*p.x
+-        ring.push({start:a,end:p,x:a.x,y:a.y,dx:p.x-a.x,dy:p.y-a.y,points:[a,p],
+-          lo:a.x<p.x?a.x:p.x,hi:a.x>p.x?a.x:p.x})
+-      }
+-      a=p
+-    }
+-    if (!area) return
+-    ring.insideLeft=(area>0n)!==hole
+-    ring.bit=bit
+-    rings.push(ring)
+-  }
+-  const originalCount=vertices.length
+-  for (let i=1;i<rings.length;i++) for (let j=0;j<i;j++)
+-    for (const a of rings[i]) for (const b of rings[j]) {
+-      if (a.hi<b.lo||b.hi<a.lo) continue
+-      const [u,v]=a.points,[w,z]=b.points
+-      if (Math.max(u.v,v.v)<Math.min(w.v,z.v)||Math.min(u.v,v.v)>Math.max(w.v,z.v)) continue
+-      const x=b.x-a.x,y=b.y-a.y,d=a.dx*b.dy-b.dx*a.dy
+-      const n=x*b.dy-y*b.dx,m=x*a.dy-y*a.dx
+-      if (d) {
+-        if (d>0n?n<0n||n>d||m<0n||m>d:n>0n||n<d||m>0n||m<d) continue
+-        const p=point(a.x*d+n*a.dx,a.y*d+n*a.dy,d)
+-        if (vertices.length>512) return
+-        if (n&&n!==d) a.points.push(p)
+-        if (m&&m!==d) b.points.push(p)
+-      } else if (!n) {
+-        for (let k=0;k<2;k++) {
+-          const p=a.points[k],q=b.points[k]
+-          if ((p.x-b.x)*(p.x-b.x-b.dx)+(p.y-b.y)*(p.y-b.y-b.dy)<0n) b.points.push(p)
+-          if ((q.x-a.x)*(q.x-a.x-a.dx)+(q.y-a.y)*(q.y-a.y-a.dy)<0n) a.points.push(q)
+-        }
+-      }
+-    }
+-  return {rings,vertices,originalCount}
+-}
+-
+-// Use the arc midpoint for the vertical ray. All ordinates are bounded
+-// by 2^21 and converted with at most three roundings. Recheck close
+-// comparisons and near-zero determinants with the exact rational midpoint.
+-function wideMask(rings,p,q,incident) {
+-  const u=(p.u+q.u)/2,v=(p.v+q.v)/2
+-  const guard=2**-26
+-  let mask=0,x,y,d
+-  for (const ring of rings) {
+-    if (incident&ring.bit) continue
+-    for (const e of ring) {
+-      const a=e.start,b=e.end
+-      if (u<Math.min(a.u,b.u)-guard || u>Math.max(a.u,b.u)+guard || a.u===b.u) continue
+-      const dx=b.u-a.u,dy=b.v-a.v,det=dy*(u-a.u)-dx*(v-a.v)
+-      if (Math.abs(u-a.u)>guard && Math.abs(u-b.u)>guard &&
+-          Math.abs(det)>guard*4*(Math.abs(dx)+Math.abs(dy))) {
+-        if ((det>0)===(dx>0)) mask^=ring.bit
+-      } else {
+-        if (!d) {
+-          d=2n*p.d*q.d
+-          x=p.x*q.d+q.x*p.d
+-          y=p.y*q.d+q.y*p.d
+-        }
+-        if (x>=e.lo*d && x<e.hi*d &&
+-            (e.dy*(x-e.x*d)-e.dx*(y-e.y*d)>0n)===(e.dx>0n)) mask^=ring.bit
+-      }
+-    }
+-  }
+-  return mask
+-}
+--- a/overlay-sources.mjs
++++ b/overlay-sources.mjs
+@@ -29,20 +29,6 @@
+   const cache = new Map()
+   const overlay = (a,b,op) => api.robustOverlay(a,b,op,scale)
+ 
+-  // All direct evaluations use the same exact local translation.
+-  let x,y
+-  function frame() {
+-    const envs = sources.map(g=>g.getEnvelopeInternal())
+-    // Subtraction is exact within a factor of two (Sterbenz).
+-    function origin(lo,hi) {
+-      const min = Math.min(...envs.map(e=>e[lo]()))
+-      const max = Math.max(...envs.map(e=>e[hi]()))
+-      return min>0 && max<=2*min ? min : max<0 && min>=2*max ? max : 0
+-    }
+-    x = origin('getMinX','getMaxX')
+-    y = origin('getMinY','getMaxY')
+-  }
+-
+   // A partial restoration (A minus B) union (A intersect C) has a
+   // common factor. Compute A minus (B minus C) in one shared local
+   // frame so that crossing points need the output grid only once.
+@@ -53,6 +39,14 @@
+       if (i===j) continue
+       const k = 3-i-j
+       if (Number(bits) !== (membership[i] & ~(membership[j] & ~membership[k]))) continue
++      const envs = sources.map(g=>g.getEnvelopeInternal())
++      // Subtraction is exact within a factor of two (Sterbenz).
++      function origin(lo,hi) {
++        const min = Math.min(...envs.map(e=>e[lo]()))
++        const max = Math.max(...envs.map(e=>e[hi]()))
++        return min>0 && max<=2*min ? min : max<0 && min>=2*max ? max : 0
++      }
++      const x = origin('getMinX','getMaxX'), y = origin('getMinY','getMaxY')
+       const small=smallRestore(api,[sources[i],sources[j],sources[k]],x,y,grid,scale)
+       if (small) {
+         small.setSRID(sources[i].getSRID())
+@@ -126,31 +120,13 @@
+     const width = 1n << BigInt(n-1)
+     const full = (1n << width) - 1n
+     const low = bits & full, high = bits >> width
+-    const last = sources[n-1]
++    const x = sources[n-1]
+     if (low === high) return evaluate(low,n-1)
+-    if (low === 0n && high === full) return last
++    if (low === 0n && high === full) return x
+     const key = (bits << 3n) | BigInt(n)
+     if (cache.has(key)) return cache.get(key)
+-    let factored
+-    if (n>=3 && n===sources.length) {
+-      if (x===undefined) frame()
+-      if (n===3) factored=partialRestore(bits)
+-      if (!factored) {
+-        // Do not subdivide a result at boundaries of unused sources.
+-        let relevant=true
+-        for (let j=0;j<n && relevant;j++) {
+-          const stride=1n<<BigInt(j)
+-          // Repeat stride ones, then stride zeroes, across the table.
+-          const alternating=((1n<<(width*2n))-1n)/((1n<<stride)+1n)
+-          relevant=!!((bits^(bits>>stride))&alternating)
+-        }
+-        if (relevant) {
+-          factored=smallRestore(api,sources,x,y,grid,scale,bits)
+-          if (factored) factored.setSRID(sources[0].getSRID())
+-        }
+-      }
+-    }
+-    const result = factored ?? split(low,high,full,last,n)
++    const factored = n===3 && sources.length===3 ? partialRestore(bits) : null
++    const result = factored ?? split(low,high,full,x,n)
+     // Bound cached Wasm geometries, including results of factored expressions.
+     if (cache.size === 32) cache.delete(cache.keys().next().value)
+     cache.set(key,result)

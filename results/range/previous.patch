@@ -1,0 +1,254 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -24,63 +24,14 @@
+   // Only accept a reversible representation of the snapped snapshots.
+   const decimal=grid && Math.abs(scale)!==2**Math.floor(Math.log2(Math.abs(scale)))
+   let sx,sy,rate,magnitude=0,plan=trial?.plan
+-  const extended=trial?.extended,width=scale<0?-scale:0
+-  let rejected=false
+-  // Reconstruct from one exact integer sum. A negative model specifies
+-  // a cell width directly, so avoid rounding its reciprocal twice.
+-  function world(i) {
+-    const v=width?i*width:i/rate
+-    // Even a safe integer index can have a cell narrower than one ULP.
+-    // In the last binade require distinct neighboring doubles as well.
+-    if (!Number.isSafeInteger(i) || !Number.isFinite(v) ||
+-        (Math.abs(i)>=2**52 && 2**(Math.floor(Math.log2(Math.abs(v)))-52)>=(width||1/rate)) ||
+-        Math.round(width?v/width:v*rate)!==i || grid.makePrecise(v)!==v) rejected=true
+-    return v
+-  }
+-  if (extended) {
+-    rate=width?1/width:scale
+-    sx=plan.sx*trial.factor
+-    sy=plan.sy*trial.factor
+-    for (const [index,{xy}] of coords.entries()) for (let k=0;k<xy.length;k+=4) {
+-      for (let j=0;j<2;j++) {
+-        const local=plan.coords[index].xy[k+j]*trial.factor
+-        if (world((j?sy:sx)+local)!==xy[k+j] || rejected) return
+-        xy[k+j]=local
+-      }
+-    }
+-    // Reconstruct the residual of the rounded product without subtracting
+-    // two rounded world coordinates. Dekker's split uses 2^27 + 1.
+-    // A nonfinite residual will fail the boundary test below.
+-    function offset(i) {
+-      const v=width?i*width:i/rate,a=width?i:v,b=width||rate,c=width?v:i
+-      const x=a*134217729,y=b*134217729,h=x-(x-a),k=y-(y-b)
+-      const error=(((h*k-c)+h*(b-k))+(a-h)*k)+(a-h)*(b-k)
+-      return width?-error/width:error
+-    }
+-    // Keep each shared junction within one cell after conversion.
+-    // For unshared turns a second attempt can match the adjacent edges.
+-    const repeats=new Set(),points=new Set()
+-    if (extended===2) for (const p of plan.groups.flat(2)) {
+-      if (points.has(p)) repeats.add(p)
+-      points.add(p)
+-    }
+-    trial.fits=(p,i,j)=>extended===2 && !repeats.has(p) || Math.abs(i-p.u*trial.factor+offset(sx+i))<=1 &&
+-      Math.abs(j-p.v*trial.factor+offset(sy+j))<=1
+-    trial.offset=offset
+-    ox=oy=0
+-    scale=1
+-  } else if (decimal) {
++  if (decimal) {
+     rate=scale<0?1/(-scale):scale
+     sx=Math.round(ox*rate)
+     sy=Math.round(oy*rate)
+     for (const [index,{xy}] of coords.entries()) for (let k=0;k<xy.length;k+=4) {
+       for (let j=0;j<2;j++) {
+         const v=xy[k+j],i=Math.round(v*rate)
+-        if (!(Math.abs(i)<2**50)) {
+-          if (plan && Number.isSafeInteger(i)) trial.range=Math.abs(i)<2**52?1:2
+-          return
+-        }
+-        if (grid.makePrecise(i/rate)!==v) return
++        if (!(Math.abs(i)<2**50)||grid.makePrecise(i/rate)!==v) return
+         if (trial?.output && trial.tolerance!==undefined) magnitude=Math.max(magnitude,Math.abs(i))
+         xy[k+j]=i-(j?sy:sx)
+         if (plan && xy[k+j]!==plan.coords[index].xy[k+j]*trial.factor) plan=undefined
+@@ -117,11 +68,7 @@
+   const {vertices,originalCount,short,shells,holes}=data
+   const factory=inputs[0].getFactory()
+   if (!shells.length) return factory.createPolygon()
+-  if (trial?.limit) {
+-    trial.plan=data
+-    data.sx=sx
+-    data.sy=sy
+-  }
++  if (trial?.limit) trial.plan=data
+   if (plan) for (const p of vertices) p.locked=p.tried=p.excluded=p.fixed=0
+   let groups=data.groups
+   const ulp=v=>2**(Math.floor(Math.log2(Math.abs(v)))-52)
+@@ -188,8 +135,8 @@
+     let j=0
+     for (const p of loop) {
+       const x=ox+(coarse?p.i*step:p.u*unit),y=oy+(coarse?p.j*step:p.v*unit)
+-      data[j++]=extended?world(sx+x):decimal?grid.makePrecise((sx+x)/rate):x
+-      data[j++]=extended?world(sy+y):decimal?grid.makePrecise((sy+y)/rate):y
++      data[j++]=decimal?grid.makePrecise((sx+x)/rate):x
++      data[j++]=decimal?grid.makePrecise((sy+y)/rate):y
+     }
+     data[j++]=data[0]
+     data[j]=data[1]
+@@ -198,10 +145,9 @@
+   function materialize() {
+     const polys=groups.map(([shell,...inner])=>factory.createPolygonFlat(flat(shell),inner.map(flat)))
+     const result=polys.length===1?polys[0]:factory.createMultiPolygon(polys)
+-    if (!rejected && result.isValid()) return result
++    if (result.isValid()) return result
+   }
+   const result=!(floating && collision()) && materialize()
+-  if (extended && coarse && result && !coversBoundary(data.groups,groups,unit,sx,sy,trial.offset)) return
+   if (result && trial?.retry && groups.length===shells.length) {
+     trial.retry=false
+     if (trial.factor) {
+@@ -359,50 +305,11 @@
+   return {coords,vertices,originalCount,short:!!short,shells,holes,groups}
+ }
+ 
+-// Check the reconstructed boundary in both directions in local cells.
+-// If both endpoints fit one segment expanded by a one-cell square, the
+-// entire edge fits by convexity. Split ambiguous spans, declining on a
+-// near miss or an exhausted depth budget.
+-function coversBoundary(original,projected,unit,sx,sy,offset) {
+-  function edges(groups,point) {
+-    const out=[]
+-    for (const loop of groups.flat()) {
+-      let a=point(loop.at(-1))
+-      for (const p of loop) {
+-        const b=point(p)
+-        out.push([a,b])
+-        a=b
+-      }
+-    }
+-    return out
+-  }
+-  const before=edges(original,p=>[p.u*unit,p.v*unit])
+-  const after=edges(projected,p=>[p.i+offset(sx+p.i),p.j+offset(sy+p.j)])
+-  function near([x,y],[[a,b],[c,d]]) {
+-    return x>=Math.min(a,c)-1 && x<=Math.max(a,c)+1 && y>=Math.min(b,d)-1 && y<=Math.max(b,d)+1 &&
+-      Math.abs((x-a)*(d-b)-(y-b)*(c-a))<=Math.abs(c-a)+Math.abs(d-b)
+-  }
+-  function fits(a,b,other,depth) {
+-    let left=false,right=false
+-    for (const e of other) {
+-      const x=near(a,e),y=near(b,e)
+-      if (x && y) return true
+-      left||=x
+-      right||=y
+-    }
+-    if (!left || !right || !depth) return false
+-    const m=[(a[0]+b[0])/2,(a[1]+b[1])/2]
+-    return fits(a,m,other,depth-1) && fits(m,b,other,depth-1)
+-  }
+-  return before.every(([a,b])=>fits(a,b,after,16)) && after.every(([a,b])=>fits(a,b,before,16))
+-}
+-
+ // All uses of a shared vertex refer to one grid assignment. Limit each
+ // movement to one cell per axis. Orientation signs use exact integers.
+-function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,trial,phase=1,proof,fits=trial?.fits}={}) {
++function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,trial,phase=1,proof}={}) {
+   const edges=[],cycles=[]
+-  const outside=(p,i,j)=>(fits && !fits(p,i,j)) ||
+-    merged?.get(p)?.some(q=>Math.abs(q.u*factor-i)>1||Math.abs(q.v*factor-j)>1 || fits && !fits(q,i,j))
++  const outside=(p,i,j)=>merged?.get(p)?.some(q=>Math.abs(q.u*factor-i)>1||Math.abs(q.v*factor-j)>1)
+   for (const group of groups) for (const [k,loop] of group.entries()) {
+     cycles.push({loop,shell:k===0})
+     let a=loop.at(-1)
+@@ -838,19 +745,19 @@
+     }
+   }
+   const prefix=trial?.extend?{last:-1}:null
+-  if (projectCycles(groups,factor,originalCount,{fits,refine:true,joint,merged,proof:prefix})) return true
++  if (projectCycles(groups,factor,originalCount,{refine:true,joint,merged,proof:prefix})) return true
+   // Free junctions can use up the budget on a single ambiguous
+   // crossing. Retry with the previous nearest-cell pins and short tree.
+   if (merged) {
+     for (const p of merged.keys()) p.fixed=true
+-    if (projectCycles(groups,factor,originalCount,{fits,refine:true,merged})) return true
++    if (projectCycles(groups,factor,originalCount,{refine:true,merged})) return true
+     for (const p of merged.keys()) p.fixed=false
+   }
+   // Keep an intact copy for the corner retry if the protected search
+   // removes subdivisions from its input.
+   const corners=retry && !protect?copy(full):full
+-  if (full && !protect && (projectCycles(full,factor,originalCount,{fits,refine:true,joint}) ||
+-      (retry && projectCycles(full,factor,originalCount,{fits,joint,protect:true})))) {
++  if (full && !protect && (projectCycles(full,factor,originalCount,{refine:true,joint}) ||
++      (retry && projectCycles(full,factor,originalCount,{joint,protect:true})))) {
+     groups.splice(0,groups.length,...full)
+     return true
+   }
+@@ -866,7 +773,7 @@
+       const left=a.fixed,right=b.fixed
+       a.fixed=b.fixed=true
+       loop.splice(k,1)
+-      if (projectCycles(groups,factor,originalCount,{fits,refine:true,joint,merged})) return true
++      if (projectCycles(groups,factor,originalCount,{refine:true,joint,merged})) return true
+       loop.splice(k,0,p)
+       a.fixed=left
+       b.fixed=right
+@@ -902,7 +809,7 @@
+         })
+       }
+     }
+-    if (added && projectCycles(trial,factor,originalCount,{fits,refine:true,joint,merged})) {
++    if (added && projectCycles(trial,factor,originalCount,{refine:true,joint,merged})) {
+       groups.splice(0,groups.length,...trial)
+       return true
+     }
+@@ -923,7 +830,7 @@
+         }
+       }
+     }
+-    if (changed && projectCycles(trial,factor,originalCount,{fits,refine:true,joint,corner:true})) {
++    if (changed && projectCycles(trial,factor,originalCount,{refine:true,joint,corner:true})) {
+       groups.splice(0,groups.length,...trial)
+       return true
+     }
+@@ -953,7 +860,7 @@
+           // failure under a smaller budget. Charge its retry slot.
+           if (prefix && start+Math.min(k,(k+1)%loop.length)>prefix.last) continue
+           const b=loop[k]={u:p.u+t*dx,v:p.v+t*dy}
+-          if (projectCycles(groups,factor,originalCount,{fits,refine:true,joint,merged,bend:{a,b,p}})) return true
++          if (projectCycles(groups,factor,originalCount,{refine:true,joint,merged,bend:{a,b,p}})) return true
+           loop[k]=p
+         }
+       }
+--- a/overlay-sources.mjs
++++ b/overlay-sources.mjs
+@@ -52,13 +52,12 @@
+     let result=smallRestore(api,inputs,x,y,grid,scale,bits,adaptive)
+     if (adaptive?.retry) {
+       let best=Infinity,gridBest=Infinity
+-      const wider=[],range=[]
+-      function attempt(k,extend,extended=false) {
++      const wider=[]
++      function attempt(k,extend) {
+         const next=scale<0?scale/2**k:scale*2**k
+         if (!next || !Number.isFinite(next) || !Number.isFinite(1/next)) return
+-        const model=new PrecisionModel(next),trial={factor:2**k,extend,extended,plan:adaptive.plan,output:adaptive.output}
++        const model=new PrecisionModel(next),trial={factor:2**k,extend,plan:adaptive.plan,output:adaptive.output}
+         const candidate=smallRestore(api,inputs,x,y,model,next,bits,trial)
+-        if (trial.range) range[k]=trial.range
+         if (trial.wider) wider[k]=trial.wider
+         if (candidate && trial.gridLoss<gridBest) gridBest=trial.gridLoss
+         if (candidate && trial.loss<best) {
+@@ -109,17 +108,6 @@
+       // The wider merge search can succeed on a coarser grid even
+       // when a finer one fails. Keep every allowed grid reachable.
+       for (let k=adaptive.limit;k && best===Infinity;k--) if (wider[k]) attempt(k,wider[k])
+-      // Only revisit decimal grids rejected by the absolute index cap.
+-      // Preserve successful selections and exhaust ordinary trials first.
+-      // Leave the last binade for cases that need its extra precision.
+-      for (let band=1;band<=2 && best===Infinity;band++) {
+-        for (let pass=1;pass<=2 && best===Infinity;pass++) {
+-          for (let k=range.length-1;k>0 && best===Infinity;k--)
+-            if (range[k]===band) attempt(k,false,pass)
+-          for (let k=range.length-1;k>0 && best===Infinity;k--)
+-            if (range[k]===band && wider[k]) attempt(k,wider[k],pass)
+-        }
+-      }
+     }
+     return result
+   }

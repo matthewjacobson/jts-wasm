@@ -1,0 +1,14 @@
+--- a/tools/overlay-sources.mjs
++++ b/tools/overlay-sources.mjs
+@@ -47,11 +47,6 @@
+         return min>0 && max<=2*min ? min : max<0 && min>=2*max ? max : 0
+       }
+       const x = origin('getMinX','getMaxX'), y = origin('getMinY','getMaxY')
+-      const small=smallRestore(api,[sources[i],sources[j],sources[k]],x,y,grid,scale)
+-      if (small) {
+-        small.setSRID(sources[i].getSRID())
+-        return small
+-      }
+       const translate = api.jts.geom.util.AffineTransformation.translationInstance
+       const shift = (x || y) && translate(-x,-y)
+       const local = shift ? sources.map(g=>shift.transform(g)) : sources

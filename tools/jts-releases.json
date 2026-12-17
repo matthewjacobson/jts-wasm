@@ -1,0 +1,15 @@
+[
+  {
+    "version": "1.18.2",
+    "jar": "8cd3d3f31c990482b0a0ae2786fc3864ffa8a76303ccd1b6cbdaaba7dddd899b",
+    "sources": "5ac45396fde38719299235bc8640a44dad96f5cd8e620882afd5edf62d01c2a3",
+    "tests": "2e0fecec3accf274e551c2c26ba4b517dfa6ebde9b99202b18c3866d1acf234a",
+    "tag": "jts-1.18.2"
+  },
+  {
+    "version": "1.19.0",
+    "jar": "dbb8644cf324123d06c27aa982f570811e10b4cb1f2aef893b00de237d33efc0",
+    "sources": "95d114a852b313891e52fe7f5b2a7fc91201194270aac027f1c73968e216513d",
+    "tests": "14adaa2a6285c102f73b043b49c6ea29536107ef225c75c5febdca61b236fe33"
+  }
+]

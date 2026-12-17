@@ -1,0 +1,9 @@
+{
+  "constructors": 534,
+  "constructibleTypes": 366,
+  "defaultConstructorsExercised": 156,
+  "instanceSignatures": 2085,
+  "instanceMethods": 1876,
+  "instanceOwners": 364,
+  "staticSignatures": 573
+}

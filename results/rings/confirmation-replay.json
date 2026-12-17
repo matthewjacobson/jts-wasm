@@ -1,0 +1,53 @@
+[
+  {
+    "family": "nearCopies",
+    "seed": 18714614,
+    "frame": "translated",
+    "stage": "projection",
+    "localCounts": [
+      0,
+      0
+    ],
+    "localFlags": [],
+    "projectionError": 9,
+    "fallback": false,
+    "lost": [],
+    "gained": [
+      {
+        "point": [
+          96.25,
+          101
+        ],
+        "degree": 4
+      }
+    ]
+  },
+  {
+    "family": "nearCopies",
+    "seed": 18726232,
+    "frame": "fixed",
+    "stage": "fallback",
+    "localCounts": [
+      0,
+      0
+    ],
+    "localFlags": [],
+    "projectionError": 5,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          98,
+          271
+        ],
+        [
+          97.96511627906976,
+          268.0348837209302
+        ]
+      ],
+      "firstGapAfter": 0
+    },
+    "lost": [],
+    "gained": []
+  }
+]

@@ -1,0 +1,373 @@
+{
+  "nested": {
+    "name": "nested",
+    "frame": "tenths",
+    "seeds": [
+      65300000,
+      65300002,
+      65300004,
+      65300006
+    ],
+    "budget": 3,
+    "unresolved": 0,
+    "previous": {
+      "visits": 3332,
+      "pairs": 315423,
+      "arrangements": 16,
+      "attempts": 12,
+      "wide": 0,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 1796,
+      "pairs": 263186,
+      "arrangements": 4,
+      "attempts": 12,
+      "wide": 0,
+      "impossible": 4,
+      "checked": 1772
+    }
+  },
+  "offset": {
+    "name": "nested",
+    "frame": "offset",
+    "seeds": [
+      65300000,
+      65300002,
+      65300004,
+      65300006
+    ],
+    "budget": 3,
+    "unresolved": 0,
+    "previous": {
+      "visits": 3332,
+      "pairs": 315423,
+      "arrangements": 16,
+      "attempts": 12,
+      "wide": 0,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 1796,
+      "pairs": 263186,
+      "arrangements": 4,
+      "attempts": 12,
+      "wide": 0,
+      "impossible": 4,
+      "checked": 1772
+    }
+  },
+  "sample": {
+    "name": "nested",
+    "frame": "tenths",
+    "seeds": [
+      68300000,
+      68300002,
+      68300004,
+      68300006,
+      68300008,
+      68300010,
+      68300012,
+      68300014,
+      68300016,
+      68300018,
+      68300020,
+      68300022,
+      68300024,
+      68300026,
+      68300028,
+      68300030,
+      68300032,
+      68300034,
+      68300036,
+      68300038,
+      68300040,
+      68300042,
+      68300044,
+      68300046,
+      68300048,
+      68300050,
+      68300052,
+      68300054,
+      68300056,
+      68300058,
+      68300060,
+      68300062,
+      68300064,
+      68300066,
+      68300068,
+      68300070,
+      68300072,
+      68300074,
+      68300076,
+      68300078,
+      68300080,
+      68300082,
+      68300084,
+      68300086,
+      68300088,
+      68300090,
+      68300092,
+      68300094,
+      68300096,
+      68300098,
+      68300100,
+      68300102,
+      68300104,
+      68300106,
+      68300108,
+      68300110,
+      68300112,
+      68300114,
+      68300116,
+      68300118,
+      68300120,
+      68300122,
+      68300124,
+      68300126
+    ],
+    "budget": 3,
+    "unresolved": 3,
+    "previous": {
+      "visits": 52879,
+      "pairs": 4792488,
+      "arrangements": 222,
+      "attempts": 158,
+      "wide": 11,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 35038,
+      "pairs": 3727271,
+      "arrangements": 64,
+      "attempts": 158,
+      "wide": 11,
+      "impossible": 59,
+      "checked": 34522
+    }
+  },
+  "deep3": {
+    "name": "nested",
+    "frame": "tenths",
+    "seeds": [
+      68300088,
+      68300292,
+      68300478,
+      68300720
+    ],
+    "budget": 3,
+    "unresolved": 4,
+    "previous": {
+      "visits": 11958,
+      "pairs": 546244,
+      "arrangements": 28,
+      "attempts": 24,
+      "wide": 12,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 11491,
+      "pairs": 517878,
+      "arrangements": 4,
+      "attempts": 21,
+      "wide": 9,
+      "impossible": 5,
+      "checked": 11338
+    }
+  },
+  "deep6": {
+    "name": "nested",
+    "frame": "tenths",
+    "seeds": [
+      68300088,
+      68300292,
+      68300478,
+      68300720
+    ],
+    "budget": 6,
+    "unresolved": 4,
+    "previous": {
+      "visits": 21094,
+      "pairs": 1168109,
+      "arrangements": 52,
+      "attempts": 48,
+      "wide": 24,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 20444,
+      "pairs": 1100266,
+      "arrangements": 4,
+      "attempts": 39,
+      "wide": 15,
+      "impossible": 5,
+      "checked": 20189
+    }
+  },
+  "deep10": {
+    "name": "nested",
+    "frame": "tenths",
+    "seeds": [
+      68300088,
+      68300292,
+      68300478,
+      68300720
+    ],
+    "budget": 10,
+    "unresolved": 0,
+    "previous": {
+      "visits": 4287,
+      "pairs": 372721,
+      "arrangements": 44,
+      "attempts": 40,
+      "wide": 0,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 3831,
+      "pairs": 358837,
+      "arrangements": 4,
+      "attempts": 40,
+      "wide": 0,
+      "impossible": 5,
+      "checked": 3767
+    }
+  },
+  "coarseRetry": {
+    "name": "weave",
+    "frame": "tenths",
+    "seeds": [
+      65400108
+    ],
+    "budget": 2,
+    "unresolved": 0,
+    "previous": {
+      "visits": 1945,
+      "pairs": 121856,
+      "arrangements": 5,
+      "attempts": 4,
+      "wide": 2,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 1824,
+      "pairs": 121583,
+      "arrangements": 1,
+      "attempts": 4,
+      "wide": 2,
+      "impossible": 2,
+      "checked": 1805
+    }
+  },
+  "islands": {
+    "name": "islands",
+    "frame": "fine",
+    "seeds": [
+      65500008,
+      65500010,
+      65500024,
+      65500030
+    ],
+    "budget": 3,
+    "unresolved": 0,
+    "previous": {
+      "visits": 9,
+      "pairs": 61673,
+      "arrangements": 4,
+      "attempts": 0,
+      "wide": 0,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 9,
+      "pairs": 61673,
+      "arrangements": 4,
+      "attempts": 0,
+      "wide": 0,
+      "impossible": 0,
+      "checked": 5
+    }
+  },
+  "routine": {
+    "name": "six",
+    "frame": "tenths",
+    "seeds": [
+      71000000,
+      71000002,
+      71000004,
+      71000006,
+      71000008,
+      71000010,
+      71000012,
+      71000014,
+      71000016,
+      71000018,
+      71000020,
+      71000022,
+      71000024,
+      71000026,
+      71000028,
+      71000030,
+      71000032,
+      71000034,
+      71000036,
+      71000038,
+      71000040,
+      71000042,
+      71000044,
+      71000046,
+      71000048,
+      71000050,
+      71000052,
+      71000054,
+      71000056,
+      71000058,
+      71000060,
+      71000062,
+      71000064,
+      71000066,
+      71000068,
+      71000070,
+      71000072,
+      71000074,
+      71000076,
+      71000078,
+      71000080,
+      71000082,
+      71000084,
+      71000086,
+      71000088,
+      71000090,
+      71000092,
+      71000094
+    ],
+    "budget": 3,
+    "unresolved": 0,
+    "previous": {
+      "visits": 95,
+      "pairs": 45612,
+      "arrangements": 48,
+      "attempts": 0,
+      "wide": 0,
+      "impossible": 0,
+      "checked": 0
+    },
+    "current": {
+      "visits": 95,
+      "pairs": 45612,
+      "arrangements": 48,
+      "attempts": 0,
+      "wide": 0,
+      "impossible": 0,
+      "checked": 47
+    }
+  }
+}

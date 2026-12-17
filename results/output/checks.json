@@ -1,0 +1,50 @@
+{
+  "native/stock": {
+    "tested": 29,
+    "improved": 29,
+    "matchedPrediction": 29,
+    "candidates": 122,
+    "gridError": 0.29862093900902664,
+    "outputError": 0.2639968510558788
+  },
+  "native/all": {
+    "tested": 29,
+    "improved": 29,
+    "matchedPrediction": 29,
+    "candidates": 122,
+    "gridError": 0.29862093900902664,
+    "outputError": 0.2639968510558788
+  },
+  "analysis/stock": {
+    "tested": 29,
+    "improved": 29,
+    "matchedPrediction": 29,
+    "candidates": 122,
+    "gridError": 0.29862093900902664,
+    "outputError": 0.2639968510558788
+  },
+  "analysis/all": {
+    "tested": 29,
+    "improved": 29,
+    "matchedPrediction": 29,
+    "candidates": 122,
+    "gridError": 0.29862093900902664,
+    "outputError": 0.2639968510558788
+  },
+  "core/stock": {
+    "tested": 29,
+    "improved": 29,
+    "matchedPrediction": 29,
+    "candidates": 122,
+    "gridError": 0.29862093900902664,
+    "outputError": 0.2639968510558788
+  },
+  "core/all": {
+    "tested": 29,
+    "improved": 29,
+    "matchedPrediction": 29,
+    "candidates": 122,
+    "gridError": 0.29862093900902664,
+    "outputError": 0.2639968510558788
+  }
+}

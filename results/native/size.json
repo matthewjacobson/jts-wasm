@@ -1,0 +1,48 @@
+{
+  "auto": {
+    "raw": 2713206,
+    "gzip": 791706,
+    "assets": [
+      {
+        "path": "target/auto/index.js",
+        "raw": 207409,
+        "gzip": 36747
+      },
+      {
+        "path": "target/auto/target/wasm/runtime.mjs",
+        "raw": 17549,
+        "gzip": 6062
+      },
+      {
+        "path": "target/auto/target/wasm/jts.wasm",
+        "raw": 2488248,
+        "gzip": 748897
+      }
+    ],
+    "tarball": 1067745,
+    "declarations": 2692664
+  },
+  "native": {
+    "raw": 2798732,
+    "gzip": 810108,
+    "assets": [
+      {
+        "path": "target/native/index.js",
+        "raw": 286070,
+        "gzip": 52027
+      },
+      {
+        "path": "target/native/target/wasm/runtime.mjs",
+        "raw": 17549,
+        "gzip": 6062
+      },
+      {
+        "path": "target/native/target/wasm/jts.wasm",
+        "raw": 2495113,
+        "gzip": 752019
+      }
+    ],
+    "tarball": 1209610,
+    "declarations": 3748356
+  }
+}

@@ -1,0 +1,700 @@
+{
+  "node": "v24.24.0",
+  "policy": {
+    "preferredRefinements": 3,
+    "relativeAreaTolerance": 1e-7,
+    "areaScoring": "output"
+  },
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "batches": [
+    {
+      "blocks": [
+        [
+          132000000,
+          500
+        ]
+      ],
+      "labels": [
+        "extreme",
+        "minusTrillion",
+        "halfTrillion",
+        "doubleTrillion"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          138000000,
+          1500
+        ]
+      ],
+      "labels": [
+        "extreme",
+        "minusTrillion"
+      ],
+      "only": [
+        "nested",
+        "weave"
+      ]
+    }
+  ],
+  "total": {
+    "tested": 30000,
+    "before": 4,
+    "after": 3,
+    "identical": 29999,
+    "checked": 30000,
+    "previousFlags": 4,
+    "flags": 3,
+    "invalid": 0,
+    "offGrid": 0,
+    "resolved": 1,
+    "rings": 15,
+    "oldError": 17.398070061899375,
+    "newError": 0.06265219519252696,
+    "areaBetter": 1,
+    "areaWorse": 0,
+    "level8": 1
+  },
+  "frames": {
+    "extreme": {
+      "tested": 9000,
+      "before": 1,
+      "after": 1,
+      "identical": 9000,
+      "checked": 9000,
+      "previousFlags": 1,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "minusTrillion": {
+      "tested": 9000,
+      "before": 1,
+      "after": 1,
+      "identical": 9000,
+      "checked": 9000,
+      "previousFlags": 1,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "halfTrillion": {
+      "tested": 6000,
+      "before": 0,
+      "after": 0,
+      "identical": 6000,
+      "checked": 6000,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "doubleTrillion": {
+      "tested": 6000,
+      "before": 2,
+      "after": 1,
+      "identical": 5999,
+      "checked": 6000,
+      "previousFlags": 2,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 1,
+      "rings": 15,
+      "oldError": 17.398070061899375,
+      "newError": 0.06265219519252696,
+      "areaBetter": 1,
+      "areaWorse": 0,
+      "level8": 1
+    }
+  },
+  "rows": {
+    "voids/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "voids/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "voids/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "voids/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "pierce/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "pierce/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "pierce/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "pierce/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "windows/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "windows/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "windows/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "windows/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "nested/extreme": {
+      "tested": 2000,
+      "before": 0,
+      "after": 0,
+      "identical": 2000,
+      "checked": 2000,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "nested/minusTrillion": {
+      "tested": 2000,
+      "before": 0,
+      "after": 0,
+      "identical": 2000,
+      "checked": 2000,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "nested/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "nested/doubleTrillion": {
+      "tested": 500,
+      "before": 1,
+      "after": 1,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 1,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "weave/extreme": {
+      "tested": 2000,
+      "before": 1,
+      "after": 1,
+      "identical": 2000,
+      "checked": 2000,
+      "previousFlags": 1,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "weave/minusTrillion": {
+      "tested": 2000,
+      "before": 1,
+      "after": 1,
+      "identical": 2000,
+      "checked": 2000,
+      "previousFlags": 1,
+      "flags": 1,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "weave/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "weave/doubleTrillion": {
+      "tested": 500,
+      "before": 1,
+      "after": 0,
+      "identical": 499,
+      "checked": 500,
+      "previousFlags": 1,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 1,
+      "rings": 15,
+      "oldError": 17.398070061899375,
+      "newError": 0.06265219519252696,
+      "areaBetter": 1,
+      "areaWorse": 0,
+      "level8": 1
+    },
+    "islands/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "islands/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "islands/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "islands/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "restore/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "restore/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "restore/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "restore/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "majority/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "majority/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "majority/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "majority/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "cut/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "cut/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "cut/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "cut/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "parity/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "parity/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "parity/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "parity/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "five/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "five/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "five/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "five/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "six/extreme": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "six/minusTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "six/halfTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    },
+    "six/doubleTrillion": {
+      "tested": 500,
+      "before": 0,
+      "after": 0,
+      "identical": 500,
+      "checked": 500,
+      "previousFlags": 0,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0
+    }
+  },
+  "cases": [
+    {
+      "name": "nested",
+      "frame": "doubleTrillion",
+      "seed": 132300086,
+      "changed": false,
+      "depth": 0,
+      "previousError": 9.001817960044718,
+      "error": 9.001817960044718,
+      "previousFlag": true,
+      "flag": true
+    },
+    {
+      "name": "weave",
+      "frame": "doubleTrillion",
+      "seed": 132400020,
+      "changed": true,
+      "depth": 8,
+      "previousError": 17.398070061899375,
+      "error": 0.06265219519252696,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 138102682,
+      "changed": false,
+      "depth": 0,
+      "previousError": 65.44398319635445,
+      "error": 65.44398319635445,
+      "previousFlag": true,
+      "flag": true
+    },
+    {
+      "name": "weave",
+      "frame": "minusTrillion",
+      "seed": 138102682,
+      "changed": false,
+      "depth": 0,
+      "previousError": 65.44398319635445,
+      "error": 65.44398319635445,
+      "previousFlag": true,
+      "flag": true
+    }
+  ]
+}

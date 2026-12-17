@@ -1,0 +1,362 @@
+{
+  "version": "0.13.0",
+  "wasmSHA256": "bc4aa72c6fadc74314f96756aaf5d75e52755553c3267f3df273e88eb186bd9b",
+  "referenceSHA256": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "node": "v24.24.0",
+  "seed": 348001,
+  "trials": 2000,
+  "families": {
+    "ordinary": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "decimal": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "wide": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "subnormal": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "longDecimal": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "nearLine": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "extremeLine": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 498,
+        "jvmSign": 1502
+      }
+    },
+    "mixedLine": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 981,
+        "jvmSign": 1019
+      }
+    },
+    "subnormalLine": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "jvmSign": 2000
+      }
+    },
+    "translatedLine": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 1671,
+        "jvmSign": 329
+      }
+    },
+    "nearEdges": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "largeEdges": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "crossing": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "halfGrid": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 1791,
+        "intermediate": 209
+      }
+    },
+    "largeGrid": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 494,
+        "intermediate": 916,
+        "longLimit": 590
+      }
+    },
+    "snapped": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "exact": 2000
+      },
+      "wkb": {
+        "exact": 2000
+      },
+      "robustWkt": {
+        "exact": 2000
+      },
+      "robustWkb": {
+        "exact": 2000
+      },
+      "independent": {
+        "ok": 2000
+      }
+    },
+    "distance": {
+      "inputs": {
+        "same": 2000
+      },
+      "wkt": {
+        "oneUlp": 225,
+        "exact": 1775
+      },
+      "wkb": {
+        "oneUlp": 225,
+        "exact": 1775
+      },
+      "robustWkt": {
+        "oneUlp": 225,
+        "exact": 1775
+      },
+      "robustWkb": {
+        "oneUlp": 225,
+        "exact": 1775
+      },
+      "independent": {
+        "ok": 2000
+      }
+    }
+  },
+  "failures": 0
+}

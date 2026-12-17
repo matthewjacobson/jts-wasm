@@ -1,0 +1,239 @@
+[
+  {
+    "version": "1.18.2",
+    "sha256": "fcfce6f23a59b88148a789d2f5783caaf90a17ab185f7a1de6ff479db9356a87",
+    "bulk": {
+      "fixtures": 354,
+      "wkbOutputs": 354,
+      "wkbInputs": 708,
+      "geoJSON": 354,
+      "flat": 354,
+      "layouts": [
+        "XY",
+        "XYZ",
+        "XYM",
+        "XYZM"
+      ]
+    },
+    "arrays": {
+      "arrayParameters": 148,
+      "voidReturns": 18,
+      "byteReads": 3,
+      "matrixSolve": {
+        "jvm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          [
+            5,
+            0.5
+          ]
+        ],
+        "wasm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "geoJSONAndOverloadGuard": "passed",
+    "workers": [
+      {
+        "browser": "chromium",
+        "version": "151.0.7922.34"
+      },
+      {
+        "browser": "firefox",
+        "version": "153.0"
+      },
+      {
+        "browser": "webkit",
+        "version": "26.5"
+      }
+    ]
+  },
+  {
+    "version": "1.19.0",
+    "sha256": "b2b112b9d618d005d397dd9ec8add300ef83a2e6458fcf86188b0d1bf8279c6f",
+    "bulk": {
+      "fixtures": 354,
+      "wkbOutputs": 354,
+      "wkbInputs": 708,
+      "geoJSON": 354,
+      "flat": 354,
+      "layouts": [
+        "XY",
+        "XYZ",
+        "XYM",
+        "XYZM"
+      ]
+    },
+    "arrays": {
+      "arrayParameters": 150,
+      "voidReturns": 18,
+      "byteReads": 3,
+      "matrixSolve": {
+        "jvm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          [
+            5,
+            0.5
+          ]
+        ],
+        "wasm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "geoJSONAndOverloadGuard": "passed",
+    "workers": [
+      {
+        "browser": "chromium",
+        "version": "151.0.7922.34"
+      },
+      {
+        "browser": "firefox",
+        "version": "153.0"
+      },
+      {
+        "browser": "webkit",
+        "version": "26.5"
+      }
+    ]
+  },
+  {
+    "version": "1.20.0",
+    "sha256": "1762aad363de7ddc169297165be583750cc9b769cab1bf760d5e400b384d3766",
+    "bulk": {
+      "fixtures": 354,
+      "wkbOutputs": 354,
+      "wkbInputs": 708,
+      "geoJSON": 354,
+      "flat": 354,
+      "layouts": [
+        "XY",
+        "XYZ",
+        "XYM",
+        "XYZM"
+      ]
+    },
+    "arrays": {
+      "arrayParameters": 168,
+      "voidReturns": 18,
+      "byteReads": 3,
+      "matrixSolve": {
+        "jvm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              0,
+              0.5
+            ]
+          ],
+          [
+            5,
+            0.5
+          ]
+        ],
+        "wasm": [
+          [
+            2,
+            1
+          ],
+          [
+            [
+              2,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      }
+    },
+    "geoJSONAndOverloadGuard": "passed",
+    "workers": [
+      {
+        "browser": "chromium",
+        "version": "151.0.7922.34"
+      },
+      {
+        "browser": "firefox",
+        "version": "153.0"
+      },
+      {
+        "browser": "webkit",
+        "version": "26.5"
+      }
+    ]
+  }
+]

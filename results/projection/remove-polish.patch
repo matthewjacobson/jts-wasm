@@ -1,0 +1,56 @@
+--- a/small.mjs
++++ b/small.mjs
+@@ -260,52 +260,7 @@
+     }
+     return false
+   }
+-  // Optimize only intact loops. A collapsed subdivision would change
+-  // the target area. Keep junctions fixed and stay inside the original
+-  // bracketing cells. Signed double areas include negative hole areas.
+-  function balanceArea() {
+-    let error=0
+-    for (const cycle of cycles) {
+-      let delta=0,a=cycle.loop.at(-1)
+-      for (const b of cycle.loop) {
+-        delta+=a.i*b.j-a.j*b.i-(a.u*b.v-a.v*b.u)*factor*factor
+-        a=b
+-      }
+-      cycle.delta=delta
+-      error+=delta
+-    }
+-    if (Math.abs(error)<=0.5) return
+-    const moves=[]
+-    for (const {loop,delta} of cycles) {
+-      if (delta*error<=0) continue
+-      for (let k=0;k<loop.length;k++) {
+-        const p=loop[k]
+-        if (p.id<originalCount || cycles.some(c=>c.loop!==loop && c.loop.includes(p))) continue
+-        const a=loop.at(k-1),b=loop[(k+1)%loop.length]
+-        const x=p.u*factor,y=p.v*factor
+-        for (let i=Math.floor(x);i<=Math.ceil(x);i++) for (let j=Math.floor(y);j<=Math.ceil(y);j++) {
+-          // Only the two edges incident on p contribute to this change.
+-          const change=(i-p.i)*(b.j-a.j)+(j-p.j)*(a.i-b.i)
+-          const loss=Math.abs(error+change)
+-          if (loss<Math.abs(error) && Math.abs(delta+change)<Math.abs(delta))
+-            moves.push({p,i,j,loss,cost:(x-i)**2+(y-j)**2})
+-        }
+-      }
+-    }
+-    moves.sort((a,b)=>a.loss-b.loss||a.cost-b.cost)
+-    for (let k=0;k<Math.min(4,moves.length);k++) {
+-      const {p,i,j}=moves[k],x=p.i,y=p.j
+-      p.i=i
+-      p.j=j
+-      if (!conflict()) return
+-      p.i=x
+-      p.j=y
+-    }
+-  }
+-  if (solve(0)) {
+-    if (!refine) balanceArea()
+-    return true
+-  }
++  if (solve(0)) return true
+   if (refine) {
+     // A final attempt can offset an off-grid intersection parallel to a
+     // grid line by one step. Never move source or fully aligned points.

@@ -1,0 +1,764 @@
+{
+  "node": "v24.24.0",
+  "policy": {
+    "preferredRefinements": 3,
+    "relativeAreaTolerance": 1e-7,
+    "areaScoring": "output"
+  },
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "batches": [
+    {
+      "blocks": [
+        [
+          65000000,
+          300
+        ],
+        [
+          68000000,
+          750
+        ],
+        [
+          74000000,
+          750
+        ],
+        [
+          80000000,
+          1000
+        ],
+        [
+          84000000,
+          1000
+        ],
+        [
+          90000000,
+          1000
+        ],
+        [
+          96000000,
+          1000
+        ]
+      ],
+      "labels": [
+        "offset"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          102000000,
+          1000
+        ]
+      ],
+      "labels": [
+        "tenths",
+        "offset",
+        "negative",
+        "far",
+        "extreme",
+        "farFine"
+      ]
+    },
+    {
+      "blocks": [
+        [
+          108000000,
+          250
+        ]
+      ],
+      "labels": [
+        "extreme",
+        "farFine"
+      ]
+    }
+  ],
+  "total": {
+    "tested": 147600,
+    "before": 14,
+    "after": 0,
+    "identical": 147586,
+    "checked": 14,
+    "previousFlags": 14,
+    "flags": 0,
+    "invalid": 0,
+    "offGrid": 0,
+    "resolved": 14,
+    "rings": 178,
+    "oldError": 755.4111200416253,
+    "newError": 2.3142940793536013,
+    "areaBetter": 14,
+    "areaWorse": 0,
+    "level7": 1,
+    "level8": 13
+  },
+  "frames": {
+    "offset": {
+      "tested": 81600,
+      "before": 0,
+      "after": 0,
+      "identical": 81600
+    },
+    "tenths": {
+      "tested": 12000,
+      "before": 0,
+      "after": 0,
+      "identical": 12000
+    },
+    "negative": {
+      "tested": 12000,
+      "before": 0,
+      "after": 0,
+      "identical": 12000
+    },
+    "far": {
+      "tested": 12000,
+      "before": 0,
+      "after": 0,
+      "identical": 12000
+    },
+    "extreme": {
+      "tested": 15000,
+      "before": 14,
+      "after": 0,
+      "identical": 14986,
+      "checked": 14,
+      "previousFlags": 14,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 14,
+      "rings": 178,
+      "oldError": 755.4111200416253,
+      "newError": 2.3142940793536013,
+      "areaBetter": 14,
+      "areaWorse": 0,
+      "level7": 1,
+      "level8": 13
+    },
+    "farFine": {
+      "tested": 15000,
+      "before": 0,
+      "after": 0,
+      "identical": 15000
+    }
+  },
+  "rows": {
+    "voids/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "pierce/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "windows/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "nested/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "weave/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "islands/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "restore/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "majority/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "cut/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "parity/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "five/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "six/offset": {
+      "tested": 6800,
+      "before": 0,
+      "after": 0,
+      "identical": 6800
+    },
+    "voids/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "voids/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "voids/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "voids/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "voids/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "pierce/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "pierce/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "pierce/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "pierce/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "pierce/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "windows/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "windows/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "windows/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "windows/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "windows/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "nested/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "nested/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "nested/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "nested/extreme": {
+      "tested": 1250,
+      "before": 5,
+      "after": 0,
+      "identical": 1245,
+      "checked": 5,
+      "previousFlags": 5,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 5,
+      "rings": 52,
+      "oldError": 227.7008378548635,
+      "newError": 0.7417222937947372,
+      "areaBetter": 5,
+      "areaWorse": 0,
+      "level7": 1,
+      "level8": 4
+    },
+    "nested/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "weave/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "weave/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "weave/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "weave/extreme": {
+      "tested": 1250,
+      "before": 9,
+      "after": 0,
+      "identical": 1241,
+      "checked": 9,
+      "previousFlags": 9,
+      "flags": 0,
+      "invalid": 0,
+      "offGrid": 0,
+      "resolved": 9,
+      "rings": 126,
+      "oldError": 527.7102821867618,
+      "newError": 1.5725717855588641,
+      "areaBetter": 9,
+      "areaWorse": 0,
+      "level8": 9
+    },
+    "weave/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "islands/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "islands/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "islands/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "islands/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "islands/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "restore/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "restore/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "restore/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "restore/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "restore/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "majority/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "majority/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "majority/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "majority/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "majority/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "cut/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "cut/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "cut/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "cut/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "cut/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "parity/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "parity/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "parity/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "parity/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "parity/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "five/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "five/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "five/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "five/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "five/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "six/tenths": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "six/negative": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "six/far": {
+      "tested": 1000,
+      "before": 0,
+      "after": 0,
+      "identical": 1000
+    },
+    "six/extreme": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    },
+    "six/farFine": {
+      "tested": 1250,
+      "before": 0,
+      "after": 0,
+      "identical": 1250
+    }
+  },
+  "cases": [
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 102300104,
+      "changed": true,
+      "depth": 8,
+      "previousError": 104.6050158332364,
+      "error": 0.1638027836306719,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 102300520,
+      "changed": true,
+      "depth": 8,
+      "previousError": 36.84564347361447,
+      "error": 0.08997361158253625,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 102301510,
+      "changed": true,
+      "depth": 8,
+      "previousError": 2.0977169277030043,
+      "error": 0.19770264608087018,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 102301646,
+      "changed": true,
+      "depth": 7,
+      "previousError": 59.28969828115078,
+      "error": 0.14140976296039298,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102400248,
+      "changed": true,
+      "depth": 8,
+      "previousError": 12.673923440914223,
+      "error": 0.09544051502234652,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102400906,
+      "changed": true,
+      "depth": 8,
+      "previousError": 67.87434456622225,
+      "error": 0.5294984790124317,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102400930,
+      "changed": true,
+      "depth": 8,
+      "previousError": 69.23737739836548,
+      "error": 0.08807489956046766,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102400948,
+      "changed": true,
+      "depth": 8,
+      "previousError": 14.331001848977508,
+      "error": 0.06235235829979047,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102401156,
+      "changed": true,
+      "depth": 8,
+      "previousError": 4.310853920527563,
+      "error": 0.1356409412108519,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102401272,
+      "changed": true,
+      "depth": 8,
+      "previousError": 49.703329310777235,
+      "error": 0.09795252883191097,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102401290,
+      "changed": true,
+      "depth": 8,
+      "previousError": 94.30077364088424,
+      "error": 0.1117548847330454,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 102401628,
+      "changed": true,
+      "depth": 8,
+      "previousError": 126.877911371925,
+      "error": 0.12109802868116049,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "nested",
+      "frame": "extreme",
+      "seed": 108300488,
+      "changed": true,
+      "depth": 8,
+      "previousError": 24.862763339158846,
+      "error": 0.14883348954026587,
+      "previousFlag": true,
+      "flag": false
+    },
+    {
+      "name": "weave",
+      "frame": "extreme",
+      "seed": 108400068,
+      "changed": true,
+      "depth": 8,
+      "previousError": 88.40076668816823,
+      "error": 0.330759150206859,
+      "previousFlag": true,
+      "flag": false
+    }
+  ]
+}

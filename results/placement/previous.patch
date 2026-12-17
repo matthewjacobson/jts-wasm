@@ -1,0 +1,137 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -199,7 +199,6 @@
+     const polys=groups.map(([shell,...inner])=>factory.createPolygonFlat(flat(shell),inner.map(flat)))
+     const result=polys.length===1?polys[0]:factory.createMultiPolygon(polys)
+     if (!rejected && result.isValid()) return result
+-    if (!rejected && extended) trial.invalid=true
+   }
+   const result=!(floating && collision()) && materialize()
+   if (extended && coarse && result && !coversBoundary(data.groups,groups,unit,sx,sy,trial.offset)) return
+@@ -400,7 +399,7 @@
+ 
+ // All uses of a shared vertex refer to one grid assignment. Limit each
+ // movement to one cell per axis. Orientation signs use exact integers.
+-function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,trial,phase=1,proof,fits=trial?.fits,turns=trial?.turns}={}) {
++function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,trial,phase=1,proof,fits=trial?.fits}={}) {
+   const edges=[],cycles=[]
+   const outside=(p,i,j)=>(fits && !fits(p,i,j)) ||
+     merged?.get(p)?.some(q=>Math.abs(q.u*factor-i)>1||Math.abs(q.v*factor-j)>1 || fits && !fits(q,i,j))
+@@ -502,24 +501,6 @@
+         }
+       }
+     }
+-    // At a shared node two individually simple rings can still cross.
+-    // Test whether the incoming and outgoing rays of one separate those
+-    // of the other. Collinear rays in the same direction already conflict.
+-    // Read the current loops since area corrections can insert supports.
+-    if (turns && cycles.length>1) {
+-      const seen=new Map()
+-      for (const {loop} of cycles) for (let k=0;k<loop.length;k++) {
+-        const p=loop[k],a=loop.at(k-1),b=loop[(k+1)%loop.length]
+-        const prior=seen.get(p)??[]
+-        for (const [c,d] of prior) {
+-          const between=q=>side(p,a,b)>0 ? side(p,a,q)>0 && side(p,q,b)>0 :
+-            side(p,a,q)>0 || side(p,q,b)>0
+-          if (between(c)!==between(d)) return [p,a,b,c,d]
+-        }
+-        prior.push([a,b])
+-        seen.set(p,prior)
+-      }
+-    }
+     if (bend) {
+       // The chord intersects the one-cell square around p iff the
+       // projections overlap on X, Y and the segment normal.
+@@ -857,19 +838,19 @@
+     }
+   }
+   const prefix=trial?.extend?{last:-1}:null
+-  if (projectCycles(groups,factor,originalCount,{fits,turns,refine:true,joint,merged,proof:prefix})) return true
++  if (projectCycles(groups,factor,originalCount,{fits,refine:true,joint,merged,proof:prefix})) return true
+   // Free junctions can use up the budget on a single ambiguous
+   // crossing. Retry with the previous nearest-cell pins and short tree.
+   if (merged) {
+     for (const p of merged.keys()) p.fixed=true
+-    if (projectCycles(groups,factor,originalCount,{fits,turns,refine:true,merged})) return true
++    if (projectCycles(groups,factor,originalCount,{fits,refine:true,merged})) return true
+     for (const p of merged.keys()) p.fixed=false
+   }
+   // Keep an intact copy for the corner retry if the protected search
+   // removes subdivisions from its input.
+   const corners=retry && !protect?copy(full):full
+-  if (full && !protect && (projectCycles(full,factor,originalCount,{fits,turns,refine:true,joint}) ||
+-      (retry && projectCycles(full,factor,originalCount,{fits,turns,joint,protect:true})))) {
++  if (full && !protect && (projectCycles(full,factor,originalCount,{fits,refine:true,joint}) ||
++      (retry && projectCycles(full,factor,originalCount,{fits,joint,protect:true})))) {
+     groups.splice(0,groups.length,...full)
+     return true
+   }
+@@ -885,7 +866,7 @@
+       const left=a.fixed,right=b.fixed
+       a.fixed=b.fixed=true
+       loop.splice(k,1)
+-      if (projectCycles(groups,factor,originalCount,{fits,turns,refine:true,joint,merged})) return true
++      if (projectCycles(groups,factor,originalCount,{fits,refine:true,joint,merged})) return true
+       loop.splice(k,0,p)
+       a.fixed=left
+       b.fixed=right
+@@ -921,7 +902,7 @@
+         })
+       }
+     }
+-    if (added && projectCycles(trial,factor,originalCount,{fits,turns,refine:true,joint,merged})) {
++    if (added && projectCycles(trial,factor,originalCount,{fits,refine:true,joint,merged})) {
+       groups.splice(0,groups.length,...trial)
+       return true
+     }
+@@ -942,7 +923,7 @@
+         }
+       }
+     }
+-    if (changed && projectCycles(trial,factor,originalCount,{fits,turns,refine:true,joint,corner:true})) {
++    if (changed && projectCycles(trial,factor,originalCount,{fits,refine:true,joint,corner:true})) {
+       groups.splice(0,groups.length,...trial)
+       return true
+     }
+@@ -972,7 +953,7 @@
+           // failure under a smaller budget. Charge its retry slot.
+           if (prefix && start+Math.min(k,(k+1)%loop.length)>prefix.last) continue
+           const b=loop[k]={u:p.u+t*dx,v:p.v+t*dy}
+-          if (projectCycles(groups,factor,originalCount,{fits,turns,refine:true,joint,merged,bend:{a,b,p}})) return true
++          if (projectCycles(groups,factor,originalCount,{fits,refine:true,joint,merged,bend:{a,b,p}})) return true
+           loop[k]=p
+         }
+       }
+--- a/overlay-sources.mjs
++++ b/overlay-sources.mjs
+@@ -51,14 +51,13 @@
+   function project(inputs,bits,adaptive) {
+     let result=smallRestore(api,inputs,x,y,grid,scale,bits,adaptive)
+     if (adaptive?.retry) {
+-      let best=Infinity,gridBest=Infinity,invalid
++      let best=Infinity,gridBest=Infinity
+       const wider=[],range=[]
+-      function attempt(k,extend,extended=false,turns=false) {
++      function attempt(k,extend,extended=false) {
+         const next=scale<0?scale/2**k:scale*2**k
+         if (!next || !Number.isFinite(next) || !Number.isFinite(1/next)) return
+-        const model=new PrecisionModel(next),trial={factor:2**k,extend,extended,turns,plan:adaptive.plan,output:adaptive.output}
++        const model=new PrecisionModel(next),trial={factor:2**k,extend,extended,plan:adaptive.plan,output:adaptive.output}
+         const candidate=smallRestore(api,inputs,x,y,model,next,bits,trial)
+-        if (trial.invalid && !turns) (invalid??=[]).push([k,extend,extended])
+         if (trial.range) range[k]=trial.range
+         if (trial.wider) wider[k]=trial.wider
+         if (candidate && trial.gridLoss<gridBest) gridBest=trial.gridLoss
+@@ -121,12 +120,6 @@
+             if (range[k]===band && wider[k]) attempt(k,wider[k],pass)
+         }
+       }
+-      // Reopen only failed materializations, after every existing
+-      // recovery has failed. The original depth limit still applies.
+-      if (invalid && best===Infinity) for (const args of invalid) {
+-        attempt(...args,true)
+-        if (best<Infinity) break
+-      }
+     }
+     return result
+   }

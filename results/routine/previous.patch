@@ -1,0 +1,272 @@
+--- a/tools/overlay-sources.mjs
++++ b/tools/overlay-sources.mjs
+@@ -7,11 +7,6 @@
+     throw TypeError('Expected a finite nonzero precisionScale')
+   const {Polygon, MultiPolygon, PrecisionModel} = api.jts.geom
+   const grid = scale === undefined ? null : new PrecisionModel(scale)
+-  // Exact integer multiples on a binary grid need no scalar Wasm calls.
+-  const factor=scale<0?1/(-scale):scale
+-  const binary=grid && factor>0 && Number.isFinite(factor) && (scale>0 || 1/factor===-scale) &&
+-    2**Math.floor(Math.log2(factor))===factor
+-  const offGrid=v=>!(binary && Number.isSafeInteger(v*factor) && v*factor/factor===v) && grid.makePrecise(v)!==v
+   const sources = Array.from(inputs, g => {
+     if (!(g instanceof Polygon || g instanceof MultiPolygon))
+       throw TypeError('Expected a Polygon or MultiPolygon from this engine')
+@@ -20,7 +15,7 @@
+     if (g.getSRID() !== inputs[0].getSRID()) throw RangeError('Expected a common SRID')
+     // Apply any explicit grid once, including for expressions which reduce
+     // to an uncut source. Preserve on-grid vertices and ring ordering.
+-    return grid && xy.some(offGrid)
++    return grid && xy.some(x => grid.makePrecise(x) !== x)
+       ? api.robustOverlay(g,g,'union',scale) : g.copy()
+   })
+   const empty = sources[0].getFactory().createPolygon()
+--- a/tools/grid-repair.mjs
++++ b/tools/grid-repair.mjs
+@@ -22,15 +22,12 @@
+     if (Number.isFinite(other) && fraction>0 && fraction<1) return {other,cost:1-2*fraction}
+   }
+ 
+-  // On a valid projection the original rings are only needed if
+-  // a candidate contact survives the bounding and orientation tests.
+   const rings = []
+   for (let i=0;i<rounded.getNumGeometries();i++) {
+-    const b = rounded.getGeometryN(i)
++    const a = fine.getGeometryN(i), b = rounded.getGeometryN(i)
+     for (let j=-1;j<b.getNumInteriorRing();j++) {
+       const get = g=>j<0 ? g.getExteriorRing() : g.getInteriorRingN(j)
+-      let original
+-      rings.push([get(b),()=>original??=get(fine.getGeometryN(i))])
++      rings.push([get(b),get(a)])
+     }
+   }
+   const ccw = ring=>api.jts.algorithm.Orientation.isCCW(ring.getCoordinateSequence())
+@@ -43,10 +40,6 @@
+     const px=a[k],py=a[k+1],u=b[j-2],v=b[j-1],w=b[j],z=b[j+1]
+     if (px<Math.min(u,w)||px>Math.max(u,w)||py<Math.min(v,z)||py>Math.max(v,z)) return false
+     if ((px===u&&py===v)||(px===w&&py===z)) return true
+-    // Reject a clear nonzero determinant before crossing into Wasm.
+-    // Near cancellation, underflow and non-finite products go to JTS.
+-    const l=(w-u)*(py-v),r=(z-v)*(px-u),sum=Math.abs(l)+Math.abs(r)
+-    if (sum>=1e-290 && Math.abs(l-r)>8*Number.EPSILON*sum) return false
+     return orient(new Coordinate(u,v),new Coordinate(w,z),new Coordinate(px,py))===0
+   }
+   function collision() {
+@@ -73,7 +66,7 @@
+         let hit
+         for (let j=2;j<b.r.length;j+=2) {
+           if (!onSegment(a.r,i,b.r,j)) continue
+-          const s=a.s??=a.original().toFloat64Array(),t=b.s??=b.original().toFloat64Array()
++          const s=a.s??=a.original.toFloat64Array(),t=b.s??=b.original.toFloat64Array()
+           hit??={px:a.r[i],py:a.r[i+1],a:a.ring,b:b.ring,i,j}
+           // Consecutive vertices may collapse to one grid point. Check
+           // every incident fine edge before classifying the contact.
+@@ -111,7 +104,7 @@
+       if (hit && hit.a!==ring && hit.b!==ring) continue
+       const r = ring.toFloat64Array()
+       if (!flipped && !hit && type!==5 && !r.some((v,k)=>k%2===0 && v===px && r[k+1]===py)) continue
+-      const s = original().toFloat64Array(), seq = ring.getCoordinateSequence()
++      const s = original.toFloat64Array(), seq = ring.getCoordinateSequence()
+       if (r.length!==s.length) return false
+       // A ring can double back over a fixed vertex when an adjacent
+       // off-grid endpoint rounds onto the same line. Include the endpoints
+@@ -177,7 +170,7 @@
+       rounded.geometryChanged()
+       const next=validate()
+       if (!next) {
+-        const reversed=rings.find(([r,s])=>ccw(r)!==ccw(s()))
++        const reversed=rings.find(([r,s])=>ccw(r)!==ccw(s))
+         if (reversed) {
+           // A separate narrow ring can invert while still passing JTS
+           // validity. Give that ring its own search within the same budget.
+--- a/tools/contact-nodes.mjs
++++ b/tools/contact-nodes.mjs
+@@ -119,25 +119,6 @@
+   const [a,b,c]=segments
+   let work=1e6-a.length*(b.length+c.length)
+   if (work<0) return
+-  // Consecutive segments tend to be close. Skip whole blocks while
+-  // preserving segment order, including endpoint and collinear ties.
+-  function blocks(edges,source) {
+-    const groups=[]
+-    for (let k=0;k<edges.length;k+=8) {
+-      const end=Math.min(k+8,edges.length)
+-      let left=Infinity,right=-Infinity,bottom=Infinity,top=-Infinity
+-      for (let j=k;j<end;j++) {
+-        const f=edges[j]
+-        left=Math.min(left,f.left)
+-        right=Math.max(right,f.right)
+-        bottom=Math.min(bottom,f.bottom)
+-        top=Math.max(top,f.top)
+-      }
+-      groups.push({source,edges,k,end,left,right,bottom,top})
+-    }
+-    return groups
+-  }
+-  const index=blocks(b,1).concat(blocks(c,2))
+   const tips=[]
+   let changed=false,constructed=false
+   function add(s,x,y) {
+@@ -158,73 +139,68 @@
+   }
+   for (const e of a) {
+     const cuts=[],overlaps=[]
+-    for (const block of index) {
+-      if (block.left>e.right||block.right<e.left||block.top<e.bottom||block.bottom>e.top) continue
+-      const i=block.source
+-      for (let j=block.k;j<block.end;j++) {
+-        const f=block.edges[j]
+-        if (f.left>e.right||f.right<e.left||f.top<e.bottom||f.bottom>e.top) continue
+-        const u=f.x-e.x,v=f.y-e.y
+-        let den=e.dx*f.dy-e.dy*f.dx
+-        let n=u*f.dy-v*f.dx,m=u*e.dy-v*e.dx
+-        if (!den) {
+-          if (n) continue
+-          overlaps.push(f)
+-          align(e,f)
+-          align(f,e)
+-          continue
+-        }
+-        if (den<0) {den=-den;n=-n;m=-m}
+-        if (n<0||n>den||m<0||m>den) continue
+-        const x=e.x*den+n*e.dx,y=e.y*den+n*e.dy
+-        if (n===0||n===den) add(f,x/den,y/den)
+-        else if (m===0||m===den) add(e,x/den,y/den)
+-        // A shallow crossing amplifies a small slope change in a cut
+-        // edge by 1/sin(theta). Keep the original crossing when the
+-        // amplification exceeds eight and B - C may shorten this edge.
+-        else if (64*den*den < (e.dx*e.dx+e.dy*e.dy)*(f.dx*f.dx+f.dy*f.dy)) {
+-          const other=i===1?c:b
+-          if ((work-=other.length)<0) return
+-          let shortened=false
+-          for (const s of other) {
+-            if (s.left>f.right||s.right<f.left||s.top<f.bottom||s.bottom>f.top) continue
+-            const d=f.dx*s.dy-f.dy*s.dx
+-            if (!d) continue
+-            const u=s.x-f.x,v=s.y-f.y
+-            const t=(u*s.dy-v*s.dx)/d,h=(u*f.dy-v*f.dx)/d
+-            if (t<=0||t>=1||h<=0||h>=1) continue
+-            shortened=true
+-            // Splitting f can itself perturb a shallow B/C crossing.
+-            // Construct that crossing from its original endpoints too.
+-            if (64*d*d < (s.dx*s.dx+s.dy*s.dy)*(f.dx*f.dx+f.dy*f.dy)) {
+-              const n=u*s.dy-v*s.dx
+-              const px=(f.x*d+n*f.dx)/d,py=(f.y*d+n*f.dy)/d
+-              add(f,px,py)
+-              add(s,px,py)
+-            }
++    for (let i=1;i<=2;i++) for (const f of segments[i]) {
++      if (f.left>e.right||f.right<e.left||f.top<e.bottom||f.bottom>e.top) continue
++      const u=f.x-e.x,v=f.y-e.y
++      let den=e.dx*f.dy-e.dy*f.dx
++      let n=u*f.dy-v*f.dx,m=u*e.dy-v*e.dx
++      if (!den) {
++        if (n) continue
++        overlaps.push(f)
++        align(e,f)
++        align(f,e)
++        continue
++      }
++      if (den<0) {den=-den;n=-n;m=-m}
++      if (n<0||n>den||m<0||m>den) continue
++      const x=e.x*den+n*e.dx,y=e.y*den+n*e.dy
++      if (n===0||n===den) add(f,x/den,y/den)
++      else if (m===0||m===den) add(e,x/den,y/den)
++      // A shallow crossing amplifies a small slope change in a cut
++      // edge by 1/sin(theta). Keep the original crossing when the
++      // amplification exceeds eight and B - C may shorten this edge.
++      else if (64*den*den < (e.dx*e.dx+e.dy*e.dy)*(f.dx*f.dx+f.dy*f.dy)) {
++        const other=i===1?c:b
++        if ((work-=other.length)<0) return
++        let shortened=false
++        for (const s of other) {
++          if (s.left>f.right||s.right<f.left||s.top<f.bottom||s.bottom>f.top) continue
++          const d=f.dx*s.dy-f.dy*s.dx
++          if (!d) continue
++          const u=s.x-f.x,v=s.y-f.y
++          const t=(u*s.dy-v*s.dx)/d,h=(u*f.dy-v*f.dx)/d
++          if (t<=0||t>=1||h<=0||h>=1) continue
++          shortened=true
++          // Splitting f can itself perturb a shallow B/C crossing.
++          // Construct that crossing from its original endpoints too.
++          if (64*d*d < (s.dx*s.dx+s.dy*s.dy)*(f.dx*f.dx+f.dy*f.dy)) {
++            const n=u*s.dy-v*s.dx
++            const px=(f.x*d+n*f.dx)/d,py=(f.y*d+n*f.dy)/d
++            add(f,px,py)
++            add(s,px,py)
+           }
+-          if (shortened) {
+-            add(e,x/den,y/den)
+-            add(f,x/den,y/den)
++        }
++        if (shortened) {
++          add(e,x/den,y/den)
++          add(f,x/den,y/den)
++        }
++      }
++      // If B or C cuts both sides of an A corner, losing both crossings
++      // can drop an entire island. Half-cell ties after conversion to
++      // double are vulnerable to double rounding in the snap pass.
++      if (n>0 && n<den && m>0 && m<den) {
++        const rx=x/den*2**38,ry=y/den*2**38
++        if (rx-Math.floor(rx)===0.5 || ry-Math.floor(ry)===0.5) {
++          const prev=f.previous
++          if (prev && prev.ring===e.ring && prev.k===e.k-2) tips.push([e.x*unit,e.y*unit])
++          if (e.k===2) f.first=e.ring
++          if (e.k===e.ring.xy.length-2 && f.first===e.ring) {
++            tips.push([(e.x+e.dx)*unit,(e.y+e.dy)*unit])
+           }
+-        }
+-        // If B or C cuts both sides of an A corner, losing both crossings
+-        // can drop an entire island. Half-cell ties after conversion to
+-        // double are vulnerable to double rounding in the snap pass.
+-        if (n>0 && n<den && m>0 && m<den) {
+-          const rx=x/den*2**38,ry=y/den*2**38
+-          if (rx-Math.floor(rx)===0.5 || ry-Math.floor(ry)===0.5) {
+-            const prev=f.previous
+-            if (prev && prev.ring===e.ring && prev.k===e.k-2) tips.push([e.x*unit,e.y*unit])
+-            if (e.k===2) f.first=e.ring
+-            if (e.k===e.ring.xy.length-2 && f.first===e.ring) {
+-              tips.push([(e.x+e.dx)*unit,(e.y+e.dy)*unit])
+-            }
+-            f.previous=e
+-          }
+-        }
+-        cuts.push({f,n,den,x,y,i})
+-      }
++          f.previous=e
++        }
++      }
++      cuts.push({f,n,den,x,y,i})
+     }
+     if ((work-=cuts.length*(cuts.length+overlaps.length))<0) return
+     for (let k=0;k<cuts.length;k++) {
+@@ -247,26 +223,14 @@
+   }
+   // Every original A vertex outside B or inside C is in the closure
+   // of A - (B - C). A retry has to recover all such missing vertices.
+-  // Ray crossings on the original integer lattice. The same 33-bit
+-  // bound as in noding keeps the determinant exact, even at vertices.
+-  function locate(edges,x,y) {
+-    let side=-1
+-    for (const f of edges) {
+-      if (y<f.bottom||y>f.top||x>f.right) continue
+-      const turn=f.dx*(y-f.y)-f.dy*(x-f.x)
+-      if (!turn && x>=f.left) return 0
+-      if (y<f.top && (turn>0)===(f.dy>0)) side=-side
+-    }
+-    return side
+-  }
+   function checkTips(fine) {
+     const xy=fine.toFloat64Array()
+     for (const [x,y] of tips) {
+       let found=false
+       for (let i=0;i<xy.length;i+=2) if (xy[i]===x && xy[i+1]===y) { found=true; break }
+-      if (found || (locate(b,x/unit,y/unit)>=0 && locate(c,x/unit,y/unit)<=0)) continue
++      if (found) continue
+       const p=inputs[0].getFactory().createPoint(new api.jts.geom.Coordinate(x,y))
+-      if (!fine.covers(p)) return false
++      if ((inputs[1].disjoint(p) || inputs[2].contains(p)) && !fine.covers(p)) return false
+     }
+     return true
+   }

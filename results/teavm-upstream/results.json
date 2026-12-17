@@ -1,0 +1,43 @@
+{
+  "commit": "630bd7c60a09084fe62d6dc27bc9ba491632e481",
+  "version": "0.18.0-SNAPSHOT",
+  "jdk": "25",
+  "gradle": "9.7.1",
+  "os": "macOS 26.6.2 arm64",
+  "chrome": "159.0.8154.59",
+  "jts": "1.20.0",
+  "classlibModified": false,
+  "localClonePlugin": false,
+  "optimized": false,
+  "minified": false,
+  "checkstyle": {
+    "classlib:checkstyleMain": "pass",
+    "tests:checkstyleTest": "pass"
+  },
+  "tests": {
+    "jvm": {
+      "clonePreservesSubclass": "pass",
+      "plainArrayList": "pass",
+      "subclassWithCast": "pass",
+      "coordinateList": "pass"
+    },
+    "js": {
+      "clonePreservesSubclass": "instanceof returned false",
+      "plainArrayList": "pass",
+      "subclassWithCast": "ClassCastException",
+      "coordinateList": "ClassCastException"
+    },
+    "wasm-gc": {
+      "clonePreservesSubclass": "instanceof returned false",
+      "plainArrayList": "pass",
+      "subclassWithCast": "ClassCastException",
+      "coordinateList": "ClassCastException"
+    },
+    "c": {
+      "clonePreservesSubclass": "instanceof returned false",
+      "plainArrayList": "pass",
+      "subclassWithCast": "ClassCastException",
+      "coordinateList": "ClassCastException"
+    }
+  }
+}

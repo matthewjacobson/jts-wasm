@@ -1,0 +1,436 @@
+{
+  "calibration": {
+    "count": 192,
+    "numeric": 1.3295824274978751,
+    "measured": 2.612661841801909,
+    "summary": {
+      "0.0001/0": {
+        "probes": 0,
+        "within": 144,
+        "area": 22.121370724605818,
+        "matched": 29,
+        "levels": 1527
+      },
+      "0.0001/1": {
+        "probes": 41,
+        "within": 176,
+        "area": 15.721778956797898,
+        "matched": 44,
+        "levels": 1623
+      },
+      "0.0001/2": {
+        "probes": 49,
+        "within": 182,
+        "area": 15.477088014701685,
+        "matched": 49,
+        "levels": 1622
+      },
+      "0.0001/3": {
+        "probes": 50,
+        "within": 183,
+        "area": 15.408384840110621,
+        "matched": 50,
+        "levels": 1620
+      },
+      "0.0001/7": {
+        "probes": 50,
+        "within": 183,
+        "area": 15.408384840110621,
+        "matched": 50,
+        "levels": 1620
+      },
+      "0.00001/0": {
+        "probes": 0,
+        "within": 102,
+        "area": 22.121370724605818,
+        "matched": 29,
+        "levels": 1527
+      },
+      "0.00001/1": {
+        "probes": 71,
+        "within": 124,
+        "area": 13.096683075305073,
+        "matched": 57,
+        "levels": 1673
+      },
+      "0.00001/2": {
+        "probes": 117,
+        "within": 134,
+        "area": 12.636494828122686,
+        "matched": 77,
+        "levels": 1666
+      },
+      "0.00001/3": {
+        "probes": 130,
+        "within": 136,
+        "area": 12.55665989007337,
+        "matched": 79,
+        "levels": 1661
+      },
+      "0.00001/7": {
+        "probes": 133,
+        "within": 136,
+        "area": 12.55665989007337,
+        "matched": 79,
+        "levels": 1661
+      },
+      "0.000001/0": {
+        "probes": 0,
+        "within": 55,
+        "area": 22.121370724605818,
+        "matched": 29,
+        "levels": 1527
+      },
+      "0.000001/1": {
+        "probes": 109,
+        "within": 90,
+        "area": 4.6897951495087185,
+        "matched": 73,
+        "levels": 1767
+      },
+      "0.000001/2": {
+        "probes": 174,
+        "within": 95,
+        "area": 4.112476356041888,
+        "matched": 99,
+        "levels": 1758
+      },
+      "0.000001/3": {
+        "probes": 197,
+        "within": 96,
+        "area": 3.9664959979181096,
+        "matched": 102,
+        "levels": 1751
+      },
+      "0.000001/7": {
+        "probes": 206,
+        "within": 96,
+        "area": 3.9654584002618596,
+        "matched": 103,
+        "levels": 1752
+      },
+      "1e-7/0": {
+        "probes": 0,
+        "within": 13,
+        "area": 22.121370724605818,
+        "matched": 29,
+        "levels": 1527
+      },
+      "1e-7/1": {
+        "probes": 146,
+        "within": 45,
+        "area": 3.4724452018165888,
+        "matched": 90,
+        "levels": 1835
+      },
+      "1e-7/2": {
+        "probes": 250,
+        "within": 53,
+        "area": 2.612661841971138,
+        "matched": 124,
+        "levels": 1818
+      },
+      "1e-7/3": {
+        "probes": 294,
+        "within": 58,
+        "area": 2.4001398916934056,
+        "matched": 135,
+        "levels": 1801
+      },
+      "1e-7/7": {
+        "probes": 310,
+        "within": 59,
+        "area": 2.361995780060105,
+        "matched": 137,
+        "levels": 1799
+      },
+      "1e-8/0": {
+        "probes": 0,
+        "within": 2,
+        "area": 22.121370724605818,
+        "matched": 29,
+        "levels": 1527
+      },
+      "1e-8/1": {
+        "probes": 153,
+        "within": 19,
+        "area": 3.458432977106275,
+        "matched": 94,
+        "levels": 1843
+      },
+      "1e-8/2": {
+        "probes": 277,
+        "within": 24,
+        "area": 2.584008698997357,
+        "matched": 132,
+        "levels": 1823
+      },
+      "1e-8/3": {
+        "probes": 333,
+        "within": 27,
+        "area": 2.3649388208631796,
+        "matched": 144,
+        "levels": 1804
+      },
+      "1e-8/7": {
+        "probes": 359,
+        "within": 27,
+        "area": 2.326794709229879,
+        "matched": 146,
+        "levels": 1802
+      },
+      "0/0": {
+        "probes": 0,
+        "within": 0,
+        "area": 22.121370724605818,
+        "matched": 29,
+        "levels": 1527
+      },
+      "0/1": {
+        "probes": 155,
+        "within": 0,
+        "area": 3.458194947936425,
+        "matched": 96,
+        "levels": 1850
+      },
+      "0/2": {
+        "probes": 298,
+        "within": 0,
+        "area": 2.583770669827507,
+        "matched": 134,
+        "levels": 1830
+      },
+      "0/3": {
+        "probes": 362,
+        "within": 0,
+        "area": 2.3647007916933296,
+        "matched": 146,
+        "levels": 1811
+      },
+      "0/7": {
+        "probes": 393,
+        "within": 0,
+        "area": 2.326556680060029,
+        "matched": 148,
+        "levels": 1809
+      }
+    }
+  },
+  "blind": {
+    "count": 187,
+    "numeric": 1.645509087211565,
+    "measured": 2.8865425242144056,
+    "summary": {
+      "0.0001/0": {
+        "probes": 0,
+        "within": 131,
+        "area": 23.591004307762496,
+        "matched": 32,
+        "levels": 1479
+      },
+      "0.0001/1": {
+        "probes": 52,
+        "within": 174,
+        "area": 14.127213070482014,
+        "matched": 51,
+        "levels": 1614
+      },
+      "0.0001/2": {
+        "probes": 61,
+        "within": 180,
+        "area": 13.8340182731759,
+        "matched": 55,
+        "levels": 1608
+      },
+      "0.0001/3": {
+        "probes": 62,
+        "within": 180,
+        "area": 13.8340182731759,
+        "matched": 55,
+        "levels": 1608
+      },
+      "0.0001/7": {
+        "probes": 63,
+        "within": 180,
+        "area": 13.8340182731759,
+        "matched": 55,
+        "levels": 1608
+      },
+      "0.00001/0": {
+        "probes": 0,
+        "within": 80,
+        "area": 23.591004307762496,
+        "matched": 32,
+        "levels": 1479
+      },
+      "0.00001/1": {
+        "probes": 90,
+        "within": 108,
+        "area": 8.499563160482978,
+        "matched": 68,
+        "levels": 1693
+      },
+      "0.00001/2": {
+        "probes": 149,
+        "within": 126,
+        "area": 7.960543714983203,
+        "matched": 89,
+        "levels": 1670
+      },
+      "0.00001/3": {
+        "probes": 171,
+        "within": 132,
+        "area": 7.907464486842002,
+        "matched": 94,
+        "levels": 1666
+      },
+      "0.00001/7": {
+        "probes": 176,
+        "within": 132,
+        "area": 7.907464486842002,
+        "matched": 94,
+        "levels": 1666
+      },
+      "0.000001/0": {
+        "probes": 0,
+        "within": 46,
+        "area": 23.591004307762496,
+        "matched": 32,
+        "levels": 1479
+      },
+      "0.000001/1": {
+        "probes": 120,
+        "within": 80,
+        "area": 4.248656294119032,
+        "matched": 74,
+        "levels": 1749
+      },
+      "0.000001/2": {
+        "probes": 198,
+        "within": 86,
+        "area": 3.490880021857436,
+        "matched": 100,
+        "levels": 1723
+      },
+      "0.000001/3": {
+        "probes": 231,
+        "within": 86,
+        "area": 3.4378007937162356,
+        "matched": 105,
+        "levels": 1719
+      },
+      "0.000001/7": {
+        "probes": 239,
+        "within": 86,
+        "area": 3.4375871706693606,
+        "matched": 106,
+        "levels": 1718
+      },
+      "1e-7/0": {
+        "probes": 0,
+        "within": 20,
+        "area": 23.591004307762496,
+        "matched": 32,
+        "levels": 1479
+      },
+      "1e-7/1": {
+        "probes": 137,
+        "within": 36,
+        "area": 3.8934976563464843,
+        "matched": 80,
+        "levels": 1783
+      },
+      "1e-7/2": {
+        "probes": 250,
+        "within": 38,
+        "area": 2.8865425243595273,
+        "matched": 111,
+        "levels": 1749
+      },
+      "1e-7/3": {
+        "probes": 298,
+        "within": 41,
+        "area": 2.71125768757753,
+        "matched": 118,
+        "levels": 1737
+      },
+      "1e-7/7": {
+        "probes": 316,
+        "within": 42,
+        "area": 2.6418044153656988,
+        "matched": 122,
+        "levels": 1732
+      },
+      "1e-8/0": {
+        "probes": 0,
+        "within": 5,
+        "area": 23.591004307762496,
+        "matched": 32,
+        "levels": 1479
+      },
+      "1e-8/1": {
+        "probes": 150,
+        "within": 9,
+        "area": 3.879157475151773,
+        "matched": 83,
+        "levels": 1796
+      },
+      "1e-8/2": {
+        "probes": 288,
+        "within": 13,
+        "area": 2.848876702922269,
+        "matched": 121,
+        "levels": 1759
+      },
+      "1e-8/3": {
+        "probes": 347,
+        "within": 13,
+        "area": 2.6703212400721563,
+        "matched": 129,
+        "levels": 1747
+      },
+      "1e-8/7": {
+        "probes": 371,
+        "within": 13,
+        "area": 2.596526842372044,
+        "matched": 134,
+        "levels": 1741
+      },
+      "0/0": {
+        "probes": 0,
+        "within": 0,
+        "area": 23.591004307762496,
+        "matched": 32,
+        "levels": 1479
+      },
+      "0/1": {
+        "probes": 152,
+        "within": 0,
+        "area": 3.879157475151773,
+        "matched": 83,
+        "levels": 1796
+      },
+      "0/2": {
+        "probes": 296,
+        "within": 0,
+        "area": 2.848876702922269,
+        "matched": 121,
+        "levels": 1759
+      },
+      "0/3": {
+        "probes": 361,
+        "within": 0,
+        "area": 2.6703212400721563,
+        "matched": 129,
+        "levels": 1747
+      },
+      "0/7": {
+        "probes": 391,
+        "within": 0,
+        "area": 2.596526842372044,
+        "matched": 134,
+        "levels": 1741
+      }
+    }
+  }
+}

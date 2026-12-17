@@ -1,0 +1,35 @@
+{
+  "version": "0.12.2",
+  "wasmSHA256": "7dd1432cafe38000e1308da0016d96fb29da38a35e3c601c243d7582b94998fe",
+  "reference": "stock",
+  "referenceSHA256": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "node": "v24.24.0",
+  "seed": 712380,
+  "trials": 500,
+  "families": {
+    "simplifyTies": {
+      "parity": {
+        "shape": 579,
+        "exact": 421
+      },
+      "jvmPermutation": {
+        "shape": 436,
+        "order": 64
+      },
+      "wasmPermutation": {
+        "shape": 420,
+        "order": 80
+      },
+      "jvmRepeat": {
+        "shape": 566,
+        "exact": 434
+      },
+      "wasmRepeat": {
+        "exact": 1000
+      },
+      "issues": {}
+    }
+  },
+  "failures": 0
+}

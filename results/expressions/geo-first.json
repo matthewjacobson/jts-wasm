@@ -1,0 +1,414 @@
+{
+  "start": 34000000,
+  "count": 1000,
+  "workers": 6,
+  "node": "v24.24.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "total": {
+    "tested": 6000,
+    "direct": 5894,
+    "changed": 5912,
+    "priorFlags": 1239,
+    "flagged": 40,
+    "newFlags": 0,
+    "priorErrors": 94,
+    "errors": 18,
+    "priorCounts": 404,
+    "counts": 10,
+    "invalid": 0,
+    "contacts": 8,
+    "distance": 22,
+    "offGrid": 0,
+    "paired": 5906,
+    "priorArea": 0.002042274271513378,
+    "area": 0.002036565983715377
+  },
+  "results": {
+    "restore": {
+      "geographic": {
+        "tested": 1000,
+        "direct": 986,
+        "changed": 986,
+        "priorFlags": 0,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1000,
+        "priorArea": 0.00033247934698010795,
+        "area": 0.00045620697346748784
+      }
+    },
+    "majority": {
+      "geographic": {
+        "tested": 1000,
+        "direct": 985,
+        "changed": 989,
+        "priorFlags": 6,
+        "flagged": 4,
+        "newFlags": 0,
+        "priorErrors": 4,
+        "errors": 4,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 996,
+        "priorArea": 0.00036844498299615225,
+        "area": 0.0003407395361136878
+      }
+    },
+    "cut": {
+      "geographic": {
+        "tested": 1000,
+        "direct": 984,
+        "changed": 984,
+        "priorFlags": 882,
+        "flagged": 15,
+        "newFlags": 0,
+        "priorErrors": 23,
+        "errors": 0,
+        "priorCounts": 374,
+        "counts": 9,
+        "invalid": 0,
+        "contacts": 8,
+        "distance": 15,
+        "offGrid": 0,
+        "paired": 977,
+        "priorArea": 0.00038817986751382705,
+        "area": 0.0003541078458511038
+      }
+    },
+    "parity": {
+      "geographic": {
+        "tested": 1000,
+        "direct": 977,
+        "changed": 985,
+        "priorFlags": 326,
+        "flagged": 13,
+        "newFlags": 0,
+        "priorErrors": 57,
+        "errors": 8,
+        "priorCounts": 29,
+        "counts": 1,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 5,
+        "offGrid": 0,
+        "paired": 943,
+        "priorArea": 0.0005774787520174129,
+        "area": 0.0005161148126973103
+      }
+    },
+    "five": {
+      "geographic": {
+        "tested": 1000,
+        "direct": 1000,
+        "changed": 1000,
+        "priorFlags": 0,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 1000,
+        "priorArea": 9.522409527562559e-10,
+        "area": 9.522409527562559e-10
+      }
+    },
+    "six": {
+      "geographic": {
+        "tested": 1000,
+        "direct": 962,
+        "changed": 968,
+        "priorFlags": 25,
+        "flagged": 8,
+        "newFlags": 0,
+        "priorErrors": 10,
+        "errors": 6,
+        "priorCounts": 1,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 2,
+        "offGrid": 0,
+        "paired": 990,
+        "priorArea": 0.000375690369764925,
+        "area": 0.00036939586334483465
+      }
+    }
+  },
+  "remaining": [
+    {
+      "name": "majority",
+      "frame": "geographic",
+      "seed": 34101216,
+      "expected": [
+        4
+      ],
+      "before": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "after": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "calls": 1
+    },
+    {
+      "name": "majority",
+      "frame": "geographic",
+      "seed": 34101456,
+      "expected": [
+        4
+      ],
+      "before": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "after": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "calls": 4
+    },
+    {
+      "name": "majority",
+      "frame": "geographic",
+      "seed": 34101744,
+      "expected": [
+        1
+      ],
+      "before": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "after": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "calls": 1
+    },
+    {
+      "name": "majority",
+      "frame": "geographic",
+      "seed": 34101832,
+      "expected": [
+        3
+      ],
+      "before": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "after": {
+        "error": "Error: Robust overlay rejected: result failed world-coordinate checks"
+      },
+      "calls": 4
+    },
+    {
+      "name": "cut",
+      "frame": "geographic",
+      "seed": 34200072,
+      "expected": [
+        0,
+        1
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          1
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          1
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "calls": 5
+    },
+    {
+      "name": "cut",
+      "frame": "geographic",
+      "seed": 34200322,
+      "expected": [
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 0,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 0,
+        "offGrid": false
+      },
+      "calls": 5
+    },
+    {
+      "name": "cut",
+      "frame": "geographic",
+      "seed": 34200496,
+      "expected": [
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 0,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0
+        ],
+        "counts": false,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 0,
+        "offGrid": false
+      },
+      "calls": 5
+    },
+    {
+      "name": "cut",
+      "frame": "geographic",
+      "seed": 34200524,
+      "expected": [
+        1
+      ],
+      "before": {
+        "holes": [
+          0,
+          1
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 8,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          1
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 8,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "calls": 5
+    },
+    {
+      "name": "cut",
+      "frame": "geographic",
+      "seed": 34200552,
+      "expected": [
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 4,
+        "contacts": 1,
+        "offGrid": false
+      },
+      "calls": 5
+    },
+    {
+      "name": "cut",
+      "frame": "geographic",
+      "seed": 34200912,
+      "expected": [
+        1
+      ],
+      "before": {
+        "holes": [
+          0,
+          1
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 2,
+        "contacts": 0,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          1
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 2,
+        "contacts": 0,
+        "offGrid": false
+      },
+      "calls": 5
+    }
+  ]
+}

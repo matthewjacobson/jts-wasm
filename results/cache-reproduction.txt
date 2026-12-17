@@ -1,0 +1,40 @@
+index limit 352
+index Create polygon 0 5130000 92
+index Create polygon 1 5130000 174
+2026-12-15T21:40:27.595Z pw:browser [pid=96872][err] [1215/164027.593036:ERROR:third_party/blink/renderer/bindings/core/v8/v8_initializer.cc:969] V8 javascript OOM (Reached heap limit).
+index Error: page.evaluate: Target crashed
+fixed limit 352
+fixed Create polygon 0 5130000 45
+fixed Create polygon 1 5130000 40
+fixed Create polygon 2 5130000 38
+fixed Create polygon 3 5130000 118
+fixed Create polygon 4 5130000 200
+fixed Create polygon 5 5130000 77
+fixed Create polygon 6 5130000 72
+fixed Create polygon 7 5130000 69
+fixed Create polygon 8 5130000 64
+fixed Create polygon 9 5130000 58
+fixed ms 524.4000000953674
+fixed WKB read 0 5130000 91
+fixed WKB read 1 5130000 88
+fixed WKB read 2 5130000 85
+fixed WKB read 3 5130000 83
+fixed WKB read 4 5130000 82
+fixed WKB read 5 5130000 82
+fixed WKB read 6 5130000 83
+fixed WKB read 7 5130000 84
+fixed WKB read 8 5130000 84
+fixed WKB read 9 5130000 84
+fixed ms 920.5
+fixed Export XY 0 10260000 34
+fixed Export XY 1 10260000 71
+fixed Export XY 2 10260000 47
+fixed Export XY 3 10260000 22
+fixed Export XY 4 10260000 60
+fixed Export XY 5 10260000 35
+fixed Export XY 6 10260000 40
+fixed Export XY 7 10260000 48
+fixed Export XY 8 10260000 23
+fixed Export XY 9 10260000 61
+fixed ms 571.6999998092651
+fixed true peak 455.546875

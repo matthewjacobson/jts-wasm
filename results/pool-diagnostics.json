@@ -1,0 +1,249 @@
+{
+  "environment": {
+    "chromium": "151.0.7922.34",
+    "platform": "darwin",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max"
+  },
+  "packedSequence": {
+    "version": "0.11.0",
+    "workers": 8,
+    "doublesPerArray": 20002,
+    "probes": [
+      {
+        "initializationConcurrency": 8,
+        "preparatoryArrays": 0,
+        "concurrentArrays": 16,
+        "trials": 28,
+        "passed": 25,
+        "sigill": 3,
+        "failedSessions": [
+          4,
+          16,
+          28
+        ]
+      },
+      {
+        "initializationConcurrency": 1,
+        "preparatoryArrays": 0,
+        "concurrentArrays": 16,
+        "trials": 28,
+        "passed": 27,
+        "sigill": 1,
+        "failedSessions": [
+          12
+        ]
+      },
+      {
+        "initializationConcurrency": 1,
+        "preparatoryArrays": 16,
+        "concurrentArrays": 16,
+        "trials": 28,
+        "passed": 27,
+        "sigill": 1,
+        "failedSessions": [
+          10
+        ]
+      },
+      {
+        "initializationConcurrency": 1,
+        "preparatoryArrays": 32,
+        "concurrentArrays": 32,
+        "trials": 36,
+        "passed": 36,
+        "sigill": 0,
+        "failedSessions": []
+      },
+      {
+        "initializationConcurrency": 1,
+        "preparatoryArrays": 32,
+        "concurrentArrays": 160,
+        "trials": 20,
+        "passed": 20,
+        "sigill": 0,
+        "failedSessions": []
+      },
+      {
+        "initializationConcurrency": 2,
+        "preparatoryArrays": 32,
+        "concurrentArrays": 32,
+        "trials": 24,
+        "passed": 23,
+        "sigill": 1,
+        "failedSessions": [
+          14
+        ]
+      },
+      {
+        "initializationConcurrency": 8,
+        "preparatoryArrays": 0,
+        "concurrentArrays": 16,
+        "wrapperTieringBudget": 1000000,
+        "trials": 14,
+        "passed": 14,
+        "sigill": 0,
+        "failedSessions": []
+      },
+      {
+        "initializationConcurrency": 8,
+        "preparatoryArrays": 0,
+        "concurrentArrays": 28,
+        "wrapperTieringBudget": 1000000,
+        "trials": 20,
+        "passed": 20,
+        "sigill": 0,
+        "failedSessions": []
+      }
+    ]
+  },
+  "pool": [
+    {
+      "version": "0.11.0",
+      "placement": "encoded",
+      "workers": 8,
+      "workload": "load",
+      "cycles": 4,
+      "sharedBuffers": false,
+      "trials": 12,
+      "passed": 12,
+      "sigill": 0,
+      "failedSessions": []
+    },
+    {
+      "version": "0.11.0",
+      "placement": "encoded",
+      "workers": 8,
+      "workload": "load",
+      "cycles": 4,
+      "sharedBuffers": false,
+      "trials": 18,
+      "passed": 17,
+      "sigill": 1,
+      "failedSessions": [
+        11
+      ]
+    },
+    {
+      "version": "0.11.0",
+      "placement": "encoded",
+      "workers": 8,
+      "workload": "load",
+      "cycles": 4,
+      "flags": "--wasm-wrapper-tiering-budget=1000000",
+      "sharedBuffers": false,
+      "trials": 18,
+      "passed": 18,
+      "sigill": 0,
+      "failedSessions": []
+    },
+    {
+      "version": "0.11.0",
+      "placement": "encoded",
+      "workers": 8,
+      "workload": "load",
+      "cycles": 4,
+      "flags": "--no-wasm-tier-up",
+      "sharedBuffers": false,
+      "trials": 12,
+      "passed": 11,
+      "sigill": 1,
+      "failedSessions": [
+        6
+      ]
+    },
+    {
+      "version": "0.11.0",
+      "placement": "encoded",
+      "workers": 8,
+      "workload": "load",
+      "cycles": 4,
+      "flags": "--no-opt",
+      "sharedBuffers": false,
+      "trials": 12,
+      "passed": 10,
+      "sigill": 2,
+      "failedSessions": [
+        1,
+        6
+      ]
+    },
+    {
+      "version": "0.11.0",
+      "placement": "encoded",
+      "workers": 8,
+      "workload": "one load per worker per wave",
+      "cycles": 4,
+      "sharedBuffers": false,
+      "trials": 18,
+      "passed": 17,
+      "sigill": 1,
+      "failedSessions": [
+        13
+      ]
+    },
+    {
+      "version": "0.11.0",
+      "placement": "encoded",
+      "workers": 16,
+      "workload": "flat input only",
+      "cycles": 2,
+      "sharedBuffers": false,
+      "trials": 12,
+      "passed": 11,
+      "sigill": 1,
+      "failedSessions": [
+        8
+      ]
+    },
+    {
+      "version": "0.11.0",
+      "placement": "partitioned",
+      "workers": 16,
+      "workload": "load",
+      "cycles": 2,
+      "sharedBuffers": false,
+      "trials": 12,
+      "passed": 11,
+      "sigill": 1,
+      "failedSessions": [
+        2
+      ]
+    },
+    {
+      "version": "0.11.1 candidate",
+      "placement": "encoded",
+      "workers": 8,
+      "workload": "load",
+      "cycles": 4,
+      "sharedBuffers": false,
+      "trials": 20,
+      "passed": 20,
+      "sigill": 0,
+      "failedSessions": []
+    },
+    {
+      "version": "0.11.1 candidate",
+      "placement": "encoded",
+      "workers": 12,
+      "workload": "load and overlay",
+      "cycles": 3,
+      "sharedBuffers": true,
+      "trials": 12,
+      "passed": 12,
+      "sigill": 0,
+      "failedSessions": []
+    },
+    {
+      "version": "0.11.1 candidate",
+      "placement": "partitioned",
+      "workers": 8,
+      "workload": "load and overlay",
+      "cycles": 3,
+      "sharedBuffers": false,
+      "trials": 10,
+      "passed": 10,
+      "sigill": 0,
+      "failedSessions": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "tested": 190000,
+  "direct": 190000,
+  "changed": 1,
+  "priorFlags": 0,
+  "flagged": 0,
+  "newFlags": 0,
+  "priorErrors": 0,
+  "errors": 0,
+  "priorCounts": 0,
+  "counts": 0,
+  "invalid": 0,
+  "contacts": 0,
+  "distance": 0,
+  "offGrid": 0,
+  "paired": 190000,
+  "priorArea": 301221.2665069342,
+  "area": 301219.067984337,
+  "better": 1,
+  "worse": 0
+}

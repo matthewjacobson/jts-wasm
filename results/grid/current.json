@@ -1,0 +1,511 @@
+{
+  "seed": 348001,
+  "trials": 1000,
+  "version": "0.16.0",
+  "node": "v24.24.0",
+  "jts": "1.20.0",
+  "wasmSHA256": "d2d3a1edbec4b15c2f779e14df86b9eca4c3f44d7b19e0256aee692370d5daf0",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "modes": {
+    "stock": {},
+    "grid": {
+      "robustGrid": true
+    },
+    "combined": {
+      "robustGrid": true,
+      "robustIntersection": true,
+      "robustOrientation": true
+    }
+  },
+  "families": {
+    "halfGrid": {
+      "stock": {
+        "round": {
+          "exact": 884,
+          "failed": 116
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "grid": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "largeGrid": {
+      "stock": {
+        "round": {
+          "exact": 659,
+          "failed": 341
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "grid": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "threshold": {
+      "stock": {
+        "round": {
+          "exact": 948,
+          "failed": 52
+        },
+        "repeat": {
+          "exact": 999,
+          "failed": 1
+        }
+      },
+      "grid": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "extremes": {
+      "stock": {
+        "round": {
+          "exact": 515,
+          "failed": 485
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "grid": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "round": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "repeat": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "pixel": {
+      "stock": {
+        "center": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "segment": {
+          "exact": 981,
+          "failed": 19
+        },
+        "reverse": {
+          "exact": 981,
+          "failed": 19
+        }
+      },
+      "grid": {
+        "center": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "segment": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "reverse": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "center": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "segment": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "reverse": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "pixelLarge": {
+      "stock": {
+        "center": {
+          "exact": 381,
+          "failed": 619
+        },
+        "segment": {
+          "exact": 616,
+          "failed": 384
+        },
+        "reverse": {
+          "exact": 616,
+          "failed": 384
+        }
+      },
+      "grid": {
+        "center": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "segment": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "reverse": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "center": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "segment": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "reverse": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "ordinary": {
+      "stock": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "grid": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "midpoint": {
+      "stock": {
+        "intersector": {
+          "exact": 503,
+          "failed": 497
+        },
+        "overlay": {
+          "exact": 503,
+          "failed": 497
+        },
+        "noder": {
+          "exact": 503,
+          "failed": 497
+        }
+      },
+      "grid": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "translated": {
+      "stock": {
+        "intersector": {
+          "exact": 828,
+          "failed": 172
+        },
+        "overlay": {
+          "exact": 828,
+          "failed": 172
+        },
+        "noder": {
+          "exact": 748,
+          "failed": 252
+        }
+      },
+      "grid": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "beyondLong": {
+      "stock": {
+        "intersector": {
+          "exact": 0,
+          "failed": 1000
+        },
+        "overlay": {
+          "exact": 0,
+          "failed": 1000
+        },
+        "noder": {
+          "exact": 0,
+          "failed": 1000
+        }
+      },
+      "grid": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "thirds": {
+      "stock": {
+        "intersector": {
+          "exact": 861,
+          "failed": 139
+        },
+        "overlay": {
+          "exact": 861,
+          "failed": 139
+        },
+        "noder": {
+          "exact": 777,
+          "failed": 223
+        }
+      },
+      "grid": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "intersector": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "nearMiss": {
+      "stock": {
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "grid": {
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "overlay": {
+          "exact": 1000,
+          "failed": 0
+        },
+        "noder": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    },
+    "rectangles": {
+      "stock": {
+        "polygon": {
+          "exact": 438,
+          "failed": 562
+        }
+      },
+      "grid": {
+        "polygon": {
+          "exact": 1000,
+          "failed": 0
+        }
+      },
+      "combined": {
+        "polygon": {
+          "exact": 1000,
+          "failed": 0
+        }
+      }
+    }
+  },
+  "failures": 0
+}

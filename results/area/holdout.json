@@ -1,0 +1,131 @@
+{
+  "seed": 781243,
+  "trials": 4000,
+  "version": "0.14.0",
+  "node": "v24.24.0",
+  "jts": "1.20.0",
+  "wasmSHA256": "ea4deef9d74d075cd8849894acf806996116c26f07d0916bb88aba23edae335f",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "families": {
+    "ordinary": {
+      "reference": {
+        "inRange": 4000
+      },
+      "stock": {
+        "exact": 1936,
+        "oneStep": 1797,
+        "larger": 267
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "skinny": {
+      "reference": {
+        "inRange": 4000
+      },
+      "stock": {
+        "larger": 1284,
+        "exact": 1394,
+        "lost": 1322
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "wide": {
+      "reference": {
+        "inRange": 4000
+      },
+      "stock": {
+        "nonfinite": 4000
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "overflow": {
+      "reference": {
+        "inRange": 4000
+      },
+      "stock": {
+        "nonfinite": 3999,
+        "exact": 1
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "tiny": {
+      "reference": {
+        "inRange": 3984,
+        "underflow": 16
+      },
+      "stock": {
+        "exact": 4000
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "holes": {
+      "reference": {
+        "inRange": 4000
+      },
+      "stock": {
+        "larger": 2021,
+        "nonfinite": 1979
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "collections": {
+      "reference": {
+        "inRange": 4000
+      },
+      "stock": {
+        "oneStep": 2012,
+        "exact": 1988
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "mixed": {
+      "reference": {
+        "overflow": 1825,
+        "inRange": 2166,
+        "underflow": 9
+      },
+      "stock": {
+        "wrongOverflow": 401,
+        "exact": 3221,
+        "nonfinite": 97,
+        "oneStep": 63,
+        "lost": 175,
+        "larger": 43
+      },
+      "robust": {
+        "exact": 4000
+      }
+    },
+    "range": {
+      "reference": {
+        "underflow": 2021,
+        "overflow": 1979
+      },
+      "stock": {
+        "exact": 4000
+      },
+      "robust": {
+        "exact": 4000
+      }
+    }
+  },
+  "failures": 0,
+  "carryCheck": {
+    "vertices": 1048584,
+    "area": 524291
+  }
+}

@@ -1,0 +1,165 @@
+--- a/small.mjs
++++ b/small.mjs
+@@ -86,7 +86,6 @@
+       p=q
+     }
+   }
+-  let junctions=0
+   for (const {p,q,edge,left,right} of arcs.values()) {
+     // Vertical ray from a strictly interior rational point. Numerators
+     // and products here are bounded by 2^43, including the direction test.
+@@ -102,7 +101,7 @@
+     // Selection is true for inside masks 1, 5, 7.
+     const l=(0xa2>>(mask|left))&1,r=(0xa2>>(mask|right))&1
+     if (l!==r) {
+-      if ((l?p:q).next.push(l?q:p)===2) junctions++
++      (l?p:q).next.push(l?q:p)
+       // Mark a subdivision only if every selected incident arc comes
+       // from the same original segment. A junction always has a turn.
+       if (p.id>=originalCount) p.line=p.line===undefined||p.line===edge?edge:null
+@@ -132,13 +131,6 @@
+         else holes.push(cycle)
+         if (!path.length) break
+       }
+-      // Keep the interior on the left at a junction. Arbitrary pairing
+-      // can form a hole touching its shell twice, disconnecting the interior.
+-      if (junctions>1 && path.length && p.next.length>1) {
+-        const angle=q=>Math.atan2(q.v-p.v,q.u-p.u)
+-        const back=angle(path.at(-1)),turn=q=>(back-angle(q)+2*Math.PI)%(2*Math.PI)
+-        p.next.sort((b,c)=>turn(c)-turn(b))
+-      }
+       p.at=path.length
+       path.push(p)
+       p=p.next.pop()
+@@ -294,17 +286,17 @@
+     }
+     return blockers
+   }
+-  // Keep junctions and retained vertices fixed and stay inside the
++  // Optimize only intact loops. A collapsed subdivision would change
++  // the target area. Keep junctions fixed and stay inside the original
+   // bracketing cells. Signed double areas include negative hole areas.
+   function balanceArea() {
+     let error=0
+     for (const cycle of cycles) {
+       let delta=0,a=cycle.loop.at(-1)
+       for (const b of cycle.loop) {
+-        delta+=a.i*b.j-a.j*b.i-(refine?0:(a.u*b.v-a.v*b.u)*factor*factor)
++        delta+=a.i*b.j-a.j*b.i-(a.u*b.v-a.v*b.u)*factor*factor
+         a=b
+       }
+-      if (refine) delta-=cycle.loop.target
+       cycle.delta=delta
+       error+=delta
+     }
+@@ -314,7 +306,7 @@
+       if (delta*error<=0) continue
+       for (let k=0;k<loop.length;k++) {
+         const p=loop[k]
+-        if (p.fixed || p.id<originalCount || cycles.some(c=>c.loop!==loop && c.loop.includes(p))) continue
++        if (p.id<originalCount || cycles.some(c=>c.loop!==loop && c.loop.includes(p))) continue
+         const a=loop.at(k-1),b=loop[(k+1)%loop.length]
+         const x=p.u*factor,y=p.v*factor
+         for (let i=Math.floor(x);i<=Math.ceil(x);i++) for (let j=Math.floor(y);j<=Math.ceil(y);j++) {
+@@ -337,7 +329,7 @@
+     }
+   }
+   if (solve(0)<0) {
+-    balanceArea()
++    if (!refine) balanceArea()
+     return true
+   }
+   if (refine) {
+@@ -350,12 +342,6 @@
+     return solve(0)<0
+   }
+   if (edges.length>48) return false
+-  // Retain each original target before removing any subdivisions.
+-  for (const {loop} of cycles) {
+-    let a=loop.at(-1),area=0
+-    for (const b of loop) {area+=a.u*b.v-a.v*b.u; a=b}
+-    loop.target=area*factor*factor
+-  }
+   const counts=new Map()
+   for (const [a] of edges) counts.set(a,(counts.get(a)??0)+1)
+   for (const {loop} of cycles) {
+@@ -364,10 +350,7 @@
+     for (let k=loop.length-1;k>=0 && loop.length>3;k--) {
+       const p=loop[k],a=loop.at(k-1),b=loop[(k+1)%loop.length]
+       if (p.id<originalCount || p.fixed || counts.get(p)!==1) continue
+-      // In a run of three, prefer an already pinned neighbor. Locking
+-      // a second vertex to the same position makes repair impossible.
+-      const prev=a.i===p.i&&a.j===p.j,next=b.i===p.i&&b.j===p.j
+-      const keep=next&&(!prev||b.id<originalCount||b.fixed||counts.get(b)>1)?b:prev?a:null
++      const keep=(a.i===p.i&&a.j===p.j)?a:(b.i===p.i&&b.j===p.j)?b:null
+       if (keep) {
+         keep.fixed=true
+         loop.splice(k,1)
+@@ -375,51 +358,23 @@
+     }
+   }
+   if (projectCycles(groups,factor,originalCount,true)) return true
+-  // A shallow turn can close a gap. Try one chord, pinning its ends
+-  // to nearest so the skipped point stays within one cell per axis.
+-  chord: for (const {loop} of cycles) {
+-    if (loop.length<=3) continue
+-    for (let k=0;k<loop.length;k++) {
+-      const p=loop[k],a=loop.at(k-1),b=loop[(k+1)%loop.length]
+-      if (p.id<originalCount||p.fixed||counts.get(p)>1) continue
+-      const dx=b.u-a.u,dy=b.v-a.v,t=((p.u-a.u)*dx+(p.v-a.v)*dy)/(dx*dx+dy*dy)
+-      if (!(t>0&&t<1&&Math.hypot(p.u-a.u-t*dx,p.v-a.v-t*dy)*factor<0.5)) continue
+-      const left=a.fixed,right=b.fixed
+-      a.fixed=b.fixed=true
+-      loop.splice(k,1)
+-      if (projectCycles(groups,factor,originalCount,true)) return true
+-      loop.splice(k,0,p)
+-      a.fixed=left
+-      b.fixed=right
+-      break chord
+-    }
+-  }
+-  // Try supports only where a source corner approaches a fixed edge.
+-  // Adding vertices on both sides of a pinch can exhaust the search.
+-  for (const sparse of [true,false]) {
+-    const trial=groups.map(group=>group.map(loop=>Object.assign(loop.slice(),{target:loop.target})))
+-    let added=false
+-    for (const group of trial) for (const loop of group) {
+-      for (let k=loop.length-1;k>=0;k--) {
+-        const a=loop[k],b=loop[(k+1)%loop.length],dx=b.u-a.u,dy=b.v-a.v
+-        const length=Math.hypot(dx,dy)*factor
+-        if (length<4 || sparse && (a.id>=originalCount || b.id>=originalCount)) continue
+-        const sites=[]
+-        for (const [p] of edges) {
+-          if (p===a||p===b||sparse && p.id>=originalCount) continue
+-          const t=((p.u-a.u)*dx+(p.v-a.v)*dy)/(dx*dx+dy*dy)
+-          if (t<=0||t>=1||Math.hypot(p.u-a.u-t*dx,p.v-a.v-t*dy)*factor>1.6) continue
+-          const s=Math.min(1-1.5/length,Math.max(1.5/length,t))
+-          if (!sites.some(v=>Math.abs(s-v)*length<1)) sites.push(s)
+-        }
+-        if (sites.length) added=true
+-        for (const t of sites.sort((a,b)=>b-a)) loop.splice(k+1,0,{u:a.u+t*dx,v:a.v+t*dy})
++  for (const {loop} of cycles) {
++    // When a narrow channel abuts a long fixed edge, give that edge a
++    // movable subdivision near the other side of the channel.
++    for (let k=loop.length-1;k>=0;k--) {
++      const a=loop[k],b=loop[(k+1)%loop.length],dx=b.u-a.u,dy=b.v-a.v
++      const length=Math.hypot(dx,dy)*factor
++      if (length<4) continue
++      const sites=[]
++      for (const [p] of edges) {
++        if (p===a||p===b) continue
++        const t=((p.u-a.u)*dx+(p.v-a.v)*dy)/(dx*dx+dy*dy)
++        if (t<=0||t>=1||Math.hypot(p.u-a.u-t*dx,p.v-a.v-t*dy)*factor>1.6) continue
++        const s=Math.min(1-1.5/length,Math.max(1.5/length,t))
++        if (!sites.some(v=>Math.abs(s-v)*length<1)) sites.push(s)
+       }
++      for (const t of sites.sort((a,b)=>b-a)) loop.splice(k+1,0,{u:a.u+t*dx,v:a.v+t*dy})
+     }
+-    if (added && projectCycles(trial,factor,originalCount,true)) {
+-      groups.splice(0,groups.length,...trial)
+-      return true
+-    }
+   }
+-  return false
++  return projectCycles(groups,factor,originalCount,true)
+ }

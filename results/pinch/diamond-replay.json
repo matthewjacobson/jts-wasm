@@ -1,0 +1,30 @@
+[
+  {
+    "family": "diamonds",
+    "seed": 14626302,
+    "frame": "ordinary",
+    "stage": "local",
+    "localCounts": [
+      0
+    ],
+    "localFlags": [
+      "distance"
+    ],
+    "fallback": false,
+    "extra": {
+      "edge": [
+        [
+          189.66233766233768,
+          237.63636363636374
+        ],
+        [
+          189.6623376623386,
+          237.63636363636465
+        ]
+      ],
+      "firstGapAfter": 0.8863636363636364
+    },
+    "lost": [],
+    "gained": []
+  }
+]

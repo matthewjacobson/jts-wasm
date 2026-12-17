@@ -1,0 +1,54 @@
+[
+  {
+    "family": "stars",
+    "seed": 22118218,
+    "frame": "translated",
+    "stage": "fallback",
+    "localCounts": [
+      0,
+      7
+    ],
+    "localFlags": [],
+    "projectionError": 9,
+    "fallback": true,
+    "lost": [],
+    "gained": []
+  },
+  {
+    "family": "nearCopies",
+    "seed": 22788490,
+    "frame": "translated",
+    "stage": "fallback",
+    "localCounts": [
+      0,
+      0,
+      0
+    ],
+    "localFlags": [],
+    "projectionError": 9,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          275.06451612903226,
+          103.93548387096774
+        ],
+        [
+          279,
+          104
+        ]
+      ],
+      "firstGapAfter": 0
+    },
+    "lost": [],
+    "gained": [
+      {
+        "point": [
+          278,
+          105
+        ],
+        "degree": 4
+      }
+    ]
+  }
+]

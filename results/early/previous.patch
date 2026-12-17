@@ -1,0 +1,361 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -23,17 +23,16 @@
+   // Map an explicit decimal precision model to local integer indices.
+   // Only accept a reversible representation of the snapped snapshots.
+   const decimal=grid && Math.abs(scale)!==2**Math.floor(Math.log2(Math.abs(scale)))
+-  let sx,sy,rate,plan=trial?.plan
++  let sx,sy,rate
+   if (decimal) {
+     rate=scale<0?1/(-scale):scale
+     sx=Math.round(ox*rate)
+     sy=Math.round(oy*rate)
+-    for (const [index,{xy}] of coords.entries()) for (let k=0;k<xy.length;k+=4) {
++    for (const {xy} of coords) for (let k=0;k<xy.length;k+=4) {
+       for (let j=0;j<2;j++) {
+         const v=xy[k+j],i=Math.round(v*rate)
+         if (!(Math.abs(i)<2**50)||grid.makePrecise(i/rate)!==v) return
+         xy[k+j]=i-(j?sy:sx)
+-        if (plan && xy[k+j]!==plan.coords[index].xy[k+j]*trial.factor) plan=undefined
+       }
+     }
+     ox=oy=0
+@@ -50,17 +49,106 @@
+   if (decimal && trial?.factor && extent>2**21) return
+   const unit=decimal?(trial?.factor??1):2**(Math.floor(Math.log2(extent))-8)
+   if (!(unit>=2**-420 && unit<=2**420)) return
+-  // The snapped inputs and expression stay fixed across refinements.
+-  // Reuse only identical normalized coordinates. The solver edits ring
+-  // arrays and move flags, so each attempt needs fresh search state.
+-  const data=plan??arrange(coords,ox,oy,unit,inputs.length,bits,trial?.limit || trial?.factor)
+-  if (!data) return
+-  const {vertices,originalCount,short,shells,holes}=data
++  const short=shortNodes(coords,ox,oy,unit)
++  // Six two-polygon sources with a hole in each can use 120 points
++  // including closure. Preserve the original limit for strict output.
++  const nodes=short??wideNodes(coords,ox,oy,unit,trial?.limit || trial?.factor)
++  if (!nodes) return
++  const {rings,vertices,originalCount}=nodes
++  const low=bits===undefined?0xa2:Number(bits&0xffffffffn)
++  const high=inputs.length===6?Number(bits>>32n):0
++  // Merge coincident intervals by their two vertex IDs. Each input
++  // contributes a winding label to the incident face on its inside.
++  const arcs=new Map()
++  for (const ring of rings) for (const edge of ring) {
++    const pts=edge.points
++    if (!short && pts.length>2) {
++      const k=edge.dx?'x':'y',sign=(edge.dx||edge.dy)>0n?1:-1
++      pts.sort((a,b)=>sign*Number(a[k]*b.d-b[k]*a.d))
++    } else if (pts.length>2) pts.sort((a,b)=>(a.u-b.u)*edge.dx+(a.v-b.v)*edge.dy)
++    let p=pts[0]
++    for (let k=1;k<pts.length;k++) {
++      const q=pts[k]
++      if (p===q) continue
++      const key=Math.min(p.id,q.id)*vertices.length+Math.max(p.id,q.id)
++      let arc=arcs.get(key)
++      if (!arc) arcs.set(key,arc={p,q,edge,left:0,right:0})
++      if ((arc.p===p)===ring.insideLeft) arc.left|=ring.bit
++      else arc.right|=ring.bit
++      p=q
++    }
++  }
++  let junctions=0
++  for (const {p,q,edge,left,right} of arcs.values()) {
++    const mask=short?shortMask(rings,p,q,left|right):wideMask(rings,p,q,left|right)
++    const l=mask|left,r=mask|right
++    const takeLeft=((l<32?low:high)>>>l)&1,takeRight=((r<32?low:high)>>>r)&1
++    if (takeLeft!==takeRight) {
++      if ((takeLeft?p:q).next.push(takeLeft?q:p)===2) junctions++
++      // Mark a subdivision only if every selected incident arc comes
++      // from the same original segment. A junction always has a turn.
++      if (p.id>=originalCount) p.line=p.line===undefined||p.line===edge?edge:null
++      if (q.id>=originalCount) q.line=q.line===undefined||q.line===edge?edge:null
++    }
++  }
++  const shells=[],holes=[]
++  // A closed walk may revisit a point contact. Extract each simple
++  // cycle separately. Bail out on an open walk or ambiguous orientation.
++  for (const start of vertices) while (start.next.length) {
++    let p=start
++    const path=[]
++    while (p) {
++      if (p.at>=0) {
++        const cycle=path.splice(p.at)
++        if (cycle.length<3) return
++        let area=0,sum=0,last=p
++        for (const v of cycle) {
++          v.at=-1
++          const a=(last.u-p.u)*(v.v-p.v),b=(last.v-p.v)*(v.u-p.u)
++          area+=a-b
++          sum+=Math.abs(a)+Math.abs(b)
++          last=v
++        }
++        if (Math.abs(area)<=1e-12*sum) return
++        cycle.area=area
++        if (area>0) shells.push(cycle)
++        else holes.push(cycle)
++        if (!path.length) break
++      }
++      // Keep the interior on the left at a junction. Arbitrary pairing
++      // can form a hole touching its shell twice, disconnecting the interior.
++      if (junctions>1 && path.length && p.next.length>1) {
++        const angle=q=>Math.atan2(q.v-p.v,q.u-p.u)
++        const back=angle(path.at(-1)),turn=q=>(back-angle(q)+2*Math.PI)%(2*Math.PI)
++        p.next.sort((b,c)=>turn(c)-turn(b))
++      }
++      p.at=path.length
++      path.push(p)
++      p=p.next.pop()
++      if (!p) return
++    }
++  }
+   const factory=inputs[0].getFactory()
+-  if (!shells.length) return factory.createPolygon()
+-  if (trial?.limit) trial.plan=data
+-  if (plan) for (const p of vertices) p.locked=p.tried=p.excluded=p.fixed=0
+-  let groups=data.groups
++  if (!shells.length) return holes.length?undefined:factory.createPolygon()
++  let groups=shells.map(shell=>[shell])
++  for (const hole of holes) {
++    if (shells.length===1) groups[0].push(hole)
++    else {
++      const p=hole.find(v=>!shells.some(r=>r.includes(v)))
++      if (!p) return
++      const owners=groups.filter(([shell])=>{
++        let inside=false,a=shell.at(-1)
++        for (const b of shell) {
++          if ((a.v>p.v)!==(b.v>p.v) && p.u<a.u+(p.v-a.v)*(b.u-a.u)/(b.v-a.v)) inside=!inside
++          a=b
++        }
++        return inside
++      })
++      // An island inside a hole can itself have holes.
++      if (!owners.length) return
++      owners.reduce((a,b)=>a[0].area<b[0].area?a:b).push(hole)
++    }
++  }
+   const ulp=v=>2**(Math.floor(Math.log2(Math.abs(v)))-52)
+   const step=grid?(scale<0?-scale:1/scale):Math.max(ulp(ox),ulp(oy))
+   // A refined binary grid must still have a distinct double at every
+@@ -76,6 +164,7 @@
+     // the reduced rings first, retaining the full set for tight gaps.
+     const reduced=groups.map(group=>group.map(loop=>loop.filter(p=>!p.line)))
+     const factor=unit/step,joint=!!grid && (inputs.length===4 || !!trial?.factor)
++    const extend=trial?.extend
+     // Start with the strict projection for every arity. Only a failed
+     // projection or an omitted cycle can trigger a finer joint search.
+     if (trial) trial.retry=true
+@@ -83,12 +172,11 @@
+     if (short && vertices.every(p=>Number.isInteger(p.u*factor)&&Number.isInteger(p.v*factor))) {
+       groups=reduced
+       coarse=false
+-    } else if (projectCycles(reduced,factor,originalCount,{joint,trial})) groups=reduced
++    } else if (projectCycles(reduced,factor,originalCount,{joint,extend})) groups=reduced
+     else {
+       if (!vertices.some(p=>p.line)) return
+       for (const p of vertices) p.fixed=false
+-      if (trial) groups=groups.map(group=>group.map(loop=>loop.slice()))
+-      if (!projectCycles(groups,factor,originalCount,{joint,trial})) return
++      if (!projectCycles(groups,factor,originalCount,{joint,extend})) return
+     }
+   } else if (grid) return
+   const floating=!short && !coarse && !grid
+@@ -179,112 +267,9 @@
+   return materialize()
+ }
+ 
+-function arrange(coords,ox,oy,unit,count,bits,adaptive) {
+-  const short=shortNodes(coords,ox,oy,unit)
+-  // Six two-polygon sources with a hole in each can use 120 points
+-  // including closure. Preserve the original limit for strict output.
+-  const nodes=short??wideNodes(coords,ox,oy,unit,adaptive)
+-  if (!nodes) return
+-  const {rings,vertices,originalCount}=nodes
+-  const low=bits===undefined?0xa2:Number(bits&0xffffffffn)
+-  const high=count===6?Number(bits>>32n):0
+-  // Merge coincident intervals by their two vertex IDs. Each input
+-  // contributes a winding label to the incident face on its inside.
+-  const arcs=new Map()
+-  for (const ring of rings) for (const edge of ring) {
+-    const pts=edge.points
+-    if (!short && pts.length>2) {
+-      const k=edge.dx?'x':'y',sign=(edge.dx||edge.dy)>0n?1:-1
+-      pts.sort((a,b)=>sign*Number(a[k]*b.d-b[k]*a.d))
+-    } else if (pts.length>2) pts.sort((a,b)=>(a.u-b.u)*edge.dx+(a.v-b.v)*edge.dy)
+-    let p=pts[0]
+-    for (let k=1;k<pts.length;k++) {
+-      const q=pts[k]
+-      if (p===q) continue
+-      const key=Math.min(p.id,q.id)*vertices.length+Math.max(p.id,q.id)
+-      let arc=arcs.get(key)
+-      if (!arc) arcs.set(key,arc={p,q,edge,left:0,right:0})
+-      if ((arc.p===p)===ring.insideLeft) arc.left|=ring.bit
+-      else arc.right|=ring.bit
+-      p=q
+-    }
+-  }
+-  let junctions=0
+-  for (const {p,q,edge,left,right} of arcs.values()) {
+-    const mask=short?shortMask(rings,p,q,left|right):wideMask(rings,p,q,left|right)
+-    const l=mask|left,r=mask|right
+-    const takeLeft=((l<32?low:high)>>>l)&1,takeRight=((r<32?low:high)>>>r)&1
+-    if (takeLeft!==takeRight) {
+-      if ((takeLeft?p:q).next.push(takeLeft?q:p)===2) junctions++
+-      // Mark a subdivision only if every selected incident arc comes
+-      // from the same original segment. A junction always has a turn.
+-      if (p.id>=originalCount) p.line=p.line===undefined||p.line===edge?edge:null
+-      if (q.id>=originalCount) q.line=q.line===undefined||q.line===edge?edge:null
+-    }
+-  }
+-  const shells=[],holes=[]
+-  // A closed walk may revisit a point contact. Extract each simple
+-  // cycle separately. Bail out on an open walk or ambiguous orientation.
+-  for (const start of vertices) while (start.next.length) {
+-    let p=start
+-    const path=[]
+-    while (p) {
+-      if (p.at>=0) {
+-        const cycle=path.splice(p.at)
+-        if (cycle.length<3) return
+-        let area=0,sum=0,last=p
+-        for (const v of cycle) {
+-          v.at=-1
+-          const a=(last.u-p.u)*(v.v-p.v),b=(last.v-p.v)*(v.u-p.u)
+-          area+=a-b
+-          sum+=Math.abs(a)+Math.abs(b)
+-          last=v
+-        }
+-        if (Math.abs(area)<=1e-12*sum) return
+-        cycle.area=area
+-        if (area>0) shells.push(cycle)
+-        else holes.push(cycle)
+-        if (!path.length) break
+-      }
+-      // Keep the interior on the left at a junction. Arbitrary pairing
+-      // can form a hole touching its shell twice, disconnecting the interior.
+-      if (junctions>1 && path.length && p.next.length>1) {
+-        const angle=q=>Math.atan2(q.v-p.v,q.u-p.u)
+-        const back=angle(path.at(-1)),turn=q=>(back-angle(q)+2*Math.PI)%(2*Math.PI)
+-        p.next.sort((b,c)=>turn(c)-turn(b))
+-      }
+-      p.at=path.length
+-      path.push(p)
+-      p=p.next.pop()
+-      if (!p) return
+-    }
+-  }
+-  if (!shells.length && holes.length) return
+-  const groups=shells.map(shell=>[shell])
+-  for (const hole of holes) {
+-    if (shells.length===1) groups[0].push(hole)
+-    else {
+-      const p=hole.find(v=>!shells.some(r=>r.includes(v)))
+-      if (!p) return
+-      const owners=groups.filter(([shell])=>{
+-        let inside=false,a=shell.at(-1)
+-        for (const b of shell) {
+-          if ((a.v>p.v)!==(b.v>p.v) && p.u<a.u+(p.v-a.v)*(b.u-a.u)/(b.v-a.v)) inside=!inside
+-          a=b
+-        }
+-        return inside
+-      })
+-      // An island inside a hole can itself have holes.
+-      if (!owners.length) return
+-      owners.reduce((a,b)=>a[0].area<b[0].area?a:b).push(hole)
+-    }
+-  }
+-  return {coords,vertices,originalCount,short:!!short,shells,holes,groups}
+-}
+-
+ // All uses of a shared vertex refer to one grid assignment. Limit each
+ // movement to one cell per axis. Orientation signs use exact integers.
+-function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,trial}={}) {
++function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true,extend=false}={}) {
+   const edges=[],cycles=[]
+   const outside=(p,i,j)=>merged?.get(p)?.some(q=>Math.abs(q.u*factor-i)>1||Math.abs(q.v*factor-j)>1)
+   for (const group of groups) for (const [k,loop] of group.entries()) {
+@@ -300,19 +285,6 @@
+   // |ordinate| <= 2^22. Even summing 240 signed cross products
+   // of magnitude at most 2^45 stays within exact integer range.
+   if (edges.length>240) return false
+-  // Each distinct vertex on an occupied site costs at least one move
+-  // beyond the first. Count a shared junction only once. Larger rings
+-  // on the initial grid get at most eight moves, even with relaxation.
+-  if (trial?.limit && !joint && edges.length>48) {
+-    const sites=new Set(),seen=new Set()
+-    for (const [p] of edges) {
+-      if (seen.has(p)) continue
+-      seen.add(p)
+-      // Both signed ordinates are bounded by 2^22 on this path.
+-      sites.add(p.i*2**24+p.j)
+-      if (seen.size-sites.size>8) return false
+-    }
+-  }
+   function side(a,b,c) {
+     if (fine) return Number(BigInt(b.i-a.i)*BigInt(c.j-a.j)-BigInt(b.j-a.j)*BigInt(c.i-a.i))
+     return (b.i-a.i)*(c.j-a.j)-(b.j-a.j)*(c.i-a.i)
+@@ -339,7 +311,8 @@
+       // Before the parent's first conflict only pairs incident on
+       // the moved vertex can have changed. Preserve the scan order.
+       const only=k<limit && a!==moved && b!==moved
+-      for (let j=only?start:0;j<k;j=only?(edges[j][0]===moved?nextA[j]:nextB[j]):j+1) {
++      for (let j=only?start:0;j<k;j++) {
++        if (only && edges[j][0]!==moved && edges[j][1]!==moved) continue
+         const c=edges[j][0],d=edges[j][1]
+         if (c.i<lo&&d.i<lo||c.i>hi&&d.i>hi||c.j<bot&&d.j<bot||c.j>top&&d.j>top) continue
+         // Moving the other ends cannot separate two coincident nodes.
+@@ -408,14 +381,8 @@
+   let budget=bend?128:refine?384:joint && edges.length<=48?8:96,relax=false,canRelax=false
+   // Every earlier edge pair was clear before the move. Recheck
+   // from the first edge that can possibly have changed.
+-  // Link incident edges in scan order. Each vertex starts a ring edge,
+-  // so resetting the first endpoints covers both ends on every retry.
+-  const nextA=[],nextB=[]
+-  for(const [a] of edges) a.first=edges.length
+   for (let k=edges.length-1;k>=0;k--) {
+     const edge=edges[k],a=edge[0],b=edge[1]
+-    nextA[k]=a.first
+-    nextB[k]=b.first
+     a.first=b.first=k
+   }
+   // Return -1 on success. On failure return the set of locked choices
+@@ -597,10 +564,8 @@
+     }
+   }
+ 
+-  // Only this branch differs on the wider pass. Remember which
+-  // grids actually reached it after failing the nearest search.
+-  if (trial?.factor && edges.length>48 && edges.length<=96) trial.wider=true
+-  if (fine || refine || edges.length>(trial?.extend?96:48)) {
++  // Reserve the larger merge search for exhausted adaptive attempts.
++  if (fine || refine || edges.length>(extend?96:48)) {
+     // A final attempt can offset an off-grid intersection parallel to a
+     // grid line by one step. Never move source or fully aligned points.
+     // Without a partly aligned crossing the same tree would repeat.
+--- a/overlay-sources.mjs
++++ b/overlay-sources.mjs
+@@ -51,13 +51,12 @@
+   function project(inputs,bits,adaptive) {
+     let result=smallRestore(api,inputs,x,y,grid,scale,bits,adaptive)
+     if (adaptive?.retry) {
+-      let best=Infinity,wider=0
++      let best=Infinity
+       function attempt(k,extend) {
+         const next=scale<0?scale/2**k:scale*2**k
+         if (!next || !Number.isFinite(next) || !Number.isFinite(1/next)) return
+-        const model=new PrecisionModel(next),trial={factor:2**k,extend,plan:adaptive.plan}
++        const model=new PrecisionModel(next),trial={factor:2**k,extend}
+         const candidate=smallRestore(api,inputs,x,y,model,next,bits,trial)
+-        if (trial.wider) wider|=1<<k
+         if (candidate && trial.loss<best) {
+           result=candidate
+           best=trial.loss
+@@ -68,7 +67,7 @@
+       for (let k=1;k<=adaptive.limit && best;k++) attempt(k,false)
+       // The wider merge search can succeed on a coarser grid even
+       // when a finer one fails. Keep every allowed grid reachable.
+-      for (let k=adaptive.limit;k && best===Infinity;k--) if (wider & (1<<k)) attempt(k,true)
++      for (let k=adaptive.limit;k && best===Infinity;k--) attempt(k,true)
+     }
+     return result
+   }

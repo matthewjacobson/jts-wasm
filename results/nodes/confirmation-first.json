@@ -1,0 +1,250 @@
+{
+  "node": "v24.24.0",
+  "start": 5100000,
+  "count": 5000,
+  "stride": 2,
+  "workers": 6,
+  "frames": {
+    "stars": {
+      "scale": 8796093022208,
+      "steps": 8
+    },
+    "fixedStars": {
+      "scale": 16,
+      "steps": 1
+    },
+    "translatedStars": {
+      "scale": 4,
+      "steps": 1
+    }
+  },
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "referenceSegments": 895517,
+  "referenceContacts": 670,
+  "stats": {
+    "stars": {
+      "tested": 5000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 1,
+      "boundary": 1,
+      "missing": 1,
+      "extra": 0,
+      "contacts": 0,
+      "lost": 0,
+      "gained": 0,
+      "flagged": 1,
+      "segments": 802669,
+      "retries": 4,
+      "fallbacks": 0
+    },
+    "fixedStars": {
+      "tested": 5000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 1,
+      "boundary": 1,
+      "missing": 1,
+      "extra": 0,
+      "contacts": 0,
+      "lost": 0,
+      "gained": 0,
+      "flagged": 1,
+      "segments": 802583,
+      "retries": 4,
+      "fallbacks": 0
+    },
+    "translatedStars": {
+      "tested": 5000,
+      "errors": 0,
+      "invalid": 0,
+      "topology": 2,
+      "boundary": 2,
+      "missing": 2,
+      "extra": 0,
+      "contacts": 1,
+      "lost": 0,
+      "gained": 1,
+      "flagged": 2,
+      "segments": 801229,
+      "retries": 4,
+      "fallbacks": 1
+    }
+  },
+  "cases": [
+    {
+      "seed": 5103858,
+      "family": "fixedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        10
+      ],
+      "holes": [
+        10
+      ],
+      "areaError": 77.53218443026344,
+      "missing": {
+        "count": 3,
+        "first": {
+          "edge": [
+            [
+              153.37209302325581,
+              252.62790697674419
+            ],
+            [
+              153,
+              269
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 182
+    },
+    {
+      "seed": 5103858,
+      "family": "stars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        10
+      ],
+      "holes": [
+        10
+      ],
+      "areaError": 78.27086183310894,
+      "missing": {
+        "count": 3,
+        "first": {
+          "edge": [
+            [
+              153.37209302325581,
+              252.62790697674419
+            ],
+            [
+              153,
+              269
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 182
+    },
+    {
+      "seed": 5103858,
+      "family": "translatedStars",
+      "path": "direct",
+      "valid": true,
+      "expected": [
+        0,
+        10
+      ],
+      "holes": [
+        10
+      ],
+      "areaError": 78.38765318026344,
+      "missing": {
+        "count": 3,
+        "first": {
+          "edge": [
+            [
+              153.37209302325581,
+              252.62790697674419
+            ],
+            [
+              153,
+              269
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 182
+    },
+    {
+      "seed": 5106880,
+      "family": "translatedStars",
+      "path": "fallback",
+      "valid": true,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "areaError": 6.201365386368707,
+      "missing": {
+        "count": 2,
+        "first": {
+          "edge": [
+            [
+              112,
+              167
+            ],
+            [
+              113,
+              167
+            ]
+          ],
+          "firstGapAfter": 0
+        }
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [
+        {
+          "point": [
+            156,
+            75
+          ],
+          "degree": 4
+        }
+      ],
+      "segments": 204
+    }
+  ],
+  "elapsedSeconds": 44.194182458,
+  "summary": {
+    "uniqueSeeds": 2,
+    "countDifferences": 4,
+    "distanceWithoutCountChange": 0,
+    "contactsAlone": 0
+  }
+}

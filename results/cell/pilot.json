@@ -1,0 +1,428 @@
+{
+  "start": 46000000,
+  "count": 20000,
+  "workers": 6,
+  "node": "v24.24.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "total": {
+    "tested": 60000,
+    "direct": 59992,
+    "changed": 57,
+    "priorFlags": 62,
+    "flagged": 8,
+    "newFlags": 0,
+    "priorErrors": 1,
+    "errors": 1,
+    "priorCounts": 57,
+    "counts": 7,
+    "invalid": 0,
+    "contacts": 7,
+    "distance": 7,
+    "offGrid": 0,
+    "paired": 59999,
+    "priorArea": 1684893.8254370394,
+    "area": 1684805.8428388883,
+    "better": 36,
+    "worse": 20
+  },
+  "results": {
+    "parity": {
+      "tenths": {
+        "tested": 20000,
+        "direct": 19996,
+        "changed": 28,
+        "priorFlags": 31,
+        "flagged": 4,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 29,
+        "counts": 4,
+        "invalid": 0,
+        "contacts": 4,
+        "distance": 4,
+        "offGrid": 0,
+        "paired": 20000,
+        "priorArea": 826490.384851775,
+        "area": 826384.88762466,
+        "better": 18,
+        "worse": 10
+      },
+      "offset": {
+        "tested": 20000,
+        "direct": 19996,
+        "changed": 29,
+        "priorFlags": 31,
+        "flagged": 4,
+        "newFlags": 0,
+        "priorErrors": 1,
+        "errors": 1,
+        "priorCounts": 28,
+        "counts": 3,
+        "invalid": 0,
+        "contacts": 3,
+        "distance": 3,
+        "offGrid": 0,
+        "paired": 19999,
+        "priorArea": 826343.1879365501,
+        "area": 826360.702565514,
+        "better": 18,
+        "worse": 10
+      },
+      "fine": {
+        "tested": 20000,
+        "direct": 20000,
+        "changed": 0,
+        "priorFlags": 0,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 20000,
+        "priorArea": 32060.25264871405,
+        "area": 32060.25264871405,
+        "better": 0,
+        "worse": 0
+      }
+    }
+  },
+  "remaining": [
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 46304038,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 13,
+        "contacts": 2,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 13,
+        "contacts": 2,
+        "offGrid": false
+      },
+      "calls": 4
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 46304038,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 13,
+        "contacts": 2,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 13,
+        "contacts": 2,
+        "offGrid": false
+      },
+      "calls": 4
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 46306186,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "error": "Error: Robust overlay rejected: Ring edge missing at [ (1.00000000283E10, 1.00000000105E10, NaN) ]"
+      },
+      "after": {
+        "error": "Error: Robust overlay rejected: Ring edge missing at [ (1.00000000283E10, 1.00000000105E10, NaN) ]"
+      },
+      "calls": 1
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 46306186,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 15,
+        "contacts": 4,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 15,
+        "contacts": 4,
+        "offGrid": false
+      },
+      "calls": 4
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 46315770,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 28,
+        "contacts": 4,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 28,
+        "contacts": 4,
+        "offGrid": false
+      },
+      "calls": 4
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 46315770,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 23,
+        "contacts": 4,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 23,
+        "contacts": 4,
+        "offGrid": false
+      },
+      "calls": 4
+    },
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 46326912,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 17,
+        "contacts": 5,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 17,
+        "contacts": 5,
+        "offGrid": false
+      },
+      "calls": 4
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 46326912,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 17,
+        "contacts": 5,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 17,
+        "contacts": 5,
+        "offGrid": false
+      },
+      "calls": 4
+    }
+  ]
+}

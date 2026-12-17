@@ -1,0 +1,1338 @@
+{
+  "seeds": [
+    527101,
+    781901
+  ],
+  "trials": 100,
+  "rounds": 4,
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "node": "v24.24.0",
+  "version": "0.18.0",
+  "wasm": "6963f88fc82eb3144c19f366b9004494cf3931028c1ad003683c6e63cc781c43",
+  "families": {
+    "stars": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          6,
+          3,
+          3
+        ],
+        "everChanged": 8,
+        "changedAfterFirst": 174,
+        "changedFromInput": 200,
+        "measuredMovement": 173,
+        "maxDistanceFromFirst": 27.018512172212592,
+        "maxDistanceFromInput": 27.018512172212592,
+        "maxRelativeAreaDrift": 1.6984057740988138e-16,
+        "examples": [
+          {
+            "seed": 527185,
+            "changes": [
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527196,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781913,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 3,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781928,
+            "changes": [
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781933,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781936,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781956,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781983,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          }
+        ],
+        "worstSeed": 781904
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "fixedStars": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          9,
+          9,
+          6
+        ],
+        "everChanged": 10,
+        "changedAfterFirst": 166,
+        "changedFromInput": 200,
+        "measuredMovement": 166,
+        "maxDistanceFromFirst": 27.018512172212592,
+        "maxDistanceFromInput": 27.018512172212592,
+        "maxRelativeAreaDrift": 0.00010372042761761415,
+        "examples": [
+          {
+            "seed": 527176,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527180,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527200,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781907,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781916,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781928,
+            "changes": [
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781930,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 3,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 4,
+                "parts": 1,
+                "holes": 3
+              }
+            ]
+          },
+          {
+            "seed": 781956,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781980,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781983,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          }
+        ],
+        "worstSeed": 781904
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "translatedStars": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          10,
+          2,
+          2
+        ],
+        "everChanged": 10,
+        "changedAfterFirst": 172,
+        "changedFromInput": 200,
+        "measuredMovement": 172,
+        "maxDistanceFromFirst": 13.038404810405298,
+        "maxDistanceFromInput": 13.038404810405298,
+        "maxRelativeAreaDrift": 0.00036222941348544683,
+        "examples": [
+          {
+            "seed": 527153,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527156,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527161,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527177,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527193,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 3,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 4,
+                "parts": 1,
+                "holes": 3
+              }
+            ]
+          },
+          {
+            "seed": 781930,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781934,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781939,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781956,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781958,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          }
+        ],
+        "worstSeed": 781973
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "alignedStars": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          10,
+          2,
+          2
+        ],
+        "everChanged": 10,
+        "changedAfterFirst": 172,
+        "changedFromInput": 200,
+        "measuredMovement": 172,
+        "maxDistanceFromFirst": 13.038404810405298,
+        "maxDistanceFromInput": 13.038404810405298,
+        "maxRelativeAreaDrift": 0.00036222941348544683,
+        "examples": [
+          {
+            "seed": 527153,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527156,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527161,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527177,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527193,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 3,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 4,
+                "parts": 1,
+                "holes": 3
+              }
+            ]
+          },
+          {
+            "seed": 781930,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781934,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781939,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781956,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781958,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          }
+        ],
+        "worstSeed": 781973
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "localStars": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          10,
+          2,
+          2
+        ],
+        "everChanged": 10,
+        "changedAfterFirst": 172,
+        "changedFromInput": 200,
+        "measuredMovement": 172,
+        "maxDistanceFromFirst": 13.038404810405298,
+        "maxDistanceFromInput": 13.038404810405298,
+        "maxRelativeAreaDrift": 0.00036222941348544683,
+        "examples": [
+          {
+            "seed": 527153,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527156,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527161,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527177,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527193,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 3,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 4,
+                "parts": 1,
+                "holes": 3
+              }
+            ]
+          },
+          {
+            "seed": 781930,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781934,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781939,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781956,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781958,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          }
+        ],
+        "worstSeed": 781973
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "nearStars": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          7,
+          3,
+          3
+        ],
+        "everChanged": 8,
+        "changedAfterFirst": 186,
+        "changedFromInput": 200,
+        "measuredMovement": 184,
+        "maxDistanceFromFirst": 5.684341886080801e-13,
+        "maxDistanceFromInput": 5.684341886080801e-13,
+        "maxRelativeAreaDrift": 3.6524243505906714e-16,
+        "examples": [
+          {
+            "seed": 527111,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527118,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 3,
+                "parts": 1,
+                "holes": 3
+              },
+              {
+                "round": 4,
+                "parts": 1,
+                "holes": 3
+              }
+            ]
+          },
+          {
+            "seed": 527176,
+            "changes": [
+              {
+                "round": 3,
+                "parts": 1,
+                "holes": 3
+              }
+            ]
+          },
+          {
+            "seed": 781914,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781929,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781934,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781948,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781950,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          }
+        ],
+        "worstSeed": 781960
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "nearCombs": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 200,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "halfCombs": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 156,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "largeCombs": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 200,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    },
+    "fractionalStars": {
+      "robust": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          10,
+          1,
+          1
+        ],
+        "everChanged": 10,
+        "changedAfterFirst": 176,
+        "changedFromInput": 200,
+        "measuredMovement": 176,
+        "maxDistanceFromFirst": 12.854388126925613,
+        "maxDistanceFromInput": 12.854388126925649,
+        "maxRelativeAreaDrift": 3.761744110134863e-16,
+        "examples": [
+          {
+            "seed": 527104,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527132,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527161,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527173,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527176,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527177,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 527198,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 3,
+                "parts": 2,
+                "holes": 2
+              },
+              {
+                "round": 4,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781929,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781930,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          },
+          {
+            "seed": 781975,
+            "changes": [
+              {
+                "round": 2,
+                "parts": 2,
+                "holes": 2
+              }
+            ]
+          }
+        ],
+        "worstSeed": 527114
+      },
+      "sources": {
+        "outputs": 2400,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "lostSliver": 0,
+        "firstPassDifferences": 0,
+        "structure": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "everChanged": 0,
+        "changedAfterFirst": 0,
+        "changedFromInput": 0,
+        "measuredMovement": 0,
+        "maxDistanceFromFirst": 0,
+        "maxDistanceFromInput": 0,
+        "maxRelativeAreaDrift": 0,
+        "examples": []
+      }
+    }
+  }
+}

@@ -1,0 +1,2663 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "versions": {
+      "baseline": "0.6.0",
+      "teavm": "0.7.0"
+    },
+    "chromium": "151.0.7922.34"
+  },
+  "rounds": 3,
+  "polygonCount": 128,
+  "correctness": {
+    "baseline": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "teavm": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    }
+  },
+  "expanded": {
+    "passed": 560,
+    "operations": {
+      "intersectionNG": 51,
+      "unionNG": 51,
+      "differenceNG": 51,
+      "symDifferenceNG": 51,
+      "intersectionRobust": 51,
+      "unionRobust": 51,
+      "differenceRobust": 51,
+      "symDifferenceRobust": 51,
+      "isValidCoverage": 3,
+      "validateCoverage": 3,
+      "validateCoverageGaps": 3,
+      "simplifyCoverage": 1,
+      "simplifyCoverageInner": 1,
+      "simplifyCoverageOuter": 1,
+      "prepared.contains": 9,
+      "prepared.containsProperly": 9,
+      "prepared.coveredBy": 9,
+      "prepared.covers": 9,
+      "prepared.crosses": 9,
+      "prepared.disjoint": 9,
+      "prepared.intersects": 9,
+      "prepared.overlaps": 9,
+      "prepared.touches": 9,
+      "prepared.within": 9,
+      "relateNG": 27,
+      "query": 9,
+      "fixWithOptions": 8,
+      "concaveHull": 6
+    },
+    "failures": []
+  },
+  "transfers": {
+    "fixtures": 354,
+    "wkbOutputs": 354,
+    "wkbInputs": 708,
+    "geoJSON": 354,
+    "flat": 354,
+    "layouts": [
+      "XY",
+      "XYZ",
+      "XYM",
+      "XYZM"
+    ]
+  },
+  "summary": {
+    "baseline": {
+      "timings": {
+        "cold ready": 54.105000019073486,
+        "cold first": 60.00499963760376,
+        "cached ready": 26.09000015258789,
+        "cached first": 26.460000038146973,
+        "Create MultiPoint × 256": 0.2462783168434711,
+        "Create polygon": 0.47314465420800933,
+        "Packed constructor control": 0.005173841059602649,
+        "Export XY": 0.3350666660732693,
+        "Polygon XY round trip": 0.9345348823902219,
+        "Polygon GeoJSON object": 0.3844206015951132,
+        "WKB read": 0.030619451963777296,
+        "WKB write": 0.02253529587892055,
+        "WKB intersection round trip": 0.17060227285731921,
+        "Dense WKB read": 0.7035046737884807,
+        "Dense WKB write": 0.40451613036535117,
+        "Dense WKB intersection round trip": 2.407187506556511,
+        "Dense WKT intersection round trip": 11.31071424484253,
+        "In-memory intersection": 0.0760801215684438
+      },
+      "memory": {
+        "first": {
+          "rss": 37175296,
+          "usedSize": 5203944,
+          "backingStorageSize": 303962
+        },
+        "retained": {
+          "rss": 53182464,
+          "usedSize": 9260832,
+          "backingStorageSize": 1359891
+        },
+        "released": {
+          "rss": 47267840,
+          "usedSize": 6305216,
+          "backingStorageSize": 307603
+        }
+      }
+    },
+    "teavm": {
+      "timings": {
+        "cold ready": 53.58999967575073,
+        "cold first": 59.44000005722046,
+        "cached ready": 25.199999809265137,
+        "cached first": 25.53499984741211,
+        "Create MultiPoint × 256": 0.022687237872700265,
+        "Create polygon": 0.0051989463468737,
+        "Packed constructor control": 0.005453752181500873,
+        "Export XY": 0.005791953046567303,
+        "Polygon XY round trip": 0.013587862253189087,
+        "Polygon GeoJSON object": 0.010940919037199124,
+        "WKB read": 0.00884910330788152,
+        "WKB write": 0.011070848725378734,
+        "WKB intersection round trip": 0.12926746105213588,
+        "Dense WKB read": 0.09696382391976448,
+        "Dense WKB write": 0.14817554240631164,
+        "Dense WKB intersection round trip": 1.4758823525671865,
+        "Dense WKT intersection round trip": 11.40928568158831,
+        "In-memory intersection": 0.07592611322518784
+      },
+      "memory": {
+        "first": {
+          "rss": 36847616,
+          "usedSize": 5210184,
+          "backingStorageSize": 311660
+        },
+        "retained": {
+          "rss": 41779200,
+          "usedSize": 6387252,
+          "backingStorageSize": 1367589
+        },
+        "released": {
+          "rss": 40714240,
+          "usedSize": 5284948,
+          "backingStorageSize": 315301
+        }
+      }
+    }
+  },
+  "runs": {
+    "baseline": [
+      {
+        "cold": {
+          "ready": 54.16999959945679,
+          "first": 60.079999923706055,
+          "resources": [
+            {
+              "path": "/baseline/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/baseline/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 52327
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 752319
+            }
+          ]
+        },
+        "cached": {
+          "ready": 26.96999979019165,
+          "first": 27.339999675750732,
+          "resources": [
+            {
+              "path": "/baseline/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Create MultiPoint × 256": [
+            {
+              "ms": 0.7479807688639715,
+              "count": 156
+            },
+            {
+              "ms": 0.23754411725436939,
+              "count": 340
+            },
+            {
+              "ms": 0.23233746153651377,
+              "count": 323
+            },
+            {
+              "ms": 0.2414790993718089,
+              "count": 311
+            },
+            {
+              "ms": 0.2919326234371104,
+              "count": 282
+            }
+          ],
+          "Create polygon": [
+            {
+              "ms": 0.4229213468144449,
+              "count": 178
+            },
+            {
+              "ms": 0.5266891879004401,
+              "count": 148
+            },
+            {
+              "ms": 0.4337572252130233,
+              "count": 173
+            },
+            {
+              "ms": 0.47314465420800933,
+              "count": 159
+            },
+            {
+              "ms": 0.49251633999394434,
+              "count": 153
+            }
+          ],
+          "Packed constructor control": [
+            {
+              "ms": 0.004792332268370607,
+              "count": 15650
+            },
+            {
+              "ms": 0.005017729310229478,
+              "count": 14947
+            },
+            {
+              "ms": 0.005410865016954044,
+              "count": 13861
+            },
+            {
+              "ms": 0.0052337752965806,
+              "count": 14330
+            },
+            {
+              "ms": 0.005173841059602649,
+              "count": 14496
+            }
+          ],
+          "Export XY": [
+            {
+              "ms": 0.48551612977058656,
+              "count": 155
+            },
+            {
+              "ms": 0.3350666660732693,
+              "count": 225
+            },
+            {
+              "ms": 0.47607595105714434,
+              "count": 158
+            },
+            {
+              "ms": 0.3239439643662551,
+              "count": 232
+            },
+            {
+              "ms": 0.6585964905588251,
+              "count": 114
+            }
+          ],
+          "Polygon XY round trip": [
+            {
+              "ms": 0.9676923079368396,
+              "count": 78
+            },
+            {
+              "ms": 0.974025974025974,
+              "count": 77
+            },
+            {
+              "ms": 0.9164024387917867,
+              "count": 82
+            },
+            {
+              "ms": 0.9901973699268541,
+              "count": 76
+            },
+            {
+              "ms": 0.9818181805796438,
+              "count": 77
+            }
+          ],
+          "Polygon GeoJSON object": [
+            {
+              "ms": 0.5122789103968614,
+              "count": 147
+            },
+            {
+              "ms": 0.33730941823779736,
+              "count": 223
+            },
+            {
+              "ms": 0.35590047519918866,
+              "count": 211
+            },
+            {
+              "ms": 0.4721383628605297,
+              "count": 159
+            },
+            {
+              "ms": 0.36403381651726324,
+              "count": 207
+            }
+          ],
+          "WKB read": [
+            {
+              "ms": 0.8932791186529841,
+              "count": 953
+            },
+            {
+              "ms": 0.029454259906135264,
+              "count": 2547
+            },
+            {
+              "ms": 0.030102327394255855,
+              "count": 2492
+            },
+            {
+              "ms": 0.02908879409884704,
+              "count": 2579
+            },
+            {
+              "ms": 0.02944837048983265,
+              "count": 2547
+            }
+          ],
+          "WKB write": [
+            {
+              "ms": 0.022476775438299,
+              "count": 3337
+            },
+            {
+              "ms": 0.02266465256221345,
+              "count": 3310
+            },
+            {
+              "ms": 0.022921760391198046,
+              "count": 3272
+            },
+            {
+              "ms": 0.02254960914010824,
+              "count": 3326
+            },
+            {
+              "ms": 0.022768670309653915,
+              "count": 3294
+            }
+          ],
+          "WKB intersection round trip": [
+            {
+              "ms": 0.17060227285731921,
+              "count": 440
+            },
+            {
+              "ms": 0.1678187927143686,
+              "count": 447
+            },
+            {
+              "ms": 0.1757377048286956,
+              "count": 427
+            },
+            {
+              "ms": 0.16840807097909696,
+              "count": 446
+            },
+            {
+              "ms": 0.1635620921265845,
+              "count": 459
+            }
+          ],
+          "Dense WKB read": [
+            {
+              "ms": 0.7035046737884807,
+              "count": 107
+            },
+            {
+              "ms": 0.722548076739678,
+              "count": 104
+            },
+            {
+              "ms": 0.6816803275561724,
+              "count": 122
+            },
+            {
+              "ms": 0.6658849547394609,
+              "count": 113
+            },
+            {
+              "ms": 0.7186486484768154,
+              "count": 111
+            }
+          ],
+          "Dense WKB write": [
+            {
+              "ms": 0.4117486333586479,
+              "count": 183
+            },
+            {
+              "ms": 0.41247252579573745,
+              "count": 182
+            },
+            {
+              "ms": 0.40921195434487384,
+              "count": 184
+            },
+            {
+              "ms": 0.4052688178195748,
+              "count": 186
+            },
+            {
+              "ms": 0.40451613036535117,
+              "count": 186
+            }
+          ],
+          "Dense WKB intersection round trip": [
+            {
+              "ms": 2.7637500017881393,
+              "count": 32
+            },
+            {
+              "ms": 2.5004999955495197,
+              "count": 30
+            },
+            {
+              "ms": 2.427741942867156,
+              "count": 31
+            },
+            {
+              "ms": 2.407187506556511,
+              "count": 32
+            },
+            {
+              "ms": 2.3921875059604645,
+              "count": 32
+            }
+          ],
+          "Dense WKT intersection round trip": [
+            {
+              "ms": 11.227142878941127,
+              "count": 7
+            },
+            {
+              "ms": 11.22357143674578,
+              "count": 7
+            },
+            {
+              "ms": 12.037857123783656,
+              "count": 7
+            },
+            {
+              "ms": 11.172142914363317,
+              "count": 7
+            },
+            {
+              "ms": 11.202857153756279,
+              "count": 7
+            }
+          ],
+          "In-memory intersection": [
+            {
+              "ms": 0.07779274629187707,
+              "count": 965
+            },
+            {
+              "ms": 0.07600303937840486,
+              "count": 987
+            },
+            {
+              "ms": 0.07617258856139207,
+              "count": 985
+            },
+            {
+              "ms": 0.0760801215684438,
+              "count": 986
+            },
+            {
+              "ms": 0.07585439884505932,
+              "count": 989
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87572480,
+            "usedSize": 1332712,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 12555
+          },
+          "first": {
+            "rss": 124649472,
+            "usedSize": 6536656,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 316517
+          },
+          "retained": {
+            "rss": 137773056,
+            "usedSize": 10578372,
+            "totalSize": 12206080,
+            "embedderHeapUsedSize": 328800,
+            "backingStorageSize": 1372446
+          },
+          "released": {
+            "rss": 134807552,
+            "usedSize": 7637928,
+            "totalSize": 8798208,
+            "embedderHeapUsedSize": 328800,
+            "backingStorageSize": 320158
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 53.579999923706055,
+          "first": 59.394999980926514,
+          "resources": [
+            {
+              "path": "/baseline/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/baseline/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 52327
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 752319
+            }
+          ]
+        },
+        "cached": {
+          "ready": 25.630000114440918,
+          "first": 25.96999979019165,
+          "resources": [
+            {
+              "path": "/baseline/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Polygon XY round trip": [
+            {
+              "ms": 1.2402898539667544,
+              "count": 69
+            },
+            {
+              "ms": 0.8540909073569558,
+              "count": 88
+            },
+            {
+              "ms": 2.309715910391374,
+              "count": 88
+            },
+            {
+              "ms": 0.693669725995545,
+              "count": 109
+            },
+            {
+              "ms": 0.826208790579995,
+              "count": 91
+            }
+          ],
+          "Polygon GeoJSON object": [
+            {
+              "ms": 0.5340780129669406,
+              "count": 141
+            },
+            {
+              "ms": 0.3004000015258789,
+              "count": 250
+            },
+            {
+              "ms": 0.4003191501536268,
+              "count": 188
+            },
+            {
+              "ms": 0.3844206015951132,
+              "count": 233
+            },
+            {
+              "ms": 0.3185593213065196,
+              "count": 236
+            }
+          ],
+          "WKB read": [
+            {
+              "ms": 0.03136762860727729,
+              "count": 2391
+            },
+            {
+              "ms": 0.030556008092254824,
+              "count": 2455
+            },
+            {
+              "ms": 0.03307539676652804,
+              "count": 2268
+            },
+            {
+              "ms": 0.031135325908858827,
+              "count": 2409
+            },
+            {
+              "ms": 0.03241789124603403,
+              "count": 2314
+            }
+          ],
+          "WKB write": [
+            {
+              "ms": 0.02253529587892055,
+              "count": 3329
+            },
+            {
+              "ms": 0.02274105518496058,
+              "count": 3298
+            },
+            {
+              "ms": 0.02254206730196109,
+              "count": 3328
+            },
+            {
+              "ms": 0.02262213506226948,
+              "count": 3316
+            },
+            {
+              "ms": 0.022231772303510575,
+              "count": 3374
+            }
+          ],
+          "WKB intersection round trip": [
+            {
+              "ms": 0.17488344899424307,
+              "count": 429
+            },
+            {
+              "ms": 0.17763593349050968,
+              "count": 423
+            },
+            {
+              "ms": 0.16504395663083254,
+              "count": 455
+            },
+            {
+              "ms": 0.17828978608736232,
+              "count": 421
+            },
+            {
+              "ms": 0.17404872358813364,
+              "count": 431
+            }
+          ],
+          "Dense WKB read": [
+            {
+              "ms": 0.6663274343034863,
+              "count": 113
+            },
+            {
+              "ms": 0.7098660724503654,
+              "count": 112
+            },
+            {
+              "ms": 0.6372457641666218,
+              "count": 118
+            },
+            {
+              "ms": 0.8044907384448581,
+              "count": 108
+            },
+            {
+              "ms": 0.710094339442703,
+              "count": 106
+            }
+          ],
+          "Dense WKB write": [
+            {
+              "ms": 0.40451612780171053,
+              "count": 186
+            },
+            {
+              "ms": 0.4035483867891373,
+              "count": 186
+            },
+            {
+              "ms": 0.402700533841383,
+              "count": 187
+            },
+            {
+              "ms": 0.40513440870469614,
+              "count": 186
+            },
+            {
+              "ms": 0.401844919684099,
+              "count": 187
+            }
+          ],
+          "Dense WKB intersection round trip": [
+            {
+              "ms": 2.450645169904155,
+              "count": 31
+            },
+            {
+              "ms": 2.2831818118239893,
+              "count": 33
+            },
+            {
+              "ms": 2.2766666701345732,
+              "count": 33
+            },
+            {
+              "ms": 2.302424243002227,
+              "count": 33
+            },
+            {
+              "ms": 2.3136363607464414,
+              "count": 33
+            }
+          ],
+          "Dense WKT intersection round trip": [
+            {
+              "ms": 11.463571412222725,
+              "count": 7
+            },
+            {
+              "ms": 11.492142881665911,
+              "count": 7
+            },
+            {
+              "ms": 11.7571428162711,
+              "count": 7
+            },
+            {
+              "ms": 11.35357141494751,
+              "count": 7
+            },
+            {
+              "ms": 11.566428593226842,
+              "count": 7
+            }
+          ],
+          "In-memory intersection": [
+            {
+              "ms": 0.07596153865458995,
+              "count": 988
+            },
+            {
+              "ms": 0.07671267903411803,
+              "count": 978
+            },
+            {
+              "ms": 0.07536144572568226,
+              "count": 996
+            },
+            {
+              "ms": 0.07549798800431987,
+              "count": 994
+            },
+            {
+              "ms": 0.07560987866693927,
+              "count": 992
+            }
+          ],
+          "Create MultiPoint × 256": [
+            {
+              "ms": 0.9219932427277436,
+              "count": 148
+            },
+            {
+              "ms": 0.24026392911536254,
+              "count": 341
+            },
+            {
+              "ms": 0.24415857506415606,
+              "count": 309
+            },
+            {
+              "ms": 0.24143086828986166,
+              "count": 311
+            },
+            {
+              "ms": 0.24775577614409697,
+              "count": 303
+            }
+          ],
+          "Create polygon": [
+            {
+              "ms": 0.4783121005744691,
+              "count": 157
+            },
+            {
+              "ms": 0.4701562523841858,
+              "count": 160
+            },
+            {
+              "ms": 0.4469047614506313,
+              "count": 168
+            },
+            {
+              "ms": 0.4750632907770857,
+              "count": 158
+            },
+            {
+              "ms": 0.5476351332020115,
+              "count": 148
+            }
+          ],
+          "Packed constructor control": [
+            {
+              "ms": 0.00493940990516333,
+              "count": 15184
+            },
+            {
+              "ms": 0.0052683338016296715,
+              "count": 14236
+            },
+            {
+              "ms": 0.005565820726806242,
+              "count": 13476
+            },
+            {
+              "ms": 0.00558371961047724,
+              "count": 13808
+            },
+            {
+              "ms": 0.004859086491739553,
+              "count": 15435
+            }
+          ],
+          "Export XY": [
+            {
+              "ms": 0.3917954553257335,
+              "count": 220
+            },
+            {
+              "ms": 0.2996015928655982,
+              "count": 251
+            },
+            {
+              "ms": 0.2961811024372972,
+              "count": 254
+            },
+            {
+              "ms": 0.403632479855138,
+              "count": 234
+            },
+            {
+              "ms": 0.33400000042385525,
+              "count": 225
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87785472,
+            "usedSize": 1332712,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 12555
+          },
+          "first": {
+            "rss": 124960768,
+            "usedSize": 6536656,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 316517
+          },
+          "retained": {
+            "rss": 140967936,
+            "usedSize": 10593544,
+            "totalSize": 14303232,
+            "embedderHeapUsedSize": 328800,
+            "backingStorageSize": 1372446
+          },
+          "released": {
+            "rss": 135053312,
+            "usedSize": 7637928,
+            "totalSize": 8536064,
+            "embedderHeapUsedSize": 328800,
+            "backingStorageSize": 320158
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 54.105000019073486,
+          "first": 60.00499963760376,
+          "resources": [
+            {
+              "path": "/baseline/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/baseline/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 52327
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 752319
+            }
+          ]
+        },
+        "cached": {
+          "ready": 26.09000015258789,
+          "first": 26.460000038146973,
+          "resources": [
+            {
+              "path": "/baseline/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/baseline/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "WKB intersection round trip": [
+            {
+              "ms": 0.1885301515684655,
+              "count": 398
+            },
+            {
+              "ms": 0.17231651402394707,
+              "count": 436
+            },
+            {
+              "ms": 0.16756696360451834,
+              "count": 448
+            },
+            {
+              "ms": 0.16801111115349662,
+              "count": 450
+            },
+            {
+              "ms": 0.16215982704904117,
+              "count": 463
+            }
+          ],
+          "Dense WKB read": [
+            {
+              "ms": 0.622438017001822,
+              "count": 121
+            },
+            {
+              "ms": 0.90522471974405,
+              "count": 89
+            },
+            {
+              "ms": 0.6555652162303095,
+              "count": 115
+            },
+            {
+              "ms": 0.7739175275429008,
+              "count": 97
+            },
+            {
+              "ms": 0.6480603423611871,
+              "count": 116
+            }
+          ],
+          "Dense WKB write": [
+            {
+              "ms": 0.4055135134104136,
+              "count": 185
+            },
+            {
+              "ms": 0.40245989172216406,
+              "count": 187
+            },
+            {
+              "ms": 0.4080978269162385,
+              "count": 184
+            },
+            {
+              "ms": 0.39997340263204373,
+              "count": 188
+            },
+            {
+              "ms": 0.4019786100336575,
+              "count": 187
+            }
+          ],
+          "Dense WKB intersection round trip": [
+            {
+              "ms": 2.425483872813563,
+              "count": 31
+            },
+            {
+              "ms": 2.460483874044111,
+              "count": 31
+            },
+            {
+              "ms": 2.3251515157294995,
+              "count": 33
+            },
+            {
+              "ms": 2.4738709695877565,
+              "count": 31
+            },
+            {
+              "ms": 2.294545448187626,
+              "count": 33
+            }
+          ],
+          "Dense WKT intersection round trip": [
+            {
+              "ms": 11.200714315686907,
+              "count": 7
+            },
+            {
+              "ms": 11.180000032697405,
+              "count": 7
+            },
+            {
+              "ms": 11.37785714013236,
+              "count": 7
+            },
+            {
+              "ms": 11.034999983651298,
+              "count": 7
+            },
+            {
+              "ms": 11.31071424484253,
+              "count": 7
+            }
+          ],
+          "In-memory intersection": [
+            {
+              "ms": 0.07554380651207009,
+              "count": 993
+            },
+            {
+              "ms": 0.0777357511569799,
+              "count": 965
+            },
+            {
+              "ms": 0.07831419634171966,
+              "count": 958
+            },
+            {
+              "ms": 0.07739938080495357,
+              "count": 969
+            },
+            {
+              "ms": 0.07732343917737354,
+              "count": 977
+            }
+          ],
+          "Create MultiPoint × 256": [
+            {
+              "ms": 0.25254125406246375,
+              "count": 303
+            },
+            {
+              "ms": 0.2762499995091382,
+              "count": 272
+            },
+            {
+              "ms": 0.2554983924056173,
+              "count": 311
+            },
+            {
+              "ms": 0.23980938304554333,
+              "count": 341
+            },
+            {
+              "ms": 0.2462783168434711,
+              "count": 309
+            }
+          ],
+          "Create polygon": [
+            {
+              "ms": 0.459024388615678,
+              "count": 164
+            },
+            {
+              "ms": 0.4733647790345006,
+              "count": 159
+            },
+            {
+              "ms": 0.5439735090495735,
+              "count": 151
+            },
+            {
+              "ms": 0.45331325301204817,
+              "count": 166
+            },
+            {
+              "ms": 0.4659937894122201,
+              "count": 161
+            }
+          ],
+          "Packed constructor control": [
+            {
+              "ms": 0.004721732561067741,
+              "count": 15884
+            },
+            {
+              "ms": 0.005286479251611345,
+              "count": 14940
+            },
+            {
+              "ms": 0.005362121970401087,
+              "count": 13987
+            },
+            {
+              "ms": 0.004924814498653884,
+              "count": 15229
+            },
+            {
+              "ms": 0.0047444331983805665,
+              "count": 15808
+            }
+          ],
+          "Export XY": [
+            {
+              "ms": 0.4785987283014188,
+              "count": 157
+            },
+            {
+              "ms": 0.31219916917476415,
+              "count": 241
+            },
+            {
+              "ms": 0.6184959372853845,
+              "count": 123
+            },
+            {
+              "ms": 0.33241150442477874,
+              "count": 226
+            },
+            {
+              "ms": 0.31774261530944564,
+              "count": 237
+            }
+          ],
+          "Polygon XY round trip": [
+            {
+              "ms": 0.9113333331214057,
+              "count": 90
+            },
+            {
+              "ms": 0.959529411091524,
+              "count": 85
+            },
+            {
+              "ms": 0.9345348823902219,
+              "count": 86
+            },
+            {
+              "ms": 0.8868604648944943,
+              "count": 86
+            },
+            {
+              "ms": 0.9257558112920716,
+              "count": 86
+            }
+          ],
+          "Polygon GeoJSON object": [
+            {
+              "ms": 0.37000000065770644,
+              "count": 203
+            },
+            {
+              "ms": 0.5018508289400385,
+              "count": 181
+            },
+            {
+              "ms": 0.3279257632759461,
+              "count": 229
+            },
+            {
+              "ms": 0.43229884936891755,
+              "count": 174
+            },
+            {
+              "ms": 0.40848404295901036,
+              "count": 188
+            }
+          ],
+          "WKB read": [
+            {
+              "ms": 0.09928923980622513,
+              "count": 1013
+            },
+            {
+              "ms": 0.03017296852455538,
+              "count": 2486
+            },
+            {
+              "ms": 0.029287387597658632,
+              "count": 2561
+            },
+            {
+              "ms": 0.030619451963777296,
+              "count": 2591
+            },
+            {
+              "ms": 0.030675786035116375,
+              "count": 2449
+            }
+          ],
+          "WKB write": [
+            {
+              "ms": 0.022115271187053538,
+              "count": 3392
+            },
+            {
+              "ms": 0.02220544707782174,
+              "count": 3378
+            },
+            {
+              "ms": 0.022073278432737174,
+              "count": 3398
+            },
+            {
+              "ms": 0.022126843584673945,
+              "count": 3390
+            },
+            {
+              "ms": 0.021821355833575792,
+              "count": 3437
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87736320,
+            "usedSize": 1332712,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 12555
+          },
+          "first": {
+            "rss": 125468672,
+            "usedSize": 6536752,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 316517
+          },
+          "retained": {
+            "rss": 141492224,
+            "usedSize": 10593640,
+            "totalSize": 14303232,
+            "embedderHeapUsedSize": 328800,
+            "backingStorageSize": 1372446
+          },
+          "released": {
+            "rss": 135397376,
+            "usedSize": 7638024,
+            "totalSize": 8273920,
+            "embedderHeapUsedSize": 328800,
+            "backingStorageSize": 320158
+          }
+        }
+      }
+    ],
+    "teavm": [
+      {
+        "cold": {
+          "ready": 53.58999967575073,
+          "first": 59.44000005722046,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 54290,
+              "transfer": 54590
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752721,
+              "transfer": 753021
+            }
+          ]
+        },
+        "cached": {
+          "ready": 25.199999809265137,
+          "first": 25.53499984741211,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 54290,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752721,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Create MultiPoint × 256": [
+            {
+              "ms": 0.023198957753137604,
+              "count": 3262
+            },
+            {
+              "ms": 0.019414962464405904,
+              "count": 3863
+            },
+            {
+              "ms": 0.023035933696081364,
+              "count": 3256
+            },
+            {
+              "ms": 0.025969529085872575,
+              "count": 2888
+            },
+            {
+              "ms": 0.030977398889770025,
+              "count": 2522
+            }
+          ],
+          "Create polygon": [
+            {
+              "ms": 0.004860031104199067,
+              "count": 15432
+            },
+            {
+              "ms": 0.004814860360005609,
+              "count": 16258
+            },
+            {
+              "ms": 0.005360972122944961,
+              "count": 13990
+            },
+            {
+              "ms": 0.005171688624039227,
+              "count": 14503
+            },
+            {
+              "ms": 0.005037275841225065,
+              "count": 14889
+            }
+          ],
+          "Packed constructor control": [
+            {
+              "ms": 0.0063949522510231924,
+              "count": 11728
+            },
+            {
+              "ms": 0.005453752181500873,
+              "count": 13752
+            },
+            {
+              "ms": 0.005329354082285227,
+              "count": 14073
+            },
+            {
+              "ms": 0.005343022013250694,
+              "count": 14037
+            },
+            {
+              "ms": 0.0948937396437568,
+              "count": 6070
+            }
+          ],
+          "Export XY": [
+            {
+              "ms": 0.005821625397811069,
+              "count": 12883
+            },
+            {
+              "ms": 0.005756773360537333,
+              "count": 13029
+            },
+            {
+              "ms": 0.005634437683119224,
+              "count": 13311
+            },
+            {
+              "ms": 0.005682679193817245,
+              "count": 13198
+            },
+            {
+              "ms": 0.005683109797681291,
+              "count": 13197
+            }
+          ],
+          "Polygon XY round trip": [
+            {
+              "ms": 0.01281260678415458,
+              "count": 5854
+            },
+            {
+              "ms": 0.02202853999467634,
+              "count": 4555
+            },
+            {
+              "ms": 0.0130117973629424,
+              "count": 5764
+            },
+            {
+              "ms": 0.012975778546712802,
+              "count": 5780
+            },
+            {
+              "ms": 0.01290211594701531,
+              "count": 5813
+            }
+          ],
+          "Polygon GeoJSON object": [
+            {
+              "ms": 0.011264644037248422,
+              "count": 6658
+            },
+            {
+              "ms": 0.010845141716952129,
+              "count": 6916
+            },
+            {
+              "ms": 0.010752688172043012,
+              "count": 6975
+            },
+            {
+              "ms": 0.010629227693615798,
+              "count": 7096
+            },
+            {
+              "ms": 0.01064341083389508,
+              "count": 7095
+            }
+          ],
+          "WKB read": [
+            {
+              "ms": 0.008688600556070436,
+              "count": 8632
+            },
+            {
+              "ms": 0.008713406091729062,
+              "count": 8608
+            },
+            {
+              "ms": 0.008651095745610255,
+              "count": 8670
+            },
+            {
+              "ms": 0.008609389361161722,
+              "count": 8712
+            },
+            {
+              "ms": 0.008713406147123712,
+              "count": 8608
+            }
+          ],
+          "WKB write": [
+            {
+              "ms": 0.011439902379499696,
+              "count": 6556
+            },
+            {
+              "ms": 0.011599133931333128,
+              "count": 6466
+            },
+            {
+              "ms": 0.011342053548229385,
+              "count": 6613
+            },
+            {
+              "ms": 0.010955302366345312,
+              "count": 6846
+            },
+            {
+              "ms": 0.010834175951818709,
+              "count": 6923
+            }
+          ],
+          "WKB intersection round trip": [
+            {
+              "ms": 0.1289175253143835,
+              "count": 582
+            },
+            {
+              "ms": 0.12926746105213588,
+              "count": 587
+            },
+            {
+              "ms": 0.12545150498482693,
+              "count": 598
+            },
+            {
+              "ms": 0.1280460756386506,
+              "count": 586
+            },
+            {
+              "ms": 0.12761054476913142,
+              "count": 588
+            }
+          ],
+          "Dense WKB read": [
+            {
+              "ms": 0.09747402575108913,
+              "count": 770
+            },
+            {
+              "ms": 0.09851900403184004,
+              "count": 763
+            },
+            {
+              "ms": 0.09591432239698328,
+              "count": 782
+            },
+            {
+              "ms": 0.09599744206499261,
+              "count": 782
+            },
+            {
+              "ms": 0.09708926285994161,
+              "count": 773
+            }
+          ],
+          "Dense WKB write": [
+            {
+              "ms": 0.14557170590689017,
+              "count": 516
+            },
+            {
+              "ms": 0.1484090904944499,
+              "count": 506
+            },
+            {
+              "ms": 0.14817554240631164,
+              "count": 507
+            },
+            {
+              "ms": 0.14705479448322215,
+              "count": 511
+            },
+            {
+              "ms": 0.15039078076043444,
+              "count": 499
+            }
+          ],
+          "Dense WKB intersection round trip": [
+            {
+              "ms": 1.457403852389409,
+              "count": 52
+            },
+            {
+              "ms": 1.549693876383256,
+              "count": 49
+            },
+            {
+              "ms": 1.3572321449007307,
+              "count": 56
+            },
+            {
+              "ms": 1.5125,
+              "count": 50
+            },
+            {
+              "ms": 1.5950980373457366,
+              "count": 51
+            }
+          ],
+          "Dense WKT intersection round trip": [
+            {
+              "ms": 11.59642859867641,
+              "count": 7
+            },
+            {
+              "ms": 11.433571406773158,
+              "count": 7
+            },
+            {
+              "ms": 11.40928568158831,
+              "count": 7
+            },
+            {
+              "ms": 11.322857175554548,
+              "count": 7
+            },
+            {
+              "ms": 11.400000027247838,
+              "count": 7
+            }
+          ],
+          "In-memory intersection": [
+            {
+              "ms": 0.07531626492619035,
+              "count": 996
+            },
+            {
+              "ms": 0.07452333671925913,
+              "count": 1007
+            },
+            {
+              "ms": 0.07392118200292729,
+              "count": 1015
+            },
+            {
+              "ms": 0.07489520965697999,
+              "count": 1002
+            },
+            {
+              "ms": 0.0752507523524247,
+              "count": 997
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87506944,
+            "usedSize": 1332712,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 12555
+          },
+          "first": {
+            "rss": 124141568,
+            "usedSize": 6542896,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 324215
+          },
+          "retained": {
+            "rss": 129286144,
+            "usedSize": 7719964,
+            "totalSize": 8519680,
+            "embedderHeapUsedSize": 327880,
+            "backingStorageSize": 1380144
+          },
+          "released": {
+            "rss": 128172032,
+            "usedSize": 6617660,
+            "totalSize": 7733248,
+            "embedderHeapUsedSize": 327880,
+            "backingStorageSize": 327856
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 53.15500020980835,
+          "first": 59.045000076293945,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 54290,
+              "transfer": 54590
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752721,
+              "transfer": 753021
+            }
+          ]
+        },
+        "cached": {
+          "ready": 25.09999990463257,
+          "first": 25.485000133514404,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 54290,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752721,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Polygon XY round trip": [
+            {
+              "ms": 0.013955543172501382,
+              "count": 5376
+            },
+            {
+              "ms": 0.013286093888396812,
+              "count": 5645
+            },
+            {
+              "ms": 0.013109596224436287,
+              "count": 5721
+            },
+            {
+              "ms": 0.036988584527141974,
+              "count": 2190
+            },
+            {
+              "ms": 0.013150420713892826,
+              "count": 5704
+            }
+          ],
+          "Polygon GeoJSON object": [
+            {
+              "ms": 0.011310116083359944,
+              "count": 6633
+            },
+            {
+              "ms": 0.01073493632666966,
+              "count": 6987
+            },
+            {
+              "ms": 0.010759575331746343,
+              "count": 6971
+            },
+            {
+              "ms": 0.010940919037199124,
+              "count": 6855
+            },
+            {
+              "ms": 0.010810752394701775,
+              "count": 6938
+            }
+          ],
+          "WKB read": [
+            {
+              "ms": 0.009619979671736206,
+              "count": 7868
+            },
+            {
+              "ms": 0.009171854019397841,
+              "count": 8193
+            },
+            {
+              "ms": 0.009518043664332695,
+              "count": 8424
+            },
+            {
+              "ms": 0.009554140127388535,
+              "count": 7850
+            },
+            {
+              "ms": 0.03623496675123284,
+              "count": 5571
+            }
+          ],
+          "WKB write": [
+            {
+              "ms": 0.011626879571297615,
+              "count": 6451
+            },
+            {
+              "ms": 0.010966515572452113,
+              "count": 6839
+            },
+            {
+              "ms": 0.010978483623308097,
+              "count": 6832
+            },
+            {
+              "ms": 0.01131106753113474,
+              "count": 6632
+            },
+            {
+              "ms": 0.011066843736166445,
+              "count": 6777
+            }
+          ],
+          "WKB intersection round trip": [
+            {
+              "ms": 0.1309585497169297,
+              "count": 579
+            },
+            {
+              "ms": 0.127896081446789,
+              "count": 587
+            },
+            {
+              "ms": 0.12404958709212374,
+              "count": 605
+            },
+            {
+              "ms": 0.1289451118194423,
+              "count": 583
+            },
+            {
+              "ms": 0.21756521722544794,
+              "count": 345
+            }
+          ],
+          "Dense WKB read": [
+            {
+              "ms": 0.09756176865457403,
+              "count": 769
+            },
+            {
+              "ms": 0.09833551734334363,
+              "count": 763
+            },
+            {
+              "ms": 0.09673324688193724,
+              "count": 776
+            },
+            {
+              "ms": 0.09700904397693408,
+              "count": 774
+            },
+            {
+              "ms": 0.09696382391976448,
+              "count": 774
+            }
+          ],
+          "Dense WKB write": [
+            {
+              "ms": 0.15048096222963506,
+              "count": 499
+            },
+            {
+              "ms": 0.14982035916722464,
+              "count": 501
+            },
+            {
+              "ms": 0.15464948477204313,
+              "count": 485
+            },
+            {
+              "ms": 0.1560187111773263,
+              "count": 481
+            },
+            {
+              "ms": 0.15306122448979592,
+              "count": 490
+            }
+          ],
+          "Dense WKB intersection round trip": [
+            {
+              "ms": 1.485686274135814,
+              "count": 51
+            },
+            {
+              "ms": 1.7653125027815502,
+              "count": 48
+            },
+            {
+              "ms": 1.5895918437412806,
+              "count": 49
+            },
+            {
+              "ms": 1.5474489756992884,
+              "count": 49
+            },
+            {
+              "ms": 1.327456139681632,
+              "count": 57
+            }
+          ],
+          "Dense WKT intersection round trip": [
+            {
+              "ms": 11.561428546905518,
+              "count": 7
+            },
+            {
+              "ms": 11.587142808096749,
+              "count": 7
+            },
+            {
+              "ms": 11.87214285986764,
+              "count": 7
+            },
+            {
+              "ms": 11.240714277539935,
+              "count": 7
+            },
+            {
+              "ms": 11.260000024523054,
+              "count": 7
+            }
+          ],
+          "In-memory intersection": [
+            {
+              "ms": 0.07774611408846366,
+              "count": 965
+            },
+            {
+              "ms": 0.0761624365288594,
+              "count": 985
+            },
+            {
+              "ms": 0.07592611322518784,
+              "count": 988
+            },
+            {
+              "ms": 0.08039121126949723,
+              "count": 933
+            },
+            {
+              "ms": 0.07656122470388607,
+              "count": 980
+            }
+          ],
+          "Create MultiPoint × 256": [
+            {
+              "ms": 0.019230769230769232,
+              "count": 3900
+            },
+            {
+              "ms": 0.022687237872700265,
+              "count": 3338
+            },
+            {
+              "ms": 0.02053107035313441,
+              "count": 3653
+            },
+            {
+              "ms": 0.022966951914472403,
+              "count": 3389
+            },
+            {
+              "ms": 0.0230638986481935,
+              "count": 3396
+            }
+          ],
+          "Create polygon": [
+            {
+              "ms": 0.009935491737395438,
+              "count": 8216
+            },
+            {
+              "ms": 0.005039983872051609,
+              "count": 14881
+            },
+            {
+              "ms": 0.004901006280347681,
+              "count": 15304
+            },
+            {
+              "ms": 0.005270821962527886,
+              "count": 14696
+            },
+            {
+              "ms": 0.005140154890000685,
+              "count": 14591
+            }
+          ],
+          "Packed constructor control": [
+            {
+              "ms": 0.005653976630229929,
+              "count": 13265
+            },
+            {
+              "ms": 0.006362942224484602,
+              "count": 11787
+            },
+            {
+              "ms": 0.005537098560354375,
+              "count": 13545
+            },
+            {
+              "ms": 0.005779455960545581,
+              "count": 12977
+            },
+            {
+              "ms": 0.005719951189749848,
+              "count": 13112
+            }
+          ],
+          "Export XY": [
+            {
+              "ms": 0.006858710562414266,
+              "count": 10935
+            },
+            {
+              "ms": 0.007042914827683351,
+              "count": 10649
+            },
+            {
+              "ms": 0.007100255609201931,
+              "count": 10563
+            },
+            {
+              "ms": 0.006980640357408786,
+              "count": 10744
+            },
+            {
+              "ms": 0.007281331874342662,
+              "count": 10301
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87605248,
+            "usedSize": 1332712,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 12555
+          },
+          "first": {
+            "rss": 124452864,
+            "usedSize": 6542896,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 324215
+          },
+          "retained": {
+            "rss": 129368064,
+            "usedSize": 7719964,
+            "totalSize": 8519680,
+            "embedderHeapUsedSize": 327880,
+            "backingStorageSize": 1380144
+          },
+          "released": {
+            "rss": 128319488,
+            "usedSize": 6617660,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 327880,
+            "backingStorageSize": 327856
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 53.78000020980835,
+          "first": 59.735000133514404,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 54290,
+              "transfer": 54590
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752721,
+              "transfer": 753021
+            }
+          ]
+        },
+        "cached": {
+          "ready": 26.44000005722046,
+          "first": 26.835000038146973,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 54290,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752721,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "WKB intersection round trip": [
+            {
+              "ms": 0.14056179764565457,
+              "count": 534
+            },
+            {
+              "ms": 0.13346085429615823,
+              "count": 562
+            },
+            {
+              "ms": 0.12988754374758182,
+              "count": 578
+            },
+            {
+              "ms": 0.13193321563238,
+              "count": 569
+            },
+            {
+              "ms": 0.12931034482758622,
+              "count": 580
+            }
+          ],
+          "Dense WKB read": [
+            {
+              "ms": 0.09560509578437562,
+              "count": 785
+            },
+            {
+              "ms": 0.13285840718092118,
+              "count": 565
+            },
+            {
+              "ms": 0.09120291609086215,
+              "count": 823
+            },
+            {
+              "ms": 0.09608834836913438,
+              "count": 781
+            },
+            {
+              "ms": 0.09063405806315694,
+              "count": 828
+            }
+          ],
+          "Dense WKB write": [
+            {
+              "ms": 0.1254347829914412,
+              "count": 598
+            },
+            {
+              "ms": 0.12422185465200059,
+              "count": 604
+            },
+            {
+              "ms": 0.12345394727430846,
+              "count": 608
+            },
+            {
+              "ms": 0.12310655781480133,
+              "count": 610
+            },
+            {
+              "ms": 0.12453565471010224,
+              "count": 603
+            }
+          ],
+          "Dense WKB intersection round trip": [
+            {
+              "ms": 1.3699090870943937,
+              "count": 55
+            },
+            {
+              "ms": 1.3691818150607022,
+              "count": 55
+            },
+            {
+              "ms": 1.3994444476233587,
+              "count": 54
+            },
+            {
+              "ms": 1.4097222222222223,
+              "count": 54
+            },
+            {
+              "ms": 1.4758823525671865,
+              "count": 51
+            }
+          ],
+          "Dense WKT intersection round trip": [
+            {
+              "ms": 11.176428522382464,
+              "count": 7
+            },
+            {
+              "ms": 11.412857191903251,
+              "count": 7
+            },
+            {
+              "ms": 11.44714287349156,
+              "count": 7
+            },
+            {
+              "ms": 11.273571423121862,
+              "count": 7
+            },
+            {
+              "ms": 11.251428536006383,
+              "count": 7
+            }
+          ],
+          "In-memory intersection": [
+            {
+              "ms": 0.07837513073609291,
+              "count": 957
+            },
+            {
+              "ms": 0.07693846189058744,
+              "count": 975
+            },
+            {
+              "ms": 0.07576767651721684,
+              "count": 990
+            },
+            {
+              "ms": 0.07580808051908859,
+              "count": 990
+            },
+            {
+              "ms": 0.07804890701103409,
+              "count": 961
+            }
+          ],
+          "Create MultiPoint × 256": [
+            {
+              "ms": 0.06276150627615062,
+              "count": 1195
+            },
+            {
+              "ms": 0.020481977092965842,
+              "count": 3662
+            },
+            {
+              "ms": 0.020666850372003307,
+              "count": 3629
+            },
+            {
+              "ms": 0.021364914221411044,
+              "count": 3557
+            },
+            {
+              "ms": 0.022205969261503106,
+              "count": 3384
+            }
+          ],
+          "Create polygon": [
+            {
+              "ms": 0.005221750330710854,
+              "count": 14363
+            },
+            {
+              "ms": 0.005679236710586098,
+              "count": 13206
+            },
+            {
+              "ms": 0.005249142671817745,
+              "count": 14289
+            },
+            {
+              "ms": 0.006552371810469199,
+              "count": 11447
+            },
+            {
+              "ms": 0.0051989463468737,
+              "count": 14426
+            }
+          ],
+          "Packed constructor control": [
+            {
+              "ms": 0.004970508317317251,
+              "count": 15089
+            },
+            {
+              "ms": 0.004956711387218294,
+              "count": 15131
+            },
+            {
+              "ms": 0.0052291141955971175,
+              "count": 14687
+            },
+            {
+              "ms": 0.004856254856254856,
+              "count": 15444
+            },
+            {
+              "ms": 0.0049534376857539135,
+              "count": 15141
+            }
+          ],
+          "Export XY": [
+            {
+              "ms": 0.005544876534082508,
+              "count": 13526
+            },
+            {
+              "ms": 0.0055514433752775726,
+              "count": 13510
+            },
+            {
+              "ms": 0.0060542460445592505,
+              "count": 12388
+            },
+            {
+              "ms": 0.005791953046567303,
+              "count": 12949
+            },
+            {
+              "ms": 0.005705157462345961,
+              "count": 13146
+            }
+          ],
+          "Polygon XY round trip": [
+            {
+              "ms": 0.014055649305475502,
+              "count": 5337
+            },
+            {
+              "ms": 0.013587862253189087,
+              "count": 5520
+            },
+            {
+              "ms": 0.013769965139423704,
+              "count": 5447
+            },
+            {
+              "ms": 0.015765197162698554,
+              "count": 5149
+            },
+            {
+              "ms": 0.014463941332827744,
+              "count": 5186
+            }
+          ],
+          "Polygon GeoJSON object": [
+            {
+              "ms": 0.011848341232227487,
+              "count": 6330
+            },
+            {
+              "ms": 0.011977004152028107,
+              "count": 6262
+            },
+            {
+              "ms": 0.011605291677926802,
+              "count": 6463
+            },
+            {
+              "ms": 0.011256941334900333,
+              "count": 6663
+            },
+            {
+              "ms": 0.01162327593950159,
+              "count": 6453
+            }
+          ],
+          "WKB read": [
+            {
+              "ms": 0.14795204021326233,
+              "count": 5171
+            },
+            {
+              "ms": 0.008482809332101438,
+              "count": 8842
+            },
+            {
+              "ms": 0.009174923561399501,
+              "count": 8175
+            },
+            {
+              "ms": 0.00848512275144247,
+              "count": 8839
+            },
+            {
+              "ms": 0.00884910330788152,
+              "count": 8476
+            }
+          ],
+          "WKB write": [
+            {
+              "ms": 0.011209581768926474,
+              "count": 6742
+            },
+            {
+              "ms": 0.010717347813661047,
+              "count": 6998
+            },
+            {
+              "ms": 0.010971775386862743,
+              "count": 6838
+            },
+            {
+              "ms": 0.011070848725378734,
+              "count": 6775
+            },
+            {
+              "ms": 0.011287434178245435,
+              "count": 6645
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87556096,
+            "usedSize": 1332712,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 12555
+          },
+          "first": {
+            "rss": 125550592,
+            "usedSize": 6542976,
+            "totalSize": 7471104,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 324215
+          },
+          "retained": {
+            "rss": 130449408,
+            "usedSize": 7720044,
+            "totalSize": 8781824,
+            "embedderHeapUsedSize": 327880,
+            "backingStorageSize": 1380144
+          },
+          "released": {
+            "rss": 129417216,
+            "usedSize": 6617740,
+            "totalSize": 7471104,
+            "embedderHeapUsedSize": 327880,
+            "backingStorageSize": 327856
+          }
+        }
+      }
+    ]
+  },
+  "sizes": {
+    "baseline": {
+      "raw": 2798780,
+      "gzip": 810176,
+      "assets": [
+        {
+          "file": "index.js",
+          "raw": 48,
+          "gzip": 68
+        },
+        {
+          "file": "target/native/index.js",
+          "raw": 286070,
+          "gzip": 52027
+        },
+        {
+          "file": "target/native/target/wasm/jts.wasm",
+          "raw": 2495113,
+          "gzip": 752019
+        },
+        {
+          "file": "target/native/target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        }
+      ]
+    },
+    "teavm": {
+      "raw": 2807491,
+      "gzip": 813141,
+      "assets": [
+        {
+          "file": "index.js",
+          "raw": 48,
+          "gzip": 68
+        },
+        {
+          "file": "target/native/index.js",
+          "raw": 293804,
+          "gzip": 54290
+        },
+        {
+          "file": "target/native/target/wasm/jts.wasm",
+          "raw": 2496090,
+          "gzip": 752721
+        },
+        {
+          "file": "target/native/target/wasm/runtime.mjs",
+          "raw": 17549,
+          "gzip": 6062
+        }
+      ]
+    }
+  }
+}

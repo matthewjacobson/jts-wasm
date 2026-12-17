@@ -1,0 +1,33 @@
+{
+  "jts": "1.20.0",
+  "version": "0.21.0",
+  "packages": [
+    {
+      "profile": "native",
+      "name": "jts-teavm-poc",
+      "private": true,
+      "file": "jts-teavm-poc-0.21.0.tgz",
+      "bytes": 1252298,
+      "runtimeGzip": 840425,
+      "sha256": "83f5a36e0805b4bd09c79857cdb52ba56d996493925146f05b253d07e3eafb36"
+    },
+    {
+      "profile": "core",
+      "name": "jts-teavm-poc-core",
+      "private": true,
+      "file": "jts-teavm-poc-core-0.21.0.tgz",
+      "bytes": 568755,
+      "runtimeGzip": 433758,
+      "sha256": "5ee9923914eac461b7fb0f93682493013b2ae767e9c803e0f8b32f333e729954"
+    },
+    {
+      "profile": "analysis",
+      "name": "jts-teavm-poc-analysis",
+      "private": true,
+      "file": "jts-teavm-poc-analysis-0.21.0.tgz",
+      "bytes": 824103,
+      "runtimeGzip": 594413,
+      "sha256": "ccdab7c8c5470c92527890f86497a37cfb5b3b7532bd17257238aab8a1f09811"
+    }
+  ]
+}

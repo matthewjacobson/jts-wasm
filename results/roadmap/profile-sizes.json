@@ -1,0 +1,29 @@
+{
+  "native": {
+    "signatures": 3192,
+    "owners": 427,
+    "wasm": 2532828,
+    "raw": 2857890,
+    "gzip": 831243,
+    "bundledJS": 240576,
+    "adapterAlone": 1297
+  },
+  "analysis": {
+    "signatures": 1718,
+    "owners": 192,
+    "wasm": 1775584,
+    "raw": 1967628,
+    "gzip": 594413,
+    "bundledJS": 140524,
+    "adapterAlone": 1297
+  },
+  "core": {
+    "signatures": 958,
+    "owners": 86,
+    "wasm": 1258459,
+    "raw": 1385238,
+    "gzip": 433758,
+    "bundledJS": 92418,
+    "adapterAlone": 1297
+  }
+}

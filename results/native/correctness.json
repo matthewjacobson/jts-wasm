@@ -1,0 +1,154 @@
+{
+  "teavm": {
+    "pass": 430,
+    "skipped": 0,
+    "failures": [],
+    "operations": {
+      "roundtrip": {
+        "pass": 12,
+        "skipped": 0,
+        "fail": 0
+      },
+      "isValid": {
+        "pass": 11,
+        "skipped": 0,
+        "fail": 0
+      },
+      "area": {
+        "pass": 11,
+        "skipped": 0,
+        "fail": 0
+      },
+      "intersects": {
+        "pass": 283,
+        "skipped": 0,
+        "fail": 0
+      },
+      "intersection": {
+        "pass": 52,
+        "skipped": 0,
+        "fail": 0
+      },
+      "union": {
+        "pass": 52,
+        "skipped": 0,
+        "fail": 0
+      },
+      "buffer": {
+        "pass": 6,
+        "skipped": 0,
+        "fail": 0
+      },
+      "fix": {
+        "pass": 3,
+        "skipped": 0,
+        "fail": 0
+      }
+    }
+  },
+  "wasmts": {
+    "pass": 430,
+    "skipped": 0,
+    "failures": [],
+    "operations": {
+      "roundtrip": {
+        "pass": 12,
+        "skipped": 0,
+        "fail": 0
+      },
+      "isValid": {
+        "pass": 11,
+        "skipped": 0,
+        "fail": 0
+      },
+      "area": {
+        "pass": 11,
+        "skipped": 0,
+        "fail": 0
+      },
+      "intersects": {
+        "pass": 283,
+        "skipped": 0,
+        "fail": 0
+      },
+      "intersection": {
+        "pass": 52,
+        "skipped": 0,
+        "fail": 0
+      },
+      "union": {
+        "pass": 52,
+        "skipped": 0,
+        "fail": 0
+      },
+      "buffer": {
+        "pass": 6,
+        "skipped": 0,
+        "fail": 0
+      },
+      "fix": {
+        "pass": 3,
+        "skipped": 0,
+        "fail": 0
+      }
+    }
+  },
+  "jsts": {
+    "pass": 425,
+    "skipped": 3,
+    "failures": [
+      {
+        "label": "lobes/buffer",
+        "reason": "expected Polygon area 33000.573976495754, received Polygon area 32999.89897559349, symmetric difference area 0.8313290490078993",
+        "actual": "POLYGON ((101.49174270734218 -1.3321800535556088, 100.40764870734219 -2.546122053555609, 100.39625107073527 -2.558775994049005, 99.31783555832199 -3.74585714686"
+      },
+      {
+        "label": "zero/buffer",
+        "reason": "expected Polygon area 4.0, received Polygon area 4.0, symmetric difference area 8.0",
+        "actual": "POLYGON ((2 2, 0 4, 4 4, 2 2))"
+      }
+    ],
+    "operations": {
+      "roundtrip": {
+        "pass": 12,
+        "skipped": 0,
+        "fail": 0
+      },
+      "isValid": {
+        "pass": 11,
+        "skipped": 0,
+        "fail": 0
+      },
+      "area": {
+        "pass": 11,
+        "skipped": 0,
+        "fail": 0
+      },
+      "intersects": {
+        "pass": 283,
+        "skipped": 0,
+        "fail": 0
+      },
+      "intersection": {
+        "pass": 52,
+        "skipped": 0,
+        "fail": 0
+      },
+      "union": {
+        "pass": 52,
+        "skipped": 0,
+        "fail": 0
+      },
+      "buffer": {
+        "pass": 4,
+        "skipped": 0,
+        "fail": 2
+      },
+      "fix": {
+        "pass": 0,
+        "skipped": 3,
+        "fail": 0
+      }
+    }
+  }
+}

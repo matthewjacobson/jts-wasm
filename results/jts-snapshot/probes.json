@@ -1,0 +1,105 @@
+{
+  "clone": [
+    {
+      "version": "1.18.2",
+      "sha256": "8a93ec0e5327646c5507a421a114a8ea27662e0b2bd5a8027b8f971768553f7a",
+      "jvmLength": 6,
+      "jvmSharedIndices": [
+        3,
+        4,
+        5
+      ],
+      "subtype": true,
+      "wasmLength": 6,
+      "coordinatesMatch": true,
+      "independentFirstCoordinate": true,
+      "wasmSharedIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "version": "1.19.0",
+      "sha256": "4b49d727c1a21934beb3f43a700e309ad1abc18c9b577ba63637beecd60bed4d",
+      "jvmLength": 6,
+      "jvmSharedIndices": [
+        3,
+        4,
+        5
+      ],
+      "subtype": true,
+      "wasmLength": 6,
+      "coordinatesMatch": true,
+      "independentFirstCoordinate": true,
+      "wasmSharedIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "version": "1.20.0",
+      "sha256": "9778e043cc55254f93fcbe38a290d7dfe53533975d4c588d21e061f233598c30",
+      "jvmLength": 6,
+      "jvmSharedIndices": [
+        3,
+        4,
+        5
+      ],
+      "subtype": true,
+      "wasmLength": 6,
+      "coordinatesMatch": true,
+      "independentFirstCoordinate": true,
+      "wasmSharedIndices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "version": "1.21.0-SNAPSHOT",
+      "sha256": "30b0b5ffad00bf1d42e07e163924419e9edacfdb9585e15767c77f4df2b458c6",
+      "jvmLength": 3,
+      "jvmSharedIndices": [],
+      "subtype": true,
+      "wasmLength": 3,
+      "coordinatesMatch": true,
+      "independentFirstCoordinate": true,
+      "wasmSharedIndices": []
+    }
+  ],
+  "examples": {
+    "minimumTriangle": true,
+    "hausdorff": true,
+    "locator": true,
+    "cleaner": true,
+    "location": true,
+    "bezier": true
+  },
+  "aliases": {
+    "1.20.0": {
+      "orientedDistance": true,
+      "transpose": true,
+      "distance1": true,
+      "distance2": true,
+      "emptyConstructor": true,
+      "inscribedConstructor": true,
+      "getCenter2": true,
+      "isValid": true
+    },
+    "1.21.0-SNAPSHOT": {
+      "orientedDistance": true,
+      "transpose": true,
+      "distance1": true,
+      "distance2": true,
+      "emptyConstructor": true,
+      "inscribedConstructor": true,
+      "getCenter2": true,
+      "isValid": true,
+      "coordinate": true,
+      "natural": true,
+      "explicit": true
+    }
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "path": "algorithm.construct.MaximumInscribedCircle.getCenter2",
+    "original": [
+      {
+        "path": "algorithm.construct.MaximumInscribedCircle.getCenter2",
+        "args": [
+          "POLYGON ((0 0,11 0,11 16,6 16,6 6,4 16,0 16,0 0))",
+          0.25
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "path": "algorithm.construct.MaximumInscribedCircle.getCenter2",
+        "args": [
+          "POLYGON ((0 0,11 0,6 16,0 16,0 0))",
+          0.25
+        ]
+      }
+    ],
+    "status": "tie",
+    "verdict": "EQUAL_RADIUS POINT (4.625 4.875)",
+    "actual": "Point:AAAAAAFAEoAAAAAAAEASgAAAAAAA"
+  },
+  {
+    "path": "algorithm.construct.MaximumInscribedCircle.getRadiusLine2",
+    "original": [
+      {
+        "path": "algorithm.construct.MaximumInscribedCircle.getRadiusLine2",
+        "args": [
+          "POLYGON ((0 0,11 0,11 16,6 16,6 6,4 16,0 16,0 0))",
+          0.25
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "path": "algorithm.construct.MaximumInscribedCircle.getRadiusLine2",
+        "args": [
+          "POLYGON ((0 0,11 0,6 16,0 16,0 0))",
+          0.25
+        ]
+      }
+    ],
+    "status": "tie",
+    "verdict": "EQUAL_RADIUS LINESTRING (4.625 4.875, 0 4.875)",
+    "actual": "LineString:AAAAAAIAAAACQBKAAAAAAABAEoAAAAAAAEASgAAAAAAAAAAAAAAAAAA="
+  }
+]

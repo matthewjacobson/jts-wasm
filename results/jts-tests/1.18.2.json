@@ -1,0 +1,117 @@
+{
+  "version": "1.18.2",
+  "jar": "8cd3d3f31c990482b0a0ae2786fc3864ffa8a76303ccd1b6cbdaaba7dddd899b",
+  "sha256": "79529070b43d9a62a1d5cadd36bd4879427180df606cf3ab7aa42e881fbfb3e3",
+  "tests": "2e0fecec3accf274e551c2c26ba4b517dfa6ebde9b99202b18c3866d1acf234a",
+  "standard": {
+    "total": 7571,
+    "inventorySHA256": "80c71418f586fd8717d67de8b7cc4aa4bde788a19655649f7572cdd99f2f88db",
+    "outcomeSHA256": "435582e60d714e413f724c650b1c3dc8017dcbddb0ae5eb21980293ec28ffaa2",
+    "files": 58,
+    "jvmPassed": 7571,
+    "wasmPassed": 7571,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "exact": 7566,
+      "tolerance": 5
+    },
+    "differences": [],
+    "unscored": []
+  },
+  "historical": {
+    "total": 2307,
+    "inventorySHA256": "ee3394e109ce6f3bda5f5fd62b0324bc03b17de18c030a4fe3f4111119cc4b8f",
+    "outcomeSHA256": "da8811261047f2669dcf5aaa7637a9a1ad46052c6aebd54171b677ab2b75e7b7",
+    "files": 69,
+    "jvmPassed": 2262,
+    "wasmPassed": 2262,
+    "noExpectation": 6,
+    "unmet": 8,
+    "exceptions": 31,
+    "parity": {
+      "exact": 2276,
+      "same error message": 31
+    },
+    "differences": [],
+    "unscored": []
+  },
+  "core": {
+    "total": 1535,
+    "inventorySHA256": "be42a848041db80bf93068527a422228f3e223f1781e2985b55feadcafa11c22",
+    "outcomeSHA256": "3322f1465d22d8233e6f71e2ac2b414985ada5f1144f7eccbdf5c43dd0524dae",
+    "classes": 184,
+    "jvmPassed": 1535,
+    "wasmPassed": 1528,
+    "executed": 1528,
+    "platform": {
+      "executed": 44,
+      "passed": 44,
+      "byDependency": {
+        "external resource": 2,
+        "Java2D": 2,
+        "Locale.forLanguageTag": 1,
+        "XML parser": 39
+      }
+    },
+    "skipped": [
+      "org.locationtech.jts.geom.impl.CoordinateArraySequenceTest#testSerializable",
+      "org.locationtech.jts.geom.impl.PackedCoordinateSequenceDoubleTest#testSerializable",
+      "org.locationtech.jts.geom.impl.PackedCoordinateSequenceFloatTest#testSerializable",
+      "org.locationtech.jts.geom.impl.PackedCoordinateSequenceTest#testSerializable",
+      "org.locationtech.jts.index.quadtree.QuadtreeTest#testSerialization",
+      "org.locationtech.jts.index.strtree.STRtreeTest#testSerialization",
+      "org.locationtech.jts.io.SerializabilityTest#testSerializable"
+    ],
+    "exclusions": {
+      "Java object serialization": 7
+    },
+    "failures": [],
+    "jvmFailures": []
+  },
+  "additional": {
+    "total": 7,
+    "inventorySHA256": "3565135bd646e4df34ee00691c9eab5c1ff6bac265a389a2795c7c37cdd57a2c",
+    "outcomeSHA256": "582d5ee3aeb987a671ae6a60b3364d2bff69443054180f3414d0352e82fc8904",
+    "classes": 3,
+    "jvmPassed": 7,
+    "wasmPassed": 7,
+    "executed": 7,
+    "skipped": [],
+    "exclusions": {},
+    "failures": [],
+    "jvmFailures": []
+  },
+  "replay": {
+    "total": 64,
+    "inventorySHA256": "ed1053853723337663c4b6e3e10ee611462eed271307af3023b0814582145e35",
+    "outcomeSHA256": "18f636318abc1610607e68c62e55b2231fff3671c3e6364a5325e5752b823126",
+    "wasmPassed": 64,
+    "operations": {
+      "convexHull": 1,
+      "checkCircle": 7,
+      "checkFix": 38,
+      "world.wkt": 1,
+      "africa.wkt": 1,
+      "GMLWriter": 16
+    },
+    "resources": [
+      {
+        "id": "org.locationtech.jts.algorithm.InteriorPointTest#testAll",
+        "op": "world.wkt",
+        "wasm": "pass",
+        "geometries": 244
+      },
+      {
+        "id": "org.locationtech.jts.operation.union.CascadedPolygonUnionFileTest#testAfrica2",
+        "op": "africa.wkt",
+        "wasm": "pass",
+        "geometries": 49,
+        "score": 0.9999999999999999,
+        "threshold": 0.999999
+      }
+    ],
+    "failures": []
+  }
+}

@@ -1,0 +1,672 @@
+{
+  "before": {
+    "start": 14700000,
+    "tested": 15000,
+    "visits": 57822,
+    "fallbacks": 42,
+    "fallbackVisits": 9265,
+    "over100": 42,
+    "hard": [
+      {
+        "seed": 14700246,
+        "visits": 833,
+        "calls": 0
+      },
+      {
+        "seed": 14700332,
+        "visits": 121,
+        "calls": 0
+      },
+      {
+        "seed": 14700896,
+        "visits": 224,
+        "calls": 0
+      },
+      {
+        "seed": 14701266,
+        "visits": 1298,
+        "calls": 2
+      },
+      {
+        "seed": 14701268,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14701442,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14701850,
+        "visits": 1768,
+        "calls": 2
+      },
+      {
+        "seed": 14702324,
+        "visits": 1850,
+        "calls": 5
+      },
+      {
+        "seed": 14702948,
+        "visits": 151,
+        "calls": 0
+      },
+      {
+        "seed": 14703132,
+        "visits": 279,
+        "calls": 0
+      },
+      {
+        "seed": 14703388,
+        "visits": 172,
+        "calls": 0
+      },
+      {
+        "seed": 14703644,
+        "visits": 135,
+        "calls": 0
+      },
+      {
+        "seed": 14703960,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14704516,
+        "visits": 253,
+        "calls": 0
+      },
+      {
+        "seed": 14705546,
+        "visits": 814,
+        "calls": 0
+      },
+      {
+        "seed": 14705566,
+        "visits": 145,
+        "calls": 0
+      },
+      {
+        "seed": 14705980,
+        "visits": 117,
+        "calls": 2
+      },
+      {
+        "seed": 14706514,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14706594,
+        "visits": 261,
+        "calls": 0
+      },
+      {
+        "seed": 14707452,
+        "visits": 1614,
+        "calls": 5
+      },
+      {
+        "seed": 14707938,
+        "visits": 9,
+        "calls": 2
+      },
+      {
+        "seed": 14707982,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14708062,
+        "visits": 147,
+        "calls": 0
+      },
+      {
+        "seed": 14708244,
+        "visits": 262,
+        "calls": 0
+      },
+      {
+        "seed": 14708416,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14708518,
+        "visits": 112,
+        "calls": 0
+      },
+      {
+        "seed": 14708606,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14708690,
+        "visits": 143,
+        "calls": 0
+      },
+      {
+        "seed": 14709488,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14709708,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14710260,
+        "visits": 1609,
+        "calls": 5
+      },
+      {
+        "seed": 14710290,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14710358,
+        "visits": 722,
+        "calls": 2
+      },
+      {
+        "seed": 14710534,
+        "visits": 136,
+        "calls": 0
+      },
+      {
+        "seed": 14710806,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14712248,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14712354,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14712384,
+        "visits": 261,
+        "calls": 0
+      },
+      {
+        "seed": 14712660,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14714052,
+        "visits": 898,
+        "calls": 0
+      },
+      {
+        "seed": 14714070,
+        "visits": 150,
+        "calls": 0
+      },
+      {
+        "seed": 14714112,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14714156,
+        "visits": 7,
+        "calls": 2
+      },
+      {
+        "seed": 14714368,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14714412,
+        "visits": 200,
+        "calls": 2
+      },
+      {
+        "seed": 14714776,
+        "visits": 263,
+        "calls": 0
+      },
+      {
+        "seed": 14714898,
+        "visits": 5,
+        "calls": 2
+      },
+      {
+        "seed": 14715142,
+        "visits": 366,
+        "calls": 0
+      },
+      {
+        "seed": 14716548,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14716682,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14717044,
+        "visits": 261,
+        "calls": 0
+      },
+      {
+        "seed": 14717914,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14719236,
+        "visits": 134,
+        "calls": 0
+      },
+      {
+        "seed": 14720044,
+        "visits": 180,
+        "calls": 0
+      },
+      {
+        "seed": 14720120,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14720170,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14720728,
+        "visits": 150,
+        "calls": 0
+      },
+      {
+        "seed": 14721538,
+        "visits": 255,
+        "calls": 0
+      },
+      {
+        "seed": 14721662,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14721772,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14721934,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14721978,
+        "visits": 262,
+        "calls": 0
+      },
+      {
+        "seed": 14723150,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14724806,
+        "visits": 296,
+        "calls": 0
+      },
+      {
+        "seed": 14725228,
+        "visits": 150,
+        "calls": 0
+      },
+      {
+        "seed": 14725268,
+        "visits": 144,
+        "calls": 0
+      },
+      {
+        "seed": 14725726,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14726512,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14726600,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14727722,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14727774,
+        "visits": 180,
+        "calls": 0
+      },
+      {
+        "seed": 14727826,
+        "visits": 159,
+        "calls": 0
+      },
+      {
+        "seed": 14728878,
+        "visits": 152,
+        "calls": 0
+      },
+      {
+        "seed": 14729052,
+        "visits": 174,
+        "calls": 0
+      },
+      {
+        "seed": 14729328,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14729736,
+        "visits": 2,
+        "calls": 2
+      }
+    ]
+  },
+  "search": {
+    "start": 14700000,
+    "tested": 15000,
+    "visits": 45773,
+    "fallbacks": 41,
+    "fallbackVisits": 5340,
+    "over100": 20,
+    "hard": [
+      {
+        "seed": 14700246,
+        "visits": 419,
+        "calls": 0
+      },
+      {
+        "seed": 14700896,
+        "visits": 112,
+        "calls": 0
+      },
+      {
+        "seed": 14701266,
+        "visits": 304,
+        "calls": 2
+      },
+      {
+        "seed": 14701268,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14701442,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14701850,
+        "visits": 424,
+        "calls": 2
+      },
+      {
+        "seed": 14702324,
+        "visits": 1556,
+        "calls": 5
+      },
+      {
+        "seed": 14703960,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14704516,
+        "visits": 111,
+        "calls": 0
+      },
+      {
+        "seed": 14705546,
+        "visits": 169,
+        "calls": 0
+      },
+      {
+        "seed": 14705980,
+        "visits": 105,
+        "calls": 2
+      },
+      {
+        "seed": 14706514,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14706594,
+        "visits": 116,
+        "calls": 0
+      },
+      {
+        "seed": 14707452,
+        "visits": 1556,
+        "calls": 5
+      },
+      {
+        "seed": 14707938,
+        "visits": 8,
+        "calls": 2
+      },
+      {
+        "seed": 14707982,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14708244,
+        "visits": 117,
+        "calls": 0
+      },
+      {
+        "seed": 14708416,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14708606,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14709488,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14709708,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14710260,
+        "visits": 1199,
+        "calls": 5
+      },
+      {
+        "seed": 14710290,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14710806,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14712248,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14712354,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14712384,
+        "visits": 116,
+        "calls": 0
+      },
+      {
+        "seed": 14712660,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14714052,
+        "visits": 232,
+        "calls": 0
+      },
+      {
+        "seed": 14714112,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14714156,
+        "visits": 7,
+        "calls": 2
+      },
+      {
+        "seed": 14714368,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14714412,
+        "visits": 110,
+        "calls": 2
+      },
+      {
+        "seed": 14714776,
+        "visits": 118,
+        "calls": 0
+      },
+      {
+        "seed": 14714898,
+        "visits": 5,
+        "calls": 2
+      },
+      {
+        "seed": 14716548,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14716682,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14717044,
+        "visits": 116,
+        "calls": 0
+      },
+      {
+        "seed": 14717914,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14720120,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14720170,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14721538,
+        "visits": 112,
+        "calls": 0
+      },
+      {
+        "seed": 14721662,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14721772,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14721934,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14721978,
+        "visits": 117,
+        "calls": 0
+      },
+      {
+        "seed": 14723150,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14725268,
+        "visits": 126,
+        "calls": 0
+      },
+      {
+        "seed": 14725726,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14726512,
+        "visits": 3,
+        "calls": 2
+      },
+      {
+        "seed": 14726600,
+        "visits": 4,
+        "calls": 2
+      },
+      {
+        "seed": 14727722,
+        "visits": 1,
+        "calls": 2
+      },
+      {
+        "seed": 14729328,
+        "visits": 2,
+        "calls": 2
+      },
+      {
+        "seed": 14729736,
+        "visits": 2,
+        "calls": 2
+      }
+    ]
+  }
+}

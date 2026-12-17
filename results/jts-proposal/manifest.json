@@ -1,0 +1,108 @@
+{
+  "previous": "1.19.0",
+  "pin": {
+    "version": "1.20.0",
+    "jar": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+    "sources": "55f040f7eba9f0c3312a26edbe5ae85debe01865a274fdd49c11df1b02a91f7f",
+    "tests": "2262ccc4a08991b163e331af54916c69c6fb2bc847c9c3dd2f9847d377a40e48"
+  },
+  "report": {
+    "version": "1.20.0",
+    "name": "jts-wasm",
+    "packageVersion": "0.21.0",
+    "teavm": "0.17.1",
+    "jar": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+    "sources": "55f040f7eba9f0c3312a26edbe5ae85debe01865a274fdd49c11df1b02a91f7f",
+    "jtsSourceEdits": 0,
+    "coverage": {
+      "type": {
+        "exposed": 466,
+        "total": 486
+      },
+      "field": {
+        "exposed": 247,
+        "total": 249
+      },
+      "callback": {
+        "exposed": 34,
+        "total": 36
+      },
+      "hook": {
+        "exposed": 2,
+        "total": 2
+      },
+      "instance": {
+        "exposed": 2194,
+        "total": 2254
+      },
+      "new": {
+        "exposed": 572,
+        "total": 629
+      },
+      "static": {
+        "exposed": 616,
+        "total": 649
+      },
+      "exclusions": {
+        "Java AWT": 72,
+        "GML SAX parser": 16,
+        "KML XML parser": 5,
+        "JVM diagnostics": 19,
+        "abstract constructor": 26,
+        "desktop TestBuilder": 4,
+        "command line entry point": 2,
+        "JVM heap metrics": 8
+      },
+      "callable": {
+        "exposed": 3382,
+        "total": 3506,
+        "exclusions": {
+          "Java AWT": 70,
+          "GML SAX parser": 16,
+          "KML XML parser": 5,
+          "JVM diagnostics": 19,
+          "desktop TestBuilder": 4,
+          "command line entry point": 2,
+          "JVM heap metrics": 8
+        },
+        "adapters": {
+          "package access": 3,
+          "package factory": 3,
+          "TeaVM filesystem": 4,
+          "LineNumberReader": 1
+        }
+      }
+    },
+    "docs": {
+      "version": "1.20.0",
+      "declarations": 3382,
+      "parameters": 3583,
+      "direct": 2315,
+      "inherited": 192,
+      "withoutMethodDoc": 875,
+      "classDocs": 436,
+      "overloads": 414,
+      "overloadSignatures": 1031,
+      "sameArityGroups": 183
+    },
+    "file": "jts-wasm-0.21.0.tgz",
+    "sha256": "9778e043cc55254f93fcbe38a290d7dfe53533975d4c588d21e061f233598c30",
+    "bytes": 1396778,
+    "runtimeGzip": 894957,
+    "checks": [
+      "no shadowed JTS classes",
+      "inventory",
+      "offline install",
+      "README",
+      "runtime exports",
+      "smoke",
+      "CoordinateList.clone JVM parity",
+      "adapter behavior",
+      "GeoJSON",
+      "worker types",
+      "strict TypeScript"
+    ]
+  },
+  "reproduced": true,
+  "approved": false
+}

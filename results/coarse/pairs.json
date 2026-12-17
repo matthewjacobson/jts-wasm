@@ -1,0 +1,145 @@
+{
+  "trials": 2000,
+  "frames": {
+    "tenths": {
+      "pairs": 8000,
+      "errors": [
+        8,
+        0
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "changed": 3,
+      "newErrors": [],
+      "fixed": [
+        {
+          "op": "symDifference",
+          "seed": 60302372
+        },
+        {
+          "op": "union",
+          "seed": 60302372
+        },
+        {
+          "op": "intersection",
+          "seed": 60302372
+        },
+        {
+          "op": "difference",
+          "seed": 60302372
+        },
+        {
+          "op": "symDifference",
+          "seed": 60303516
+        },
+        {
+          "op": "union",
+          "seed": 60303516
+        },
+        {
+          "op": "intersection",
+          "seed": 60303516
+        },
+        {
+          "op": "difference",
+          "seed": 60303516
+        }
+      ]
+    },
+    "offset": {
+      "pairs": 8000,
+      "errors": [
+        16,
+        0
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "changed": 8,
+      "newErrors": [],
+      "fixed": [
+        {
+          "op": "symDifference",
+          "seed": 46306186
+        },
+        {
+          "op": "union",
+          "seed": 46306186
+        },
+        {
+          "op": "intersection",
+          "seed": 46306186
+        },
+        {
+          "op": "difference",
+          "seed": 46306186
+        },
+        {
+          "op": "symDifference",
+          "seed": 60300824
+        },
+        {
+          "op": "union",
+          "seed": 60300824
+        },
+        {
+          "op": "intersection",
+          "seed": 60300824
+        },
+        {
+          "op": "difference",
+          "seed": 60300824
+        },
+        {
+          "op": "symDifference",
+          "seed": 60302026
+        },
+        {
+          "op": "union",
+          "seed": 60302026
+        },
+        {
+          "op": "intersection",
+          "seed": 60302026
+        },
+        {
+          "op": "difference",
+          "seed": 60302026
+        },
+        {
+          "op": "symDifference",
+          "seed": 60302304
+        },
+        {
+          "op": "union",
+          "seed": 60302304
+        },
+        {
+          "op": "intersection",
+          "seed": 60302304
+        },
+        {
+          "op": "difference",
+          "seed": 60302304
+        }
+      ]
+    },
+    "fine": {
+      "pairs": 8000,
+      "errors": [
+        0,
+        0
+      ],
+      "invalid": [
+        0,
+        0
+      ],
+      "changed": 0,
+      "newErrors": [],
+      "fixed": []
+    }
+  }
+}

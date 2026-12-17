@@ -1,0 +1,22 @@
+{
+  "before": {
+    "bytes": 2913496,
+    "gzip": 850207,
+    "entrySha256": "a5550767c0612a836b94a81998681ce65cc877dadc605394c193aa42f0159ab7"
+  },
+  "area": {
+    "bytes": 2915093,
+    "gzip": 850639,
+    "entrySha256": "7b3f1dce5ec67e7d7c093099f1ce5b17c5016cf79078614a3df9f17aec5d92d8"
+  },
+  "search": {
+    "bytes": 2914660,
+    "gzip": 850632,
+    "entrySha256": "97058c62fc4ff6cb523f609eadd47364fb208722de5a0ca5e72408efe30e775b"
+  },
+  "combined": {
+    "bytes": 2916257,
+    "gzip": 851038,
+    "entrySha256": "f656c6a8ca09b4c9453361436a9579b41a0f88fedb4902d6914b4d50308a0c9a"
+  }
+}

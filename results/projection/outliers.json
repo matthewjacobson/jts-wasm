@@ -1,0 +1,68 @@
+[
+  {
+    "family": "nearCopies",
+    "seed": 14700332,
+    "frame": "translated",
+    "expectedArea": 29151.55314153412,
+    "before": {
+      "error": 2.196858465878904,
+      "calls": 0
+    },
+    "area": {
+      "error": 2.196858465878904,
+      "calls": 0
+    },
+    "search": {
+      "error": 14.396891534121096,
+      "calls": 0
+    },
+    "combined": {
+      "error": 4.915608465878904,
+      "calls": 0
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14701850,
+    "frame": "fixed",
+    "expectedArea": 29452.16087701429,
+    "before": {
+      "error": 0.48951361071158317,
+      "calls": 0
+    },
+    "area": {
+      "error": 0.48951361071158317,
+      "calls": 0
+    },
+    "search": {
+      "error": 5.822986389288417,
+      "calls": 0
+    },
+    "combined": {
+      "error": 1.7819707642884168,
+      "calls": 0
+    }
+  },
+  {
+    "family": "nearCopies",
+    "seed": 14717676,
+    "frame": "translated",
+    "expectedArea": 30503.913185469857,
+    "before": {
+      "error": 4.100685469857126,
+      "calls": 0
+    },
+    "area": {
+      "error": 4.100685469857126,
+      "calls": 0
+    },
+    "search": {
+      "error": 35.663185469857126,
+      "calls": 0
+    },
+    "combined": {
+      "error": 35.663185469857126,
+      "calls": 0
+    }
+  }
+]

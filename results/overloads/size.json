@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "path": "index.js",
+      "raw": 207409,
+      "gzip": 36747
+    },
+    {
+      "path": "target/wasm/jts.wasm",
+      "raw": 2488248,
+      "gzip": 748897
+    },
+    {
+      "path": "target/wasm/runtime.mjs",
+      "raw": 17549,
+      "gzip": 6062
+    }
+  ],
+  "raw": 2713206,
+  "gzip": 791706,
+  "tarball": 1067745
+}

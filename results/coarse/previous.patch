@@ -1,0 +1,81 @@
+--- a/small-restore.mjs
++++ b/small-restore.mjs
+@@ -232,7 +232,7 @@
+ 
+ // All uses of a shared vertex refer to one grid assignment. Limit each
+ // movement to one cell per axis. Orientation signs use exact integers.
+-function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false,recover=true}={}) {
++function projectCycles(groups,factor,originalCount,{refine=false,fine=false,joint=false,merged,protect=false,bend,corner=false}={}) {
+   const edges=[],cycles=[]
+   const outside=(p,i,j)=>merged?.get(p)?.some(q=>Math.abs(q.u*factor-i)>1||Math.abs(q.v*factor-j)>1)
+   for (const group of groups) for (const [k,loop] of group.entries()) {
+@@ -500,33 +500,6 @@
+     if (!fine) balanceArea()
+     return true
+   }
+-  if (joint && refine && !bend && !corner && budget<=0 && cycles.length===groups.length) {
+-    // A thin ring of movable intersections can fold across its own
+-    // longest edge. Seed a bounded retry half a cell outwards, keeping
+-    // the same floor/ceil choices and the original area target.
+-    let pushed=false
+-    for (const {loop} of cycles) {
+-      if (loop.length<8 || loop.some(p=>p.fixed || p.id<originalCount || merged?.has(p))) continue
+-      for (let k=0;k<loop.length;k++) {
+-        const a=loop.at(k-1),p=loop[k],b=loop[(k+1)%loop.length]
+-        const dx=b.u-a.u,dy=b.v-a.v,n=2*Math.hypot(dx,dy)
+-        if (!n) continue
+-        const x=p.u*factor,y=p.v*factor
+-        if (!Number.isInteger(x)) p.i=Math.round(x+dy/n)
+-        if (!Number.isInteger(y)) p.j=Math.round(y-dx/n)
+-        pushed=true
+-      }
+-    }
+-    if (pushed) {
+-      budget=96
+-      if (solve(0)<0) { balanceArea(); return true }
+-      for (const [a] of edges) {
+-        a.i=Math.round(a.u*factor)
+-        a.j=Math.round(a.v*factor)
+-      }
+-    }
+-  }
+-
+   if (fine || refine || edges.length>48) {
+     // A final attempt can offset an off-grid intersection parallel to a
+     // grid line by one step. Never move source or fully aligned points.
+@@ -539,35 +512,6 @@
+     return true
+   }
+ 
+-  if (recover && joint && !protect && groups.length>1 && cycles.length===groups.length) {
+-    // A small triangular lobe with one junction can be trapped between
+-    // two adjacent fixed corners. Only collapse it if there is no simple
+-    // positive-area lattice cycle in its entire one-cell neighborhood.
+-    const pins=edges.map(e=>e[0]).filter(v=>v.id<originalCount && v.u*factor===v.i && v.v*factor===v.j)
+-    for (const {loop} of cycles) {
+-      if (loop.length!==3 || loop.some(v=>v.id<originalCount || typeof v.d!=='number')) continue
+-      const shared=loop.filter(v=>cycles.some(c=>c.loop!==loop && c.loop.includes(v)))
+-      if (shared.length!==1 || cycles.filter(c=>c.loop.includes(shared[0])).length!==2) continue
+-      for (const a of pins) for (const b of pins) {
+-        const dx=b.i-a.i,dy=b.j-a.j
+-        if (Math.abs(dx)+Math.abs(dy)!==1) continue
+-        // In coordinates along and across ab, the only possible sites
+-        // are two rows of three. Both middle sites are occupied. The
+-        // two diagonals cross, so the remaining sites cannot form a ring.
+-        if (!loop.every(p=>{
+-          const x=p.u*factor-a.i,y=p.v*factor-a.j,t=x*dx+y*dy
+-          return t>0 && t<1 && Math.abs(x*dy-y*dx)<1
+-        })) continue
+-        const rest=groups.filter(g=>g[0]!==loop).map(([r])=>[r.slice()])
+-        if (projectCycles(rest,factor,originalCount,{joint,recover:false})) {
+-          groups.splice(0,groups.length,...rest)
+-          return true
+-        }
+-        return false
+-      }
+-    }
+-  }
+-
+   // Retain each original target before removing any subdivisions.
+   for (const {loop} of cycles) {
+     let a=loop.at(-1),area=0

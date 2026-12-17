@@ -1,0 +1,44 @@
+{
+  "restore/offset/grid": {
+    "count": 28,
+    "visits": 38340,
+    "maxVisits": 3620,
+    "depth": 8,
+    "example": 38000002
+  },
+  "restore/tenths/grid": {
+    "count": 28,
+    "visits": 38340,
+    "maxVisits": 3620,
+    "depth": 8,
+    "example": 38000002
+  },
+  "parity/offset/grid": {
+    "count": 245,
+    "visits": 108373,
+    "maxVisits": 3292,
+    "depth": 8,
+    "example": 38300002
+  },
+  "parity/tenths/grid": {
+    "count": 245,
+    "visits": 108373,
+    "maxVisits": 3292,
+    "depth": 8,
+    "example": 38300002
+  },
+  "parity/fine/grid": {
+    "count": 32,
+    "visits": 5671,
+    "maxVisits": 513,
+    "depth": 6,
+    "example": 38300010
+  },
+  "parity/geographic/spacing": {
+    "count": 1,
+    "visits": 96,
+    "maxVisits": 96,
+    "depth": 6,
+    "example": 39303176
+  }
+}

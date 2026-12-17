@@ -1,0 +1,57 @@
+{
+  "node": "v24.24.0",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "checks": [
+    {
+      "version": "1.18.2",
+      "after": {
+        "sha256": "8a93ec0e5327646c5507a421a114a8ea27662e0b2bd5a8027b8f971768553f7a",
+        "archiveBytes": 1235177,
+        "runtimeGzip": 772954,
+        "wasmBytes": 2298817,
+        "stress": {
+          "checked": 1000000,
+          "different": 0
+        },
+        "extra": {
+          "checked": 20016,
+          "different": 0
+        }
+      }
+    },
+    {
+      "version": "1.19.0",
+      "after": {
+        "sha256": "4b49d727c1a21934beb3f43a700e309ad1abc18c9b577ba63637beecd60bed4d",
+        "archiveBytes": 1309297,
+        "runtimeGzip": 826194,
+        "wasmBytes": 2464059,
+        "stress": {
+          "checked": 1000000,
+          "different": 0
+        },
+        "extra": {
+          "checked": 20016,
+          "different": 0
+        }
+      }
+    },
+    {
+      "version": "1.20.0",
+      "after": {
+        "sha256": "9778e043cc55254f93fcbe38a290d7dfe53533975d4c588d21e061f233598c30",
+        "archiveBytes": 1396778,
+        "runtimeGzip": 894957,
+        "wasmBytes": 2673410,
+        "stress": {
+          "checked": 1000000,
+          "different": 0
+        },
+        "extra": {
+          "checked": 20016,
+          "different": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+import { load } from './target/wasm/runtime.mjs'
+
+// TeaVM 0.17.1's javaObjectToJS caches WeakRef(wrapper). Creating or reading
+// that WeakRef holds the wrapper and its Java graph until the JS job ends.
+// Keep identity by Java object instead. A value pointing back to its WeakMap
+// key does not keep the pair alive when both are otherwise unreachable.
+function installImports({ teavmJso }) {
+  if (typeof teavmJso?.javaObjectToJS !== 'function') throw Error('Incompatible TeaVM wrapper API')
+  const wrappers = new WeakMap()
+  teavmJso.javaObjectToJS = (object, Wrapper) => {
+    if (object === null) return null
+    let wrapper = wrappers.get(object)
+    if (wrapper === undefined) {
+      wrapper = new Wrapper(object)
+      wrappers.set(object, wrapper)
+    }
+    return wrapper
+  }
+}
+
+/** Create one isolated JTS engine. Keep geometries in the engine that read them. */
+export async function init(url = new URL('./target/wasm/jts.wasm', import.meta.url)) {
+  const source = url.protocol === 'file:'
+    ? await (await import('node:fs/promises')).readFile(url)
+    : url.href ?? url
+  const { exports } = await load(source, { installImports })
+  return { ENGINE_EXPORTS }
+}

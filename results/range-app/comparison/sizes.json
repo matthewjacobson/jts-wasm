@@ -1,0 +1,23 @@
+{
+  "standard": {
+    "file": "Range.html",
+    "release": "0.21.0",
+    "bytes": 2004458,
+    "gzip": 672271,
+    "sha256": "864645826513a432c01a90efc849cc9aa885d71eee8f2c5ac35bac976fbb1b1e"
+  },
+  "jsts": {
+    "file": "Range-JSTS.html",
+    "release": "2.12.1",
+    "bytes": 764311,
+    "gzip": 203294,
+    "sha256": "998fd101e326a464e3b6584c99c2fea4d322e3458630ebfea094d11ced121c70"
+  },
+  "wasmts": {
+    "file": "Range-WasmTS.html",
+    "release": "0.1.0-alpha7",
+    "bytes": 19087447,
+    "gzip": 6513030,
+    "sha256": "360ea1368b34b815be280c3b35c9fd855df79a5907c2623eaf9012a1e2ef92c3"
+  }
+}

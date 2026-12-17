@@ -1,0 +1,73 @@
+[
+  {
+    "version": "1.18.2",
+    "beforeSHA256": "ca33686c6629baf95f30b62cbb5e1210d14e9414bfd12418fc5f6b6381b2d572",
+    "afterSHA256": "cbe55345c3ab6fc1b1d3ecb526b205a06a7afffbd2b9bcca448233f4a68d5995",
+    "cases": [
+      {
+        "id": "org.locationtech.jts.algorithm.construct.MaximumInscibedCircleTest#testDoubleKite",
+        "expected": [
+          411.38,
+          149.99,
+          78.75
+        ],
+        "tolerance": 0.01,
+        "before": [
+          411.383056640625,
+          150.006103515625,
+          78.75539882258373
+        ],
+        "after": [
+          411.383056640625,
+          149.993896484375,
+          78.75539882258373
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.19.0",
+    "beforeSHA256": "50d84e80419ed2983f016e0d145ce010ba60df4093453f40e929ddae331a363f",
+    "afterSHA256": "f68b6e548cfbdb13ae638e7176291e7301b836fe4e97d532636efce169bc73d2",
+    "cases": [
+      {
+        "id": "org.locationtech.jts.algorithm.construct.MaximumInscibedCircleTest#testDoubleKite",
+        "expected": [
+          411.38,
+          149.99,
+          78.75
+        ],
+        "tolerance": 0.01,
+        "before": [
+          411.383056640625,
+          150.006103515625,
+          78.75539882258373
+        ],
+        "after": [
+          411.383056640625,
+          149.993896484375,
+          78.75539882258373
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.20.0",
+    "beforeSHA256": "0aa524785b3ea4e51d76478a9b090000910d42bd953ce38772a74cf16928ccb6",
+    "afterSHA256": "e0bf6eb8802eec2450719813adc93cacfa702478af711cd2277fd452b7e77d3f",
+    "cases": [
+      {
+        "id": "org.locationtech.jts.algorithm.ConvexHullTest#testManyIdenticalPoints",
+        "expected": "LINESTRING (0 0, 1 1)",
+        "before": "LINESTRING (1 1, 0 0)",
+        "after": "LINESTRING (0 0, 1 1)"
+      },
+      {
+        "id": "org.locationtech.jts.simplify.TopologyPreservingSimplifierTest#testNoCollapseMany_mL",
+        "expected": "MULTILINESTRING ((0 100, 400 100), (0 100, 105 122, 400 100), (0 100, 350 70, 400 100), (0 100, 110 130, 205 138, 400 100))",
+        "before": "MULTILINESTRING ((0 100, 400 100), (0 100, 105 122, 400 100), (0 100, 350 70, 400 100), (0 100, 110 130, 205 138, 330 130, 400 100))",
+        "after": "MULTILINESTRING ((0 100, 400 100), (0 100, 105 122, 400 100), (0 100, 350 70, 400 100), (0 100, 110 130, 205 138, 400 100))"
+      }
+    ]
+  }
+]

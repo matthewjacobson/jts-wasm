@@ -1,0 +1,200 @@
+[
+  {
+    "family": "nearCopies",
+    "seed": 10700560,
+    "frame": "translated",
+    "stage": "fallback",
+    "localCounts": [
+      0
+    ],
+    "localFlags": [],
+    "projectionError": 6,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          225.9142857142857,
+          278.1714285714286
+        ],
+        [
+          223,
+          281
+        ]
+      ],
+      "firstGapAfter": 0.7348484848484849
+    },
+    "lost": [],
+    "gained": []
+  },
+  {
+    "family": "nearCopies",
+    "seed": 10701348,
+    "frame": "translated",
+    "stage": "fallback",
+    "localCounts": [
+      0,
+      0
+    ],
+    "localFlags": [],
+    "projectionError": 9,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          275.06451612903226,
+          102.96774193548387
+        ],
+        [
+          278,
+          103
+        ]
+      ],
+      "firstGapAfter": 0.7545450196153478
+    },
+    "lost": [
+      {
+        "point": [
+          278,
+          103
+        ],
+        "degree": 4
+      }
+    ],
+    "gained": []
+  },
+  {
+    "family": "nearCopies",
+    "seed": 10702764,
+    "frame": "translated",
+    "stage": "fallback",
+    "localCounts": [
+      2
+    ],
+    "localFlags": [],
+    "projectionError": 5,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          279,
+          102.96774193548387
+        ],
+        [
+          282,
+          103
+        ]
+      ],
+      "firstGapAfter": 0.7581800075872535
+    },
+    "lost": [
+      {
+        "point": [
+          282,
+          103
+        ],
+        "degree": 4
+      }
+    ],
+    "gained": []
+  },
+  {
+    "family": "nearCopies",
+    "seed": 10708936,
+    "frame": "translated",
+    "stage": "fallback",
+    "localCounts": [
+      0,
+      0
+    ],
+    "localFlags": [],
+    "projectionError": 9,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          281,
+          102
+        ],
+        [
+          291,
+          241
+        ]
+      ],
+      "firstGapAfter": 0
+    },
+    "lost": [],
+    "gained": []
+  },
+  {
+    "family": "nearCopies",
+    "seed": 10709908,
+    "frame": "translated",
+    "stage": "fallback",
+    "localCounts": [
+      0,
+      0,
+      0
+    ],
+    "localFlags": [],
+    "projectionError": 9,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          96,
+          101
+        ],
+        [
+          189.5,
+          102.5
+        ]
+      ],
+      "firstGapAfter": 0.5106951871657754
+    },
+    "lost": [],
+    "gained": [
+      {
+        "point": [
+          204,
+          259.75
+        ],
+        "degree": 4
+      }
+    ]
+  },
+  {
+    "family": "nearCopies",
+    "seed": 10724820,
+    "frame": "fixed",
+    "stage": "fallback",
+    "localCounts": [
+      1
+    ],
+    "localFlags": [],
+    "projectionError": 5,
+    "fallback": true,
+    "missing": {
+      "edge": [
+        [
+          273.032967032967,
+          102.96703296703296
+        ],
+        [
+          276,
+          103
+        ]
+      ],
+      "firstGapAfter": 0.6866123636204419
+    },
+    "lost": [
+      {
+        "point": [
+          276,
+          103
+        ],
+        "degree": 4
+      }
+    ],
+    "gained": []
+  }
+]

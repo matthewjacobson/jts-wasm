@@ -1,0 +1,1556 @@
+{
+  "seed": 4112580,
+  "runs": [
+    {
+      "options": {},
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustIntersection": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true,
+        "robustIntersection": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustArea": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true,
+        "robustArea": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustIntersection": true,
+        "robustArea": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true,
+        "robustIntersection": true,
+        "robustArea": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true,
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustIntersection": true,
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true,
+        "robustIntersection": true,
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 0,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustArea": true,
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true,
+        "robustArea": true,
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustIntersection": true,
+        "robustArea": true,
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    },
+    {
+      "options": {
+        "robustOrientation": true,
+        "robustIntersection": true,
+        "robustArea": true,
+        "robustGrid": true
+      },
+      "previous": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          6
+        ],
+        "areaError": 39.88809123312603,
+        "missing": 3,
+        "extra": 0,
+        "contacts": 0
+      },
+      "current": {
+        "cuts": [
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "op": "difference",
+            "holes": [
+              0,
+              6
+            ]
+          },
+          {
+            "op": "difference",
+            "scale": 35184372088832,
+            "holes": [
+              0,
+              0,
+              6
+            ]
+          }
+        ],
+        "holes": [
+          0,
+          0,
+          6
+        ],
+        "areaError": 3.637978807091713e-12,
+        "missing": 0,
+        "extra": 0,
+        "contacts": 0
+      }
+    }
+  ]
+}

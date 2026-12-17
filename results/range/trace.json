@@ -1,0 +1,554 @@
+[
+  {
+    "tag": "fresh",
+    "name": "nested",
+    "frame": "extreme",
+    "seed": 120001874,
+    "firstLocalDepth": 9,
+    "attempts": [
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      }
+    ]
+  },
+  {
+    "tag": "fresh",
+    "name": "nested",
+    "frame": "minusTrillion",
+    "seed": 120001874,
+    "firstLocalDepth": 9,
+    "attempts": [
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      }
+    ]
+  },
+  {
+    "tag": "fresh",
+    "name": "nested",
+    "frame": "extreme",
+    "seed": 120002048,
+    "firstLocalDepth": null,
+    "attempts": [
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      }
+    ]
+  },
+  {
+    "tag": "fresh",
+    "name": "nested",
+    "frame": "minusTrillion",
+    "seed": 120002048,
+    "firstLocalDepth": null,
+    "attempts": [
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": false,
+        "stage": "materialize"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": false,
+        "stage": "materialize"
+      }
+    ]
+  },
+  {
+    "tag": "confirm",
+    "name": "weave",
+    "frame": "doubleTrillion",
+    "seed": 126101006,
+    "firstLocalDepth": 7,
+    "attempts": [
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      }
+    ]
+  },
+  {
+    "tag": "confirm",
+    "name": "weave",
+    "frame": "doubleTrillion",
+    "seed": 126101686,
+    "firstLocalDepth": 8,
+    "attempts": [
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 6,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      }
+    ]
+  },
+  {
+    "tag": "confirm",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 126101686,
+    "firstLocalDepth": 8,
+    "attempts": [
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      }
+    ]
+  },
+  {
+    "tag": "confirm",
+    "name": "weave",
+    "frame": "minusTrillion",
+    "seed": 126101686,
+    "firstLocalDepth": 8,
+    "attempts": [
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 8,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 7,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 1,
+        "wider": true,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": false,
+        "stage": "projection"
+      },
+      {
+        "level": 9,
+        "pass": 2,
+        "wider": true,
+        "stage": "projection"
+      }
+    ]
+  }
+]

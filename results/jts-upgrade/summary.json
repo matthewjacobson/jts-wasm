@@ -1,0 +1,1392 @@
+{
+  "baseline": "1.18.2",
+  "approved": false,
+  "builds": [
+    {
+      "pin": {
+        "version": "1.18.2",
+        "jar": "8cd3d3f31c990482b0a0ae2786fc3864ffa8a76303ccd1b6cbdaaba7dddd899b",
+        "sources": "5ac45396fde38719299235bc8640a44dad96f5cd8e620882afd5edf62d01c2a3",
+        "tests": "2e0fecec3accf274e551c2c26ba4b517dfa6ebde9b99202b18c3866d1acf234a",
+        "tag": "jts-1.18.2"
+      },
+      "prior": [],
+      "sha256": "0572e63806ed128044b124852195088b223bd9c25dccb1c47d60a427efac0b16",
+      "coverage": {
+        "exposed": 3134,
+        "total": 3258,
+        "exclusions": {
+          "Java AWT": 70,
+          "GML SAX parser": 16,
+          "KML XML parser": 5,
+          "JVM diagnostics": 19,
+          "desktop TestBuilder": 4,
+          "command line entry point": 2,
+          "JVM heap metrics": 8
+        },
+        "adapters": {
+          "package access": 3,
+          "package factory": 2,
+          "TeaVM filesystem": 4,
+          "LineNumberReader": 1
+        }
+      },
+      "jtsSourceEdits": 0,
+      "newFactories": [
+        {
+          "name": "boundablePair",
+          "type": "index.strtree.BoundablePair",
+          "hidden": true,
+          "dependency": "public index.strtree.BoundablePair(index.strtree.Boundable,index.strtree.Boundable,index.strtree.ItemDistance)",
+          "users": [
+            "instance index.strtree.BoundablePairDistanceComparator.compare(index.strtree.BoundablePair,index.strtree.BoundablePair)"
+          ]
+        },
+        {
+          "name": "strTreeRoot",
+          "type": "index.strtree.STRtree$STRtreeNode",
+          "hidden": true,
+          "dependency": "index.strtree.AbstractSTRtree.getRoot() -> index.strtree.AbstractNode",
+          "users": [
+            "new index.strtree.STRtree.newInstance(int,index.strtree.STRtree$STRtreeNode)"
+          ]
+        },
+        {
+          "name": "lineSegmentIndex",
+          "type": "simplify.LineSegmentIndex",
+          "hidden": true,
+          "dependency": "public simplify.LineSegmentIndex()",
+          "users": [
+            "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex)"
+          ]
+        },
+        {
+          "name": "connectedElementLocationFilter",
+          "type": "operation.distance.ConnectedElementLocationFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementLocationFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementLocationFilter.filter(geom.Geometry)"
+          ]
+        },
+        {
+          "name": "connectedElementPointFilter",
+          "type": "operation.distance.ConnectedElementPointFilter",
+          "hidden": false,
+          "dependency": "package operation.distance.ConnectedElementPointFilter(java.util.List)",
+          "users": [
+            "instance operation.distance.ConnectedElementPointFilter.filter(geom.Geometry)"
+          ]
+        }
+      ],
+      "helpersAdded": [
+        "BulkGeometryFactory.createLineStringFlat",
+        "BulkGeometryFactory.createLinearRingFlat",
+        "BulkGeometryFactory.createMultiPointFlat",
+        "BulkGeometryFactory.createPointFlat",
+        "BulkGeometryFactory.createPolygonFlat",
+        "BulkGeometryFactory.fromGeoJSON",
+        "Engine.createSTRtree",
+        "Engine.read",
+        "Engine.readWKB",
+        "Geometry.area",
+        "Geometry.fix",
+        "Geometry.prepare",
+        "Geometry.toFloat64Array",
+        "Geometry.toGeoJSON",
+        "Geometry.toWKB",
+        "Geometry.write",
+        "SpatialIndex.query",
+        "module.init",
+        "module.isOverloadError",
+        "values.asGeometry",
+        "values.asInt",
+        "values.boundablePair",
+        "values.boxGeometry",
+        "values.boxInt",
+        "values.bytes",
+        "values.connectedElementLocationFilter",
+        "values.connectedElementPointFilter",
+        "values.deleteFile",
+        "values.geometryClass",
+        "values.hasNext",
+        "values.inputStream",
+        "values.lineSegmentIndex",
+        "values.listOfCoordinates",
+        "values.listOfGeometries",
+        "values.listOfObjects",
+        "values.next",
+        "values.outputStream",
+        "values.printStream",
+        "values.reader",
+        "values.size",
+        "values.strTreeRoot",
+        "values.stringBuffer",
+        "values.stringValue",
+        "values.text",
+        "values.toCoordinates",
+        "values.toGeometries",
+        "values.toObjects",
+        "values.writeTextFile",
+        "values.writer"
+      ]
+    },
+    {
+      "pin": {
+        "version": "1.19.0",
+        "jar": "dbb8644cf324123d06c27aa982f570811e10b4cb1f2aef893b00de237d33efc0",
+        "sources": "95d114a852b313891e52fe7f5b2a7fc91201194270aac027f1c73968e216513d",
+        "tests": "14adaa2a6285c102f73b043b49c6ea29536107ef225c75c5febdca61b236fe33"
+      },
+      "prior": [
+        "1.18.2"
+      ],
+      "sha256": "3bb0f4c17361a417d9008e03e40ac7ad57118265802d97be28b8153e98323550",
+      "coverage": {
+        "exposed": 3261,
+        "total": 3385,
+        "exclusions": {
+          "Java AWT": 70,
+          "GML SAX parser": 16,
+          "KML XML parser": 5,
+          "JVM diagnostics": 19,
+          "desktop TestBuilder": 4,
+          "command line entry point": 2,
+          "JVM heap metrics": 8
+        },
+        "adapters": {
+          "package access": 3,
+          "package factory": 3,
+          "TeaVM filesystem": 4,
+          "LineNumberReader": 1
+        }
+      },
+      "jtsSourceEdits": 0,
+      "newFactories": [
+        {
+          "name": "cubicBezierCurve",
+          "type": "shape.CubicBezierCurve",
+          "hidden": false,
+          "dependency": "package shape.CubicBezierCurve(geom.Geometry,double)",
+          "users": [
+            "instance shape.CubicBezierCurve.getResult()"
+          ]
+        }
+      ],
+      "helpersAdded": [
+        "values.cubicBezierCurve"
+      ]
+    },
+    {
+      "pin": {
+        "version": "1.20.0",
+        "jar": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+        "sources": "55f040f7eba9f0c3312a26edbe5ae85debe01865a274fdd49c11df1b02a91f7f",
+        "tests": "2262ccc4a08991b163e331af54916c69c6fb2bc847c9c3dd2f9847d377a40e48"
+      },
+      "prior": [
+        "1.18.2",
+        "1.19.0"
+      ],
+      "sha256": "ed7d262890fc6bb93fb61e5e1fe3eaa9de3194c787c6566da01f7e5680f9b27e",
+      "coverage": {
+        "exposed": 3382,
+        "total": 3506,
+        "exclusions": {
+          "Java AWT": 70,
+          "GML SAX parser": 16,
+          "KML XML parser": 5,
+          "JVM diagnostics": 19,
+          "desktop TestBuilder": 4,
+          "command line entry point": 2,
+          "JVM heap metrics": 8
+        },
+        "adapters": {
+          "package access": 3,
+          "package factory": 3,
+          "TeaVM filesystem": 4,
+          "LineNumberReader": 1
+        }
+      },
+      "jtsSourceEdits": 0,
+      "newFactories": [
+        {
+          "name": "componentJumpChecker",
+          "type": "simplify.ComponentJumpChecker",
+          "hidden": true,
+          "dependency": "public simplify.ComponentJumpChecker(java.util.Collection<simplify.TaggedLineString>)",
+          "users": [
+            "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex,simplify.ComponentJumpChecker)"
+          ]
+        }
+      ],
+      "helpersAdded": [
+        "values.componentJumpChecker"
+      ]
+    },
+    {
+      "pin": {
+        "version": "1.21.0-SNAPSHOT",
+        "commit": "2bedbab61d007fbeb0d61696fdc8cf50bf05edeb",
+        "tag": "2bedbab61d007fbeb0d61696fdc8cf50bf05edeb",
+        "jar": "bceb35b2cf42cbbf04e88b78226485b2859c9a70a9d17eed2eb5a9dd64971de3",
+        "sources": "9cd9d5d747624a5d7dcf11f561d600b930f8573aa0cc5896675ecb0aa00a6fed",
+        "tests": "95bf84fecb40d4becad1e9e9f9827a6ea9434477d6ed3c8e460717d8bba6cef2"
+      },
+      "prior": [
+        "1.18.2",
+        "1.19.0",
+        "1.20.0"
+      ],
+      "sha256": "1214cf40de2c921b3dd2bf67082e43b4cf570670f169b470409982a3f5d594f4",
+      "coverage": {
+        "exposed": 3452,
+        "total": 3576,
+        "exclusions": {
+          "Java AWT": 70,
+          "GML SAX parser": 16,
+          "KML XML parser": 5,
+          "JVM diagnostics": 19,
+          "desktop TestBuilder": 4,
+          "command line entry point": 2,
+          "JVM heap metrics": 8
+        },
+        "adapters": {
+          "package access": 3,
+          "package factory": 4,
+          "TeaVM filesystem": 4,
+          "LineNumberReader": 1
+        }
+      },
+      "jtsSourceEdits": 0,
+      "newFactories": [],
+      "helpersAdded": [
+        "values.random"
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "from": "1.18.2",
+      "to": "1.19.0",
+      "paths": 3848,
+      "lostPaths": [
+        "operation.buffer.OffsetCurveSetBuilder",
+        "geomgraph.GeometryGraph.computeSelfNodes3",
+        "geomgraph.index.SegmentIntersector.setIsDoneIfProperInt",
+        "operation.buffer.OffsetCurveSetBuilder.getCurves",
+        "operation.buffer.OffsetCurveSetBuilder.newInstance"
+      ],
+      "removals": [
+        {
+          "id": "type operation.buffer.OffsetCurveSetBuilder",
+          "owner": "operation.buffer.OffsetCurveSetBuilder",
+          "path": "operation.buffer.OffsetCurveSetBuilder",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance geomgraph.GeometryGraph.computeSelfNodes(algorithm.LineIntersector,boolean,boolean)",
+          "owner": "geomgraph.GeometryGraph",
+          "path": "geomgraph.GeometryGraph.computeSelfNodes3",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance geomgraph.index.SegmentIntersector.setIsDoneIfProperInt(boolean)",
+          "owner": "geomgraph.index.SegmentIntersector",
+          "path": "geomgraph.index.SegmentIntersector.setIsDoneIfProperInt",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance operation.buffer.OffsetCurveSetBuilder.getCurves()",
+          "owner": "operation.buffer.OffsetCurveSetBuilder",
+          "path": "operation.buffer.OffsetCurveSetBuilder.getCurves",
+          "impact": "public path removed"
+        },
+        {
+          "id": "new noding.snapround.SnapRoundingIntersectionAdder.newInstance(geom.PrecisionModel)",
+          "owner": "noding.snapround.SnapRoundingIntersectionAdder",
+          "path": "noding.snapround.SnapRoundingIntersectionAdder.newInstance",
+          "impact": "signature removed, name retained"
+        },
+        {
+          "id": "new operation.buffer.OffsetCurveSetBuilder.newInstance(geom.Geometry,double,operation.buffer.OffsetCurveBuilder)",
+          "owner": "operation.buffer.OffsetCurveSetBuilder",
+          "path": "operation.buffer.OffsetCurveSetBuilder.newInstance",
+          "impact": "public path removed"
+        }
+      ],
+      "removalGroups": {
+        "operation.buffer.OffsetCurveSetBuilder": 3,
+        "geomgraph.GeometryGraph": 1,
+        "geomgraph.index.SegmentIntersector": 1,
+        "noding.snapround.SnapRoundingIntersectionAdder": 1
+      },
+      "declarations": [
+        {
+          "path": "geomgraph.GeometryGraph.computeSelfNodes3",
+          "before": [
+            "computeSelfNodes3(geometryGraph: Jts_geomgraph_GeometryGraph, lineIntersector: Jts_algorithm_LineIntersector, computeRingSelfNodes: boolean, isDoneIfProperInt: boolean): Jts_geomgraph_index_SegmentIntersector | null"
+          ],
+          "after": []
+        },
+        {
+          "path": "geomgraph.index.SegmentIntersector.setIsDoneIfProperInt",
+          "before": [
+            "setIsDoneIfProperInt(segmentIntersector: Jts_geomgraph_index_SegmentIntersector, isDoneWhenProperInt: boolean): void"
+          ],
+          "after": []
+        },
+        {
+          "path": "operation.buffer.OffsetCurveSetBuilder.getCurves",
+          "before": [
+            "getCurves(offsetCurveSetBuilder: Jts_operation_buffer_OffsetCurveSetBuilder): JtsHandle<\"java.util.List\" | \"java.util.Collection\" | \"java.lang.Object\"> | null"
+          ],
+          "after": []
+        },
+        {
+          "path": "noding.snapround.SnapRoundingIntersectionAdder.newInstance",
+          "before": [
+            "newInstance(precisionModel: Jts_geom_PrecisionModel): Jts_noding_snapround_SnapRoundingIntersectionAdder"
+          ],
+          "after": [
+            "newInstance(nearnessTol: number): Jts_noding_snapround_SnapRoundingIntersectionAdder"
+          ]
+        },
+        {
+          "path": "operation.buffer.OffsetCurveSetBuilder.newInstance",
+          "before": [
+            "newInstance(inputGeom: Geometry, distance: number, curveBuilder: Jts_operation_buffer_OffsetCurveBuilder): Jts_operation_buffer_OffsetCurveSetBuilder"
+          ],
+          "after": []
+        }
+      ],
+      "checkedCalls": 5,
+      "incompatibleCalls": [
+        {
+          "path": "geomgraph.GeometryGraph.computeSelfNodes3",
+          "code": "const call0: Jts_geomgraph_index_SegmentIntersector | null = oldClient.geomgraph.GeometryGraph.computeSelfNodes3(null! as Jts_geomgraph_GeometryGraph,null! as Jts_algorithm_LineIntersector,null! as boolean,null! as boolean)",
+          "errors": [
+            {
+              "code": 2551,
+              "message": "Property 'computeSelfNodes3' does not exist on type '{ new (argIndex: number, parentGeom: Geometry): Jts_geomgraph_GeometryGraph; new (argIndex: number, parentGeom: Geometry, boundaryNodeRule: Jts_algorithm_BoundaryNodeRule): Jts_geomgraph_GeometryGraph; ... 19 more ...; [Symbol.hasInstance](value: unknown): value is Jts_geomgraph_GeometryGraph; }'. Did you mean 'computeSelfNodes'?"
+            }
+          ]
+        },
+        {
+          "path": "geomgraph.index.SegmentIntersector.setIsDoneIfProperInt",
+          "code": "const call1: void = oldClient.geomgraph.index.SegmentIntersector.setIsDoneIfProperInt(null! as Jts_geomgraph_index_SegmentIntersector,null! as boolean)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'setIsDoneIfProperInt' does not exist on type '{ new (lineIntersector: Jts_algorithm_LineIntersector, includeProper: boolean, recordIsolated: boolean): Jts_geomgraph_index_SegmentIntersector; ... 10 more ...; [Symbol.hasInstance](value: unknown): value is Jts_geomgraph_index_SegmentIntersector; }'."
+            }
+          ]
+        },
+        {
+          "path": "operation.buffer.OffsetCurveSetBuilder.getCurves",
+          "code": "const call2: JtsHandle<\"java.util.List\" | \"java.util.Collection\" | \"java.lang.Object\"> | null = oldClient.operation.buffer.OffsetCurveSetBuilder.getCurves(null! as Jts_operation_buffer_OffsetCurveSetBuilder)",
+          "errors": [
+            {
+              "code": 2551,
+              "message": "Property 'OffsetCurveSetBuilder' does not exist on type '{ BufferCurveSetBuilder: { new (inputGeom: Geometry, distance: number, precisionModel: Jts_geom_PrecisionModel, bufParams: Jts_operation_buffer_BufferParameters): Jts_operation_buffer_BufferCurveSetBuilder; readonly prototype: Jts_operation_buffer_BufferCurveSetBuilder; getCurves(bufferCurveSetBuilder: Jts_operation...'. Did you mean 'OffsetCurveBuilder'?"
+            },
+            {
+              "code": 2552,
+              "message": "Cannot find name 'Jts_operation_buffer_OffsetCurveSetBuilder'. Did you mean 'Jts_operation_buffer_OffsetCurveBuilder'?"
+            }
+          ]
+        },
+        {
+          "path": "noding.snapround.SnapRoundingIntersectionAdder.newInstance",
+          "code": "const call3: Jts_noding_snapround_SnapRoundingIntersectionAdder = oldClient.noding.snapround.SnapRoundingIntersectionAdder.newInstance(null! as Jts_geom_PrecisionModel)",
+          "errors": [
+            {
+              "code": 2345,
+              "message": "Argument of type 'Jts_geom_PrecisionModel' is not assignable to parameter of type 'number'."
+            }
+          ]
+        },
+        {
+          "path": "operation.buffer.OffsetCurveSetBuilder.newInstance",
+          "code": "const call4: Jts_operation_buffer_OffsetCurveSetBuilder = oldClient.operation.buffer.OffsetCurveSetBuilder.newInstance(null! as Geometry,null! as number,null! as Jts_operation_buffer_OffsetCurveBuilder)",
+          "errors": [
+            {
+              "code": 2552,
+              "message": "Cannot find name 'Jts_operation_buffer_OffsetCurveSetBuilder'. Did you mean 'Jts_operation_buffer_OffsetCurveBuilder'?"
+            },
+            {
+              "code": 2551,
+              "message": "Property 'OffsetCurveSetBuilder' does not exist on type '{ BufferCurveSetBuilder: { new (inputGeom: Geometry, distance: number, precisionModel: Jts_geom_PrecisionModel, bufParams: Jts_operation_buffer_BufferParameters): Jts_operation_buffer_BufferCurveSetBuilder; readonly prototype: Jts_operation_buffer_BufferCurveSetBuilder; getCurves(bufferCurveSetBuilder: Jts_operation...'. Did you mean 'OffsetCurveBuilder'?"
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "added": 150,
+        "newCalls": 132,
+        "newCallsExposed": 132,
+        "removed": 6,
+        "changed": 1,
+        "review": 7,
+        "newCallsPriorFactories": 131,
+        "survivingCalls": 3129,
+        "aliasChanges": 0
+      },
+      "needsFactory": [
+        {
+          "id": "instance shape.CubicBezierCurve.getResult()",
+          "reason": "no producer for shape.CubicBezierCurve"
+        }
+      ],
+      "verifiedAdapters": [],
+      "issues": [
+        {
+          "version": "1.19.0",
+          "id": "instance shape.CubicBezierCurve.getResult()",
+          "problem": "unreviewed adapter",
+          "adapter": "package factory"
+        },
+        {
+          "from": "1.18.2",
+          "to": "1.19.0",
+          "id": "type operation.buffer.OffsetCurveSetBuilder",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.18.2",
+          "to": "1.19.0",
+          "id": "instance geomgraph.GeometryGraph.computeSelfNodes(algorithm.LineIntersector,boolean,boolean)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.18.2",
+          "to": "1.19.0",
+          "id": "instance geomgraph.index.SegmentIntersector.setIsDoneIfProperInt(boolean)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.18.2",
+          "to": "1.19.0",
+          "id": "instance operation.buffer.OffsetCurveSetBuilder.getCurves()",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.18.2",
+          "to": "1.19.0",
+          "id": "new noding.snapround.SnapRoundingIntersectionAdder.newInstance(geom.PrecisionModel)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.18.2",
+          "to": "1.19.0",
+          "id": "new operation.buffer.OffsetCurveSetBuilder.newInstance(geom.Geometry,double,operation.buffer.OffsetCurveBuilder)",
+          "problem": "removed declaration"
+        }
+      ],
+      "candidate": {
+        "js": {
+          "smoke": "passed",
+          "example": "passed",
+          "geojson": "passed"
+        },
+        "typescript": {
+          "pathErrors": 5,
+          "consumerErrors": []
+        }
+      },
+      "rollback": {
+        "sha256": "0572e63806ed128044b124852195088b223bd9c25dccb1c47d60a427efac0b16",
+        "verified": true
+      }
+    },
+    {
+      "from": "1.19.0",
+      "to": "1.20.0",
+      "paths": 3993,
+      "lostPaths": [
+        "simplify.TaggedLineStringSimplifier.setDistanceTolerance"
+      ],
+      "removals": [
+        {
+          "id": "instance simplify.TaggedLineStringSimplifier.setDistanceTolerance(double)",
+          "owner": "simplify.TaggedLineStringSimplifier",
+          "path": "simplify.TaggedLineStringSimplifier.setDistanceTolerance",
+          "impact": "public path removed"
+        },
+        {
+          "id": "new algorithm.construct.LargestEmptyCircle.newInstance(geom.Geometry,double)",
+          "owner": "algorithm.construct.LargestEmptyCircle",
+          "path": "algorithm.construct.LargestEmptyCircle.newInstance",
+          "impact": "signature removed, name retained"
+        },
+        {
+          "id": "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex)",
+          "owner": "simplify.TaggedLineStringSimplifier",
+          "path": "simplify.TaggedLineStringSimplifier.newInstance",
+          "impact": "signature removed, name retained"
+        }
+      ],
+      "removalGroups": {
+        "simplify.TaggedLineStringSimplifier": 2,
+        "algorithm.construct.LargestEmptyCircle": 1
+      },
+      "declarations": [
+        {
+          "path": "simplify.TaggedLineStringSimplifier.setDistanceTolerance",
+          "before": [
+            "setDistanceTolerance(taggedLineStringSimplifier: Jts_simplify_TaggedLineStringSimplifier, distanceTolerance: number): void"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.construct.LargestEmptyCircle.newInstance",
+          "before": [
+            "newInstance(obstacles: Geometry, tolerance: number): Jts_algorithm_construct_LargestEmptyCircle"
+          ],
+          "after": [
+            "newInstance(obstacles: Geometry, boundary: Geometry, tolerance: number): Jts_algorithm_construct_LargestEmptyCircle"
+          ]
+        },
+        {
+          "path": "simplify.TaggedLineStringSimplifier.newInstance",
+          "before": [
+            "newInstance(inputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, outputIndex: JtsHandle<\"simplify.LineSegmentIndex\">): Jts_simplify_TaggedLineStringSimplifier"
+          ],
+          "after": [
+            "newInstance(inputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, outputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, crossChecker: JtsHandle<\"simplify.ComponentJumpChecker\">): Jts_simplify_TaggedLineStringSimplifier"
+          ]
+        },
+        {
+          "path": "triangulate.polygon.PolygonHoleJoiner.newInstance",
+          "before": [
+            "newInstance(inputPolygon: Jts_geom_Polygon): Jts_triangulate_polygon_PolygonHoleJoiner"
+          ],
+          "after": [
+            "newInstance(polygon: Jts_geom_Polygon): Jts_triangulate_polygon_PolygonHoleJoiner"
+          ]
+        },
+        {
+          "path": "operation.buffer.OffsetCurve.rawOffset2",
+          "before": [
+            "rawOffset2(geometry: Jts_geom_LineString, distance: number): (Jts_geom_Coordinate | null)[] | null"
+          ],
+          "after": [
+            "rawOffset2(line: Jts_geom_LineString, distance: number): (Jts_geom_Coordinate | null)[] | null"
+          ]
+        },
+        {
+          "path": "operation.buffer.OffsetCurve.rawOffset3",
+          "before": [
+            "rawOffset3(geometry: Jts_geom_LineString, distance: number, bufParams: Jts_operation_buffer_BufferParameters): (Jts_geom_Coordinate | null)[] | null"
+          ],
+          "after": [
+            "rawOffset3(line: Jts_geom_LineString, distance: number, bufParams: Jts_operation_buffer_BufferParameters): (Jts_geom_Coordinate | null)[] | null"
+          ]
+        },
+        {
+          "path": "triangulate.polygon.PolygonHoleJoiner.join",
+          "before": [
+            "join(inputPolygon: Jts_geom_Polygon): (Jts_geom_Coordinate | null)[] | null"
+          ],
+          "after": [
+            "join(polygon: Jts_geom_Polygon): (Jts_geom_Coordinate | null)[] | null"
+          ]
+        },
+        {
+          "path": "triangulate.polygon.PolygonHoleJoiner.joinAsPolygon",
+          "before": [
+            "joinAsPolygon(inputPolygon: Jts_geom_Polygon): Jts_geom_Polygon | null"
+          ],
+          "after": [
+            "joinAsPolygon(polygon: Jts_geom_Polygon): Jts_geom_Polygon | null"
+          ]
+        }
+      ],
+      "checkedCalls": 8,
+      "incompatibleCalls": [
+        {
+          "path": "simplify.TaggedLineStringSimplifier.setDistanceTolerance",
+          "code": "const call0: void = oldClient.simplify.TaggedLineStringSimplifier.setDistanceTolerance(null! as Jts_simplify_TaggedLineStringSimplifier,null! as number)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'setDistanceTolerance' does not exist on type '{ new (inputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, outputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, crossChecker: JtsHandle<\"simplify.ComponentJumpChecker\">): JtsHandle<...>; readonly prototype: JtsHandle<...>; newInstance(inputIndex: JtsHandle<...>, outputIndex: JtsHandle<...>, crossChecker: JtsHandle<....'."
+            }
+          ]
+        },
+        {
+          "path": "algorithm.construct.LargestEmptyCircle.newInstance",
+          "code": "const call1: Jts_algorithm_construct_LargestEmptyCircle = oldClient.algorithm.construct.LargestEmptyCircle.newInstance(null! as Geometry,null! as number)",
+          "errors": [
+            {
+              "code": 2554,
+              "message": "Expected 3 arguments, but got 2."
+            }
+          ]
+        },
+        {
+          "path": "simplify.TaggedLineStringSimplifier.newInstance",
+          "code": "const call2: Jts_simplify_TaggedLineStringSimplifier = oldClient.simplify.TaggedLineStringSimplifier.newInstance(null! as JtsHandle<\"simplify.LineSegmentIndex\">,null! as JtsHandle<\"simplify.LineSegmentIndex\">)",
+          "errors": [
+            {
+              "code": 2554,
+              "message": "Expected 3 arguments, but got 2."
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "added": 142,
+        "newCalls": 124,
+        "newCallsExposed": 124,
+        "removed": 3,
+        "changed": 2,
+        "review": 4,
+        "newCallsPriorFactories": 123,
+        "survivingCalls": 3258,
+        "aliasChanges": 0
+      },
+      "needsFactory": [
+        {
+          "id": "type simplify.TaggedLineStringSimplifier",
+          "reason": "no exposed members"
+        },
+        {
+          "id": "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex,simplify.ComponentJumpChecker)",
+          "reason": "unsupported type simplify.ComponentJumpChecker"
+        }
+      ],
+      "verifiedAdapters": [],
+      "issues": [
+        {
+          "version": "1.20.0",
+          "id": "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex,simplify.ComponentJumpChecker)",
+          "problem": "unreviewed adapter",
+          "adapter": "package access"
+        },
+        {
+          "from": "1.19.0",
+          "to": "1.20.0",
+          "id": "instance simplify.TaggedLineStringSimplifier.setDistanceTolerance(double)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.19.0",
+          "to": "1.20.0",
+          "id": "new algorithm.construct.LargestEmptyCircle.newInstance(geom.Geometry,double)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.19.0",
+          "to": "1.20.0",
+          "id": "new simplify.TaggedLineStringSimplifier.newInstance(simplify.LineSegmentIndex,simplify.LineSegmentIndex)",
+          "problem": "removed declaration"
+        }
+      ],
+      "candidate": {
+        "js": {
+          "smoke": "TypeError: No matching overload for simplify.TaggedLineStringSimplifier. Explicit alternatives: newInstance",
+          "example": "passed",
+          "geojson": "passed"
+        },
+        "typescript": {
+          "pathErrors": 1,
+          "consumerErrors": [
+            "smoke.mts(70,18): error TS2554: Expected 3 arguments, but got 2.",
+            "smoke.mts(71,12): error TS2339: Property 'setDistanceTolerance' does not exist on type 'JtsHandle<\"java.lang.Object\" | \"simplify.TaggedLineStringSimplifier\">'."
+          ]
+        }
+      },
+      "rollback": {
+        "sha256": "3bb0f4c17361a417d9008e03e40ac7ad57118265802d97be28b8153e98323550",
+        "verified": true
+      }
+    },
+    {
+      "from": "1.20.0",
+      "to": "1.21.0-SNAPSHOT",
+      "paths": 4134,
+      "lostPaths": [
+        "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.filter",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.getMaxPointDistance",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isDone",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isGeometryChanged",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.filter",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.getMaxPointDistance",
+        "operation.distance.IndexedFacetDistance.nearestLocations",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.newInstance",
+        "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.newInstance",
+        "index.kdtree.KdNode.newInstance3",
+        "index.kdtree.KdNode.newInstance2",
+        "operation.distance.FacetSequence.newInstance4",
+        "triangulate.DelaunayTriangulationBuilder.extractUniqueCoordinates",
+        "triangulate.DelaunayTriangulationBuilder.unique"
+      ],
+      "removals": [
+        {
+          "id": "type algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "impact": "public path removed"
+        },
+        {
+          "id": "type algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.filter(geom.CoordinateSequence,int)",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.filter",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.getMaxPointDistance()",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.getMaxPointDistance",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isDone()",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isDone",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isGeometryChanged()",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isGeometryChanged",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.filter(geom.Coordinate)",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.filter",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.getMaxPointDistance()",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.getMaxPointDistance",
+          "impact": "public path removed"
+        },
+        {
+          "id": "instance math.DD.compareTo(java.lang.Object)",
+          "owner": "math.DD",
+          "path": "math.DD.compareTo",
+          "impact": "signature removed, name retained"
+        },
+        {
+          "id": "instance math.DD.equals(math.DD)",
+          "owner": "math.DD",
+          "path": "math.DD.equals",
+          "impact": "signature removed, name retained"
+        },
+        {
+          "id": "instance operation.distance.IndexedFacetDistance.nearestLocations(geom.Geometry)",
+          "owner": "operation.distance.IndexedFacetDistance",
+          "path": "operation.distance.IndexedFacetDistance.nearestLocations",
+          "impact": "public path removed"
+        },
+        {
+          "id": "new algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.newInstance(geom.Geometry,double)",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.newInstance",
+          "impact": "public path removed"
+        },
+        {
+          "id": "new algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.newInstance(geom.Geometry)",
+          "owner": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.newInstance",
+          "impact": "public path removed"
+        },
+        {
+          "id": "new index.kdtree.KdNode.newInstance(double,double,java.lang.Object)",
+          "owner": "index.kdtree.KdNode",
+          "path": "index.kdtree.KdNode.newInstance3",
+          "impact": "public path removed"
+        },
+        {
+          "id": "new index.kdtree.KdNode.newInstance(geom.Coordinate,java.lang.Object)",
+          "owner": "index.kdtree.KdNode",
+          "path": "index.kdtree.KdNode.newInstance2",
+          "impact": "public path removed"
+        },
+        {
+          "id": "new operation.distance.FacetSequence.newInstance(geom.Geometry,geom.CoordinateSequence,int,int)",
+          "owner": "operation.distance.FacetSequence",
+          "path": "operation.distance.FacetSequence.newInstance4",
+          "impact": "public path removed"
+        },
+        {
+          "id": "static triangulate.DelaunayTriangulationBuilder.extractUniqueCoordinates(geom.Geometry)",
+          "owner": "triangulate.DelaunayTriangulationBuilder",
+          "path": "triangulate.DelaunayTriangulationBuilder.extractUniqueCoordinates",
+          "impact": "public path removed"
+        },
+        {
+          "id": "static triangulate.DelaunayTriangulationBuilder.unique(geom.Coordinate[])",
+          "owner": "triangulate.DelaunayTriangulationBuilder",
+          "path": "triangulate.DelaunayTriangulationBuilder.unique",
+          "impact": "public path removed"
+        }
+      ],
+      "removalGroups": {
+        "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter": 6,
+        "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter": 4,
+        "math.DD": 2,
+        "operation.distance.IndexedFacetDistance": 1,
+        "index.kdtree.KdNode": 2,
+        "operation.distance.FacetSequence": 1,
+        "triangulate.DelaunayTriangulationBuilder": 2
+      },
+      "declarations": [
+        {
+          "path": "noding.SegmentIntersector.implement",
+          "before": [
+            "implement(impl: { isDone(): boolean, processIntersections(arg0: Jts_noding_SegmentString, arg1: number, arg2: Jts_noding_SegmentString, arg3: number): void }): Jts_noding_SegmentIntersector"
+          ],
+          "after": [
+            "implement(impl: { processIntersections(arg0: Jts_noding_SegmentString, arg1: number, arg2: Jts_noding_SegmentString, arg3: number): void }): Jts_noding_SegmentIntersector"
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.filter",
+          "before": [
+            "filter(maxDensifiedByFractionDistanceFilter: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter, sequence: Jts_geom_CoordinateSequence, index: number): void"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.getMaxPointDistance",
+          "before": [
+            "getMaxPointDistance(maxDensifiedByFractionDistanceFilter: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter): Jts_algorithm_distance_PointPairDistance | null"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isDone",
+          "before": [
+            "isDone(maxDensifiedByFractionDistanceFilter: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter): boolean"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isGeometryChanged",
+          "before": [
+            "isGeometryChanged(maxDensifiedByFractionDistanceFilter: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter): boolean"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.filter",
+          "before": [
+            "filter(maxPointDistanceFilter: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter, point: Jts_geom_Coordinate): void"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.getMaxPointDistance",
+          "before": [
+            "getMaxPointDistance(maxPointDistanceFilter: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter): Jts_algorithm_distance_PointPairDistance | null"
+          ],
+          "after": []
+        },
+        {
+          "path": "math.DD.compareTo",
+          "before": [
+            "compareTo(dd: Jts_math_DD, object: JtsHandle<\"java.lang.Object\">): number"
+          ],
+          "after": [
+            "compareTo(dd: Jts_math_DD, other: Jts_math_DD): number"
+          ]
+        },
+        {
+          "path": "math.DD.equals",
+          "before": [
+            "equals(dd: Jts_math_DD, y: Jts_math_DD): boolean"
+          ],
+          "after": [
+            "equals(dd: Jts_math_DD, object: JtsHandle<\"java.lang.Object\">): boolean"
+          ]
+        },
+        {
+          "path": "operation.distance.FacetSequence.nearestLocations",
+          "before": [
+            "nearestLocations(facetSequence: Jts_operation_distance_FacetSequence, facetSeq: Jts_operation_distance_FacetSequence): (Jts_operation_distance_GeometryLocation | null)[] | null"
+          ],
+          "after": [
+            "nearestLocations(facetSequence: Jts_operation_distance_FacetSequence, facetSeq: Jts_operation_distance_FacetSequence): (Jts_geom_Coordinate | null)[] | null"
+          ]
+        },
+        {
+          "path": "operation.distance.IndexedFacetDistance.nearestLocations",
+          "before": [
+            "nearestLocations(indexedFacetDistance: Jts_operation_distance_IndexedFacetDistance, geometry: Geometry): (Jts_operation_distance_GeometryLocation | null)[] | null"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.newInstance",
+          "before": [
+            "newInstance(geometry: Geometry, fraction: number): Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter"
+          ],
+          "after": []
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.newInstance",
+          "before": [
+            "newInstance(geometry: Geometry): Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter"
+          ],
+          "after": []
+        },
+        {
+          "path": "index.kdtree.KdNode.newInstance3",
+          "before": [
+            "newInstance3(x: number, y: number, data: JtsHandle<\"java.lang.Object\">): Jts_index_kdtree_KdNode"
+          ],
+          "after": []
+        },
+        {
+          "path": "index.kdtree.KdNode.newInstance2",
+          "before": [
+            "newInstance2(coordinate: Jts_geom_Coordinate, data: JtsHandle<\"java.lang.Object\">): Jts_index_kdtree_KdNode"
+          ],
+          "after": []
+        },
+        {
+          "path": "operation.distance.FacetSequence.newInstance4",
+          "before": [
+            "newInstance4(geometry: Geometry, points: Jts_geom_CoordinateSequence, start: number, end: number): Jts_operation_distance_FacetSequence"
+          ],
+          "after": []
+        },
+        {
+          "path": "simplify.TaggedLineStringSimplifier.newInstance",
+          "before": [
+            "newInstance(inputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, outputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, crossChecker: JtsHandle<\"simplify.ComponentJumpChecker\">): Jts_simplify_TaggedLineStringSimplifier"
+          ],
+          "after": [
+            "newInstance(inputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, outputIndex: JtsHandle<\"simplify.LineSegmentIndex\">, jumpChecker: JtsHandle<\"simplify.ComponentJumpChecker\">): Jts_simplify_TaggedLineStringSimplifier"
+          ]
+        },
+        {
+          "path": "algorithm.distance.DistanceToPoint.computeDistance3_Geometry_Coordinate_PointPairDistance",
+          "before": [
+            "computeDistance3_Geometry_Coordinate_PointPairDistance(geometry: Geometry, point: Jts_geom_Coordinate, ptDist: Jts_algorithm_distance_PointPairDistance): void"
+          ],
+          "after": [
+            "computeDistance3_Geometry_Coordinate_PointPairDistance(geometry: Geometry, point: Jts_geom_Coordinate, geomPtDist: Jts_algorithm_distance_PointPairDistance): void"
+          ]
+        },
+        {
+          "path": "algorithm.distance.DistanceToPoint.computeDistance3_LineSegment_Coordinate_PointPairDistance",
+          "before": [
+            "computeDistance3_LineSegment_Coordinate_PointPairDistance(segment: Jts_geom_LineSegment, point: Jts_geom_Coordinate, ptDist: Jts_algorithm_distance_PointPairDistance): void"
+          ],
+          "after": [
+            "computeDistance3_LineSegment_Coordinate_PointPairDistance(segment: Jts_geom_LineSegment, point: Jts_geom_Coordinate, geomPtDist: Jts_algorithm_distance_PointPairDistance): void"
+          ]
+        },
+        {
+          "path": "algorithm.distance.DistanceToPoint.computeDistance3_LineString_Coordinate_PointPairDistance",
+          "before": [
+            "computeDistance3_LineString_Coordinate_PointPairDistance(line: Jts_geom_LineString, point: Jts_geom_Coordinate, ptDist: Jts_algorithm_distance_PointPairDistance): void"
+          ],
+          "after": [
+            "computeDistance3_LineString_Coordinate_PointPairDistance(line: Jts_geom_LineString, point: Jts_geom_Coordinate, geomPtDist: Jts_algorithm_distance_PointPairDistance): void"
+          ]
+        },
+        {
+          "path": "algorithm.distance.DistanceToPoint.computeDistance3_Polygon_Coordinate_PointPairDistance",
+          "before": [
+            "computeDistance3_Polygon_Coordinate_PointPairDistance(poly: Jts_geom_Polygon, point: Jts_geom_Coordinate, ptDist: Jts_algorithm_distance_PointPairDistance): void"
+          ],
+          "after": [
+            "computeDistance3_Polygon_Coordinate_PointPairDistance(poly: Jts_geom_Polygon, point: Jts_geom_Coordinate, geomPtDist: Jts_algorithm_distance_PointPairDistance): void"
+          ]
+        },
+        {
+          "path": "triangulate.DelaunayTriangulationBuilder.extractUniqueCoordinates",
+          "before": [
+            "extractUniqueCoordinates(geometry: Geometry): Jts_geom_CoordinateList | null"
+          ],
+          "after": []
+        },
+        {
+          "path": "triangulate.DelaunayTriangulationBuilder.unique",
+          "before": [
+            "unique(coordinates: (Jts_geom_Coordinate)[]): Jts_geom_CoordinateList | null"
+          ],
+          "after": []
+        }
+      ],
+      "checkedCalls": 23,
+      "incompatibleCalls": [
+        {
+          "path": "noding.SegmentIntersector.implement",
+          "code": "const call0: Jts_noding_SegmentIntersector = oldClient.noding.SegmentIntersector.implement({isDone: null! as ({ isDone(): boolean, processIntersections(arg0: Jts_noding_SegmentString, arg1: number, arg2: Jts_noding_SegmentString, arg3: number): void })[\"isDone\"],processIntersections: null! as ({ isDone(): boolean, processIntersections(arg0: Jts_noding_SegmentString, arg1: number, arg2: Jts_noding_SegmentString, arg3: number): void })[\"processIntersections\"]})",
+          "errors": [
+            {
+              "code": 2353,
+              "message": "Object literal may only specify known properties, and 'isDone' does not exist in type '{ processIntersections(arg0: Jts_noding_SegmentString, arg1: number, arg2: Jts_noding_SegmentString, arg3: number): void; }'."
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.filter",
+          "code": "const call1: void = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.filter(null! as Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter,null! as Jts_geom_CoordinateSequence,null! as number)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            },
+            {
+              "code": 2304,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter'."
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.getMaxPointDistance",
+          "code": "const call2: Jts_algorithm_distance_PointPairDistance | null = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.getMaxPointDistance(null! as Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            },
+            {
+              "code": 2304,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter'."
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isDone",
+          "code": "const call3: boolean = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isDone(null! as Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            },
+            {
+              "code": 2304,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter'."
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isGeometryChanged",
+          "code": "const call4: boolean = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isGeometryChanged(null! as Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            },
+            {
+              "code": 2304,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter'."
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.filter",
+          "code": "const call5: void = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.filter(null! as Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter,null! as Jts_geom_Coordinate)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxPointDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            },
+            {
+              "code": 2552,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter'. Did you mean 'Jts_algorithm_distance_DiscreteHausdorffDistance'?"
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.getMaxPointDistance",
+          "code": "const call6: Jts_algorithm_distance_PointPairDistance | null = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.getMaxPointDistance(null! as Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxPointDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            },
+            {
+              "code": 2552,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter'. Did you mean 'Jts_algorithm_distance_DiscreteHausdorffDistance'?"
+            }
+          ]
+        },
+        {
+          "path": "math.DD.compareTo",
+          "code": "const call7: number = oldClient.math.DD.compareTo(null! as Jts_math_DD,null! as JtsHandle<\"java.lang.Object\">)",
+          "errors": [
+            {
+              "code": 2345,
+              "message": "Argument of type 'JtsHandle<\"java.lang.Object\">' is not assignable to parameter of type 'Jts_math_DD'.   Type 'JtsHandle<\"java.lang.Object\">' is missing the following properties from type '{ abs(): Jts_math_DD | null; add(y: number): Jts_math_DD | null; add(y: Jts_math_DD): Jts_math_DD | null; ceil(): Jts_math_DD | null; ... 37 more ...; trunc(): Jts_math_DD | null; }': abs, add, ceil, clone, and 36 more."
+            }
+          ]
+        },
+        {
+          "path": "operation.distance.FacetSequence.nearestLocations",
+          "code": "const call9: (Jts_operation_distance_GeometryLocation | null)[] | null = oldClient.operation.distance.FacetSequence.nearestLocations(null! as Jts_operation_distance_FacetSequence,null! as Jts_operation_distance_FacetSequence)",
+          "errors": [
+            {
+              "code": 2322,
+              "message": "Type '(Jts_geom_Coordinate | null)[] | null' is not assignable to type '(Jts_operation_distance_GeometryLocation | null)[] | null'.   Type '(Jts_geom_Coordinate | null)[]' is not assignable to type '(Jts_operation_distance_GeometryLocation | null)[]'.     Type 'Jts_geom_Coordinate | null' is not assignable to type 'Jts_operation_distance_GeometryLocation | null'.       Type 'Jts_geom_Coordinate' is not assignable to type 'Jts_operation_distance_GeometryLocation | null'.         Type 'Jts_geom_Coordinate' is not assignable to type 'Jts_operation_distance_GeometryLocation'.           Type '{ clone(): JtsHandle<\"java.lang.Object\"> | null; compareTo(coordinate: Jts_geom_Coordinate): number; copy(): Jts_geom_Coordinate | null; ... 24 more ...; z: number; } & JtsHandle<...>' is missing the following properties from type '{ getCoordinate(): Jts_geom_Coordinate | null; getGeometryComponent(): Geometry | null; getSegmentIndex(): number; isInsideArea(): boolean; toString(): string | null; }': getCoordinate, getGeometryComponent, getSegmentIndex, isInsideArea"
+            }
+          ]
+        },
+        {
+          "path": "operation.distance.IndexedFacetDistance.nearestLocations",
+          "code": "const call10: (Jts_operation_distance_GeometryLocation | null)[] | null = oldClient.operation.distance.IndexedFacetDistance.nearestLocations(null! as Jts_operation_distance_IndexedFacetDistance,null! as Geometry)",
+          "errors": [
+            {
+              "code": 2551,
+              "message": "Property 'nearestLocations' does not exist on type '{ new (geometry: Geometry): Jts_operation_distance_IndexedFacetDistance; readonly prototype: Jts_operation_distance_IndexedFacetDistance; ... 14 more ...; [Symbol.hasInstance](value: unknown): value is Jts_operation_distance_IndexedFacetDistance; }'. Did you mean 'nearestLocation'?"
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.newInstance",
+          "code": "const call11: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.newInstance(null! as Geometry,null! as number)",
+          "errors": [
+            {
+              "code": 2304,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter'."
+            },
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            }
+          ]
+        },
+        {
+          "path": "algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.newInstance",
+          "code": "const call12: Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter = oldClient.algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.newInstance(null! as Geometry)",
+          "errors": [
+            {
+              "code": 2552,
+              "message": "Cannot find name 'Jts_algorithm_distance_DiscreteHausdorffDistance$MaxPointDistanceFilter'. Did you mean 'Jts_algorithm_distance_DiscreteHausdorffDistance'?"
+            },
+            {
+              "code": 2339,
+              "message": "Property 'DiscreteHausdorffDistance$MaxPointDistanceFilter' does not exist on type '{ DirectedHausdorffDistance: { new (geometry: Geometry): Jts_algorithm_distance_DirectedHausdorffDistance; readonly prototype: Jts_algorithm_distance_DirectedHausdorffDistance; ... 17 more ...; [Symbol.hasInstance](value: unknown): value is Jts_algorithm_distance_DirectedHausdorffDistance; }; DiscreteFrechetDistance...'."
+            }
+          ]
+        },
+        {
+          "path": "index.kdtree.KdNode.newInstance3",
+          "code": "const call13: Jts_index_kdtree_KdNode = oldClient.index.kdtree.KdNode.newInstance3(null! as number,null! as number,null! as JtsHandle<\"java.lang.Object\">)",
+          "errors": [
+            {
+              "code": 2551,
+              "message": "Property 'newInstance3' does not exist on type '{ new (x: number, y: number, data: JtsHandle<\"java.lang.Object\">, axisIsX: boolean): Jts_index_kdtree_KdNode; new (coordinate: Jts_geom_Coordinate, data: JtsHandle<...>, axisIsX: boolean): Jts_index_kdtree_KdNode; ... 15 more ...; [Symbol.hasInstance](value: unknown): value is Jts_index_kdtree_KdNode; }'. Did you mean 'newInstance'?"
+            }
+          ]
+        },
+        {
+          "path": "index.kdtree.KdNode.newInstance2",
+          "code": "const call14: Jts_index_kdtree_KdNode = oldClient.index.kdtree.KdNode.newInstance2(null! as Jts_geom_Coordinate,null! as JtsHandle<\"java.lang.Object\">)",
+          "errors": [
+            {
+              "code": 2551,
+              "message": "Property 'newInstance2' does not exist on type '{ new (x: number, y: number, data: JtsHandle<\"java.lang.Object\">, axisIsX: boolean): Jts_index_kdtree_KdNode; new (coordinate: Jts_geom_Coordinate, data: JtsHandle<...>, axisIsX: boolean): Jts_index_kdtree_KdNode; ... 15 more ...; [Symbol.hasInstance](value: unknown): value is Jts_index_kdtree_KdNode; }'. Did you mean 'newInstance'?"
+            }
+          ]
+        },
+        {
+          "path": "operation.distance.FacetSequence.newInstance4",
+          "code": "const call15: Jts_operation_distance_FacetSequence = oldClient.operation.distance.FacetSequence.newInstance4(null! as Geometry,null! as Jts_geom_CoordinateSequence,null! as number,null! as number)",
+          "errors": [
+            {
+              "code": 2551,
+              "message": "Property 'newInstance4' does not exist on type '{ new (points: Jts_geom_CoordinateSequence, start: number): Jts_operation_distance_FacetSequence; new (points: Jts_geom_CoordinateSequence, start: number, end: number): Jts_operation_distance_FacetSequence; ... 12 more ...; [Symbol.hasInstance](value: unknown): value is Jts_operation_distance_FacetSequence; }'. Did you mean 'newInstance'?"
+            }
+          ]
+        },
+        {
+          "path": "triangulate.DelaunayTriangulationBuilder.extractUniqueCoordinates",
+          "code": "const call21: Jts_geom_CoordinateList | null = oldClient.triangulate.DelaunayTriangulationBuilder.extractUniqueCoordinates(null! as Geometry)",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'extractUniqueCoordinates' does not exist on type '{ new (): Jts_triangulate_DelaunayTriangulationBuilder; readonly prototype: Jts_triangulate_DelaunayTriangulationBuilder; ... 10 more ...; [Symbol.hasInstance](value: unknown): value is Jts_triangulate_DelaunayTriangulationBuilder; }'."
+            }
+          ]
+        },
+        {
+          "path": "triangulate.DelaunayTriangulationBuilder.unique",
+          "code": "const call22: Jts_geom_CoordinateList | null = oldClient.triangulate.DelaunayTriangulationBuilder.unique(null! as (Jts_geom_Coordinate)[])",
+          "errors": [
+            {
+              "code": 2339,
+              "message": "Property 'unique' does not exist on type '{ new (): Jts_triangulate_DelaunayTriangulationBuilder; readonly prototype: Jts_triangulate_DelaunayTriangulationBuilder; ... 10 more ...; [Symbol.hasInstance](value: unknown): value is Jts_triangulate_DelaunayTriangulationBuilder; }'."
+            }
+          ]
+        }
+      ],
+      "counts": {
+        "added": 96,
+        "newCalls": 86,
+        "newCallsExposed": 86,
+        "removed": 18,
+        "changed": 7,
+        "review": 20,
+        "newCallsPriorFactories": 86,
+        "survivingCalls": 3366,
+        "aliasChanges": 0
+      },
+      "needsFactory": [],
+      "verifiedAdapters": [
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "id": "instance shape.CubicBezierCurve.getControlPoints()",
+          "previous": "1.20.0",
+          "factory": "values.cubicBezierCurve",
+          "dependency": "package shape.CubicBezierCurve(geom.Geometry,double)"
+        }
+      ],
+      "issues": [
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "type algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "type algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.filter(geom.CoordinateSequence,int)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.getMaxPointDistance()",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isDone()",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.isGeometryChanged()",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.filter(geom.Coordinate)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.getMaxPointDistance()",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance math.DD.compareTo(java.lang.Object)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance math.DD.equals(math.DD)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance operation.distance.IndexedFacetDistance.nearestLocations(geom.Geometry)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "new algorithm.distance.DiscreteHausdorffDistance$MaxDensifiedByFractionDistanceFilter.newInstance(geom.Geometry,double)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "new algorithm.distance.DiscreteHausdorffDistance$MaxPointDistanceFilter.newInstance(geom.Geometry)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "new index.kdtree.KdNode.newInstance(double,double,java.lang.Object)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "new index.kdtree.KdNode.newInstance(geom.Coordinate,java.lang.Object)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "new operation.distance.FacetSequence.newInstance(geom.Geometry,geom.CoordinateSequence,int,int)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "static triangulate.DelaunayTriangulationBuilder.extractUniqueCoordinates(geom.Geometry)",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "static triangulate.DelaunayTriangulationBuilder.unique(geom.Coordinate[])",
+          "problem": "removed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "callback noding.SegmentIntersector",
+          "problem": "changed declaration"
+        },
+        {
+          "from": "1.20.0",
+          "to": "1.21.0-SNAPSHOT",
+          "id": "instance operation.distance.FacetSequence.nearestLocations(operation.distance.FacetSequence)",
+          "problem": "changed declaration"
+        }
+      ],
+      "candidate": {
+        "js": {
+          "smoke": "Error: CoordinateList clone differs from JVM",
+          "example": "passed",
+          "geojson": "passed"
+        },
+        "typescript": {
+          "pathErrors": 16,
+          "consumerErrors": []
+        }
+      },
+      "rollback": {
+        "sha256": "ed7d262890fc6bb93fb61e5e1fe3eaa9de3194c787c6566da01f7e5680f9b27e",
+        "verified": true
+      }
+    }
+  ]
+}

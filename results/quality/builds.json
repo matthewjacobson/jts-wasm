@@ -1,0 +1,12 @@
+{
+  "previous": {
+    "bytes": 2949702,
+    "gzip": 861263,
+    "entrySha256": "1fef0a4e98277f4344cc7f67e7b72d98324a372fdead3bc2fefd6409d4548211"
+  },
+  "current": {
+    "bytes": 2950805,
+    "gzip": 861625,
+    "entrySha256": "1eae416de98ef6145c698921ed2cd6f059dfe8c7028455b978fb373540e426a3"
+  }
+}

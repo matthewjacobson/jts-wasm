@@ -1,0 +1,436 @@
+[
+  {
+    "seed": 2308722,
+    "point": [
+      112.6,
+      168.2
+    ],
+    "edges": [
+      {
+        "source": "A",
+        "edge": [
+          [
+            115,
+            169
+          ],
+          [
+            106,
+            166
+          ]
+        ]
+      },
+      {
+        "source": "B",
+        "edge": [
+          [
+            112,
+            170
+          ],
+          [
+            115,
+            161
+          ]
+        ]
+      },
+      {
+        "source": "C",
+        "edge": [
+          [
+            123,
+            173
+          ],
+          [
+            110,
+            167
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      0,
+      0,
+      6
+    ],
+    "before": {
+      "holes": [
+        0,
+        0,
+        6
+      ],
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 159
+    },
+    "scaledOnly": {
+      "holes": [
+        0,
+        0,
+        6
+      ]
+    },
+    "after": {
+      "holes": [
+        0,
+        0,
+        6
+      ]
+    }
+  },
+  {
+    "seed": 2313706,
+    "point": [
+      218,
+      153
+    ],
+    "edges": [
+      {
+        "source": "B",
+        "edge": [
+          [
+            214,
+            154
+          ],
+          [
+            222,
+            152
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      0,
+      6
+    ],
+    "before": {
+      "holes": [
+        0,
+        6
+      ],
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 157
+    },
+    "after": {
+      "holes": [
+        0,
+        6
+      ],
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 157
+    }
+  },
+  {
+    "seed": 2323620,
+    "point": [
+      117,
+      166
+    ],
+    "edges": [
+      {
+        "source": "C",
+        "edge": [
+          [
+            125,
+            167
+          ],
+          [
+            101,
+            164
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      0,
+      0,
+      0,
+      4
+    ],
+    "before": {
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 173
+    },
+    "after": {
+      "holes": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 173
+    }
+  },
+  {
+    "seed": 2320014,
+    "midpointDistance": 3.1208053691275097,
+    "point": [
+      123,
+      135
+    ],
+    "edges": [
+      {
+        "source": "C",
+        "edge": [
+          [
+            113,
+            139
+          ],
+          [
+            128,
+            133
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "before": {
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "midpointOnBoundary": false,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 194
+    },
+    "after": {
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "midpointOnBoundary": false,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 194
+    }
+  },
+  {
+    "seed": 2320014,
+    "midpointDistance": 3.1208053691275097,
+    "point": [
+      114.87919463087249,
+      138.248322147651
+    ],
+    "edges": [
+      {
+        "source": "A",
+        "edge": [
+          [
+            113,
+            139
+          ],
+          [
+            123,
+            135
+          ]
+        ]
+      },
+      {
+        "source": "B",
+        "edge": [
+          [
+            127,
+            142
+          ],
+          [
+            85,
+            129
+          ]
+        ]
+      },
+      {
+        "source": "C",
+        "edge": [
+          [
+            113,
+            139
+          ],
+          [
+            128,
+            133
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4
+    ],
+    "before": {
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "midpointOnBoundary": false,
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 194
+    },
+    "scaledOnly": {
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "midpointOnBoundary": false
+    },
+    "after": {
+      "holes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "midpointOnBoundary": false
+    }
+  },
+  {
+    "seed": 2333254,
+    "point": [
+      179,
+      253
+    ],
+    "edges": [
+      {
+        "source": "B",
+        "edge": [
+          [
+            185,
+            245
+          ],
+          [
+            170,
+            265
+          ]
+        ]
+      }
+    ],
+    "expected": [
+      0,
+      7
+    ],
+    "before": {
+      "holes": [
+        0,
+        7
+      ],
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 193
+    },
+    "after": {
+      "holes": [
+        0,
+        7
+      ],
+      "missing": {
+        "count": 0
+      },
+      "extra": {
+        "count": 0
+      },
+      "lost": [],
+      "gained": [],
+      "segments": 193
+    }
+  }
+]

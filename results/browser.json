@@ -1,0 +1,3125 @@
+{
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "versions": {
+      "teavm": "0.6.0",
+      "wasmts": "0.1.0-alpha7",
+      "jsts": "2.12.1"
+    },
+    "chromium": "151.0.7922.34"
+  },
+  "rounds": 3,
+  "polygonCount": 128,
+  "correctness": {
+    "teavm": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "wasmts": {
+      "pass": 430,
+      "skipped": 0,
+      "failures": [],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 6,
+          "skipped": 0,
+          "fail": 0
+        },
+        "fix": {
+          "pass": 3,
+          "skipped": 0,
+          "fail": 0
+        }
+      }
+    },
+    "jsts": {
+      "pass": 425,
+      "skipped": 3,
+      "failures": [
+        {
+          "label": "lobes/buffer",
+          "reason": "expected Polygon area 33000.573976495754, received Polygon area 32999.89897559349, symmetric difference area 0.8313290490078993",
+          "actual": "POLYGON ((101.49174270734218 -1.3321800535556088, 100.40764870734219 -2.546122053555609, 100.39625107073527 -2.558775994049005, 99.31783555832199 -3.74585714686"
+        },
+        {
+          "label": "zero/buffer",
+          "reason": "expected Polygon area 4.0, received Polygon area 4.0, symmetric difference area 8.0",
+          "actual": "POLYGON ((2 2, 0 4, 4 4, 2 2))"
+        }
+      ],
+      "operations": {
+        "roundtrip": {
+          "pass": 12,
+          "skipped": 0,
+          "fail": 0
+        },
+        "isValid": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "area": {
+          "pass": 11,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersects": {
+          "pass": 283,
+          "skipped": 0,
+          "fail": 0
+        },
+        "intersection": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "union": {
+          "pass": 52,
+          "skipped": 0,
+          "fail": 0
+        },
+        "buffer": {
+          "pass": 4,
+          "skipped": 0,
+          "fail": 2
+        },
+        "fix": {
+          "pass": 0,
+          "skipped": 3,
+          "fail": 0
+        }
+      }
+    }
+  },
+  "expanded": {
+    "passed": 560,
+    "operations": {
+      "intersectionNG": 51,
+      "unionNG": 51,
+      "differenceNG": 51,
+      "symDifferenceNG": 51,
+      "intersectionRobust": 51,
+      "unionRobust": 51,
+      "differenceRobust": 51,
+      "symDifferenceRobust": 51,
+      "isValidCoverage": 3,
+      "validateCoverage": 3,
+      "validateCoverageGaps": 3,
+      "simplifyCoverage": 1,
+      "simplifyCoverageInner": 1,
+      "simplifyCoverageOuter": 1,
+      "prepared.contains": 9,
+      "prepared.containsProperly": 9,
+      "prepared.coveredBy": 9,
+      "prepared.covers": 9,
+      "prepared.crosses": 9,
+      "prepared.disjoint": 9,
+      "prepared.intersects": 9,
+      "prepared.overlaps": 9,
+      "prepared.touches": 9,
+      "prepared.within": 9,
+      "relateNG": 27,
+      "query": 9,
+      "fixWithOptions": 8,
+      "concaveHull": 6
+    },
+    "failures": []
+  },
+  "summary": {
+    "teavm": {
+      "timings": {
+        "cold ready": 54.980000019073486,
+        "cold first": 60.704999923706055,
+        "cached ready": 26.610000133514404,
+        "cached first": 26.945000171661377,
+        "WKT read + area": 0.2058269728837729,
+        "WKT write": 0.23902866339227954,
+        "Intersects × 256": 2.293636365370317,
+        "Buffer": 0.16255411234768954,
+        "Buffer with hole": 0.013404825737265416,
+        "Intersection": 0.07843260182108625,
+        "Union": 0.08191593921861273,
+        "WKT → intersection → WKT": 0.699768516752455,
+        "Dense intersection": 0.6108536603974133,
+        "Dense WKT → intersection → WKT": 12.340000016348702,
+        "Construct point + getX × 256": 0.6165983637825387
+      },
+      "memory": {
+        "first": {
+          "rss": 37355520,
+          "usedSize": 5203848,
+          "backingStorageSize": 303926
+        },
+        "retained": {
+          "rss": 46383104,
+          "usedSize": 8136884,
+          "backingStorageSize": 303926
+        },
+        "released": {
+          "rss": 43548672,
+          "usedSize": 5215080,
+          "backingStorageSize": 303926
+        }
+      }
+    },
+    "wasmts": {
+      "timings": {
+        "cold ready": 264.00499963760376,
+        "cold first": 297.8899998664856,
+        "cached ready": 141.94000005722046,
+        "cached first": 169.0349998474121,
+        "WKT read + area": 0.5149657530327366,
+        "WKT write": 1.5390816318745515,
+        "Intersects × 256": 5.000312507152557,
+        "Buffer": 0.5406115106541476,
+        "Buffer with hole": 0.052664360125584585,
+        "Intersection": 0.21091292145546903,
+        "Union": 0.21577586250743647,
+        "WKT → intersection → WKT": 2.5650000095367433,
+        "Dense intersection": 1.1621538455669695,
+        "Dense WKT → intersection → WKT": 47.8199999332428,
+        "Construct point + getX × 256": 6.6616666714350385
+      },
+      "memory": {
+        "first": {
+          "rss": 176209920,
+          "usedSize": 16625472,
+          "backingStorageSize": 219514
+        },
+        "retained": {
+          "rss": 180649984,
+          "usedSize": 19586688,
+          "backingStorageSize": 219514
+        },
+        "released": {
+          "rss": 177750016,
+          "usedSize": 16656924,
+          "backingStorageSize": 219514
+        }
+      }
+    },
+    "jsts": {
+      "timings": {
+        "cold ready": 9.525000095367432,
+        "cold first": 12.980000019073486,
+        "cached ready": 4.305000305175781,
+        "cached first": 5.289999961853027,
+        "WKT read + area": 0.2605729169315762,
+        "WKT write": 0.048092948473416844,
+        "Intersects × 256": 4.229999992582533,
+        "Buffer": 0.17123006851092015,
+        "Buffer with hole": 0.01779781680113906,
+        "Intersection": 0.1521805275768102,
+        "Union": 0.15443415602538813,
+        "WKT → intersection → WKT": 0.7251442304024329,
+        "Dense intersection": 0.9089156633400055,
+        "Dense WKT → intersection → WKT": 12.134285722460065,
+        "Construct point + getX × 256": 0.013569748507327664
+      },
+      "memory": {
+        "first": {
+          "rss": 8601600,
+          "usedSize": 992000,
+          "backingStorageSize": 500080
+        },
+        "retained": {
+          "rss": 17088512,
+          "usedSize": 4627704,
+          "backingStorageSize": 500080
+        },
+        "released": {
+          "rss": 13598720,
+          "usedSize": 1063152,
+          "backingStorageSize": 500080
+        }
+      }
+    }
+  },
+  "runs": {
+    "teavm": [
+      {
+        "cold": {
+          "ready": 57.424999713897705,
+          "first": 63.06999969482422,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 52327
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 752319
+            }
+          ]
+        },
+        "cached": {
+          "ready": 26.610000133514404,
+          "first": 26.945000171661377,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "WKT read + area": [
+            {
+              "ms": 0.19050761406796837,
+              "count": 394
+            },
+            {
+              "ms": 0.2062774726322719,
+              "count": 364
+            },
+            {
+              "ms": 0.2047547683403992,
+              "count": 367
+            },
+            {
+              "ms": 0.20745856327246565,
+              "count": 362
+            },
+            {
+              "ms": 0.20150666681925455,
+              "count": 375
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 0.23185185149863916,
+              "count": 324
+            },
+            {
+              "ms": 0.2316203706058455,
+              "count": 324
+            },
+            {
+              "ms": 0.2348593756556511,
+              "count": 320
+            },
+            {
+              "ms": 0.2299235472256255,
+              "count": 327
+            },
+            {
+              "ms": 0.2296483174011977,
+              "count": 327
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 2.344393932458126,
+              "count": 33
+            },
+            {
+              "ms": 2.301363641565496,
+              "count": 33
+            },
+            {
+              "ms": 2.2385294156916,
+              "count": 34
+            },
+            {
+              "ms": 2.245735294678632,
+              "count": 34
+            },
+            {
+              "ms": 2.207058822407442,
+              "count": 34
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.17120495465424684,
+              "count": 444
+            },
+            {
+              "ms": 0.15513429759947722,
+              "count": 484
+            },
+            {
+              "ms": 0.15658663906981402,
+              "count": 479
+            },
+            {
+              "ms": 0.1693227985373469,
+              "count": 443
+            },
+            {
+              "ms": 0.15501033077555254,
+              "count": 484
+            }
+          ],
+          "Buffer with hole": [
+            {
+              "ms": 0.013404825737265416,
+              "count": 5595
+            },
+            {
+              "ms": 0.013396142188683858,
+              "count": 5599
+            },
+            {
+              "ms": 0.013205105653950866,
+              "count": 5680
+            },
+            {
+              "ms": 0.013684546549462462,
+              "count": 5481
+            },
+            {
+              "ms": 0.013211203100228995,
+              "count": 5677
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.07794911740105967,
+              "count": 963
+            },
+            {
+              "ms": 0.0791350210769267,
+              "count": 948
+            },
+            {
+              "ms": 0.0779283489888826,
+              "count": 963
+            },
+            {
+              "ms": 0.07921330503324772,
+              "count": 947
+            },
+            {
+              "ms": 0.07817187458276749,
+              "count": 960
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.08279249420755483,
+              "count": 906
+            },
+            {
+              "ms": 0.08322062037736508,
+              "count": 902
+            },
+            {
+              "ms": 0.0827122381267106,
+              "count": 907
+            },
+            {
+              "ms": 0.08236553221450287,
+              "count": 911
+            },
+            {
+              "ms": 0.08187022931963173,
+              "count": 917
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 0.6730803591864449,
+              "count": 112
+            },
+            {
+              "ms": 0.7186666670299712,
+              "count": 105
+            },
+            {
+              "ms": 0.6771171157424515,
+              "count": 111
+            },
+            {
+              "ms": 0.6596052646636963,
+              "count": 114
+            },
+            {
+              "ms": 0.6884821440492358,
+              "count": 112
+            }
+          ],
+          "Dense intersection": [
+            {
+              "ms": 0.6087903207348239,
+              "count": 124
+            },
+            {
+              "ms": 0.5825969008512275,
+              "count": 129
+            },
+            {
+              "ms": 0.6038400001525879,
+              "count": 125
+            },
+            {
+              "ms": 0.5859765633940697,
+              "count": 128
+            },
+            {
+              "ms": 0.6108536603974133,
+              "count": 123
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 12.467857156481061,
+              "count": 7
+            },
+            {
+              "ms": 12.813571453094482,
+              "count": 7
+            },
+            {
+              "ms": 12.137142862592425,
+              "count": 7
+            },
+            {
+              "ms": 12.147142818995885,
+              "count": 7
+            },
+            {
+              "ms": 12.340000016348702,
+              "count": 7
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 0.6977350446912978,
+              "count": 117
+            },
+            {
+              "ms": 0.6000799980163575,
+              "count": 125
+            },
+            {
+              "ms": 0.5812307687906119,
+              "count": 130
+            },
+            {
+              "ms": 0.6663274343034863,
+              "count": 113
+            },
+            {
+              "ms": 0.531408450972866,
+              "count": 142
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87703552,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 124321792,
+            "usedSize": 6536224,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          },
+          "retained": {
+            "rss": 133873664,
+            "usedSize": 9469260,
+            "totalSize": 10092544,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          },
+          "released": {
+            "rss": 131055616,
+            "usedSize": 6547456,
+            "totalSize": 7471104,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 54.980000019073486,
+          "first": 60.704999923706055,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 52327
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 752319
+            }
+          ]
+        },
+        "cached": {
+          "ready": 26.375,
+          "first": 26.68499994277954,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Buffer with hole": [
+            {
+              "ms": 0.012898538200791704,
+              "count": 5815
+            },
+            {
+              "ms": 0.012690355329949238,
+              "count": 5910
+            },
+            {
+              "ms": 0.015616281514561924,
+              "count": 4803
+            },
+            {
+              "ms": 0.012659915650444192,
+              "count": 5925
+            },
+            {
+              "ms": 0.013225694414642122,
+              "count": 5760
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.07844827616102643,
+              "count": 957
+            },
+            {
+              "ms": 0.07767080767060906,
+              "count": 966
+            },
+            {
+              "ms": 0.07880777320941958,
+              "count": 952
+            },
+            {
+              "ms": 0.07853926713554023,
+              "count": 955
+            },
+            {
+              "ms": 0.07940211674523732,
+              "count": 945
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.08128385709140566,
+              "count": 923
+            },
+            {
+              "ms": 0.08197267719956695,
+              "count": 915
+            },
+            {
+              "ms": 0.08195960729923832,
+              "count": 916
+            },
+            {
+              "ms": 0.08191593921861273,
+              "count": 916
+            },
+            {
+              "ms": 0.08146579827340755,
+              "count": 921
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 0.7090094359415882,
+              "count": 106
+            },
+            {
+              "ms": 0.699768516752455,
+              "count": 108
+            },
+            {
+              "ms": 0.7225961547631484,
+              "count": 104
+            },
+            {
+              "ms": 0.7515865380947406,
+              "count": 104
+            },
+            {
+              "ms": 0.7158571424938384,
+              "count": 105
+            }
+          ],
+          "Dense intersection": [
+            {
+              "ms": 0.6152049166257264,
+              "count": 122
+            },
+            {
+              "ms": 0.6348319334142348,
+              "count": 119
+            },
+            {
+              "ms": 0.6021999969482422,
+              "count": 125
+            },
+            {
+              "ms": 0.6037999992370605,
+              "count": 125
+            },
+            {
+              "ms": 0.6123577249728567,
+              "count": 123
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 12.605714321136475,
+              "count": 7
+            },
+            {
+              "ms": 12.08857148034232,
+              "count": 7
+            },
+            {
+              "ms": 12.188571453094482,
+              "count": 7
+            },
+            {
+              "ms": 12.092142854418073,
+              "count": 7
+            },
+            {
+              "ms": 12.614999975476946,
+              "count": 7
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 0.7245495512678817,
+              "count": 111
+            },
+            {
+              "ms": 0.6165983637825387,
+              "count": 122
+            },
+            {
+              "ms": 0.5868750028312206,
+              "count": 128
+            },
+            {
+              "ms": 0.6902752316326176,
+              "count": 109
+            },
+            {
+              "ms": 0.6547826103542163,
+              "count": 115
+            }
+          ],
+          "WKT read + area": [
+            {
+              "ms": 0.19394056926402012,
+              "count": 387
+            },
+            {
+              "ms": 0.20556164441043384,
+              "count": 365
+            },
+            {
+              "ms": 0.23902866339227954,
+              "count": 314
+            },
+            {
+              "ms": 0.19253846192971255,
+              "count": 390
+            },
+            {
+              "ms": 0.21146478787274428,
+              "count": 355
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 0.23921974601259657,
+              "count": 314
+            },
+            {
+              "ms": 0.24019169426573733,
+              "count": 313
+            },
+            {
+              "ms": 0.23902866339227954,
+              "count": 314
+            },
+            {
+              "ms": 0.23812698485359313,
+              "count": 315
+            },
+            {
+              "ms": 0.24115755627009647,
+              "count": 311
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 2.368906259536743,
+              "count": 32
+            },
+            {
+              "ms": 2.379218742251396,
+              "count": 32
+            },
+            {
+              "ms": 2.365937501192093,
+              "count": 32
+            },
+            {
+              "ms": 2.351250007748604,
+              "count": 32
+            },
+            {
+              "ms": 2.3885937482118607,
+              "count": 32
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.16262987062528536,
+              "count": 462
+            },
+            {
+              "ms": 0.16255411234768954,
+              "count": 462
+            },
+            {
+              "ms": 0.1739726023042583,
+              "count": 438
+            },
+            {
+              "ms": 0.16215982704904117,
+              "count": 463
+            },
+            {
+              "ms": 0.1629501082116249,
+              "count": 461
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87654400,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 125632512,
+            "usedSize": 6536320,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          },
+          "retained": {
+            "rss": 134529024,
+            "usedSize": 9469356,
+            "totalSize": 9830400,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          },
+          "released": {
+            "rss": 131612672,
+            "usedSize": 6547552,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 54.30999994277954,
+          "first": 60.09499979019165,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 368
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 52327
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 6362
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 752319
+            }
+          ]
+        },
+        "cached": {
+          "ready": 27.644999980926514,
+          "first": 27.97499990463257,
+          "resources": [
+            {
+              "path": "/index.js",
+              "bytes": 68,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/index.js",
+              "bytes": 52027,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/runtime.mjs",
+              "bytes": 6062,
+              "transfer": 0
+            },
+            {
+              "path": "/target/native/target/wasm/jts.wasm",
+              "bytes": 752019,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Dense intersection": [
+            {
+              "ms": 0.6510775829183644,
+              "count": 116
+            },
+            {
+              "ms": 0.6412393129788913,
+              "count": 117
+            },
+            {
+              "ms": 0.6153278702595195,
+              "count": 122
+            },
+            {
+              "ms": 0.6278861790168576,
+              "count": 123
+            },
+            {
+              "ms": 0.5978968219151573,
+              "count": 126
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 12.134285722460065,
+              "count": 7
+            },
+            {
+              "ms": 12.608333349227905,
+              "count": 6
+            },
+            {
+              "ms": 13.738333384195963,
+              "count": 6
+            },
+            {
+              "ms": 12.663571425846644,
+              "count": 7
+            },
+            {
+              "ms": 12.184999942779541,
+              "count": 7
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 0.6074193523776147,
+              "count": 124
+            },
+            {
+              "ms": 0.7293518516752455,
+              "count": 108
+            },
+            {
+              "ms": 0.5938188973374254,
+              "count": 127
+            },
+            {
+              "ms": 0.603599998474121,
+              "count": 125
+            },
+            {
+              "ms": 0.6609649114441454,
+              "count": 114
+            }
+          ],
+          "WKT read + area": [
+            {
+              "ms": 0.21502865351373623,
+              "count": 349
+            },
+            {
+              "ms": 0.21684971158904148,
+              "count": 346
+            },
+            {
+              "ms": 0.2058269728837729,
+              "count": 393
+            },
+            {
+              "ms": 0.19210997505870928,
+              "count": 391
+            },
+            {
+              "ms": 0.2208088243708891,
+              "count": 340
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 0.2390764336677114,
+              "count": 314
+            },
+            {
+              "ms": 0.2419838705370503,
+              "count": 310
+            },
+            {
+              "ms": 0.2401437698461758,
+              "count": 313
+            },
+            {
+              "ms": 0.2386031741187686,
+              "count": 315
+            },
+            {
+              "ms": 0.23944267497700492,
+              "count": 314
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 2.2669117590960335,
+              "count": 34
+            },
+            {
+              "ms": 2.2796969558253433,
+              "count": 33
+            },
+            {
+              "ms": 2.2787878730080346,
+              "count": 33
+            },
+            {
+              "ms": 2.293636365370317,
+              "count": 33
+            },
+            {
+              "ms": 2.2874242320205225,
+              "count": 33
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.15982978699055123,
+              "count": 470
+            },
+            {
+              "ms": 0.16013859279120146,
+              "count": 469
+            },
+            {
+              "ms": 0.17144911479105993,
+              "count": 452
+            },
+            {
+              "ms": 0.1611480682192954,
+              "count": 466
+            },
+            {
+              "ms": 0.1969291344089458,
+              "count": 381
+            }
+          ],
+          "Buffer with hole": [
+            {
+              "ms": 0.013928505128029883,
+              "count": 5385
+            },
+            {
+              "ms": 0.013791835233541744,
+              "count": 5438
+            },
+            {
+              "ms": 0.013932751253947613,
+              "count": 5383
+            },
+            {
+              "ms": 0.013888168899996637,
+              "count": 5401
+            },
+            {
+              "ms": 0.014154557485269092,
+              "count": 5299
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.07801975034130834,
+              "count": 962
+            },
+            {
+              "ms": 0.07816666662693024,
+              "count": 960
+            },
+            {
+              "ms": 0.07892744473478396,
+              "count": 951
+            },
+            {
+              "ms": 0.07843260182108625,
+              "count": 957
+            },
+            {
+              "ms": 0.07821689283512183,
+              "count": 959
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.08150380027928389,
+              "count": 921
+            },
+            {
+              "ms": 0.08237102081432825,
+              "count": 911
+            },
+            {
+              "ms": 0.08137744005745248,
+              "count": 922
+            },
+            {
+              "ms": 0.08156521734984025,
+              "count": 920
+            },
+            {
+              "ms": 0.08050429155898196,
+              "count": 932
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 0.6972222239882858,
+              "count": 108
+            },
+            {
+              "ms": 0.7392924506709261,
+              "count": 106
+            },
+            {
+              "ms": 0.6999999991169682,
+              "count": 108
+            },
+            {
+              "ms": 0.6836363619024103,
+              "count": 110
+            },
+            {
+              "ms": 0.695324076546563,
+              "count": 108
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87572480,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 124928000,
+            "usedSize": 6536160,
+            "totalSize": 6946816,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          },
+          "retained": {
+            "rss": 133955584,
+            "usedSize": 9469196,
+            "totalSize": 9830400,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          },
+          "released": {
+            "rss": 131121152,
+            "usedSize": 6547392,
+            "totalSize": 7208960,
+            "embedderHeapUsedSize": 323472,
+            "backingStorageSize": 315704
+          }
+        }
+      }
+    ],
+    "wasmts": [
+      {
+        "cold": {
+          "ready": 264.00499963760376,
+          "first": 297.8899998664856,
+          "resources": [
+            {
+              "path": "/wasmts.js",
+              "bytes": 34892,
+              "transfer": 35192
+            },
+            {
+              "path": "/wasmts.js.wasm",
+              "bytes": 5109414,
+              "transfer": 5109714
+            }
+          ]
+        },
+        "cached": {
+          "ready": 147.2150001525879,
+          "first": 175.5,
+          "resources": [
+            {
+              "path": "/wasmts.js",
+              "bytes": 34892,
+              "transfer": 0
+            },
+            {
+              "path": "/wasmts.js.wasm",
+              "bytes": 5109414,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "WKT read + area": [
+            {
+              "ms": 0.5208680563502841,
+              "count": 144
+            },
+            {
+              "ms": 0.5391785723822458,
+              "count": 140
+            },
+            {
+              "ms": 0.523750000529819,
+              "count": 144
+            },
+            {
+              "ms": 0.5185517245325549,
+              "count": 145
+            },
+            {
+              "ms": 0.5138013689485315,
+              "count": 146
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 1.532142853250309,
+              "count": 49
+            },
+            {
+              "ms": 1.5524489830951302,
+              "count": 49
+            },
+            {
+              "ms": 1.5232999992370606,
+              "count": 50
+            },
+            {
+              "ms": 1.540612249958272,
+              "count": 49
+            },
+            {
+              "ms": 1.5341836676305654,
+              "count": 49
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 5.029333337148031,
+              "count": 15
+            },
+            {
+              "ms": 5.033333333333333,
+              "count": 15
+            },
+            {
+              "ms": 4.992500007152557,
+              "count": 16
+            },
+            {
+              "ms": 4.894374996423721,
+              "count": 16
+            },
+            {
+              "ms": 4.961875021457672,
+              "count": 16
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.5217361085944705,
+              "count": 144
+            },
+            {
+              "ms": 0.5325177307669998,
+              "count": 141
+            },
+            {
+              "ms": 0.5324822689624543,
+              "count": 141
+            },
+            {
+              "ms": 0.5328014184397163,
+              "count": 141
+            },
+            {
+              "ms": 0.5482116789713393,
+              "count": 137
+            }
+          ],
+          "Buffer with hole": [
+            {
+              "ms": 0.05295342261638116,
+              "count": 1417
+            },
+            {
+              "ms": 0.05216968009800175,
+              "count": 1438
+            },
+            {
+              "ms": 0.053792114667995,
+              "count": 1395
+            },
+            {
+              "ms": 0.052435359781559825,
+              "count": 1431
+            },
+            {
+              "ms": 0.052664360125584585,
+              "count": 1445
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.21235875760094594,
+              "count": 354
+            },
+            {
+              "ms": 0.20899999936421712,
+              "count": 360
+            },
+            {
+              "ms": 0.20988826778347933,
+              "count": 358
+            },
+            {
+              "ms": 0.21091292145546903,
+              "count": 356
+            },
+            {
+              "ms": 0.21200565025631318,
+              "count": 354
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.21632564857988604,
+              "count": 347
+            },
+            {
+              "ms": 0.21286118942347193,
+              "count": 353
+            },
+            {
+              "ms": 0.21504298048921164,
+              "count": 349
+            },
+            {
+              "ms": 0.22020527903984718,
+              "count": 341
+            },
+            {
+              "ms": 0.21538681970284798,
+              "count": 349
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 2.664310340223641,
+              "count": 29
+            },
+            {
+              "ms": 2.627413799022806,
+              "count": 29
+            },
+            {
+              "ms": 2.556833330790202,
+              "count": 30
+            },
+            {
+              "ms": 2.5725000063578287,
+              "count": 30
+            },
+            {
+              "ms": 2.5870689688057733,
+              "count": 29
+            }
+          ],
+          "Dense intersection": [
+            {
+              "ms": 1.1440151532491047,
+              "count": 66
+            },
+            {
+              "ms": 1.176718756556511,
+              "count": 64
+            },
+            {
+              "ms": 1.1503030314589993,
+              "count": 66
+            },
+            {
+              "ms": 1.1834374964237213,
+              "count": 64
+            },
+            {
+              "ms": 1.149090911402847,
+              "count": 66
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 48.75,
+              "count": 2
+            },
+            {
+              "ms": 48.11999988555908,
+              "count": 2
+            },
+            {
+              "ms": 47.37750005722046,
+              "count": 2
+            },
+            {
+              "ms": 47.37249994277954,
+              "count": 2
+            },
+            {
+              "ms": 55.522499799728394,
+              "count": 2
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 6.820454554124312,
+              "count": 11
+            },
+            {
+              "ms": 6.56041665871938,
+              "count": 12
+            },
+            {
+              "ms": 6.857916673024495,
+              "count": 12
+            },
+            {
+              "ms": 7.154545437205922,
+              "count": 11
+            },
+            {
+              "ms": 6.5849999984105425,
+              "count": 12
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87703552,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 263913472,
+            "usedSize": 17957848,
+            "totalSize": 18579456,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          },
+          "retained": {
+            "rss": 268353536,
+            "usedSize": 20919064,
+            "totalSize": 21463040,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          },
+          "released": {
+            "rss": 265453568,
+            "usedSize": 17989300,
+            "totalSize": 18841600,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 260.25499963760376,
+          "first": 293.37999963760376,
+          "resources": [
+            {
+              "path": "/wasmts.js",
+              "bytes": 34892,
+              "transfer": 35192
+            },
+            {
+              "path": "/wasmts.js.wasm",
+              "bytes": 5109414,
+              "transfer": 5109714
+            }
+          ]
+        },
+        "cached": {
+          "ready": 137.61500024795532,
+          "first": 163.92000007629395,
+          "resources": [
+            {
+              "path": "/wasmts.js",
+              "bytes": 34892,
+              "transfer": 0
+            },
+            {
+              "path": "/wasmts.js.wasm",
+              "bytes": 5109414,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Buffer with hole": [
+            {
+              "ms": 0.05179779146193142,
+              "count": 1449
+            },
+            {
+              "ms": 0.05276722948259442,
+              "count": 1422
+            },
+            {
+              "ms": 0.050257869958079106,
+              "count": 1493
+            },
+            {
+              "ms": 0.04991350630800167,
+              "count": 1503
+            },
+            {
+              "ms": 0.049420289842507584,
+              "count": 1518
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.21068820256865425,
+              "count": 356
+            },
+            {
+              "ms": 0.20740331602360004,
+              "count": 362
+            },
+            {
+              "ms": 0.21201977487337792,
+              "count": 354
+            },
+            {
+              "ms": 0.20910863557565842,
+              "count": 359
+            },
+            {
+              "ms": 0.20593150674480282,
+              "count": 365
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.20953910577230614,
+              "count": 358
+            },
+            {
+              "ms": 0.21709537643917723,
+              "count": 346
+            },
+            {
+              "ms": 0.21421652302103505,
+              "count": 351
+            },
+            {
+              "ms": 0.2135795463215221,
+              "count": 352
+            },
+            {
+              "ms": 0.21333806894042276,
+              "count": 352
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 2.609655166494435,
+              "count": 29
+            },
+            {
+              "ms": 2.5603333473205567,
+              "count": 30
+            },
+            {
+              "ms": 2.549833345413208,
+              "count": 30
+            },
+            {
+              "ms": 2.533500003814697,
+              "count": 30
+            },
+            {
+              "ms": 2.5296666622161865,
+              "count": 30
+            }
+          ],
+          "Dense intersection": [
+            {
+              "ms": 1.1571538485013522,
+              "count": 65
+            },
+            {
+              "ms": 1.1367424256873853,
+              "count": 66
+            },
+            {
+              "ms": 1.1282835789580843,
+              "count": 67
+            },
+            {
+              "ms": 1.1621538455669695,
+              "count": 65
+            },
+            {
+              "ms": 1.1291791004921072,
+              "count": 67
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 47.262500047683716,
+              "count": 2
+            },
+            {
+              "ms": 46.545000076293945,
+              "count": 2
+            },
+            {
+              "ms": 46.80000019073486,
+              "count": 2
+            },
+            {
+              "ms": 47.8199999332428,
+              "count": 2
+            },
+            {
+              "ms": 46.4449999332428,
+              "count": 2
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 6.650416652361552,
+              "count": 12
+            },
+            {
+              "ms": 6.180384635925293,
+              "count": 13
+            },
+            {
+              "ms": 6.745000004768372,
+              "count": 12
+            },
+            {
+              "ms": 6.456249992052714,
+              "count": 12
+            },
+            {
+              "ms": 6.414166649182637,
+              "count": 12
+            }
+          ],
+          "WKT read + area": [
+            {
+              "ms": 0.5097635146733877,
+              "count": 148
+            },
+            {
+              "ms": 0.5069594576552108,
+              "count": 148
+            },
+            {
+              "ms": 0.5048993289870704,
+              "count": 149
+            },
+            {
+              "ms": 0.5040604028125737,
+              "count": 149
+            },
+            {
+              "ms": 0.5072972967817977,
+              "count": 148
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 1.5217999935150146,
+              "count": 50
+            },
+            {
+              "ms": 1.5238000011444093,
+              "count": 50
+            },
+            {
+              "ms": 1.5410204031029526,
+              "count": 49
+            },
+            {
+              "ms": 4.153750014305115,
+              "count": 20
+            },
+            {
+              "ms": 1.570208340883255,
+              "count": 48
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 5.000312507152557,
+              "count": 16
+            },
+            {
+              "ms": 4.938749998807907,
+              "count": 16
+            },
+            {
+              "ms": 4.92093750834465,
+              "count": 16
+            },
+            {
+              "ms": 4.909999996423721,
+              "count": 16
+            },
+            {
+              "ms": 4.871250003576279,
+              "count": 16
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.5457971026931984,
+              "count": 138
+            },
+            {
+              "ms": 0.5406115106541476,
+              "count": 139
+            },
+            {
+              "ms": 0.5587777808860496,
+              "count": 135
+            },
+            {
+              "ms": 0.5388214281627111,
+              "count": 140
+            },
+            {
+              "ms": 0.5281468538137583,
+              "count": 143
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87785472,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 263864320,
+            "usedSize": 17957880,
+            "totalSize": 18579456,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          },
+          "retained": {
+            "rss": 268320768,
+            "usedSize": 20919096,
+            "totalSize": 21725184,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          },
+          "released": {
+            "rss": 265404416,
+            "usedSize": 17989332,
+            "totalSize": 18841600,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 266.84999990463257,
+          "first": 299.8899998664856,
+          "resources": [
+            {
+              "path": "/wasmts.js",
+              "bytes": 34892,
+              "transfer": 35192
+            },
+            {
+              "path": "/wasmts.js.wasm",
+              "bytes": 5109414,
+              "transfer": 5109714
+            }
+          ]
+        },
+        "cached": {
+          "ready": 141.94000005722046,
+          "first": 169.0349998474121,
+          "resources": [
+            {
+              "path": "/wasmts.js",
+              "bytes": 34892,
+              "transfer": 0
+            },
+            {
+              "path": "/wasmts.js.wasm",
+              "bytes": 5109414,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Dense intersection": [
+            {
+              "ms": 1.3725454590537332,
+              "count": 55
+            },
+            {
+              "ms": 1.3200000043500935,
+              "count": 57
+            },
+            {
+              "ms": 1.411018512867115,
+              "count": 54
+            },
+            {
+              "ms": 1.3652727300470526,
+              "count": 55
+            },
+            {
+              "ms": 1.2690833330154419,
+              "count": 60
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 49.9375,
+              "count": 2
+            },
+            {
+              "ms": 47.57249999046326,
+              "count": 2
+            },
+            {
+              "ms": 48.21749997138977,
+              "count": 2
+            },
+            {
+              "ms": 47.96000003814697,
+              "count": 2
+            },
+            {
+              "ms": 48,
+              "count": 2
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 6.841363646767356,
+              "count": 11
+            },
+            {
+              "ms": 6.6616666714350385,
+              "count": 12
+            },
+            {
+              "ms": 6.628333330154419,
+              "count": 12
+            },
+            {
+              "ms": 7.120909083973277,
+              "count": 11
+            },
+            {
+              "ms": 7.071818178350275,
+              "count": 11
+            }
+          ],
+          "WKT read + area": [
+            {
+              "ms": 0.5112244904446764,
+              "count": 147
+            },
+            {
+              "ms": 0.5424100718052267,
+              "count": 139
+            },
+            {
+              "ms": 0.5232638882266151,
+              "count": 144
+            },
+            {
+              "ms": 0.519206898787926,
+              "count": 145
+            },
+            {
+              "ms": 0.5149657530327366,
+              "count": 146
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 1.5392857181782624,
+              "count": 49
+            },
+            {
+              "ms": 1.5398979576266543,
+              "count": 49
+            },
+            {
+              "ms": 1.5390816318745515,
+              "count": 49
+            },
+            {
+              "ms": 1.5342857107824208,
+              "count": 49
+            },
+            {
+              "ms": 1.5228999996185302,
+              "count": 50
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 5.137000020345052,
+              "count": 15
+            },
+            {
+              "ms": 5.091000016530355,
+              "count": 15
+            },
+            {
+              "ms": 5.1480000178019205,
+              "count": 15
+            },
+            {
+              "ms": 5.139333343505859,
+              "count": 15
+            },
+            {
+              "ms": 5.1803333282470705,
+              "count": 15
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.5452898550724637,
+              "count": 138
+            },
+            {
+              "ms": 0.5412589937662907,
+              "count": 139
+            },
+            {
+              "ms": 0.5302816881260402,
+              "count": 142
+            },
+            {
+              "ms": 0.5642105260289701,
+              "count": 133
+            },
+            {
+              "ms": 0.5494160582549381,
+              "count": 137
+            }
+          ],
+          "Buffer with hole": [
+            {
+              "ms": 0.05297827603688337,
+              "count": 1427
+            },
+            {
+              "ms": 0.053229240596167494,
+              "count": 1409
+            },
+            {
+              "ms": 0.05339501778001887,
+              "count": 1405
+            },
+            {
+              "ms": 0.053748211635540485,
+              "count": 1398
+            },
+            {
+              "ms": 0.050964673900085945,
+              "count": 1472
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.21983918111923842,
+              "count": 342
+            },
+            {
+              "ms": 0.2160344836355626,
+              "count": 348
+            },
+            {
+              "ms": 0.21689306242617568,
+              "count": 346
+            },
+            {
+              "ms": 0.21699421943267647,
+              "count": 346
+            },
+            {
+              "ms": 0.2104061618238604,
+              "count": 357
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.2192128267649659,
+              "count": 343
+            },
+            {
+              "ms": 0.21880466527911038,
+              "count": 343
+            },
+            {
+              "ms": 0.21577586250743647,
+              "count": 348
+            },
+            {
+              "ms": 0.32019149090381377,
+              "count": 235
+            },
+            {
+              "ms": 0.21951754330194484,
+              "count": 342
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 2.5384999910990396,
+              "count": 30
+            },
+            {
+              "ms": 2.5254999955495196,
+              "count": 30
+            },
+            {
+              "ms": 2.5875862055811387,
+              "count": 29
+            },
+            {
+              "ms": 2.5650000095367433,
+              "count": 30
+            },
+            {
+              "ms": 2.5868965510664315,
+              "count": 29
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87654400,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 263929856,
+            "usedSize": 17957848,
+            "totalSize": 18579456,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          },
+          "retained": {
+            "rss": 268746752,
+            "usedSize": 20916848,
+            "totalSize": 21725184,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          },
+          "released": {
+            "rss": 265502720,
+            "usedSize": 17987084,
+            "totalSize": 18841600,
+            "embedderHeapUsedSize": 315880,
+            "backingStorageSize": 231292
+          }
+        }
+      }
+    ],
+    "jsts": [
+      {
+        "cold": {
+          "ready": 9.434999942779541,
+          "first": 12.744999885559082,
+          "resources": [
+            {
+              "path": "/jsts.min.js",
+              "bytes": 109402,
+              "transfer": 109702
+            }
+          ]
+        },
+        "cached": {
+          "ready": 4.305000305175781,
+          "first": 5.170000076293945,
+          "resources": [
+            {
+              "path": "/jsts.min.js",
+              "bytes": 109402,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "WKT read + area": [
+            {
+              "ms": 0.25982699014736294,
+              "count": 289
+            },
+            {
+              "ms": 0.2605729169315762,
+              "count": 288
+            },
+            {
+              "ms": 0.25875862220237994,
+              "count": 290
+            },
+            {
+              "ms": 0.26076388855775195,
+              "count": 288
+            },
+            {
+              "ms": 0.2634736847459224,
+              "count": 285
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 0.04820694102113229,
+              "count": 1556
+            },
+            {
+              "ms": 0.04904248356040007,
+              "count": 1530
+            },
+            {
+              "ms": 0.04975545288156533,
+              "count": 1513
+            },
+            {
+              "ms": 0.04744781805396758,
+              "count": 1581
+            },
+            {
+              "ms": 0.04820694102113229,
+              "count": 1556
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 4.153421050623844,
+              "count": 19
+            },
+            {
+              "ms": 4.229999992582533,
+              "count": 18
+            },
+            {
+              "ms": 4.157631572924163,
+              "count": 19
+            },
+            {
+              "ms": 4.102894732826634,
+              "count": 19
+            },
+            {
+              "ms": 4.132631577943501,
+              "count": 19
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.17396990789307487,
+              "count": 432
+            },
+            {
+              "ms": 0.17251724155469872,
+              "count": 435
+            },
+            {
+              "ms": 0.17118451046780736,
+              "count": 439
+            },
+            {
+              "ms": 0.16988687709445868,
+              "count": 442
+            },
+            {
+              "ms": 0.17188787242095038,
+              "count": 437
+            }
+          ],
+          "Buffer with hole": [
+            {
+              "ms": 0.017955470433325352,
+              "count": 4177
+            },
+            {
+              "ms": 0.017797152993235015,
+              "count": 4215
+            },
+            {
+              "ms": 0.017660075325076862,
+              "count": 4248
+            },
+            {
+              "ms": 0.01779781680113906,
+              "count": 4214
+            },
+            {
+              "ms": 0.01782675852340437,
+              "count": 4208
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.14735756407552245,
+              "count": 509
+            },
+            {
+              "ms": 0.14684931499384155,
+              "count": 511
+            },
+            {
+              "ms": 0.14695694768498788,
+              "count": 511
+            },
+            {
+              "ms": 0.14740668017644076,
+              "count": 509
+            },
+            {
+              "ms": 0.14949203202448993,
+              "count": 502
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.15401437297249232,
+              "count": 487
+            },
+            {
+              "ms": 0.1518522264503757,
+              "count": 494
+            },
+            {
+              "ms": 0.15443415602538813,
+              "count": 486
+            },
+            {
+              "ms": 0.1524390243902439,
+              "count": 492
+            },
+            {
+              "ms": 0.15414784331586082,
+              "count": 487
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 0.7230288478044363,
+              "count": 104
+            },
+            {
+              "ms": 0.7245673078757066,
+              "count": 104
+            },
+            {
+              "ms": 0.7302912600989481,
+              "count": 103
+            },
+            {
+              "ms": 0.7156190463474819,
+              "count": 105
+            },
+            {
+              "ms": 0.7119339637036594,
+              "count": 106
+            }
+          ],
+          "Dense intersection": [
+            {
+              "ms": 0.8479213446713565,
+              "count": 89
+            },
+            {
+              "ms": 0.8509550523222162,
+              "count": 89
+            },
+            {
+              "ms": 0.8407777786254883,
+              "count": 90
+            },
+            {
+              "ms": 0.8497752821847294,
+              "count": 89
+            },
+            {
+              "ms": 0.8333888901604547,
+              "count": 90
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 11.734285695212227,
+              "count": 7
+            },
+            {
+              "ms": 11.777142865317208,
+              "count": 7
+            },
+            {
+              "ms": 11.8678571837289,
+              "count": 7
+            },
+            {
+              "ms": 12.177857194628034,
+              "count": 7
+            },
+            {
+              "ms": 11.62071432386126,
+              "count": 7
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 0.013156463798358343,
+              "count": 5701
+            },
+            {
+              "ms": 0.013178144804793014,
+              "count": 5692
+            },
+            {
+              "ms": 0.013183336262963615,
+              "count": 5689
+            },
+            {
+              "ms": 0.01316108091146533,
+              "count": 5699
+            },
+            {
+              "ms": 0.013247395454311084,
+              "count": 5663
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87687168,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 96223232,
+            "usedSize": 2324376,
+            "totalSize": 3080192,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          },
+          "retained": {
+            "rss": 104759296,
+            "usedSize": 5960080,
+            "totalSize": 6488064,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          },
+          "released": {
+            "rss": 101285888,
+            "usedSize": 2395528,
+            "totalSize": 3604480,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 9.525000095367432,
+          "first": 12.980000019073486,
+          "resources": [
+            {
+              "path": "/jsts.min.js",
+              "bytes": 109402,
+              "transfer": 109702
+            }
+          ]
+        },
+        "cached": {
+          "ready": 4.199999809265137,
+          "first": 5.289999961853027,
+          "resources": [
+            {
+              "path": "/jsts.min.js",
+              "bytes": 109402,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Buffer with hole": [
+            {
+              "ms": 0.017742431378071334,
+              "count": 4228
+            },
+            {
+              "ms": 0.01772748761863411,
+              "count": 4231
+            },
+            {
+              "ms": 0.017270319971817584,
+              "count": 4343
+            },
+            {
+              "ms": 0.01719000687600275,
+              "count": 4363
+            },
+            {
+              "ms": 0.01711108573596843,
+              "count": 4384
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.15672233756748272,
+              "count": 479
+            },
+            {
+              "ms": 0.15789473684210525,
+              "count": 475
+            },
+            {
+              "ms": 0.1578046213678953,
+              "count": 476
+            },
+            {
+              "ms": 0.155840248487797,
+              "count": 482
+            },
+            {
+              "ms": 0.15395491826729696,
+              "count": 488
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.1643544860689593,
+              "count": 457
+            },
+            {
+              "ms": 0.15991471215351813,
+              "count": 469
+            },
+            {
+              "ms": 0.15877378415355722,
+              "count": 473
+            },
+            {
+              "ms": 0.16029914525838998,
+              "count": 468
+            },
+            {
+              "ms": 0.1580526311774003,
+              "count": 475
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 0.7299514557551412,
+              "count": 103
+            },
+            {
+              "ms": 0.7344174755429759,
+              "count": 103
+            },
+            {
+              "ms": 0.7382352959875967,
+              "count": 102
+            },
+            {
+              "ms": 0.7368137275471407,
+              "count": 102
+            },
+            {
+              "ms": 0.7492574229098783,
+              "count": 101
+            }
+          ],
+          "Dense intersection": [
+            {
+              "ms": 0.9182317082474871,
+              "count": 82
+            },
+            {
+              "ms": 0.9243902404133867,
+              "count": 82
+            },
+            {
+              "ms": 0.9089156633400055,
+              "count": 83
+            },
+            {
+              "ms": 0.9239024360005449,
+              "count": 82
+            },
+            {
+              "ms": 0.9095180695315441,
+              "count": 83
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 12.134285722460065,
+              "count": 7
+            },
+            {
+              "ms": 12.56333327293396,
+              "count": 6
+            },
+            {
+              "ms": 12.180000032697405,
+              "count": 7
+            },
+            {
+              "ms": 11.967857156481061,
+              "count": 7
+            },
+            {
+              "ms": 12.162142889840263,
+              "count": 7
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 0.013619030325040858,
+              "count": 5507
+            },
+            {
+              "ms": 0.013738095192682175,
+              "count": 5460
+            },
+            {
+              "ms": 0.013848781409608737,
+              "count": 5416
+            },
+            {
+              "ms": 0.013896609227348526,
+              "count": 5397
+            },
+            {
+              "ms": 0.013880458873435359,
+              "count": 5404
+            }
+          ],
+          "WKT read + area": [
+            {
+              "ms": 0.25899999881612845,
+              "count": 290
+            },
+            {
+              "ms": 0.25698630123922267,
+              "count": 292
+            },
+            {
+              "ms": 0.2557312923223794,
+              "count": 294
+            },
+            {
+              "ms": 0.2577835046958268,
+              "count": 291
+            },
+            {
+              "ms": 0.258419243330808,
+              "count": 291
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 0.046305555473139255,
+              "count": 1620
+            },
+            {
+              "ms": 0.04844738545919557,
+              "count": 1549
+            },
+            {
+              "ms": 0.04650650952664947,
+              "count": 1613
+            },
+            {
+              "ms": 0.0467538940572293,
+              "count": 1605
+            },
+            {
+              "ms": 0.04821658103815388,
+              "count": 1556
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 4.251111110051473,
+              "count": 18
+            },
+            {
+              "ms": 4.300555573569404,
+              "count": 18
+            },
+            {
+              "ms": 4.333333333333333,
+              "count": 18
+            },
+            {
+              "ms": 4.2005555629730225,
+              "count": 18
+            },
+            {
+              "ms": 4.1894444359673395,
+              "count": 18
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.17108200459925624,
+              "count": 439
+            },
+            {
+              "ms": 0.175093239559716,
+              "count": 429
+            },
+            {
+              "ms": 0.1722477062032857,
+              "count": 436
+            },
+            {
+              "ms": 0.1713812786694531,
+              "count": 438
+            },
+            {
+              "ms": 0.1725977009740369,
+              "count": 435
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87736320,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 96370688,
+            "usedSize": 2324376,
+            "totalSize": 3080192,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          },
+          "retained": {
+            "rss": 104955904,
+            "usedSize": 5960080,
+            "totalSize": 6488064,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          },
+          "released": {
+            "rss": 101482496,
+            "usedSize": 2395528,
+            "totalSize": 3604480,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          }
+        }
+      },
+      {
+        "cold": {
+          "ready": 10.03499984741211,
+          "first": 13.28000020980835,
+          "resources": [
+            {
+              "path": "/jsts.min.js",
+              "bytes": 109402,
+              "transfer": 109702
+            }
+          ]
+        },
+        "cached": {
+          "ready": 4.339999675750732,
+          "first": 5.424999713897705,
+          "resources": [
+            {
+              "path": "/jsts.min.js",
+              "bytes": 109402,
+              "transfer": 0
+            }
+          ]
+        },
+        "samples": {
+          "Dense intersection": [
+            {
+              "ms": 0.9188414608559957,
+              "count": 82
+            },
+            {
+              "ms": 0.8996428591864449,
+              "count": 84
+            },
+            {
+              "ms": 0.9089156633400055,
+              "count": 83
+            },
+            {
+              "ms": 0.9110240936279297,
+              "count": 83
+            },
+            {
+              "ms": 0.8917647025164436,
+              "count": 85
+            }
+          ],
+          "Dense WKT → intersection → WKT": [
+            {
+              "ms": 12.512499968210856,
+              "count": 6
+            },
+            {
+              "ms": 12.297142846243721,
+              "count": 7
+            },
+            {
+              "ms": 11.999285697937012,
+              "count": 7
+            },
+            {
+              "ms": 12.02142858505249,
+              "count": 7
+            },
+            {
+              "ms": 12.187142848968506,
+              "count": 7
+            }
+          ],
+          "Construct point + getX × 256": [
+            {
+              "ms": 0.013568198284088444,
+              "count": 5528
+            },
+            {
+              "ms": 0.013628929674722878,
+              "count": 5503
+            },
+            {
+              "ms": 0.013569748507327664,
+              "count": 5527
+            },
+            {
+              "ms": 0.01352172338878741,
+              "count": 5547
+            },
+            {
+              "ms": 0.013578928267929884,
+              "count": 5524
+            }
+          ],
+          "WKT read + area": [
+            {
+              "ms": 0.26151568050583895,
+              "count": 287
+            },
+            {
+              "ms": 0.26349122900711863,
+              "count": 285
+            },
+            {
+              "ms": 0.26733096044682947,
+              "count": 281
+            },
+            {
+              "ms": 0.262972028105409,
+              "count": 286
+            },
+            {
+              "ms": 0.26186411056784387,
+              "count": 287
+            }
+          ],
+          "WKT write": [
+            {
+              "ms": 0.04658286783134323,
+              "count": 1611
+            },
+            {
+              "ms": 0.04851001913345623,
+              "count": 1547
+            },
+            {
+              "ms": 0.04650031005235023,
+              "count": 1613
+            },
+            {
+              "ms": 0.04707340045435964,
+              "count": 1594
+            },
+            {
+              "ms": 0.048092948473416844,
+              "count": 1560
+            }
+          ],
+          "Intersects × 256": [
+            {
+              "ms": 4.26194445292155,
+              "count": 18
+            },
+            {
+              "ms": 4.321111122767131,
+              "count": 18
+            },
+            {
+              "ms": 4.259444448682997,
+              "count": 18
+            },
+            {
+              "ms": 4.2213888963063555,
+              "count": 18
+            },
+            {
+              "ms": 4.2691666815016,
+              "count": 18
+            }
+          ],
+          "Buffer": [
+            {
+              "ms": 0.17123006851092015,
+              "count": 439
+            },
+            {
+              "ms": 0.1704308386562633,
+              "count": 441
+            },
+            {
+              "ms": 0.17041950052827934,
+              "count": 441
+            },
+            {
+              "ms": 0.17011337864155673,
+              "count": 441
+            },
+            {
+              "ms": 0.1679418348359315,
+              "count": 447
+            }
+          ],
+          "Buffer with hole": [
+            {
+              "ms": 0.018446876565283057,
+              "count": 4066
+            },
+            {
+              "ms": 0.01814344463339161,
+              "count": 4134
+            },
+            {
+              "ms": 0.018118357543208174,
+              "count": 4140
+            },
+            {
+              "ms": 0.018373346398824104,
+              "count": 4082
+            },
+            {
+              "ms": 0.0183207132668395,
+              "count": 4094
+            }
+          ],
+          "Intersection": [
+            {
+              "ms": 0.148086785799888,
+              "count": 507
+            },
+            {
+              "ms": 0.15086345404506207,
+              "count": 498
+            },
+            {
+              "ms": 0.15257113832768385,
+              "count": 492
+            },
+            {
+              "ms": 0.1534151328853303,
+              "count": 489
+            },
+            {
+              "ms": 0.1521805275768102,
+              "count": 493
+            }
+          ],
+          "Union": [
+            {
+              "ms": 0.15189271224172493,
+              "count": 494
+            },
+            {
+              "ms": 0.15081325305034837,
+              "count": 498
+            },
+            {
+              "ms": 0.15119718306021432,
+              "count": 497
+            },
+            {
+              "ms": 0.1550723136949145,
+              "count": 484
+            },
+            {
+              "ms": 0.15576763469648558,
+              "count": 482
+            }
+          ],
+          "WKT → intersection → WKT": [
+            {
+              "ms": 0.7196666626703172,
+              "count": 105
+            },
+            {
+              "ms": 0.7026168252820166,
+              "count": 107
+            },
+            {
+              "ms": 0.7321359254781482,
+              "count": 103
+            },
+            {
+              "ms": 0.7170000030880883,
+              "count": 105
+            },
+            {
+              "ms": 0.7251442304024329,
+              "count": 104
+            }
+          ]
+        },
+        "memory": {
+          "empty": {
+            "rss": 87687168,
+            "usedSize": 1332376,
+            "totalSize": 2293760,
+            "embedderHeapUsedSize": 308488,
+            "backingStorageSize": 11778
+          },
+          "first": {
+            "rss": 96288768,
+            "usedSize": 2324376,
+            "totalSize": 3080192,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          },
+          "retained": {
+            "rss": 104775680,
+            "usedSize": 5959312,
+            "totalSize": 6488064,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          },
+          "released": {
+            "rss": 101269504,
+            "usedSize": 2395528,
+            "totalSize": 3080192,
+            "embedderHeapUsedSize": 313544,
+            "backingStorageSize": 511858
+          }
+        }
+      }
+    ]
+  }
+}

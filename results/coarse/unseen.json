@@ -1,0 +1,191 @@
+{
+  "start": 56000000,
+  "count": 20000,
+  "workers": 6,
+  "node": "v24.24.0",
+  "options": {
+    "robustOrientation": true,
+    "robustIntersection": true,
+    "robustArea": true,
+    "robustGrid": true
+  },
+  "total": {
+    "tested": 60000,
+    "direct": 59998,
+    "changed": 3,
+    "priorFlags": 2,
+    "flagged": 2,
+    "newFlags": 0,
+    "priorErrors": 0,
+    "errors": 0,
+    "priorCounts": 2,
+    "counts": 2,
+    "invalid": 0,
+    "contacts": 2,
+    "distance": 2,
+    "offGrid": 0,
+    "paired": 60000,
+    "priorArea": 1659447.505998451,
+    "area": 1659560.358789658,
+    "better": 1,
+    "worse": 2
+  },
+  "results": {
+    "parity": {
+      "tenths": {
+        "tested": 20000,
+        "direct": 19999,
+        "changed": 2,
+        "priorFlags": 1,
+        "flagged": 1,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 1,
+        "counts": 1,
+        "invalid": 0,
+        "contacts": 1,
+        "distance": 1,
+        "offGrid": 0,
+        "paired": 20000,
+        "priorArea": 814025.3137247033,
+        "area": 814077.6664548748,
+        "better": 1,
+        "worse": 1
+      },
+      "offset": {
+        "tested": 20000,
+        "direct": 19999,
+        "changed": 1,
+        "priorFlags": 1,
+        "flagged": 1,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 1,
+        "counts": 1,
+        "invalid": 0,
+        "contacts": 1,
+        "distance": 1,
+        "offGrid": 0,
+        "paired": 20000,
+        "priorArea": 814033.5164373047,
+        "area": 814094.0164983398,
+        "better": 0,
+        "worse": 1
+      },
+      "fine": {
+        "tested": 20000,
+        "direct": 20000,
+        "changed": 0,
+        "priorFlags": 0,
+        "flagged": 0,
+        "newFlags": 0,
+        "priorErrors": 0,
+        "errors": 0,
+        "priorCounts": 0,
+        "counts": 0,
+        "invalid": 0,
+        "contacts": 0,
+        "distance": 0,
+        "offGrid": 0,
+        "paired": 20000,
+        "priorArea": 31388.675836442915,
+        "area": 31388.675836442915,
+        "better": 0,
+        "worse": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "name": "parity",
+      "frame": "offset",
+      "seed": 56335160,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 23,
+        "contacts": 5,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 23,
+        "contacts": 5,
+        "offGrid": false
+      },
+      "calls": 4
+    },
+    {
+      "name": "parity",
+      "frame": "tenths",
+      "seed": 56335160,
+      "expected": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "before": {
+        "holes": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 23,
+        "contacts": 6,
+        "offGrid": false
+      },
+      "after": {
+        "holes": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "counts": true,
+        "invalid": false,
+        "distance": 23,
+        "contacts": 7,
+        "offGrid": false
+      },
+      "calls": 4
+    }
+  ]
+}

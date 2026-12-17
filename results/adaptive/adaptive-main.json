@@ -1,0 +1,1818 @@
+{
+  "node": "v24.24.0",
+  "version": "0.17.0",
+  "wasmSHA256": "6963f88fc82eb3144c19f366b9004494cf3931028c1ad003683c6e63cc781c43",
+  "seed": 527101,
+  "trials": 100,
+  "rounds": 4,
+  "modes": {
+    "stock": {},
+    "all": {
+      "robustOrientation": true,
+      "robustIntersection": true,
+      "robustArea": true,
+      "robustGrid": true
+    }
+  },
+  "adaptive": true,
+  "families": {
+    "stars": {
+      "stock": {
+        "affected": 26,
+        "errorTypes": {
+          "mixed-dimension": 13
+        },
+        "outputs": 1145,
+        "errors": 13,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 779,
+        "completed": 87,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 12,
+        "jvm": {
+          "identical": 1145,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 13,
+          "bothSkipped": 42,
+          "statusChanged": 0,
+          "retries": 71,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 13,
+        "changedAfterFirst": 55,
+        "maxRelativeDrift": 1.566157276284161e-16,
+        "examples": {
+          "areaMismatch": {
+            "seed": 527101,
+            "stage": "intersection"
+          },
+          "maxRelativeDrift": {
+            "seed": 527141,
+            "relativeDrift": -1.566157276284161e-16
+          },
+          "changedAfterFirst": {
+            "seed": 527102,
+            "stage": "restore4"
+          },
+          "errors": {
+            "seed": 527109,
+            "stage": "cut3",
+            "detail": "Overlay input is mixed-dimension"
+          },
+          "changedStructure": {
+            "seed": 527111,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "all": {
+        "affected": 26,
+        "errorTypes": {
+          "mixed-dimension": 13
+        },
+        "outputs": 1145,
+        "errors": 13,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 87,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 12,
+        "jvm": {
+          "identical": 1145,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 13,
+          "bothSkipped": 42,
+          "statusChanged": 0,
+          "retries": 71,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 13,
+        "changedAfterFirst": 55,
+        "maxRelativeDrift": 1.566157276284161e-16,
+        "examples": {
+          "maxRelativeDrift": {
+            "seed": 527141,
+            "relativeDrift": -1.566157276284161e-16
+          },
+          "changedAfterFirst": {
+            "seed": 527102,
+            "stage": "restore4"
+          },
+          "errors": {
+            "seed": 527109,
+            "stage": "cut3",
+            "detail": "Overlay input is mixed-dimension"
+          },
+          "changedStructure": {
+            "seed": 527111,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "adaptive": {
+        "affected": 1,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 680,
+          "normalized": 8,
+          "different": 457,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 55,
+          "retries": 71,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 1,
+        "changedAfterFirst": 90,
+        "maxRelativeDrift": 1.4877987833512207e-16,
+        "examples": {
+          "maxRelativeDrift": {
+            "seed": 527191,
+            "relativeDrift": -1.4877987833512207e-16
+          },
+          "changedAfterFirst": {
+            "seed": 527102,
+            "stage": "restore4"
+          },
+          "changedStructure": {
+            "seed": 527196,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "affectedPairs": {
+        "both": 26,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 74
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [
+          527109,
+          527111,
+          527113,
+          527121,
+          527125,
+          527133,
+          527136,
+          527141,
+          527143,
+          527146,
+          527151,
+          527152,
+          527161,
+          527163,
+          527168,
+          527173,
+          527175,
+          527182,
+          527183,
+          527184,
+          527185,
+          527187,
+          527189,
+          527192,
+          527197
+        ],
+        "regressed": []
+      }
+    },
+    "fixedStars": {
+      "stock": {
+        "affected": 5,
+        "errorTypes": {
+          "mixed-dimension": 2
+        },
+        "outputs": 1186,
+        "errors": 2,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 98,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 3,
+        "jvm": {
+          "identical": 1186,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 2,
+          "bothSkipped": 12,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 3,
+        "changedAfterFirst": 79,
+        "maxRelativeDrift": 0.00010372042761761415,
+        "examples": {
+          "maxRelativeDrift": {
+            "seed": 527170,
+            "relativeDrift": 0.00010372042761761415
+          },
+          "changedAfterFirst": {
+            "seed": 527103,
+            "stage": "restore4"
+          },
+          "errors": {
+            "seed": 527161,
+            "stage": "restore1",
+            "detail": "Overlay input is mixed-dimension"
+          },
+          "changedStructure": {
+            "seed": 527176,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "all": {
+        "affected": 5,
+        "errorTypes": {
+          "mixed-dimension": 2
+        },
+        "outputs": 1186,
+        "errors": 2,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 98,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 3,
+        "jvm": {
+          "identical": 1186,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 2,
+          "bothSkipped": 12,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 3,
+        "changedAfterFirst": 79,
+        "maxRelativeDrift": 0.00010372042761761415,
+        "examples": {
+          "maxRelativeDrift": {
+            "seed": 527170,
+            "relativeDrift": 0.00010372042761761415
+          },
+          "changedAfterFirst": {
+            "seed": 527103,
+            "stage": "restore4"
+          },
+          "errors": {
+            "seed": 527161,
+            "stage": "restore1",
+            "detail": "Overlay input is mixed-dimension"
+          },
+          "changedStructure": {
+            "seed": 527176,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "adaptive": {
+        "affected": 3,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 3,
+        "jvm": {
+          "identical": 1178,
+          "normalized": 2,
+          "different": 6,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 14,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 3,
+        "changedAfterFirst": 82,
+        "maxRelativeDrift": 0.00010372042761761415,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527170,
+            "relativeDrift": 0.00010372042761761415
+          },
+          "changedStructure": {
+            "seed": 527176,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "affectedPairs": {
+        "both": 5,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 95
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [
+          527161,
+          527195
+        ],
+        "regressed": []
+      }
+    },
+    "translatedStars": {
+      "stock": {
+        "affected": 43,
+        "errorTypes": {
+          "mixed-dimension": 12
+        },
+        "outputs": 1140,
+        "errors": 12,
+        "invalid": 0,
+        "coverageMiss": 130,
+        "areaMismatch": 0,
+        "completed": 88,
+        "empty": 59,
+        "lostSliver": 0,
+        "changedHoles": 20,
+        "changedParts": 25,
+        "jvm": {
+          "identical": 1140,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 12,
+          "bothSkipped": 48,
+          "statusChanged": 0,
+          "retries": 49,
+          "retryEmpty": 49
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 28,
+        "changedAfterFirst": 77,
+        "maxRelativeDrift": 1,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527136,
+            "relativeDrift": -1
+          },
+          "coverageMiss": {
+            "seed": 527105,
+            "stage": "cut2",
+            "detail": {
+              "parts": 0,
+              "holes": 0
+            }
+          },
+          "changedStructure": {
+            "seed": 527105,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          },
+          "errors": {
+            "seed": 527107,
+            "stage": "cut3",
+            "detail": "Overlay input is mixed-dimension"
+          }
+        }
+      },
+      "all": {
+        "affected": 43,
+        "errorTypes": {
+          "mixed-dimension": 12
+        },
+        "outputs": 1140,
+        "errors": 12,
+        "invalid": 0,
+        "coverageMiss": 130,
+        "areaMismatch": 0,
+        "completed": 88,
+        "empty": 59,
+        "lostSliver": 0,
+        "changedHoles": 20,
+        "changedParts": 25,
+        "jvm": {
+          "identical": 1140,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 12,
+          "bothSkipped": 48,
+          "statusChanged": 0,
+          "retries": 49,
+          "retryEmpty": 49
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 28,
+        "changedAfterFirst": 77,
+        "maxRelativeDrift": 1,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527136,
+            "relativeDrift": -1
+          },
+          "coverageMiss": {
+            "seed": 527105,
+            "stage": "cut2",
+            "detail": {
+              "parts": 0,
+              "holes": 0
+            }
+          },
+          "changedStructure": {
+            "seed": 527105,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          },
+          "errors": {
+            "seed": 527107,
+            "stage": "cut3",
+            "detail": "Overlay input is mixed-dimension"
+          }
+        }
+      },
+      "adaptive": {
+        "affected": 2,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 425,
+          "normalized": 15,
+          "different": 700,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 60,
+          "retries": 49,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 2,
+        "changedAfterFirst": 88,
+        "maxRelativeDrift": 0.00036222941348544683,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527175,
+            "relativeDrift": 0.00036222941348544683
+          },
+          "changedStructure": {
+            "seed": 527177,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "affectedPairs": {
+        "both": 43,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 57
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [
+          527105,
+          527106,
+          527107,
+          527111,
+          527113,
+          527115,
+          527121,
+          527125,
+          527132,
+          527134,
+          527136,
+          527137,
+          527138,
+          527140,
+          527141,
+          527143,
+          527146,
+          527148,
+          527149,
+          527152,
+          527153,
+          527156,
+          527157,
+          527160,
+          527161,
+          527163,
+          527165,
+          527166,
+          527167,
+          527169,
+          527170,
+          527178,
+          527180,
+          527182,
+          527183,
+          527185,
+          527191,
+          527192,
+          527194,
+          527195,
+          527197,
+          527199
+        ],
+        "regressed": [
+          527193
+        ]
+      }
+    },
+    "alignedStars": {
+      "stock": {
+        "affected": 28,
+        "errorTypes": {
+          "Ring edge missing": 15,
+          "side location conflict": 5
+        },
+        "outputs": 1105,
+        "errors": 20,
+        "invalid": 1,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 80,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 2,
+        "changedParts": 6,
+        "jvm": {
+          "identical": 1084,
+          "normalized": 0,
+          "different": 4,
+          "bothThrew": 19,
+          "bothSkipped": 73,
+          "statusChanged": 20,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 8,
+        "changedAfterFirst": 68,
+        "maxRelativeDrift": 0.01221715763277265,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527130,
+            "relativeDrift": -0.01221715763277265
+          },
+          "errors": {
+            "seed": 527102,
+            "stage": "cut2",
+            "detail": "Ring edge missing at [ (1.1258999068428083E15, 1.1258999068426895E15, NaN) ]"
+          },
+          "changedStructure": {
+            "seed": 527116,
+            "stage": "restore4",
+            "detail": {
+              "parts": 1,
+              "holes": 3
+            }
+          },
+          "invalid": {
+            "seed": 527180,
+            "stage": "cut3"
+          }
+        }
+      },
+      "all": {
+        "affected": 2,
+        "errorTypes": {
+          "Ring edge missing": 4
+        },
+        "outputs": 1188,
+        "errors": 4,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 99,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 415,
+          "normalized": 12,
+          "different": 656,
+          "bothThrew": 0,
+          "bothSkipped": 3,
+          "statusChanged": 114,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 4,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 1,
+        "changedAfterFirst": 91,
+        "maxRelativeDrift": 0.00035994405440982886,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527175,
+            "relativeDrift": 0.00035994405440982886
+          },
+          "errors": {
+            "seed": 527111,
+            "stage": "intersection",
+            "detail": "Ring edge missing at [ (1.1258999068427268E15, 1.1258999068427698E15, NaN) ]"
+          },
+          "changedStructure": {
+            "seed": 527177,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "adaptive": {
+        "affected": 2,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 412,
+          "normalized": 11,
+          "different": 668,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 109,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 2,
+        "changedAfterFirst": 88,
+        "maxRelativeDrift": 0.00036222941348544683,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527175,
+            "relativeDrift": 0.00036222941348544683
+          },
+          "changedStructure": {
+            "seed": 527177,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "affectedPairs": {
+        "both": 1,
+        "stockOnly": 27,
+        "allOnly": 1,
+        "neither": 71
+      },
+      "allOnlySeeds": [
+        527177
+      ],
+      "vsAll": {
+        "recovered": [
+          527111
+        ],
+        "regressed": [
+          527193
+        ]
+      }
+    },
+    "localStars": {
+      "stock": {
+        "affected": 2,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 2,
+        "changedAfterFirst": 88,
+        "maxRelativeDrift": 0.00036222941348544683,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527175,
+            "relativeDrift": 0.00036222941348544683
+          },
+          "changedStructure": {
+            "seed": 527177,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "all": {
+        "affected": 2,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 2,
+        "changedAfterFirst": 88,
+        "maxRelativeDrift": 0.00036222941348544683,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527175,
+            "relativeDrift": 0.00036222941348544683
+          },
+          "changedStructure": {
+            "seed": 527177,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "adaptive": {
+        "affected": 2,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 1166,
+          "normalized": 2,
+          "different": 32,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 2,
+        "changedAfterFirst": 88,
+        "maxRelativeDrift": 0.00036222941348544683,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527175,
+            "relativeDrift": 0.00036222941348544683
+          },
+          "changedStructure": {
+            "seed": 527177,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "affectedPairs": {
+        "both": 2,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 98
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [],
+        "regressed": []
+      }
+    },
+    "nearStars": {
+      "stock": {
+        "affected": 30,
+        "errorTypes": {
+          "mixed-dimension": 3
+        },
+        "outputs": 1191,
+        "errors": 3,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 992,
+        "completed": 97,
+        "empty": 59,
+        "lostSliver": 59,
+        "changedHoles": 0,
+        "changedParts": 4,
+        "jvm": {
+          "identical": 1191,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 3,
+          "bothSkipped": 6,
+          "statusChanged": 0,
+          "retries": 63,
+          "retryEmpty": 59
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 2
+        },
+        "changedStructure": 4,
+        "changedAfterFirst": 88,
+        "maxRelativeDrift": 1.1207637359859046e-14,
+        "examples": {
+          "areaMismatch": {
+            "seed": 527101,
+            "stage": "intersection"
+          },
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527132,
+            "relativeDrift": -1.1207637359859046e-14
+          },
+          "changedStructure": {
+            "seed": 527102,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          },
+          "lostSliver": {
+            "seed": 527104,
+            "stage": "cut3"
+          },
+          "errors": {
+            "seed": 527140,
+            "stage": "restore3",
+            "detail": "Overlay input is mixed-dimension"
+          }
+        }
+      },
+      "all": {
+        "affected": 30,
+        "errorTypes": {
+          "mixed-dimension": 3
+        },
+        "outputs": 1191,
+        "errors": 3,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 97,
+        "empty": 59,
+        "lostSliver": 59,
+        "changedHoles": 0,
+        "changedParts": 4,
+        "jvm": {
+          "identical": 1191,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 3,
+          "bothSkipped": 6,
+          "statusChanged": 0,
+          "retries": 63,
+          "retryEmpty": 59
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 2
+        },
+        "changedStructure": 4,
+        "changedAfterFirst": 88,
+        "maxRelativeDrift": 1.1207637359859046e-14,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527132,
+            "relativeDrift": -1.1207637359859046e-14
+          },
+          "changedStructure": {
+            "seed": 527102,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          },
+          "lostSliver": {
+            "seed": 527104,
+            "stage": "cut3"
+          },
+          "errors": {
+            "seed": 527140,
+            "stage": "restore3",
+            "detail": "Overlay input is mixed-dimension"
+          }
+        }
+      },
+      "adaptive": {
+        "affected": 1,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 1,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 2,
+          "normalized": 0,
+          "different": 1189,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 9,
+          "retries": 63,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 1,
+        "changedAfterFirst": 94,
+        "maxRelativeDrift": 3.6524243505906714e-16,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527134,
+            "relativeDrift": -3.6524243505906714e-16
+          },
+          "changedStructure": {
+            "seed": 527118,
+            "stage": "restore4",
+            "detail": {
+              "parts": 1,
+              "holes": 3
+            }
+          }
+        }
+      },
+      "affectedPairs": {
+        "both": 30,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 70
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [
+          527102,
+          527103,
+          527104,
+          527111,
+          527113,
+          527122,
+          527124,
+          527125,
+          527126,
+          527132,
+          527134,
+          527137,
+          527140,
+          527146,
+          527150,
+          527151,
+          527160,
+          527166,
+          527169,
+          527173,
+          527176,
+          527177,
+          527180,
+          527181,
+          527182,
+          527190,
+          527194,
+          527196,
+          527197,
+          527200
+        ],
+        "regressed": [
+          527118
+        ]
+      }
+    },
+    "nearCombs": {
+      "stock": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 497,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {
+          "areaMismatch": {
+            "seed": 527101,
+            "stage": "intersection"
+          }
+        }
+      },
+      "all": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {}
+      },
+      "adaptive": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {}
+      },
+      "affectedPairs": {
+        "both": 0,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 100
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [],
+        "regressed": []
+      }
+    },
+    "halfCombs": {
+      "stock": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 144,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {}
+      },
+      "all": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 144,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {}
+      },
+      "adaptive": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 144,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {}
+      },
+      "affectedPairs": {
+        "both": 0,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 100
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [],
+        "regressed": []
+      }
+    },
+    "largeCombs": {
+      "stock": {
+        "affected": 100,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 1200,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 1200,
+        "lostSliver": 0,
+        "changedHoles": 100,
+        "changedParts": 100,
+        "jvm": {
+          "identical": 1200,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 400,
+          "lostSliver": 0
+        },
+        "changedStructure": 100,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 1,
+        "examples": {
+          "coverageMiss": {
+            "seed": 527101,
+            "stage": "intersection",
+            "detail": {
+              "parts": 0,
+              "holes": 0
+            }
+          },
+          "changedStructure": {
+            "seed": 527101,
+            "stage": "restore4",
+            "detail": {
+              "parts": 0,
+              "holes": 0
+            }
+          },
+          "maxRelativeDrift": {
+            "seed": 527101,
+            "relativeDrift": -1
+          }
+        }
+      },
+      "all": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 0,
+          "normalized": 0,
+          "different": 1200,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {}
+      },
+      "adaptive": {
+        "affected": 0,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 0,
+        "jvm": {
+          "identical": 0,
+          "normalized": 0,
+          "different": 1200,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 0,
+          "retries": 0,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 0,
+        "changedAfterFirst": 0,
+        "maxRelativeDrift": 0,
+        "examples": {}
+      },
+      "affectedPairs": {
+        "both": 0,
+        "stockOnly": 100,
+        "allOnly": 0,
+        "neither": 0
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [],
+        "regressed": []
+      }
+    },
+    "fractionalStars": {
+      "stock": {
+        "affected": 22,
+        "errorTypes": {
+          "mixed-dimension": 13
+        },
+        "outputs": 1145,
+        "errors": 13,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 806,
+        "completed": 87,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 9,
+        "jvm": {
+          "identical": 1145,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 13,
+          "bothSkipped": 42,
+          "statusChanged": 0,
+          "retries": 141,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 9,
+        "changedAfterFirst": 44,
+        "maxRelativeDrift": 3.6869830521487784e-16,
+        "examples": {
+          "areaMismatch": {
+            "seed": 527101,
+            "stage": "union"
+          },
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527113,
+            "relativeDrift": -3.6869830521487784e-16
+          },
+          "changedStructure": {
+            "seed": 527104,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          },
+          "errors": {
+            "seed": 527107,
+            "stage": "cut3",
+            "detail": "Overlay input is mixed-dimension"
+          }
+        }
+      },
+      "all": {
+        "affected": 22,
+        "errorTypes": {
+          "mixed-dimension": 13
+        },
+        "outputs": 1145,
+        "errors": 13,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 87,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 9,
+        "jvm": {
+          "identical": 1145,
+          "normalized": 0,
+          "different": 0,
+          "bothThrew": 13,
+          "bothSkipped": 42,
+          "statusChanged": 0,
+          "retries": 141,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 9,
+        "changedAfterFirst": 44,
+        "maxRelativeDrift": 3.6869830521487784e-16,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527113,
+            "relativeDrift": -3.6869830521487784e-16
+          },
+          "changedStructure": {
+            "seed": 527104,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          },
+          "errors": {
+            "seed": 527107,
+            "stage": "cut3",
+            "detail": "Overlay input is mixed-dimension"
+          }
+        }
+      },
+      "adaptive": {
+        "affected": 1,
+        "errorTypes": {},
+        "outputs": 1200,
+        "errors": 0,
+        "invalid": 0,
+        "coverageMiss": 0,
+        "areaMismatch": 0,
+        "completed": 100,
+        "empty": 0,
+        "lostSliver": 0,
+        "changedHoles": 0,
+        "changedParts": 1,
+        "jvm": {
+          "identical": 0,
+          "normalized": 0,
+          "different": 1145,
+          "bothThrew": 0,
+          "bothSkipped": 0,
+          "statusChanged": 55,
+          "retries": 141,
+          "retryEmpty": 0
+        },
+        "firstPass": {
+          "errors": 0,
+          "invalid": 0,
+          "coverageMiss": 0,
+          "lostSliver": 0
+        },
+        "changedStructure": 1,
+        "changedAfterFirst": 93,
+        "maxRelativeDrift": 3.3879260344414044e-16,
+        "examples": {
+          "changedAfterFirst": {
+            "seed": 527101,
+            "stage": "restore4"
+          },
+          "maxRelativeDrift": {
+            "seed": 527136,
+            "relativeDrift": -3.3879260344414044e-16
+          },
+          "changedStructure": {
+            "seed": 527198,
+            "stage": "restore4",
+            "detail": {
+              "parts": 2,
+              "holes": 2
+            }
+          }
+        }
+      },
+      "affectedPairs": {
+        "both": 22,
+        "stockOnly": 0,
+        "allOnly": 0,
+        "neither": 78
+      },
+      "allOnlySeeds": [],
+      "vsAll": {
+        "recovered": [
+          527104,
+          527107,
+          527109,
+          527113,
+          527117,
+          527121,
+          527125,
+          527132,
+          527141,
+          527143,
+          527147,
+          527148,
+          527152,
+          527157,
+          527161,
+          527171,
+          527173,
+          527187,
+          527191,
+          527192,
+          527199,
+          527200
+        ],
+        "regressed": [
+          527198
+        ]
+      }
+    }
+  },
+  "jts": "1.20.0",
+  "java": "openjdk 21.0.1 2023-10-17"
+}

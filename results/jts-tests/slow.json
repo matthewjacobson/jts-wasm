@@ -1,0 +1,92 @@
+[
+  {
+    "version": "1.18.2",
+    "sha256": "fcfce6f23a59b88148a789d2f5783caaf90a17ab185f7a1de6ff479db9356a87",
+    "timeoutMs": 90000,
+    "total": 1,
+    "inventorySHA256": "15c84460f583aa2aa47b9e870e55f6efdfeb1a1c9f7fb518315a4db0e7c377ea",
+    "outcomeSHA256": "ee50c04df21ac429fe4caf46b5ed5f9c76e73e3634ecf10da4eefd263146c071",
+    "files": 1,
+    "jvmPassed": 0,
+    "wasmPassed": 0,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "unscored": 1
+    },
+    "differences": [],
+    "unscored": [
+      {
+        "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+        "line": 4,
+        "op": "overlayAreaTest",
+        "expected": true,
+        "prepared": false,
+        "jvm": "timeout",
+        "wasm": "timeout",
+        "parity": "unscored"
+      }
+    ]
+  },
+  {
+    "version": "1.19.0",
+    "sha256": "b2b112b9d618d005d397dd9ec8add300ef83a2e6458fcf86188b0d1bf8279c6f",
+    "timeoutMs": 90000,
+    "total": 1,
+    "inventorySHA256": "15c84460f583aa2aa47b9e870e55f6efdfeb1a1c9f7fb518315a4db0e7c377ea",
+    "outcomeSHA256": "ee50c04df21ac429fe4caf46b5ed5f9c76e73e3634ecf10da4eefd263146c071",
+    "files": 1,
+    "jvmPassed": 0,
+    "wasmPassed": 0,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "unscored": 1
+    },
+    "differences": [],
+    "unscored": [
+      {
+        "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+        "line": 4,
+        "op": "overlayAreaTest",
+        "expected": true,
+        "prepared": false,
+        "jvm": "timeout",
+        "wasm": "timeout",
+        "parity": "unscored"
+      }
+    ]
+  },
+  {
+    "version": "1.20.0",
+    "sha256": "1762aad363de7ddc169297165be583750cc9b769cab1bf760d5e400b384d3766",
+    "timeoutMs": 90000,
+    "total": 1,
+    "inventorySHA256": "15c84460f583aa2aa47b9e870e55f6efdfeb1a1c9f7fb518315a4db0e7c377ea",
+    "outcomeSHA256": "ee50c04df21ac429fe4caf46b5ed5f9c76e73e3634ecf10da4eefd263146c071",
+    "files": 1,
+    "jvmPassed": 0,
+    "wasmPassed": 0,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "unscored": 1
+    },
+    "differences": [],
+    "unscored": [
+      {
+        "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+        "line": 4,
+        "op": "overlayAreaTest",
+        "expected": true,
+        "prepared": false,
+        "jvm": "timeout",
+        "wasm": "timeout",
+        "parity": "unscored"
+      }
+    ]
+  }
+]

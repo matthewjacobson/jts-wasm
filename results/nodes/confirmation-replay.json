@@ -1,0 +1,81 @@
+[
+  {
+    "family": "fixedStars",
+    "seed": 5103858,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 16
+    },
+    "localFlags": [
+      "counts",
+      "missing"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "stars",
+    "seed": 5103858,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 8796093022208
+    },
+    "localFlags": [
+      "counts",
+      "missing"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 5103858,
+    "path": "direct",
+    "distanceBand": {
+      "aboveSteps": 4
+    },
+    "localFlags": [
+      "counts",
+      "missing"
+    ],
+    "projectionError": null,
+    "finalFlags": [
+      "counts",
+      "missing"
+    ],
+    "stockFlags": []
+  },
+  {
+    "family": "translatedStars",
+    "seed": 5106880,
+    "path": "fallback",
+    "distanceBand": {
+      "aboveSteps": 2,
+      "atMostSteps": 4
+    },
+    "localFlags": [],
+    "projectionError": [
+      4,
+      147,
+      63
+    ],
+    "finalFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ],
+    "stockFlags": [
+      "counts",
+      "missing",
+      "gained"
+    ]
+  }
+]

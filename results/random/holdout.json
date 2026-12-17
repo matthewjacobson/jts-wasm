@@ -1,0 +1,248 @@
+{
+  "version": "0.12.2",
+  "wasmSHA256": "7dd1432cafe38000e1308da0016d96fb29da38a35e3c601c243d7582b94998fe",
+  "reference": "stock",
+  "referenceSHA256": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+  "java": "openjdk 21.0.1 2023-10-17",
+  "node": "v24.24.0",
+  "seed": 995731,
+  "trials": 1000,
+  "families": {
+    "twoPointHull": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "exact": 938,
+        "order": 62
+      },
+      "wasmPermutation": {
+        "exact": 938,
+        "order": 62
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "cloudHull": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "exact": 1000
+      },
+      "wasmPermutation": {
+        "exact": 1000
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "pointUnion": {
+      "parity": {
+        "order": 2000
+      },
+      "jvmPermutation": {
+        "exact": 102,
+        "order": 898
+      },
+      "wasmPermutation": {
+        "order": 1000
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "pointIntersection": {
+      "parity": {
+        "order": 1975,
+        "exact": 25
+      },
+      "jvmPermutation": {
+        "exact": 510,
+        "order": 490
+      },
+      "wasmPermutation": {
+        "order": 988,
+        "exact": 12
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "dissolve": {
+      "parity": {
+        "order": 1833,
+        "exact": 167
+      },
+      "jvmPermutation": {
+        "order": 646,
+        "exact": 354
+      },
+      "wasmPermutation": {
+        "order": 923,
+        "exact": 77
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "polygonize": {
+      "parity": {
+        "order": 1995,
+        "exact": 5
+      },
+      "jvmPermutation": {
+        "order": 997,
+        "exact": 3
+      },
+      "wasmPermutation": {
+        "order": 999,
+        "exact": 1
+      },
+      "jvmRepeat": {
+        "order": 1992,
+        "exact": 8
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "triangles": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "exact": 1000
+      },
+      "wasmPermutation": {
+        "exact": 1000
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "polygonUnion": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "exact": 989,
+        "order": 11
+      },
+      "wasmPermutation": {
+        "exact": 989,
+        "order": 11
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "simplifyFan": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "order": 823,
+        "shape": 177
+      },
+      "wasmPermutation": {
+        "order": 823,
+        "shape": 177
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "simplifyTracks": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "order": 980,
+        "shape": 20
+      },
+      "wasmPermutation": {
+        "order": 980,
+        "shape": 20
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "simplifyRings": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "order": 1000
+      },
+      "wasmPermutation": {
+        "order": 1000
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    },
+    "simplifyCrowded": {
+      "parity": {
+        "exact": 2000
+      },
+      "jvmPermutation": {
+        "order": 1000
+      },
+      "wasmPermutation": {
+        "order": 1000
+      },
+      "jvmRepeat": {
+        "exact": 2000
+      },
+      "wasmRepeat": {
+        "exact": 2000
+      },
+      "issues": {}
+    }
+  },
+  "failures": 0
+}

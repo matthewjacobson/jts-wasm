@@ -1,0 +1,134 @@
+{
+  "version": "1.20.0",
+  "jar": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+  "sha256": "ed7d262890fc6bb93fb61e5e1fe3eaa9de3194c787c6566da01f7e5680f9b27e",
+  "tests": "2262ccc4a08991b163e331af54916c69c6fb2bc847c9c3dd2f9847d377a40e48",
+  "standard": {
+    "total": 7803,
+    "inventorySHA256": "764c7e7b13ea58b344ad947685680530d4256eeef7c65e1be31754f7b392a70f",
+    "outcomeSHA256": "823006133ec2661a02b50772195d9714109f7a4642497c42f0af73d2f1976353",
+    "files": 58,
+    "jvmPassed": 7803,
+    "wasmPassed": 7803,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "exact": 7798,
+      "tolerance": 5
+    },
+    "differences": [],
+    "unscored": []
+  },
+  "historical": {
+    "total": 2603,
+    "inventorySHA256": "6ce3081893d8acaf5f74d67f68cdbe40aed1164d5d3f2d2fe87295f8f34b9a4d",
+    "outcomeSHA256": "b6cb1f211dddb2e98aa3c33eaae58d736c6fadbcf658be7faef8131d2623c60c",
+    "files": 68,
+    "jvmPassed": 2444,
+    "wasmPassed": 2444,
+    "noExpectation": 6,
+    "unmet": 39,
+    "exceptions": 114,
+    "parity": {
+      "exact": 2488,
+      "same error message": 114,
+      "tolerance": 1
+    },
+    "differences": [],
+    "unscored": []
+  },
+  "core": {
+    "total": 2138,
+    "inventorySHA256": "e591797e229b46be4fcb658b98e8c0f97be1340d848969e01bfd072f891c1fa3",
+    "outcomeSHA256": "9d0f60a3465cc722174c4d96bcb01d8ededb2a1149ddd67a2260844662bf476d",
+    "classes": 230,
+    "jvmPassed": 2138,
+    "wasmPassed": 2131,
+    "executed": 2131,
+    "platform": {
+      "executed": 45,
+      "passed": 45,
+      "byDependency": {
+        "external resource": 2,
+        "Java2D": 2,
+        "Locale.forLanguageTag": 1,
+        "XML parser": 40
+      }
+    },
+    "skipped": [
+      "org.locationtech.jts.geom.impl.CoordinateArraySequenceTest#testSerializable",
+      "org.locationtech.jts.geom.impl.PackedCoordinateSequenceDoubleTest#testSerializable",
+      "org.locationtech.jts.geom.impl.PackedCoordinateSequenceFloatTest#testSerializable",
+      "org.locationtech.jts.geom.impl.PackedCoordinateSequenceTest#testSerializable",
+      "org.locationtech.jts.index.quadtree.QuadtreeTest#testSerialization",
+      "org.locationtech.jts.index.strtree.STRtreeTest#testSerialization",
+      "org.locationtech.jts.io.SerializabilityTest#testSerializable"
+    ],
+    "exclusions": {
+      "Java object serialization": 7
+    },
+    "failures": [],
+    "jvmFailures": []
+  },
+  "additional": {
+    "total": 8,
+    "inventorySHA256": "885931d899efa452c55cb06ba35a249368b1c399597f4ac23b46cf2d79252013",
+    "outcomeSHA256": "c469a0d1a75b6cdd9423f2173d05193e34dd39a0d54f82cb585fd69e9e137033",
+    "classes": 4,
+    "jvmPassed": 6,
+    "wasmPassed": 6,
+    "executed": 8,
+    "skipped": [],
+    "exclusions": {},
+    "failures": [
+      {
+        "id": "test.jts.fail.overlayng.Issue784#testUnion_p3p5",
+        "jvm": "junit.framework.AssertionFailedError",
+        "wasm": "junit.framework.AssertionFailedError"
+      },
+      {
+        "id": "test.jts.fail.overlayng.Issue820#testIntersection",
+        "jvm": "junit.framework.AssertionFailedError",
+        "wasm": "junit.framework.AssertionFailedError"
+      }
+    ],
+    "jvmFailures": [
+      "test.jts.fail.overlayng.Issue784#testUnion_p3p5",
+      "test.jts.fail.overlayng.Issue820#testIntersection"
+    ]
+  },
+  "replay": {
+    "total": 93,
+    "inventorySHA256": "1faecdb761e6c7536145517b1e2a23ed31b5288c9f330c03d9b7f8d99b0da4e7",
+    "outcomeSHA256": "d25def91952989770cacd0cb8793cb9f31db7e0201d65721594bf81d4dbe79e9",
+    "wasmPassed": 93,
+    "operations": {
+      "convexHull": 1,
+      "checkCircle": 6,
+      "checkFix": 36,
+      "checkTPSNoChange": 8,
+      "checkTPS": 24,
+      "world.wkt": 1,
+      "africa.wkt": 1,
+      "GMLWriter": 16
+    },
+    "resources": [
+      {
+        "id": "org.locationtech.jts.algorithm.InteriorPointTest#testAll",
+        "op": "world.wkt",
+        "wasm": "pass",
+        "geometries": 244
+      },
+      {
+        "id": "org.locationtech.jts.operation.union.CascadedPolygonUnionFileTest#testAfrica2",
+        "op": "africa.wkt",
+        "wasm": "pass",
+        "geometries": 49,
+        "score": 0.9999999999999999,
+        "threshold": 0.999999
+      }
+    ],
+    "failures": []
+  }
+}

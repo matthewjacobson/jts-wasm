@@ -1,0 +1,128 @@
+{
+  "seed": 953101,
+  "trials": 100,
+  "rounds": 8,
+  "families": {
+    "stars": {
+      "robust": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 93,
+        "topologyChanged": 1,
+        "maxAreaChange": 3.637978807091713e-12
+      },
+      "sources": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 0,
+        "topologyChanged": 0,
+        "maxAreaChange": 0
+      },
+      "firstRoundDifferences": 100,
+      "firstTopologyDifferences": 0,
+      "maxFirstAreaDifference": 3.637978807091713e-12,
+      "firstComparedWithLocal": {
+        "robust": 0,
+        "sources": 0
+      },
+      "differences": []
+    },
+    "fixedStars": {
+      "robust": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 90,
+        "topologyChanged": 1,
+        "maxAreaChange": 1.09375
+      },
+      "sources": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 0,
+        "topologyChanged": 0,
+        "maxAreaChange": 0
+      },
+      "firstRoundDifferences": 100,
+      "firstTopologyDifferences": 1,
+      "maxFirstAreaDifference": 1.71484375,
+      "firstComparedWithLocal": {
+        "robust": 3,
+        "sources": 4
+      },
+      "differences": [
+        {
+          "seed": 953172,
+          "robust": "1,5",
+          "sources": "1,6",
+          "local": "1,5"
+        }
+      ]
+    },
+    "translatedStars": {
+      "robust": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 94,
+        "topologyChanged": 1,
+        "maxAreaChange": 4.875
+      },
+      "sources": {
+        "invalid": 0,
+        "missed": 0,
+        "changed": 0,
+        "topologyChanged": 0,
+        "maxAreaChange": 0
+      },
+      "firstRoundDifferences": 100,
+      "firstTopologyDifferences": 4,
+      "maxFirstAreaDifference": 8.5,
+      "firstComparedWithLocal": {
+        "robust": 14,
+        "sources": 15
+      },
+      "differences": [
+        {
+          "seed": 953108,
+          "robust": "1,7",
+          "sources": "1,1,7",
+          "local": "1,8"
+        },
+        {
+          "seed": 953110,
+          "robust": "8",
+          "sources": "7",
+          "local": "7"
+        },
+        {
+          "seed": 953114,
+          "robust": "8",
+          "sources": "1,7",
+          "local": "8"
+        },
+        {
+          "seed": 953186,
+          "robust": "1,1,4",
+          "sources": "1,1,1,4",
+          "local": "1,1,4"
+        }
+      ]
+    }
+  },
+  "corridors": {
+    "ulp": {
+      "bridge": 20,
+      "gap": 20,
+      "cycles": 16
+    },
+    "fixed": {
+      "bridge": 20,
+      "gap": 20,
+      "cycles": 16
+    },
+    "translated": {
+      "bridge": 20,
+      "gap": 20,
+      "cycles": 16
+    }
+  }
+}

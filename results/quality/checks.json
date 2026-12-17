@@ -1,0 +1,2012 @@
+{
+  "native/stock": [
+    {
+      "name": "nested",
+      "seed": 65300014,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 8,
+      "probes": [
+        8,
+        7
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300052,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 8,
+      "probes": [
+        8
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "tenths",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "offset",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    }
+  ],
+  "native/all": [
+    {
+      "name": "nested",
+      "seed": 65300014,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 8,
+      "probes": [
+        8,
+        7
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300052,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 8,
+      "probes": [
+        8
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "tenths",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "offset",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    }
+  ],
+  "analysis/stock": [
+    {
+      "name": "nested",
+      "seed": 65300014,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 8,
+      "probes": [
+        8,
+        7
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300052,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 8,
+      "probes": [
+        8
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "tenths",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "offset",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    }
+  ],
+  "analysis/all": [
+    {
+      "name": "nested",
+      "seed": 65300014,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 8,
+      "probes": [
+        8,
+        7
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300052,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 8,
+      "probes": [
+        8
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "tenths",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "offset",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    }
+  ],
+  "core/stock": [
+    {
+      "name": "nested",
+      "seed": 65300014,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 8,
+      "probes": [
+        8,
+        7
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300052,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 8,
+      "probes": [
+        8
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "tenths",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "offset",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    }
+  ],
+  "core/all": [
+    {
+      "name": "nested",
+      "seed": 65300014,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 8,
+      "probes": [
+        8,
+        7
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300052,
+      "frame": "fine",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 8,
+      "probes": [
+        8
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 68300088,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 9,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300010,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 0,
+      "chosen": 0,
+      "probes": []
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "windows",
+      "seed": 65200000,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 2,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300292,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300478,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 10,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 68300720,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300654,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 7,
+      "chosen": 7,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300256,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 4,
+      "chosen": 4,
+      "probes": [
+        5
+      ]
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "tenths",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "nested",
+      "seed": 65300782,
+      "frame": "offset",
+      "max": 6,
+      "preferredRefinements": 3,
+      "prior": 3,
+      "chosen": 3,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "tenths",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400108,
+      "frame": "offset",
+      "max": 2,
+      "preferredRefinements": 1,
+      "prior": 1,
+      "chosen": 1,
+      "probes": []
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400456,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 8,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 90401794,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 8,
+      "chosen": 9,
+      "probes": [
+        10,
+        9
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "tenths",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    },
+    {
+      "name": "weave",
+      "seed": 65400238,
+      "frame": "offset",
+      "max": 10,
+      "preferredRefinements": 3,
+      "prior": 9,
+      "chosen": 10,
+      "probes": [
+        10
+      ]
+    }
+  ]
+}

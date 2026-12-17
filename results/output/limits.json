@@ -1,0 +1,100 @@
+[
+  {
+    "tag": "holdout",
+    "name": "nested",
+    "frame": "extreme",
+    "seed": 102300104,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "nested",
+    "frame": "extreme",
+    "seed": 102300520,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "nested",
+    "frame": "extreme",
+    "seed": 102301510,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "nested",
+    "frame": "extreme",
+    "seed": 102301646,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102400248,
+    "firstDepthAt1e11": 8
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102400906,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102400930,
+    "firstDepthAt1e11": 8
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102400948,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102401156,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102401272,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102401290,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "holdout",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 102401628,
+    "firstDepthAt1e11": 7
+  },
+  {
+    "tag": "confirm",
+    "name": "nested",
+    "frame": "extreme",
+    "seed": 108300488,
+    "firstDepthAt1e11": 8
+  },
+  {
+    "tag": "confirm",
+    "name": "weave",
+    "frame": "extreme",
+    "seed": 108400068,
+    "firstDepthAt1e11": 7
+  }
+]

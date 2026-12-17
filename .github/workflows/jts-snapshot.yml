@@ -37,6 +37,9 @@ jobs:
           args=(--reproduce --browsers)
           if [[ -n "$JTS_COMMIT" ]]; then args+=("--commit=$JTS_COMMIT"); fi
           npm run test:jts:snapshot -- "${args[@]}"
+      - uses: ./.github/actions/reference
+        with:
+          source: snapshot
       - name: Replay upgrades with only earlier release history
         run: npm run test:jts:upgrade -- --snapshot
       - name: Report compatibility even if the suite fails

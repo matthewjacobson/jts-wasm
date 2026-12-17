@@ -47,6 +47,7 @@ jobs:
       attempt: ${{ github.run_attempt }}
       evidence: ${{ steps.evidence.outputs.artifact-id }}
       package: ${{ steps.package.outputs.artifact-id }}
+      reference: ${{ steps.reference.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -65,6 +66,10 @@ jobs:
         env:
           JTS_PIN: ${{ needs.discover.outputs.pin }}
         run: node tools/upgrade-candidate.mjs
+      - id: reference
+        uses: ./.github/actions/reference
+        with:
+          source: candidate
       - id: evidence
         if: always() && hashFiles('target/jts-proposal/evidence/pin.json') != ''
         uses: actions/upload-artifact@v4
@@ -118,5 +123,6 @@ jobs:
           JTS_PIN: ${{ needs.discover.outputs.pin }}
           BUILD_RESULT: ${{ needs.candidate.result }}
           PACKAGE_ID: ${{ needs.candidate.outputs.package }}
+          REFERENCE_ID: ${{ needs.candidate.outputs.reference }}
           EVIDENCE_ID: ${{ needs.candidate.outputs.evidence }}
         run: node tools/upgrade-pr.mjs

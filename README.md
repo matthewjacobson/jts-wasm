@@ -15,7 +15,10 @@ npm ci
 npm run build
 npm test
 npm run release:check
+npm run docs
 ```
+
+Open `target/reference/current/index.html` for the [searchable API reference](docs/REFERENCE.md). The [Vite and TypeScript example](examples/vite/README.md) uses GeoJSON, spatial indexing, polygon clipping and a worker pool. The automated integration tests run the same examples against the installed package.
 
 Install the verified archive in your application with `npm install /path/to/target/release/jts-wasm-0.21.1.tgz`. Local packages are private. The release check rehearses publication offline. The [Range example](examples/range/README.md) uses this same archive.
 

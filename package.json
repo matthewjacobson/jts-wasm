@@ -224,6 +224,8 @@
     "bench:firefox": "node bench/roadmap/firefox.mjs",
     "bench:gis": "node bench/roadmap/gis.mjs",
     "test:browsers": "node bench/roadmap/browsers.mjs",
+    "docs": "node tools/reference/build.mjs docs",
+    "test:integration": "node tools/reference/build.mjs test",
     "test:packed": "node bench/roadmap/packed.mjs",
     "release:check": "node tools/release.mjs",
     "test:roadmap": "npm run test:native && npm run test:upstream:xml && npm run test:upstream:core && npm run test:compat && npm run test:profiles && npm run test:geojson && npm run test:restore && npm run test:boundary && npm run build:projection && npm run test:near && node bench/random/pinch-check.mjs && node bench/random/rings-check.mjs && node bench/random/gaps-check.mjs && node bench/random/expression-check.mjs && node bench/random/xor-check.mjs && node bench/random/cell-check.mjs --prune && node bench/random/fine-check.mjs --prune && node bench/random/prune-check.mjs && npm run test:coarse && node bench/random/refine-check.mjs && node bench/random/complex-check.mjs && npm run bench:gis && npm run test:browsers",

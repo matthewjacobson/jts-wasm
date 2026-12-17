@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parcel survey · JTS Wasm</title>
+<main>
+  <header>JTS Wasm &nbsp; / &nbsp; Parcel survey</header>
+  <h1>Affected area</h1>
+  <output aria-live="polite">Loading…</output>
+  <svg viewBox="0 0 10 6" role="img" aria-label="Two parcels with the affected area west of the orange boundary"></svg>
+  <label>Distance from west edge <strong></strong>
+    <input type="range" min="0.5" max="10" value="7" step="0.5" disabled>
+  </label>
+  <ul></ul>
+  <a download="affected.geojson">Download GeoJSON ↓</a>
+  <footer>Starting the geometry engine…</footer>
+</main>
+<script type="module" src="./src/main.ts"></script>
+</html>

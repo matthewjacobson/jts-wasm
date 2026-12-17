@@ -44,6 +44,10 @@ Run `npm run test:jts:upgrade` for the [isolated upgrade rehearsal](UPGRADES.md)
 
 The [weekly workflow](.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC and accepts a commit SHA on manual dispatch. Run `npm run test:jts:snapshot -- --reproduce --browsers` to compare the current development branch with the stable pin in a separate directory. The [snapshot trial](docs/SNAPSHOT.md) documents prerequisites, commit pinning, review flags and incomplete tests. Snapshot results leave the approved inventory, default engine and release manifest unchanged.
 
+## Generated reference and integration tests
+
+The [installed consumer checks](docs/REFERENCE.md) build an offline HTML reference and a Vite application from the hash-verified packages. The release matrix, snapshot and upgrade workflows keep the generated references and reports as separate private artifacts. A failed integration check prevents a verified candidate or a tag submission.
+
 ## Promotion and package identity
 
 `npm run build` compiles the current pin. `npm run build:jts -- --version=1.18.2` builds a historical archive without changing the default engine. Older pins use a prerelease suffix such as `0.21.1-jts.1.18.2`. The main package keeps the project's version and records the Java version in `jtsVersion`. All three archives include the same portable entry points.

@@ -70,6 +70,9 @@ jobs:
           npm run test:packed
           node -p "'file=' + require('./target/release/manifest.json').packages[0].file" >> "$GITHUB_OUTPUT"
 
+      - uses: ./.github/actions/reference
+        with:
+          source: matrix
       - name: Rehearse npm staging offline without credentials
         run: |
           NPM_PACKAGE=jts-wasm node tools/release.mjs --rehearse

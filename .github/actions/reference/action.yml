@@ -1,0 +1,35 @@
+name: Check the installed API reference and Vite consumer
+description: Exercise verified packages offline after installing the isolated example toolchain
+inputs:
+  source:
+    description: matrix, snapshot or candidate
+    required: true
+outputs:
+  artifact-id:
+    description: Private reference and consumer test artifact
+    value: ${{ steps.reference.outputs.artifact-id }}
+runs:
+  using: composite
+  steps:
+    - name: Install the example toolchain
+      shell: bash
+      run: npm ci --prefix examples/vite --ignore-scripts --no-fund --no-audit
+    - name: Generate and test the reference and installed application
+      shell: bash
+      env:
+        SOURCE: ${{ inputs.source }}
+      run: |
+        npm run test:integration -- "--$SOURCE"
+        # Tag archives have different metadata from the private matrix package.
+        if [[ "$SOURCE" == matrix && "$GITHUB_REF_TYPE" == tag ]]; then
+          npm run test:integration
+        fi
+    - name: Store private HTML references and test reports
+      id: reference
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: api-reference-${{ inputs.source }}-${{ github.run_attempt }}
+        path: target/reference/
+        if-no-files-found: error
+        retention-days: 30

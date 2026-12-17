@@ -75,6 +75,7 @@ export function proposal({root='.',dir,pin,links={},verified=false}){
     files['tools/jts-aliases.json']=JSON.stringify(aliases,null,2)+'\n'
     lines.push('### Verified private npm candidate','',
       (links.packages?'[Download package and checksums]('+links.packages+') · ':'')+code(report.file)+' · '+count(report.bytes)+' bytes',
+      ...(links.reference?['[Download offline API reference and Vite test reports]('+links.reference+')']:[]),
       '', 'SHA-256 '+code(report.sha256),'',
       'Two builds produced identical tarballs. Installation, strict TypeScript, JVM bulk and decimal checks, Chromium, Firefox, WebKit, worker and pool tests passed.',
       '', 'Upstream tests passed '+count(suite.standard.wasmPassed)+'/'+count(suite.standard.total)+' standard XML cases and '+

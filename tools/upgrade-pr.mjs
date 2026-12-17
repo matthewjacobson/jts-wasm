@@ -79,7 +79,7 @@ if(import.meta.main){
   }else{
     const run=env.GITHUB_SERVER_URL+'/'+repo+'/actions/runs/'+env.GITHUB_RUN_ID
     const links={run}
-    for(const [key,id] of [['packages',env.PACKAGE_ID],['evidence',env.EVIDENCE_ID]])if(id){
+    for(const [key,id] of [['packages',env.PACKAGE_ID],['reference',env.REFERENCE_ID],['evidence',env.EVIDENCE_ID]])if(id){
       assert.match(id,/^\d+$/)
       links[key]=run+'/artifacts/'+id
     }

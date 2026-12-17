@@ -18,7 +18,8 @@ export function distribution(dir,engine,jts,count,{experimental=false}={}){
   const {name,version,files,engines,types,exports,type,sideEffects}=base
   const pkg={name:experimental?name+'-experimental':name,
     version:jts===current?version:version+'-jts.'+jts,jtsVersion:jts,
-    private:true,license:base.license,repository:base.repository,type,sideEffects,engines,types,exports:{...exports},files:[...files]}
+    private:true,license:base.license,repository:base.repository,homepage:base.homepage,
+    bugs:base.bugs,keywords:base.keywords,type,sideEffects,engines,types,exports:{...exports},files:[...files]}
   const commit=releases.find(pin=>pin.version===jts)?.commit
   if(commit){
     pkg.jtsCommit=commit

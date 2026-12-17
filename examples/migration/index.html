@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parcel desk · L’Abergement-Clémenciat</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#143834;color:#f5f5e6;font:15px system-ui,sans-serif}
+main{display:grid;grid-template-columns:310px 1fr;min-height:100dvh}
+aside{padding:32px 24px;display:flex;flex-direction:column;gap:18px}
+header,small{font:12px monospace;letter-spacing:.1em;text-transform:uppercase;color:#a8d7c2}
+h1{font:40px Georgia;margin:0}
+p{margin:0;line-height:1.5;color:#d5e8dd}
+select,button{font:inherit;padding:10px 14px;border:0;border-radius:5px;background:#ecf0e4;color:#143834}
+button{cursor:pointer;text-align:left}
+button:disabled{opacity:.6}
+button[aria-pressed=true]{background:#ffd489}
+nav{display:grid;gap:7px}
+output{border-top:1px solid #53827c;padding-top:20px;font-size:20px}
+a{color:#bcdfd0;margin-top:auto}
+#map{background:#f5f3e8}
+@media(max-width:720px){main{grid-template-columns:1fr;grid-template-rows:auto 60dvh}aside{padding:16px;gap:10px}nav{grid-template-columns:1fr 1fr}h1{font-size:30px}}
+</style>
+<main>
+<aside>
+<header>L’Abergement-Clémenciat · 01</header>
+<h1>Parcel desk</h1>
+<select aria-label="Geometry engine"><option value="wasm">jts-wasm</option><option value="jsts">JSTS</option></select>
+<nav>
+<button id="analyze">150 m search</button><button id="cleanup">Clean boundary</button>
+<button id="edit">Split parcel</button><button id="merge">Merge pieces</button>
+</nav>
+<output>Loading parcels…</output>
+<p></p>
+<small>Approximate areas</small>
+<a href="https://cadastre.data.gouv.fr/datasets/cadastre-etalab">Cadastre Etalab · January 2025</a>
+</aside>
+<div id="map"></div>
+</main>
+<script type="module" src="./map.js"></script>
+</html>

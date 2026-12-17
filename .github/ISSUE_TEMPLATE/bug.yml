@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible geometry, binding or deployment problem
+body:
+  - type: markdown
+    attributes:
+      value: Use [private reporting](https://github.com/matthewjacobson/jts-wasm/security/advisories/new) for security issues. Remove private coordinates and credentials.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Package, JTS and runtime versions
+      description: Include your browser or Node version, OS and bundler.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include anonymized WKT or GeoJSON and the code that triggers the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results
+      description: Include exceptions or JVM comparison results if available.
+    validations:
+      required: true

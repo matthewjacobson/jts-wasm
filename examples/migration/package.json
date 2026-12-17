@@ -1,0 +1,15 @@
+{
+  "name": "jts-migration-lab",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev":"vite","build":"vite build","preview":"vite preview"},
+  "devDependencies": {
+    "vite": "8.4.4",
+    "jsts": "2.12.1",
+    "ol": "10.11.0",
+    "maplibre-gl": "6.22.0",
+    "@turf/turf": "7.5.1",
+    "@turf/buffer": "7.5.1",
+    "@turf/jsts": "2.7.2"
+  }
+}

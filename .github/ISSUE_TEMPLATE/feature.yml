@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest an API, documentation or workflow improvement
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+      description: Describe the use case and any workaround you have tried.
+    validations:
+      required: true
+  - type: textarea
+    id: api
+    attributes:
+      label: Proposed behavior
+      description: A code example or link to the corresponding JTS class is helpful.

@@ -1,7 +1,7 @@
 {
   "name": "jts-wasm",
   "description": "Generated TypeScript bindings for unmodified JTS Core, compiled to WebAssembly for browsers and Node.js.",
-  "version": "0.21.1",
+  "version": "0.22.0",
   "private": true,
   "type": "module",
   "exports": {
@@ -57,6 +57,10 @@
     "build:app:compare": "node examples/range/build.mjs --compare",
     "bench:app": "npm run build:app:compare && node examples/range/compare.mjs && node examples/range/compare.mjs --memory && node examples/range/check.mjs --compare && node examples/range/browser.mjs && node examples/range/browser.mjs jsts && node examples/range/browser.mjs wasmts",
     "test:app": "npm run build:app && node examples/range/check.mjs && node examples/range/browser.mjs",
+    "prepare:migration": "npm ci --prefix examples/migration --ignore-scripts --no-fund --no-audit && node examples/migration/prepare.mjs",
+    "audit:migration": "node examples/migration/audit.mjs",
+    "test:migration": "npm run prepare:migration && npm run build --prefix examples/migration && node examples/migration/compare.mjs",
+    "bench:migration": "npm run prepare:migration -- --full && npm run build --prefix examples/migration && node examples/migration/compare.mjs --full",
     "discover": "node tools/bindings.mjs --discover",
     "generate": "node tools/build-jts.mjs --generate-only",
     "build": "node tools/build-jts.mjs",
@@ -225,6 +229,8 @@
     "bench:gis": "node bench/roadmap/gis.mjs",
     "test:browsers": "node bench/roadmap/browsers.mjs",
     "docs": "node tools/reference/build.mjs docs",
+    "build:site": "npm run docs && npm run build:app && npm run prepare:migration && node tools/site.mjs",
+    "test:site": "node tools/test-site.mjs",
     "test:integration": "node tools/reference/build.mjs test",
     "test:packed": "node bench/roadmap/packed.mjs",
     "release:check": "node tools/release.mjs",
@@ -243,6 +249,9 @@
   "types": "./index.d.ts",
   "sideEffects": false,
   "license": "Apache-2.0",
+  "homepage": "https://matthewjacobson.github.io/jts-wasm/",
+  "bugs": { "url": "https://github.com/matthewjacobson/jts-wasm/issues" },
+  "keywords": ["jts", "geometry", "gis", "topology", "geojson", "webassembly", "wasmgc", "typescript"],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/matthewjacobson/jts-wasm.git"

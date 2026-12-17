@@ -1,0 +1,69 @@
+name: JSTS migration comparison
+on:
+  pull_request:
+    paths:
+      - 'examples/migration/**'
+      - '.github/workflows/migration.yml'
+      - 'tools/**'
+      - 'package*.json'
+      - 'pom.xml'
+      - '*.js'
+  push:
+    branches: [main]
+    paths:
+      - 'examples/migration/**'
+      - '.github/workflows/migration.yml'
+      - 'tools/**'
+      - 'package*.json'
+      - 'pom.xml'
+      - '*.js'
+  schedule:
+    - cron: '15 7 * * 4'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            examples/migration/package-lock.json
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: maven
+      - run: npm ci
+      - run: npm run build && npm run release:check
+      - run: npx playwright-core install --with-deps chromium firefox webkit
+      - name: Exercise parcel workflows and the Turf replacement
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            npm run test:migration
+          else
+            npm run bench:migration
+          fi
+      - name: Summarize browser and JVM comparisons
+        if: always()
+        run: |
+          if [[ -f target/migration/summary.md ]]; then
+            cat target/migration/summary.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: jsts-migration
+          retention-days: 30
+          path: |
+            target/migration/report.json
+            target/migration/summary.md
+            target/migration/map.png

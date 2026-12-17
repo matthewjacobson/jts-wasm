@@ -36,4 +36,8 @@ For a local upgrade rehearsal set `JTS_PROPOSAL_DIR` to the checkout printed by 
 
 For example, run `npm run test:integration -- --matrix` to test all pinned releases. Each folder contains `index.html` and `coverage.json`. Successful test runs add `reference-test.json` and `integration.json`. The reports identify their source tarball and HTML by SHA-256.
 
-The [shared CI action](../.github/actions/reference/action.yml) runs in the stable, development snapshot and candidate verification jobs. Tag runs also check the exact unscoped release archive. Download the private `api-reference-*` artifact from the relevant workflow and extract it locally. Artifacts expire after 30 days. Reference files and Vite dependencies stay outside the npm archive. No website is deployed.
+The [shared CI action](../.github/actions/reference/action.yml) runs in the stable, development snapshot and candidate verification jobs. Tag runs also check the exact unscoped release archive. Download the `api-reference-*` artifact from the relevant workflow and extract it locally. Artifacts expire after 30 days. Reference files and Vite dependencies stay outside the npm archive. No website is deployed.
+
+## Public site
+
+The [hosted reference](https://matthewjacobson.github.io/jts-wasm/) links to [Parcel survey](https://matthewjacobson.github.io/jts-wasm/survey/), [Range](https://matthewjacobson.github.io/jts-wasm/range/) and [Parcel desk](https://matthewjacobson.github.io/jts-wasm/desk/). It tracks main independently of npm approval. After the archive build, Vite toolchain install and Chromium setup above, run `npm run build:site` and `npm run test:site`. The [Pages workflow](../.github/workflows/pages.yml) deploys only `target/site`. Check the deployed version with `npm run test:site -- --live`.

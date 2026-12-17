@@ -46,7 +46,7 @@ const builds={}
 async function make(name,label,release,bootstrap,notices){
   writeFileSync(cwd+'/bootstrap.js',"import {"+name+" as adapt} from './adapters.js'\n"+bootstrap)
   writeFileSync(cwd+'/worker.txt',await bundle('worker.js'))
-  writeFileSync(cwd+'/notices.txt',[label+' '+release,boundary,jtsNotices,read(dir+'/LICENSE'),read(dir+'/NOTICE'),...notices].join('\n\n'))
+  writeFileSync(cwd+'/notices.txt',[label+' '+release,boundary,jtsNotices,read(dir+'/LICENSE'),read(dir+'/NOTICE'),read(dir+'/target/engine/TEAVM-NOTICES.txt'),...notices].join('\n\n'))
   const script=await bundle('app.js')
   const html=read(src+'index.html').replace('JTS Wasm</button>',label+'</button>')
     .replace('/* styles */',()=>read(src+'style.css'))

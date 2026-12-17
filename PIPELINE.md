@@ -46,11 +46,11 @@ The [weekly workflow](.github/workflows/jts-snapshot.yml) runs on Wednesdays at 
 
 ## Generated reference and integration tests
 
-The [installed consumer checks](docs/REFERENCE.md) build an offline HTML reference and a Vite application from the hash-verified packages. The release matrix, snapshot and upgrade workflows keep the generated references and reports as separate private artifacts. A failed integration check prevents a verified candidate or a tag submission.
+The [installed consumer checks](docs/REFERENCE.md) build an offline HTML reference and a Vite application from the hash-verified packages. The release matrix, snapshot and upgrade workflows keep the generated references and reports as separate workflow artifacts. A failed integration check prevents a verified candidate or a tag submission.
 
 ## Promotion and package identity
 
-`npm run build` compiles the current pin. `npm run build:jts -- --version=1.18.2` builds a historical archive without changing the default engine. Older pins use a prerelease suffix such as `0.21.1-jts.1.18.2`. The main package keeps the project's version and records the Java version in `jtsVersion`. All three archives include the same portable entry points.
+`npm run build` compiles the current pin. `npm run build:jts -- --version=1.18.2` builds a historical archive without changing the default engine. Older pins use a prerelease suffix such as `0.22.0-jts.1.18.2`. The main package keeps the project's version and records the Java version in `jtsVersion`. All three archives include the same portable entry points.
 
 The [builder](tools/build-jts.mjs) checks each installed archive and reviews all requested pins before copying the current engine to `target/engine`. The root entry and workers use this copy. Use `npm run generate` for a bindings-only preview. It leaves the primary engine alone.
 
@@ -99,7 +99,7 @@ All three releases have **124 remaining callable exclusions**. The [reviewed inv
 
 ## Use a generated package
 
-Install the local archive in a consumer with `npm install /path/to/target/release/jts-wasm-0.21.1.tgz`.
+Install the local archive in a consumer with `npm install /path/to/target/release/jts-wasm-0.22.0.tgz`.
 
 ```js
 import { init } from 'jts-wasm'

@@ -18,6 +18,8 @@ console.log(inside, area) // true 16`
 
 ${profiles[profile]} Compiled from JTS Core ${jts} to WebAssembly GC with TeaVM. This build exposes ${count} Java signatures and includes TypeScript declarations. It has no runtime npm dependencies.
 
+${profile==='upstream'?'[Search the API and try the demos]('+pkg.homepage+') · [Compatibility](https://github.com/matthewjacobson/jts-wasm/blob/main/docs/COMPATIBILITY.md) · [Migrating from JSTS](https://github.com/matthewjacobson/jts-wasm/blob/main/examples/migration/README.md)':''}
+
 ## Quick start
 
 ${install} Use an ES module in Node 24 or a browser with WebAssembly GC.

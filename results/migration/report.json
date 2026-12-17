@@ -1,0 +1,2592 @@
+{
+  "package": {
+    "profile": "upstream",
+    "signatures": 3382,
+    "name": "jts-wasm",
+    "private": true,
+    "file": "jts-wasm-0.21.1.tgz",
+    "bytes": 1402363,
+    "runtimeGzip": 895005,
+    "sourceSha256": "2fbc18d38047615f769086b2b284a858c91b59bfeb9c88aaa02538dd865dc856",
+    "sha256": "2fbc18d38047615f769086b2b284a858c91b59bfeb9c88aaa02538dd865dc856",
+    "version": "1.20.0",
+    "packageVersion": "0.21.1"
+  },
+  "dependencies": {
+    "vite": "8.4.4",
+    "jsts": "2.12.1",
+    "ol": "10.11.0",
+    "maplibre-gl": "6.22.0",
+    "@turf/turf": "7.5.1",
+    "@turf/buffer": "7.5.1",
+    "@turf/jsts": "2.7.2"
+  },
+  "parcels": 1302,
+  "counts": {
+    "analyze": 40,
+    "cleanup": 100,
+    "edit": 60
+  },
+  "bundles": {
+    "jsts": 82852,
+    "wasm": 880544
+  },
+  "runs": [
+    {
+      "browser": "chromium",
+      "version": "151.0.7922.34",
+      "engine": "jsts",
+      "mode": "main",
+      "loadMs": 7.6,
+      "indexMs": 7.9,
+      "rssMiB": {
+        "before": 89.5,
+        "ready": 107.2,
+        "after": 205.6
+      },
+      "analyze": 68.9,
+      "cleanup": 114.1,
+      "edit": 5.1,
+      "maxGap": 122,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 81,
+            "gap": 81
+          },
+          {
+            "ms": 70.6,
+            "gap": 70.6
+          },
+          {
+            "ms": 68.9,
+            "gap": 68.9
+          },
+          {
+            "ms": 65.5,
+            "gap": 65.5
+          },
+          {
+            "ms": 69.3,
+            "gap": 69.3
+          },
+          {
+            "ms": 63.7,
+            "gap": 63.7
+          },
+          {
+            "ms": 61.9,
+            "gap": 61.9
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 122,
+            "gap": 122
+          },
+          {
+            "ms": 116.4,
+            "gap": 116.4
+          },
+          {
+            "ms": 115.1,
+            "gap": 115.1
+          },
+          {
+            "ms": 114.1,
+            "gap": 114.1
+          },
+          {
+            "ms": 113.5,
+            "gap": 113.5
+          },
+          {
+            "ms": 112.7,
+            "gap": 112.7
+          },
+          {
+            "ms": 112,
+            "gap": 112
+          }
+        ],
+        "edit": [
+          {
+            "ms": 7.3,
+            "gap": 7.3
+          },
+          {
+            "ms": 5.8,
+            "gap": 5.8
+          },
+          {
+            "ms": 5.2,
+            "gap": 5.2
+          },
+          {
+            "ms": 5.1,
+            "gap": 5.1
+          },
+          {
+            "ms": 4.9,
+            "gap": 4.9
+          },
+          {
+            "ms": 4.3,
+            "gap": 4.3
+          },
+          {
+            "ms": 4.8,
+            "gap": 4.8
+          }
+        ]
+      },
+      "failures": [
+        {
+          "key": "cleanup0",
+          "feature": "01001000ZH0213",
+          "reason": "simplify symmetric difference 0.7717500000005799"
+        },
+        {
+          "key": "cleanup5",
+          "feature": "01001000ZL0252",
+          "reason": "simplify symmetric difference 0.038849999999627016"
+        },
+        {
+          "key": "cleanup10",
+          "feature": "010010000A0098",
+          "reason": "simplify symmetric difference 0.27839999999930143"
+        },
+        {
+          "key": "cleanup11",
+          "feature": "010010000A0892",
+          "reason": "simplify symmetric difference 1.8030999999988415"
+        },
+        {
+          "key": "cleanup33",
+          "feature": "010010000A0732",
+          "reason": "simplify symmetric difference 34.226549999999406"
+        },
+        {
+          "key": "cleanup39",
+          "feature": "010010000A1047",
+          "reason": "simplify symmetric difference 0.05309999999994375"
+        },
+        {
+          "key": "cleanup45",
+          "feature": "010010000A0739",
+          "reason": "simplify symmetric difference 2.728599999996675"
+        },
+        {
+          "key": "cleanup50",
+          "feature": "010010000A0066",
+          "reason": "simplify symmetric difference 14.952299999994779"
+        },
+        {
+          "key": "cleanup57",
+          "feature": "01001000ZN0072",
+          "reason": "simplify symmetric difference 5.20715000000115"
+        },
+        {
+          "key": "cleanup66",
+          "feature": "010010000A0534",
+          "reason": "simplify symmetric difference 8.449799999999357"
+        },
+        {
+          "key": "cleanup88",
+          "feature": "bowtie",
+          "reason": "repair symmetric difference 200.0"
+        },
+        {
+          "key": "cleanup91",
+          "feature": "europe-177",
+          "reason": "simplify symmetric difference 0.4476500001281778"
+        }
+      ],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 88,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "chromium",
+      "version": "151.0.7922.34",
+      "engine": "wasm",
+      "mode": "main",
+      "loadMs": 62.1,
+      "indexMs": 13.5,
+      "rssMiB": {
+        "before": 89.3,
+        "ready": 142.8,
+        "after": 247
+      },
+      "analyze": 47.7,
+      "cleanup": 45.9,
+      "edit": 5.3,
+      "maxGap": 52.7,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 52.7,
+            "gap": 52.7
+          },
+          {
+            "ms": 49.1,
+            "gap": 49.1
+          },
+          {
+            "ms": 50.4,
+            "gap": 50.4
+          },
+          {
+            "ms": 47.7,
+            "gap": 47.7
+          },
+          {
+            "ms": 46,
+            "gap": 46
+          },
+          {
+            "ms": 47.2,
+            "gap": 47.2
+          },
+          {
+            "ms": 45.5,
+            "gap": 45.5
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 48.6,
+            "gap": 48.6
+          },
+          {
+            "ms": 47.8,
+            "gap": 47.8
+          },
+          {
+            "ms": 46.4,
+            "gap": 46.4
+          },
+          {
+            "ms": 45.1,
+            "gap": 45.1
+          },
+          {
+            "ms": 45.6,
+            "gap": 45.6
+          },
+          {
+            "ms": 45.9,
+            "gap": 45.9
+          },
+          {
+            "ms": 45.7,
+            "gap": 45.7
+          }
+        ],
+        "edit": [
+          {
+            "ms": 5.3,
+            "gap": 5.3
+          },
+          {
+            "ms": 6.2,
+            "gap": 6.2
+          },
+          {
+            "ms": 5.3,
+            "gap": 5.3
+          },
+          {
+            "ms": 5.3,
+            "gap": 5.3
+          },
+          {
+            "ms": 5,
+            "gap": 5
+          },
+          {
+            "ms": 4.9,
+            "gap": 4.9
+          },
+          {
+            "ms": 5.1,
+            "gap": 5.1
+          }
+        ]
+      },
+      "failures": [],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 100,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "chromium",
+      "version": "151.0.7922.34",
+      "engine": "jsts",
+      "mode": "worker",
+      "loadMs": 11.5,
+      "indexMs": 15.7,
+      "rssMiB": {
+        "before": 89.6,
+        "ready": 117.8,
+        "after": 247.2
+      },
+      "analyze": 68.7,
+      "cleanup": 120.7,
+      "edit": 5.8,
+      "maxGap": 5.7,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 84.5,
+            "gap": 5.7
+          },
+          {
+            "ms": 75.2,
+            "gap": 5.7
+          },
+          {
+            "ms": 71,
+            "gap": 5.7
+          },
+          {
+            "ms": 68.7,
+            "gap": 5.7
+          },
+          {
+            "ms": 68,
+            "gap": 5.7
+          },
+          {
+            "ms": 67.2,
+            "gap": 5.7
+          },
+          {
+            "ms": 65.8,
+            "gap": 5.7
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 127.9,
+            "gap": 5.7
+          },
+          {
+            "ms": 122.3,
+            "gap": 5.7
+          },
+          {
+            "ms": 120.7,
+            "gap": 5.7
+          },
+          {
+            "ms": 120.2,
+            "gap": 5.7
+          },
+          {
+            "ms": 123.1,
+            "gap": 5.7
+          },
+          {
+            "ms": 120,
+            "gap": 5.7
+          },
+          {
+            "ms": 118.4,
+            "gap": 5.7
+          }
+        ],
+        "edit": [
+          {
+            "ms": 7.5,
+            "gap": 5.7
+          },
+          {
+            "ms": 6.7,
+            "gap": 5.7
+          },
+          {
+            "ms": 5.8,
+            "gap": 5.7
+          },
+          {
+            "ms": 6.1,
+            "gap": 5.7
+          },
+          {
+            "ms": 5.5,
+            "gap": 5.5
+          },
+          {
+            "ms": 4.9,
+            "gap": 4.9
+          },
+          {
+            "ms": 4.9,
+            "gap": 4.9
+          }
+        ]
+      },
+      "failures": [
+        {
+          "key": "cleanup0",
+          "feature": "01001000ZH0213",
+          "reason": "simplify symmetric difference 0.7717500000005799"
+        },
+        {
+          "key": "cleanup5",
+          "feature": "01001000ZL0252",
+          "reason": "simplify symmetric difference 0.038849999999627016"
+        },
+        {
+          "key": "cleanup10",
+          "feature": "010010000A0098",
+          "reason": "simplify symmetric difference 0.27839999999930143"
+        },
+        {
+          "key": "cleanup11",
+          "feature": "010010000A0892",
+          "reason": "simplify symmetric difference 1.8030999999988415"
+        },
+        {
+          "key": "cleanup33",
+          "feature": "010010000A0732",
+          "reason": "simplify symmetric difference 34.226549999999406"
+        },
+        {
+          "key": "cleanup39",
+          "feature": "010010000A1047",
+          "reason": "simplify symmetric difference 0.05309999999994375"
+        },
+        {
+          "key": "cleanup45",
+          "feature": "010010000A0739",
+          "reason": "simplify symmetric difference 2.728599999996675"
+        },
+        {
+          "key": "cleanup50",
+          "feature": "010010000A0066",
+          "reason": "simplify symmetric difference 14.952299999994779"
+        },
+        {
+          "key": "cleanup57",
+          "feature": "01001000ZN0072",
+          "reason": "simplify symmetric difference 5.20715000000115"
+        },
+        {
+          "key": "cleanup66",
+          "feature": "010010000A0534",
+          "reason": "simplify symmetric difference 8.449799999999357"
+        },
+        {
+          "key": "cleanup88",
+          "feature": "bowtie",
+          "reason": "repair symmetric difference 200.0"
+        },
+        {
+          "key": "cleanup91",
+          "feature": "europe-177",
+          "reason": "simplify symmetric difference 0.4476500001281778"
+        }
+      ],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 88,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "chromium",
+      "version": "151.0.7922.34",
+      "engine": "wasm",
+      "mode": "worker",
+      "loadMs": 65.8,
+      "indexMs": 22.4,
+      "rssMiB": {
+        "before": 89.7,
+        "ready": 150.9,
+        "after": 286.8
+      },
+      "analyze": 49.6,
+      "cleanup": 49.4,
+      "edit": 6,
+      "maxGap": 5.7,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 59,
+            "gap": 5.7
+          },
+          {
+            "ms": 51.4,
+            "gap": 5.7
+          },
+          {
+            "ms": 54.2,
+            "gap": 5.7
+          },
+          {
+            "ms": 49.1,
+            "gap": 5.7
+          },
+          {
+            "ms": 48.5,
+            "gap": 5.7
+          },
+          {
+            "ms": 49.6,
+            "gap": 5.7
+          },
+          {
+            "ms": 48.3,
+            "gap": 5.7
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 51.6,
+            "gap": 5.7
+          },
+          {
+            "ms": 50.8,
+            "gap": 5.7
+          },
+          {
+            "ms": 49.4,
+            "gap": 5.7
+          },
+          {
+            "ms": 48.4,
+            "gap": 5.7
+          },
+          {
+            "ms": 48.9,
+            "gap": 5.7
+          },
+          {
+            "ms": 50.6,
+            "gap": 5.7
+          },
+          {
+            "ms": 48.8,
+            "gap": 5.7
+          }
+        ],
+        "edit": [
+          {
+            "ms": 7,
+            "gap": 5.7
+          },
+          {
+            "ms": 6.2,
+            "gap": 5.7
+          },
+          {
+            "ms": 6.1,
+            "gap": 5.7
+          },
+          {
+            "ms": 6,
+            "gap": 5.7
+          },
+          {
+            "ms": 5.5,
+            "gap": 5.5
+          },
+          {
+            "ms": 5.2,
+            "gap": 5.2
+          },
+          {
+            "ms": 5.3,
+            "gap": 5.3
+          }
+        ]
+      },
+      "failures": [],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 100,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "chromium",
+      "version": "151.0.7922.34",
+      "engine": "jsts",
+      "mode": "esbuild",
+      "loadMs": 7.2,
+      "indexMs": 7.4,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 80.3,
+      "cleanup": 119,
+      "edit": 6.6,
+      "maxGap": 119,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 80.3,
+            "gap": 80.3
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 119,
+            "gap": 119
+          }
+        ],
+        "edit": [
+          {
+            "ms": 6.6,
+            "gap": 6.6
+          }
+        ]
+      },
+      "failures": [
+        {
+          "key": "cleanup0",
+          "feature": "01001000ZH0213",
+          "reason": "simplify symmetric difference 0.7717500000005799"
+        },
+        {
+          "key": "cleanup5",
+          "feature": "01001000ZL0252",
+          "reason": "simplify symmetric difference 0.038849999999627016"
+        },
+        {
+          "key": "cleanup10",
+          "feature": "010010000A0098",
+          "reason": "simplify symmetric difference 0.27839999999930143"
+        },
+        {
+          "key": "cleanup11",
+          "feature": "010010000A0892",
+          "reason": "simplify symmetric difference 1.8030999999988415"
+        },
+        {
+          "key": "cleanup33",
+          "feature": "010010000A0732",
+          "reason": "simplify symmetric difference 34.226549999999406"
+        },
+        {
+          "key": "cleanup39",
+          "feature": "010010000A1047",
+          "reason": "simplify symmetric difference 0.05309999999994375"
+        },
+        {
+          "key": "cleanup45",
+          "feature": "010010000A0739",
+          "reason": "simplify symmetric difference 2.728599999996675"
+        },
+        {
+          "key": "cleanup50",
+          "feature": "010010000A0066",
+          "reason": "simplify symmetric difference 14.952299999994779"
+        },
+        {
+          "key": "cleanup57",
+          "feature": "01001000ZN0072",
+          "reason": "simplify symmetric difference 5.20715000000115"
+        },
+        {
+          "key": "cleanup66",
+          "feature": "010010000A0534",
+          "reason": "simplify symmetric difference 8.449799999999357"
+        },
+        {
+          "key": "cleanup88",
+          "feature": "bowtie",
+          "reason": "repair symmetric difference 200.0"
+        },
+        {
+          "key": "cleanup91",
+          "feature": "europe-177",
+          "reason": "simplify symmetric difference 0.4476500001281778"
+        }
+      ],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 88,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "chromium",
+      "version": "151.0.7922.34",
+      "engine": "wasm",
+      "mode": "esbuild",
+      "loadMs": 60.8,
+      "indexMs": 13.3,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 54.5,
+      "cleanup": 49,
+      "edit": 5.1,
+      "maxGap": 54.5,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 54.5,
+            "gap": 54.5
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 49,
+            "gap": 49
+          }
+        ],
+        "edit": [
+          {
+            "ms": 5.1,
+            "gap": 5.1
+          }
+        ]
+      },
+      "failures": [],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 100,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "firefox",
+      "version": "153.0",
+      "engine": "jsts",
+      "mode": "main",
+      "loadMs": 23.3,
+      "indexMs": 8.6,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 137.5,
+      "cleanup": 195.6,
+      "edit": 13.3,
+      "maxGap": 216.6,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 140.3,
+            "gap": 140.3
+          },
+          {
+            "ms": 137.5,
+            "gap": 137.5
+          },
+          {
+            "ms": 135.7,
+            "gap": 135.7
+          },
+          {
+            "ms": 139.7,
+            "gap": 139.7
+          },
+          {
+            "ms": 145.2,
+            "gap": 145.2
+          },
+          {
+            "ms": 133.8,
+            "gap": 133.8
+          },
+          {
+            "ms": 136.1,
+            "gap": 136.1
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 199.6,
+            "gap": 199.6
+          },
+          {
+            "ms": 195,
+            "gap": 195
+          },
+          {
+            "ms": 196.2,
+            "gap": 196.2
+          },
+          {
+            "ms": 193.7,
+            "gap": 193.7
+          },
+          {
+            "ms": 195.2,
+            "gap": 195.2
+          },
+          {
+            "ms": 195.6,
+            "gap": 195.6
+          },
+          {
+            "ms": 216.6,
+            "gap": 216.6
+          }
+        ],
+        "edit": [
+          {
+            "ms": 14.7,
+            "gap": 14.8
+          },
+          {
+            "ms": 13.3,
+            "gap": 13.3
+          },
+          {
+            "ms": 14,
+            "gap": 14
+          },
+          {
+            "ms": 11.9,
+            "gap": 11.9
+          },
+          {
+            "ms": 11.5,
+            "gap": 11.5
+          },
+          {
+            "ms": 11.6,
+            "gap": 11.6
+          },
+          {
+            "ms": 23.7,
+            "gap": 23.7
+          }
+        ]
+      },
+      "failures": [
+        {
+          "key": "cleanup0",
+          "feature": "01001000ZH0213",
+          "reason": "simplify symmetric difference 0.7717500000005799"
+        },
+        {
+          "key": "cleanup5",
+          "feature": "01001000ZL0252",
+          "reason": "simplify symmetric difference 0.038849999999627016"
+        },
+        {
+          "key": "cleanup10",
+          "feature": "010010000A0098",
+          "reason": "simplify symmetric difference 0.27839999999930143"
+        },
+        {
+          "key": "cleanup11",
+          "feature": "010010000A0892",
+          "reason": "simplify symmetric difference 1.8030999999988415"
+        },
+        {
+          "key": "cleanup33",
+          "feature": "010010000A0732",
+          "reason": "simplify symmetric difference 34.226549999999406"
+        },
+        {
+          "key": "cleanup39",
+          "feature": "010010000A1047",
+          "reason": "simplify symmetric difference 0.05309999999994375"
+        },
+        {
+          "key": "cleanup45",
+          "feature": "010010000A0739",
+          "reason": "simplify symmetric difference 2.728599999996675"
+        },
+        {
+          "key": "cleanup50",
+          "feature": "010010000A0066",
+          "reason": "simplify symmetric difference 14.952299999994779"
+        },
+        {
+          "key": "cleanup57",
+          "feature": "01001000ZN0072",
+          "reason": "simplify symmetric difference 5.20715000000115"
+        },
+        {
+          "key": "cleanup66",
+          "feature": "010010000A0534",
+          "reason": "simplify symmetric difference 8.449799999999357"
+        },
+        {
+          "key": "cleanup88",
+          "feature": "bowtie",
+          "reason": "repair symmetric difference 200.0"
+        },
+        {
+          "key": "cleanup91",
+          "feature": "europe-177",
+          "reason": "simplify symmetric difference 0.4476500001281778"
+        }
+      ],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 88,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "firefox",
+      "version": "153.0",
+      "engine": "wasm",
+      "mode": "main",
+      "loadMs": 478.6,
+      "indexMs": 16.3,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 284.1,
+      "cleanup": 293.3,
+      "edit": 21.1,
+      "maxGap": 298.6,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 286.2,
+            "gap": 286.2
+          },
+          {
+            "ms": 279.9,
+            "gap": 279.9
+          },
+          {
+            "ms": 280.1,
+            "gap": 280.1
+          },
+          {
+            "ms": 282.7,
+            "gap": 282.7
+          },
+          {
+            "ms": 285.4,
+            "gap": 285.4
+          },
+          {
+            "ms": 285.6,
+            "gap": 285.6
+          },
+          {
+            "ms": 284.1,
+            "gap": 284.1
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 298.6,
+            "gap": 298.6
+          },
+          {
+            "ms": 293.3,
+            "gap": 293.3
+          },
+          {
+            "ms": 294,
+            "gap": 294
+          },
+          {
+            "ms": 295,
+            "gap": 295
+          },
+          {
+            "ms": 288.2,
+            "gap": 288.2
+          },
+          {
+            "ms": 290.9,
+            "gap": 290.9
+          },
+          {
+            "ms": 292.6,
+            "gap": 292.6
+          }
+        ],
+        "edit": [
+          {
+            "ms": 21.4,
+            "gap": 21.4
+          },
+          {
+            "ms": 21.6,
+            "gap": 21.6
+          },
+          {
+            "ms": 21,
+            "gap": 21
+          },
+          {
+            "ms": 20.5,
+            "gap": 20.5
+          },
+          {
+            "ms": 21.1,
+            "gap": 21.1
+          },
+          {
+            "ms": 21.2,
+            "gap": 21.2
+          },
+          {
+            "ms": 20.9,
+            "gap": 20.9
+          }
+        ]
+      },
+      "failures": [],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 100,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "firefox",
+      "version": "153.0",
+      "engine": "jsts",
+      "mode": "worker",
+      "loadMs": 35.8,
+      "indexMs": 21.6,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 140.6,
+      "cleanup": 201.5,
+      "edit": 12.6,
+      "maxGap": 11.8,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 143.6,
+            "gap": 6.3
+          },
+          {
+            "ms": 140.4,
+            "gap": 6.3
+          },
+          {
+            "ms": 140.6,
+            "gap": 6.3
+          },
+          {
+            "ms": 140.5,
+            "gap": 6.3
+          },
+          {
+            "ms": 147.4,
+            "gap": 9.8
+          },
+          {
+            "ms": 157.6,
+            "gap": 7.5
+          },
+          {
+            "ms": 138.8,
+            "gap": 6.3
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 213.5,
+            "gap": 6.3
+          },
+          {
+            "ms": 201.5,
+            "gap": 9.9
+          },
+          {
+            "ms": 197.5,
+            "gap": 6.3
+          },
+          {
+            "ms": 203.7,
+            "gap": 6.3
+          },
+          {
+            "ms": 196.5,
+            "gap": 6.3
+          },
+          {
+            "ms": 194.9,
+            "gap": 8
+          },
+          {
+            "ms": 205.7,
+            "gap": 11.8
+          }
+        ],
+        "edit": [
+          {
+            "ms": 14.8,
+            "gap": 6.3
+          },
+          {
+            "ms": 14.3,
+            "gap": 6.3
+          },
+          {
+            "ms": 12.6,
+            "gap": 6.3
+          },
+          {
+            "ms": 13.8,
+            "gap": 6.3
+          },
+          {
+            "ms": 12.2,
+            "gap": 6.3
+          },
+          {
+            "ms": 12,
+            "gap": 6.3
+          },
+          {
+            "ms": 11.4,
+            "gap": 5.7
+          }
+        ]
+      },
+      "failures": [
+        {
+          "key": "cleanup0",
+          "feature": "01001000ZH0213",
+          "reason": "simplify symmetric difference 0.7717500000005799"
+        },
+        {
+          "key": "cleanup5",
+          "feature": "01001000ZL0252",
+          "reason": "simplify symmetric difference 0.038849999999627016"
+        },
+        {
+          "key": "cleanup10",
+          "feature": "010010000A0098",
+          "reason": "simplify symmetric difference 0.27839999999930143"
+        },
+        {
+          "key": "cleanup11",
+          "feature": "010010000A0892",
+          "reason": "simplify symmetric difference 1.8030999999988415"
+        },
+        {
+          "key": "cleanup33",
+          "feature": "010010000A0732",
+          "reason": "simplify symmetric difference 34.226549999999406"
+        },
+        {
+          "key": "cleanup39",
+          "feature": "010010000A1047",
+          "reason": "simplify symmetric difference 0.05309999999994375"
+        },
+        {
+          "key": "cleanup45",
+          "feature": "010010000A0739",
+          "reason": "simplify symmetric difference 2.728599999996675"
+        },
+        {
+          "key": "cleanup50",
+          "feature": "010010000A0066",
+          "reason": "simplify symmetric difference 14.952299999994779"
+        },
+        {
+          "key": "cleanup57",
+          "feature": "01001000ZN0072",
+          "reason": "simplify symmetric difference 5.20715000000115"
+        },
+        {
+          "key": "cleanup66",
+          "feature": "010010000A0534",
+          "reason": "simplify symmetric difference 8.449799999999357"
+        },
+        {
+          "key": "cleanup88",
+          "feature": "bowtie",
+          "reason": "repair symmetric difference 200.0"
+        },
+        {
+          "key": "cleanup91",
+          "feature": "europe-177",
+          "reason": "simplify symmetric difference 0.4476500001281778"
+        }
+      ],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 88,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "firefox",
+      "version": "153.0",
+      "engine": "wasm",
+      "mode": "worker",
+      "loadMs": 501.1,
+      "indexMs": 29.2,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 310.5,
+      "cleanup": 297.8,
+      "edit": 22.5,
+      "maxGap": 10.2,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 310.5,
+            "gap": 6.3
+          },
+          {
+            "ms": 316.7,
+            "gap": 7.3
+          },
+          {
+            "ms": 314.8,
+            "gap": 6.3
+          },
+          {
+            "ms": 311.4,
+            "gap": 6.3
+          },
+          {
+            "ms": 295.3,
+            "gap": 9.7
+          },
+          {
+            "ms": 291.7,
+            "gap": 6.3
+          },
+          {
+            "ms": 307.4,
+            "gap": 6.9
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 296.8,
+            "gap": 6.3
+          },
+          {
+            "ms": 297.8,
+            "gap": 6.3
+          },
+          {
+            "ms": 295.7,
+            "gap": 6.3
+          },
+          {
+            "ms": 297.2,
+            "gap": 6.4
+          },
+          {
+            "ms": 313.1,
+            "gap": 6.3
+          },
+          {
+            "ms": 330.2,
+            "gap": 6.3
+          },
+          {
+            "ms": 316.3,
+            "gap": 10.2
+          }
+        ],
+        "edit": [
+          {
+            "ms": 23,
+            "gap": 7.2
+          },
+          {
+            "ms": 22.5,
+            "gap": 6.3
+          },
+          {
+            "ms": 21.9,
+            "gap": 6.3
+          },
+          {
+            "ms": 40.2,
+            "gap": 6.3
+          },
+          {
+            "ms": 21.9,
+            "gap": 6.3
+          },
+          {
+            "ms": 22.6,
+            "gap": 6.3
+          },
+          {
+            "ms": 22.4,
+            "gap": 6.3
+          }
+        ]
+      },
+      "failures": [],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 100,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "webkit",
+      "version": "26.5",
+      "engine": "jsts",
+      "mode": "main",
+      "loadMs": 10.5,
+      "indexMs": 8.2,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 73.1,
+      "cleanup": 121.5,
+      "edit": 6.8,
+      "maxGap": 126.7,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 83,
+            "gap": 83
+          },
+          {
+            "ms": 75.5,
+            "gap": 75.5
+          },
+          {
+            "ms": 76.4,
+            "gap": 76.4
+          },
+          {
+            "ms": 73.1,
+            "gap": 73.1
+          },
+          {
+            "ms": 70.5,
+            "gap": 70.5
+          },
+          {
+            "ms": 67.5,
+            "gap": 67.5
+          },
+          {
+            "ms": 67.6,
+            "gap": 67.6
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 126.7,
+            "gap": 126.7
+          },
+          {
+            "ms": 121.8,
+            "gap": 121.8
+          },
+          {
+            "ms": 121.5,
+            "gap": 121.5
+          },
+          {
+            "ms": 119.5,
+            "gap": 119.5
+          },
+          {
+            "ms": 125.5,
+            "gap": 125.5
+          },
+          {
+            "ms": 119.6,
+            "gap": 119.6
+          },
+          {
+            "ms": 121.4,
+            "gap": 121.4
+          }
+        ],
+        "edit": [
+          {
+            "ms": 9,
+            "gap": 9
+          },
+          {
+            "ms": 7.5,
+            "gap": 7.5
+          },
+          {
+            "ms": 7,
+            "gap": 7
+          },
+          {
+            "ms": 6.8,
+            "gap": 6.8
+          },
+          {
+            "ms": 6.5,
+            "gap": 6.5
+          },
+          {
+            "ms": 6.5,
+            "gap": 6.5
+          },
+          {
+            "ms": 5.9,
+            "gap": 5.9
+          }
+        ]
+      },
+      "failures": [
+        {
+          "key": "cleanup0",
+          "feature": "01001000ZH0213",
+          "reason": "simplify symmetric difference 0.7717500000005799"
+        },
+        {
+          "key": "cleanup5",
+          "feature": "01001000ZL0252",
+          "reason": "simplify symmetric difference 0.038849999999627016"
+        },
+        {
+          "key": "cleanup10",
+          "feature": "010010000A0098",
+          "reason": "simplify symmetric difference 0.27839999999930143"
+        },
+        {
+          "key": "cleanup11",
+          "feature": "010010000A0892",
+          "reason": "simplify symmetric difference 1.8030999999988415"
+        },
+        {
+          "key": "cleanup33",
+          "feature": "010010000A0732",
+          "reason": "simplify symmetric difference 34.226549999999406"
+        },
+        {
+          "key": "cleanup39",
+          "feature": "010010000A1047",
+          "reason": "simplify symmetric difference 0.05309999999994375"
+        },
+        {
+          "key": "cleanup45",
+          "feature": "010010000A0739",
+          "reason": "simplify symmetric difference 2.728599999996675"
+        },
+        {
+          "key": "cleanup50",
+          "feature": "010010000A0066",
+          "reason": "simplify symmetric difference 14.952299999994779"
+        },
+        {
+          "key": "cleanup57",
+          "feature": "01001000ZN0072",
+          "reason": "simplify symmetric difference 5.20715000000115"
+        },
+        {
+          "key": "cleanup66",
+          "feature": "010010000A0534",
+          "reason": "simplify symmetric difference 8.449799999999357"
+        },
+        {
+          "key": "cleanup88",
+          "feature": "bowtie",
+          "reason": "repair symmetric difference 200.0"
+        },
+        {
+          "key": "cleanup91",
+          "feature": "europe-177",
+          "reason": "simplify symmetric difference 0.4476500001281778"
+        }
+      ],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 88,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "webkit",
+      "version": "26.5",
+      "engine": "wasm",
+      "mode": "main",
+      "loadMs": 63.3,
+      "indexMs": 13.1,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 49.1,
+      "cleanup": 47.3,
+      "edit": 5.5,
+      "maxGap": 57.3,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 57.3,
+            "gap": 57.3
+          },
+          {
+            "ms": 50.7,
+            "gap": 50.7
+          },
+          {
+            "ms": 49.3,
+            "gap": 49.3
+          },
+          {
+            "ms": 49,
+            "gap": 49
+          },
+          {
+            "ms": 49.1,
+            "gap": 49.1
+          },
+          {
+            "ms": 47.6,
+            "gap": 47.6
+          },
+          {
+            "ms": 47.9,
+            "gap": 47.9
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 50.8,
+            "gap": 50.8
+          },
+          {
+            "ms": 48.4,
+            "gap": 48.4
+          },
+          {
+            "ms": 47.3,
+            "gap": 47.3
+          },
+          {
+            "ms": 47.1,
+            "gap": 47.1
+          },
+          {
+            "ms": 47.2,
+            "gap": 47.2
+          },
+          {
+            "ms": 46.2,
+            "gap": 46.2
+          },
+          {
+            "ms": 47.3,
+            "gap": 47.3
+          }
+        ],
+        "edit": [
+          {
+            "ms": 6,
+            "gap": 6
+          },
+          {
+            "ms": 5.9,
+            "gap": 5.9
+          },
+          {
+            "ms": 5.5,
+            "gap": 5.5
+          },
+          {
+            "ms": 5.1,
+            "gap": 5.1
+          },
+          {
+            "ms": 4.9,
+            "gap": 4.9
+          },
+          {
+            "ms": 5.6,
+            "gap": 5.6
+          },
+          {
+            "ms": 5.3,
+            "gap": 5.3
+          }
+        ]
+      },
+      "failures": [],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 100,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "webkit",
+      "version": "26.5",
+      "engine": "jsts",
+      "mode": "worker",
+      "loadMs": 14.8,
+      "indexMs": 23.2,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 83.1,
+      "cleanup": 135.8,
+      "edit": 8.1,
+      "maxGap": 9.6,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 101.7,
+            "gap": 8.3
+          },
+          {
+            "ms": 86.5,
+            "gap": 8.4
+          },
+          {
+            "ms": 85.4,
+            "gap": 9.6
+          },
+          {
+            "ms": 81.2,
+            "gap": 8.6
+          },
+          {
+            "ms": 83.1,
+            "gap": 8.4
+          },
+          {
+            "ms": 79,
+            "gap": 8.9
+          },
+          {
+            "ms": 77.9,
+            "gap": 8.9
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 146.1,
+            "gap": 8.4
+          },
+          {
+            "ms": 138.2,
+            "gap": 9
+          },
+          {
+            "ms": 136.1,
+            "gap": 8.7
+          },
+          {
+            "ms": 135.8,
+            "gap": 8.9
+          },
+          {
+            "ms": 128.9,
+            "gap": 8.5
+          },
+          {
+            "ms": 133.4,
+            "gap": 8.9
+          },
+          {
+            "ms": 135.4,
+            "gap": 9
+          }
+        ],
+        "edit": [
+          {
+            "ms": 9.1,
+            "gap": 5.7
+          },
+          {
+            "ms": 8.9,
+            "gap": 5.7
+          },
+          {
+            "ms": 8.6,
+            "gap": 5.7
+          },
+          {
+            "ms": 8.1,
+            "gap": 5.7
+          },
+          {
+            "ms": 7.2,
+            "gap": 5.7
+          },
+          {
+            "ms": 7.5,
+            "gap": 5.1
+          },
+          {
+            "ms": 7.4,
+            "gap": 5.7
+          }
+        ]
+      },
+      "failures": [
+        {
+          "key": "cleanup0",
+          "feature": "01001000ZH0213",
+          "reason": "simplify symmetric difference 0.7717500000005799"
+        },
+        {
+          "key": "cleanup5",
+          "feature": "01001000ZL0252",
+          "reason": "simplify symmetric difference 0.038849999999627016"
+        },
+        {
+          "key": "cleanup10",
+          "feature": "010010000A0098",
+          "reason": "simplify symmetric difference 0.27839999999930143"
+        },
+        {
+          "key": "cleanup11",
+          "feature": "010010000A0892",
+          "reason": "simplify symmetric difference 1.8030999999988415"
+        },
+        {
+          "key": "cleanup33",
+          "feature": "010010000A0732",
+          "reason": "simplify symmetric difference 34.226549999999406"
+        },
+        {
+          "key": "cleanup39",
+          "feature": "010010000A1047",
+          "reason": "simplify symmetric difference 0.05309999999994375"
+        },
+        {
+          "key": "cleanup45",
+          "feature": "010010000A0739",
+          "reason": "simplify symmetric difference 2.728599999996675"
+        },
+        {
+          "key": "cleanup50",
+          "feature": "010010000A0066",
+          "reason": "simplify symmetric difference 14.952299999994779"
+        },
+        {
+          "key": "cleanup57",
+          "feature": "01001000ZN0072",
+          "reason": "simplify symmetric difference 5.20715000000115"
+        },
+        {
+          "key": "cleanup66",
+          "feature": "010010000A0534",
+          "reason": "simplify symmetric difference 8.449799999999357"
+        },
+        {
+          "key": "cleanup88",
+          "feature": "bowtie",
+          "reason": "repair symmetric difference 200.0"
+        },
+        {
+          "key": "cleanup91",
+          "feature": "europe-177",
+          "reason": "simplify symmetric difference 0.4476500001281778"
+        }
+      ],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 88,
+        "edit": 60
+      }
+    },
+    {
+      "browser": "webkit",
+      "version": "26.5",
+      "engine": "wasm",
+      "mode": "worker",
+      "loadMs": 72.5,
+      "indexMs": 25.7,
+      "rssMiB": {
+        "before": null,
+        "ready": null,
+        "after": null
+      },
+      "analyze": 58.8,
+      "cleanup": 57.6,
+      "edit": 6.2,
+      "maxGap": 9.9,
+      "samples": {
+        "analyze": [
+          {
+            "ms": 65.2,
+            "gap": 8.4
+          },
+          {
+            "ms": 60.6,
+            "gap": 8.4
+          },
+          {
+            "ms": 58.7,
+            "gap": 8.4
+          },
+          {
+            "ms": 58.8,
+            "gap": 8.1
+          },
+          {
+            "ms": 58.8,
+            "gap": 8.9
+          },
+          {
+            "ms": 56.6,
+            "gap": 8.3
+          },
+          {
+            "ms": 56.5,
+            "gap": 9
+          }
+        ],
+        "cleanup": [
+          {
+            "ms": 60.6,
+            "gap": 8.2
+          },
+          {
+            "ms": 57.7,
+            "gap": 8.2
+          },
+          {
+            "ms": 57.6,
+            "gap": 9.2
+          },
+          {
+            "ms": 56.9,
+            "gap": 9.9
+          },
+          {
+            "ms": 58.6,
+            "gap": 9.7
+          },
+          {
+            "ms": 54.4,
+            "gap": 8.8
+          },
+          {
+            "ms": 54.4,
+            "gap": 9.5
+          }
+        ],
+        "edit": [
+          {
+            "ms": 7.8,
+            "gap": 5.1
+          },
+          {
+            "ms": 6.2,
+            "gap": 5.3
+          },
+          {
+            "ms": 6.8,
+            "gap": 5.2
+          },
+          {
+            "ms": 6,
+            "gap": 5.6
+          },
+          {
+            "ms": 5.8,
+            "gap": 5.7
+          },
+          {
+            "ms": 5.8,
+            "gap": 5.6
+          },
+          {
+            "ms": 6.3,
+            "gap": 5.3
+          }
+        ]
+      },
+      "failures": [],
+      "passed": {
+        "analyze": 40,
+        "cleanup": 100,
+        "edit": 60
+      }
+    }
+  ],
+  "maps": [
+    {
+      "engine": "wasm",
+      "summary": {
+        "analyze": "18 shapes · 68,219 m²",
+        "recenter": "19 shapes · 68,010 m²",
+        "cleanup": "1 shape · 2,833 m²",
+        "edit": "2 shapes · 1,334 m²",
+        "draw": "2 shapes · 1,334 m²",
+        "merge": "1 shape · 1,334 m²"
+      }
+    },
+    {
+      "engine": "jsts",
+      "summary": {
+        "analyze": "18 shapes · 68,219 m²",
+        "recenter": "19 shapes · 68,010 m²",
+        "cleanup": "1 shape · 2,833 m²",
+        "edit": "2 shapes · 1,334 m²",
+        "draw": "2 shapes · 1,334 m²",
+        "merge": "1 shape · 1,334 m²"
+      }
+    }
+  ],
+  "audit": {
+    "modules": {
+      "total": 409,
+      "pathMatches": 363,
+      "unmatched": [
+        "dissolve.DissolveEdgeGraph",
+        "dissolve.DissolveHalfEdge",
+        "geom.prep.AbstractPreparedPolygonContains",
+        "geom.prep.BasicPreparedGeometry",
+        "geom.prep.PreparedLineStringIntersects",
+        "geom.prep.PreparedPolygonContains",
+        "geom.prep.PreparedPolygonContainsProperly",
+        "geom.prep.PreparedPolygonCovers",
+        "geom.prep.PreparedPolygonIntersects",
+        "geom.prep.PreparedPolygonPredicate",
+        "geomgraph.Position",
+        "geomgraph.Quadrant",
+        "index.strtree.BoundablePair",
+        "io.GeoJSONParser",
+        "io.GeoJSONReader",
+        "io.GeoJSONWriter",
+        "io.OL3Parser",
+        "io.WKTParser",
+        "linearref.ExtractLineByLocation",
+        "linearref.LengthIndexOfPoint",
+        "linearref.LocationIndexOfLine",
+        "linearref.LocationIndexOfPoint",
+        "noding.snapround.SimpleSnapRounder",
+        "operation.buffer.BufferBuilder",
+        "operation.buffer.BufferSubgraph",
+        "operation.buffer.OffsetCurveSetBuilder",
+        "operation.buffer.OffsetSegmentGenerator",
+        "operation.buffer.OffsetSegmentString",
+        "operation.buffer.RightmostEdgeFinder",
+        "operation.buffer.SubgraphDepthLocater",
+        "operation.polygonize.EdgeRing",
+        "operation.polygonize.PolygonizeDirectedEdge",
+        "operation.polygonize.PolygonizeEdge",
+        "operation.polygonize.PolygonizeGraph",
+        "operation.union.InputExtracter",
+        "operation.union.UnionOp",
+        "operation.valid.ConnectedInteriorTester",
+        "operation.valid.ConsistentAreaTester",
+        "operation.valid.IndexedNestedRingTester",
+        "simplify.DouglasPeuckerLineSimplifier",
+        "simplify.LineSegmentIndex",
+        "simplify.TaggedLineSegment",
+        "simplify.TaggedLineString",
+        "simplify.TaggedLinesSimplifier",
+        "simplify.VWLineSimplifier",
+        "util.TestBuilderProxy"
+      ]
+    },
+    "geometryPatches": {
+      "total": 27,
+      "unmatched": [
+        "createPointFromInternalCoord"
+      ]
+    },
+    "imports": [
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 1,
+        "specifier": "jsts/org/locationtech/jts/monkey.js",
+        "target": null,
+        "action": "remove prototype patch, use generated methods"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 2,
+        "specifier": "jsts/org/locationtech/jts/io/GeoJSONReader.js",
+        "target": null,
+        "action": "GeometryFactory.fromGeoJSON"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 3,
+        "specifier": "jsts/org/locationtech/jts/io/GeoJSONWriter.js",
+        "target": null,
+        "action": "geometry.toGeoJSON"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 4,
+        "specifier": "jsts/org/locationtech/jts/index/strtree/STRtree.js",
+        "target": "engine.jts.index.strtree.STRtree",
+        "action": "engine.createSTRtree for geometry arrays and integer IDs"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 5,
+        "specifier": "jsts/org/locationtech/jts/operation/overlay/snap/GeometrySnapper.js",
+        "target": "engine.jts.operation.overlay.snap.GeometrySnapper",
+        "action": "engine.jts.operation.overlay.snap.GeometrySnapper"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 6,
+        "specifier": "jsts/org/locationtech/jts/operation/polygonize/Polygonizer.js",
+        "target": "engine.jts.operation.polygonize.Polygonizer",
+        "action": "engine.jts.operation.polygonize.Polygonizer"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 7,
+        "specifier": "jsts/org/locationtech/jts/simplify/TopologyPreservingSimplifier.js",
+        "target": "engine.jts.simplify.TopologyPreservingSimplifier",
+        "action": "engine.jts.simplify.TopologyPreservingSimplifier"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 8,
+        "specifier": "jsts/org/locationtech/jts/precision/GeometryPrecisionReducer.js",
+        "target": "engine.jts.precision.GeometryPrecisionReducer",
+        "action": "engine.jts.precision.GeometryPrecisionReducer"
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 9,
+        "specifier": "jsts/org/locationtech/jts/geom/PrecisionModel.js",
+        "target": "engine.jts.geom.PrecisionModel",
+        "action": "engine.jts.geom.PrecisionModel"
+      }
+    ],
+    "possibleGeometryCalls": [
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 20,
+        "name": "getEnvelopeInternal",
+        "arity": 0,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/jsts.js",
+        "line": 21,
+        "name": "getEnvelopeInternal",
+        "arity": 0,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 15,
+        "name": "buffer",
+        "arity": 2,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 18,
+        "name": "intersection",
+        "arity": 1,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 19,
+        "name": "getArea",
+        "arity": 0,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 22,
+        "name": "touches",
+        "arity": 1,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 23,
+        "name": "getLength",
+        "arity": 0,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 23,
+        "name": "intersection",
+        "arity": 1,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 31,
+        "name": "isValid",
+        "arity": 0,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 32,
+        "name": "buffer",
+        "arity": 1,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 42,
+        "name": "union",
+        "arity": 1,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 42,
+        "name": "getBoundary",
+        "arity": 0,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 43,
+        "name": "covers",
+        "arity": 1,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 43,
+        "name": "getInteriorPoint",
+        "arity": 0,
+        "geometryNameMatch": true
+      },
+      {
+        "file": "examples/migration/workloads.js",
+        "line": 45,
+        "name": "union",
+        "arity": 1,
+        "geometryNameMatch": true
+      }
+    ]
+  },
+  "turf": {
+    "buffer": "7.5.1",
+    "jsts": "2.7.2",
+    "sizes": {
+      "stock": 67146,
+      "replacement": 889175
+    },
+    "counts": [
+      [
+        129,
+        119
+      ],
+      [
+        129,
+        118
+      ]
+    ],
+    "rows": [
+      {
+        "name": "stock",
+        "loadMs": 10.289999961853027,
+        "samples": [
+          26.389999866485596,
+          22.71500015258789,
+          21.820000171661377,
+          20.855000019073486,
+          20.43499994277954,
+          23.65999984741211,
+          21.695000171661377
+        ],
+        "inputs": 129,
+        "jvmDifferences": [
+          "010010000A0842 5 m symmetric difference 4.002432529718936",
+          "010010000A0032 5 m symmetric difference 0.013943856540073796",
+          "010010000A0035 5 m symmetric difference 0.0035427218578321165",
+          "010010000A0025 5 m symmetric difference 0.003548655547564117",
+          "010010000A0078 5 m symmetric difference 0.18272434687262043",
+          "010010000A0085 5 m symmetric difference 0.005835618265618787",
+          "010010000A0095 5 m symmetric difference 0.007051357860473638",
+          "010010000A0043 5 m symmetric difference 0.009433613643384391",
+          "010010000A0010 5 m symmetric difference 0.048779982518540654",
+          "010010000A0907 5 m symmetric difference 0.0514522325816813",
+          "010010000A0179 5 m symmetric difference 1.019627657589149",
+          "010010000A0112 5 m symmetric difference 0.6512461986527209",
+          "010010000A0903 5 m symmetric difference 8.082205527146918E-5",
+          "010010000A0987 5 m symmetric difference 0.05219886197233672",
+          "010010000A0944 5 m symmetric difference 0.3081510755746365",
+          "010010000A1033 5 m symmetric difference 8.174788415615808E-5",
+          "010010000A1034 5 m symmetric difference 0.06227337751750683",
+          "010010000A0931 5 m symmetric difference 0.16636369957417432",
+          "010010000A0952 5 m symmetric difference 2.700988525304246E-5",
+          "010010000A0965 5 m symmetric difference 0.10484432211297154",
+          "010010000A1082 5 m symmetric difference 0.012318060117161272",
+          "010010000A1009 5 m symmetric difference 0.07425609916520703",
+          "010010000A0594 5 m symmetric difference 0.008520188969105991",
+          "010010000A0614 5 m symmetric difference 0.07282949528589455",
+          "010010000A0783 5 m symmetric difference 0.07999176798946463",
+          "010010000B0269 5 m symmetric difference 2.045553611547548",
+          "01001000ZA0079 5 m symmetric difference 2.539248125981164E-4",
+          "01001000ZA0024 5 m symmetric difference 0.22773232697039056",
+          "01001000ZA0083 5 m symmetric difference 0.005696029452903251",
+          "01001000ZA0092 5 m symmetric difference 0.1278517484441001",
+          "01001000ZA0001 5 m symmetric difference 0.10576023069695133",
+          "01001000ZB0018 5 m symmetric difference 1.2831431168371281",
+          "01001000ZB0016 5 m symmetric difference 0.002093182429884294",
+          "01001000ZB0075 5 m symmetric difference 0.07581623254622999",
+          "01001000ZC0085 5 m symmetric difference 0.3345239581776548",
+          "01001000ZC0057 5 m symmetric difference 1.0854131721542926",
+          "01001000ZC0040 5 m symmetric difference 0.007073839705606836",
+          "01001000ZC0070 5 m symmetric difference 0.2781362136040036",
+          "01001000ZD0054 5 m symmetric difference 0.48372541429409427",
+          "01001000ZD0094 5 m symmetric difference 0.005904743496976242",
+          "01001000ZD0055 5 m symmetric difference 0.12702446304136983",
+          "01001000ZD0085 5 m symmetric difference 0.21801922777745983",
+          "01001000ZE0054 5 m symmetric difference 0.09524071726414882",
+          "01001000ZE0053 5 m symmetric difference 7.80352654566191E-5",
+          "01001000ZE0045 5 m symmetric difference 0.001639497147435263",
+          "01001000ZE0018 5 m symmetric difference 0.10513648989540413",
+          "01001000ZE0115 5 m symmetric difference 0.07051650046913559",
+          "01001000ZE0075 5 m symmetric difference 0.0284126844490971",
+          "01001000ZE0139 5 m symmetric difference 0.015178511358412663",
+          "01001000ZE0070 5 m symmetric difference 0.017242620439387124",
+          "01001000ZE0088 5 m symmetric difference 0.7108652910988724",
+          "01001000ZH0004 5 m symmetric difference 0.005239937203545264",
+          "01001000ZH0010 5 m symmetric difference 0.10343477943224075",
+          "01001000ZH0190 5 m symmetric difference 0.006611156936726616",
+          "01001000ZH0110 5 m symmetric difference 0.005162766386366676",
+          "01001000ZH0216 5 m symmetric difference 0.5040503376883251",
+          "01001000ZH0072 5 m symmetric difference 1.6885203712416197E-5",
+          "01001000ZH0068 5 m symmetric difference 0.05088978200190905",
+          "01001000ZH0205 5 m symmetric difference 9.443716314308688E-6",
+          "01001000ZH0213 5 m symmetric difference 1.2786531144412512",
+          "01001000ZH0118 5 m symmetric difference 0.852454122696586",
+          "01001000ZI0073 5 m symmetric difference 1.2749788789164334",
+          "01001000ZI0004 5 m symmetric difference 0.649053381493568",
+          "01001000ZI0074 5 m symmetric difference 0.6354259678253359",
+          "01001000ZI0079 5 m symmetric difference 0.13240385312588027",
+          "01001000ZI0018 5 m symmetric difference 0.16020787724653948",
+          "01001000ZK0010 5 m symmetric difference 1.540064414719076",
+          "01001000ZK0002 5 m symmetric difference 1.9194793948663682",
+          "01001000ZK0080 5 m symmetric difference 0.13594448280242447",
+          "01001000ZK0044 5 m symmetric difference 0.1987623682311723",
+          "01001000ZK0019 5 m symmetric difference 0.47471472482653293",
+          "01001000ZL0112 5 m symmetric difference 0.6979430002811116",
+          "01001000ZL0212 5 m symmetric difference 0.3756976690411443",
+          "01001000ZL0079 5 m symmetric difference 0.4464422185377771",
+          "01001000ZL0033 5 m symmetric difference 0.0430649929654574",
+          "01001000ZL0014 5 m symmetric difference 0.28951335428963726",
+          "01001000ZL0252 5 m symmetric difference 0.5045421749813782",
+          "01001000ZL0075 5 m symmetric difference 1.479549292228633",
+          "01001000ZL0096 5 m symmetric difference 0.34829826228754235",
+          "01001000ZL0234 5 m symmetric difference 0.11830936339791985",
+          "01001000ZL0099 5 m symmetric difference 0.6682937550993372",
+          "01001000ZL0225 5 m symmetric difference 0.40280005685707104",
+          "01001000ZM0091 5 m symmetric difference 0.04778606958641207",
+          "01001000ZM0033 5 m symmetric difference 1.4211424055807111",
+          "01001000ZM0012 5 m symmetric difference 0.009212372169462801",
+          "01001000ZM0027 5 m symmetric difference 0.19554047400723282",
+          "01001000ZM0020 5 m symmetric difference 0.001768702245983536",
+          "01001000ZM0123 5 m symmetric difference 3.9780466508432255E-5",
+          "01001000ZN0093 5 m symmetric difference 3.43447174004006",
+          "01001000ZN0023 5 m symmetric difference 0.13474640007390404",
+          "01001000ZN0011 5 m symmetric difference 0.08769362044912231",
+          "01001000ZN0015 5 m symmetric difference 0.13073629730450256",
+          "01001000ZN0030 5 m symmetric difference 0.03176727681697975",
+          "line 5 m symmetric difference 0.00843054078883032",
+          "010010000A0842 -2 m symmetric difference 0.32169592800365976",
+          "010010000A0032 -2 m symmetric difference 0.010087439873225228",
+          "010010000A0035 -2 m symmetric difference 0.00435274854448478",
+          "010010000A0078 -2 m symmetric difference 0.11184762904102509",
+          "010010000A0095 -2 m symmetric difference 0.0032975552925255114",
+          "010010000A0043 -2 m symmetric difference 0.006141248971880842",
+          "010010000A0010 -2 m symmetric difference 0.02619441932739356",
+          "010010000A0907 -2 m symmetric difference 0.00656779974303405",
+          "010010000A0179 -2 m symmetric difference 0.001050714237928796",
+          "010010000A0112 -2 m symmetric difference 0.007527873411473485",
+          "010010000A0903 -2 m symmetric difference 0.3762838776996773",
+          "010010000A0987 -2 m symmetric difference 0.15187412004307974",
+          "010010000A0944 -2 m symmetric difference 4.157809478004261E-6",
+          "010010000A1033 -2 m symmetric difference 0.11176716315235424",
+          "010010000A1034 -2 m symmetric difference 0.03518621488037531",
+          "010010000A0931 -2 m symmetric difference 0.2585827712149032",
+          "010010000A0952 -2 m symmetric difference 0.15143999490269663",
+          "010010000A0965 -2 m symmetric difference 0.119935888088692",
+          "010010000A1009 -2 m symmetric difference 0.06240901533682064",
+          "010010000A0802 -2 m symmetric difference 0.12598930924339102",
+          "010010000A0594 -2 m symmetric difference 2.0835552421508488E-4",
+          "010010000A0601 -2 m symmetric difference 0.004265807160732174",
+          "010010000A0614 -2 m symmetric difference 0.037743593804272765",
+          "010010000A0783 -2 m symmetric difference 0.034552822855995965",
+          "010010000B0269 -2 m symmetric difference 0.04780838136493873",
+          "01001000ZA0079 -2 m symmetric difference 0.39265660450897316",
+          "01001000ZA0092 -2 m symmetric difference 0.026495689600670898",
+          "01001000ZA0001 -2 m symmetric difference 1.8883196636001022E-5",
+          "01001000ZB0016 -2 m symmetric difference 0.6746420896055284",
+          "01001000ZB0075 -2 m symmetric difference 0.11313224013302897",
+          "01001000ZC0085 -2 m symmetric difference 0.28304263787764034",
+          "01001000ZC0057 -2 m symmetric difference 0.412822168594441",
+          "01001000ZC0040 -2 m symmetric difference 0.016304508101131366",
+          "01001000ZC0070 -2 m symmetric difference 0.01077949036814374",
+          "01001000ZD0054 -2 m symmetric difference 0.24292013846676175",
+          "01001000ZD0085 -2 m symmetric difference 0.029881992225646067",
+          "01001000ZE0053 -2 m symmetric difference 0.3041755130025099",
+          "01001000ZE0045 -2 m symmetric difference 0.21295254233224037",
+          "01001000ZE0018 -2 m symmetric difference 0.018375741169728583",
+          "01001000ZE0115 -2 m symmetric difference 0.20601744611860276",
+          "01001000ZE0075 -2 m symmetric difference 0.06327867487909211",
+          "01001000ZE0139 -2 m symmetric difference 0.0035362443809713595",
+          "01001000ZE0070 -2 m symmetric difference 9.216474577423694E-4",
+          "01001000ZE0088 -2 m symmetric difference 8.843168488104885E-4",
+          "01001000ZH0004 -2 m symmetric difference 0.8824347514429245",
+          "01001000ZH0010 -2 m symmetric difference 0.11011282719511749",
+          "01001000ZH0190 -2 m symmetric difference 0.008599812984485311",
+          "01001000ZH0216 -2 m symmetric difference 0.35961867523161334",
+          "01001000ZH0158 -2 m symmetric difference 2.4008683430096212E-4",
+          "01001000ZH0072 -2 m symmetric difference 0.11180886471894698",
+          "01001000ZH0068 -2 m symmetric difference 1.2645771425512375E-5",
+          "01001000ZH0205 -2 m symmetric difference 0.03149088643763482",
+          "01001000ZH0213 -2 m symmetric difference 1.137490396608133",
+          "01001000ZH0118 -2 m symmetric difference 0.2103827017274817",
+          "01001000ZI0073 -2 m symmetric difference 0.8362695876659374",
+          "01001000ZI0004 -2 m symmetric difference 0.1882509264195768",
+          "01001000ZI0074 -2 m symmetric difference 0.06186074401333021",
+          "01001000ZI0079 -2 m symmetric difference 0.0021160458683235385",
+          "01001000ZI0018 -2 m symmetric difference 0.0878538422983462",
+          "01001000ZK0010 -2 m symmetric difference 0.03251582714166731",
+          "01001000ZK0002 -2 m symmetric difference 1.2654546148632944",
+          "01001000ZK0080 -2 m symmetric difference 0.30779602502858316",
+          "01001000ZK0044 -2 m symmetric difference 0.0033263645781527696",
+          "01001000ZK0019 -2 m symmetric difference 0.09245376271209232",
+          "01001000ZK0053 -2 m symmetric difference 0.002989101837729477",
+          "01001000ZL0112 -2 m symmetric difference 0.6854331372994412",
+          "01001000ZL0212 -2 m symmetric difference 0.051728238987168565",
+          "01001000ZL0087 -2 m symmetric difference 6.09190312226976E-4",
+          "01001000ZL0079 -2 m symmetric difference 0.2764354030631953",
+          "01001000ZL0014 -2 m symmetric difference 6.066637656492876E-4",
+          "01001000ZL0252 -2 m symmetric difference 0.4532987421100328",
+          "01001000ZL0075 -2 m symmetric difference 2.238075015359442E-5",
+          "01001000ZL0096 -2 m symmetric difference 0.16042511887228994",
+          "01001000ZL0234 -2 m symmetric difference 2.0071536325323818E-5",
+          "01001000ZL0239 -2 m symmetric difference 0.004207485475298256",
+          "01001000ZL0205 -2 m symmetric difference 2.253100313680534E-4",
+          "01001000ZL0183 -2 m symmetric difference 0.0014516390153473946",
+          "01001000ZL0099 -2 m symmetric difference 0.2574551459427037",
+          "01001000ZL0219 -2 m symmetric difference 0.16570755439485652",
+          "01001000ZM0091 -2 m symmetric difference 0.22748551815812346",
+          "01001000ZM0033 -2 m symmetric difference 9.283556354448969E-4",
+          "01001000ZM0012 -2 m symmetric difference 4.590866061900123E-4",
+          "01001000ZM0027 -2 m symmetric difference 0.4708632621635135",
+          "01001000ZM0020 -2 m symmetric difference 0.003020672627029264",
+          "01001000ZM0123 -2 m symmetric difference 0.35731933283369816",
+          "01001000ZN0093 -2 m symmetric difference 0.49140158908460563",
+          "01001000ZN0011 -2 m symmetric difference 0.25166304104611636",
+          "01001000ZN0015 -2 m symmetric difference 0.024907134670480748",
+          "01001000ZN0030 -2 m symmetric difference 0.1962316509599118"
+        ]
+      },
+      {
+        "name": "replacement",
+        "loadMs": 59.80000019073486,
+        "samples": [
+          19.239999771118164,
+          14.825000286102295,
+          15.329999923706055,
+          12.135000228881836,
+          13.275000095367432,
+          10.779999732971191,
+          18.480000019073486
+        ],
+        "inputs": 129,
+        "jvmDifferences": []
+      }
+    ],
+    "differences": [
+      "-2m 010010000A0802 only in stock",
+      "+5m 010010000A0842 symmetric difference 4.722123952676659E-10",
+      "+5m 010010000A0032 symmetric difference 1.6285185859346883E-12",
+      "+5m 010010000A0035 symmetric difference 4.137788402226739E-13",
+      "+5m 010010000A0025 symmetric difference 4.144808449059505E-13",
+      "+5m 010010000A0078 symmetric difference 2.1336890553453224E-11",
+      "+5m 010010000A0085 symmetric difference 6.815709323877916E-13",
+      "+5m 010010000A0095 symmetric difference 8.234977872174154E-13",
+      "+5m 010010000A0043 symmetric difference 1.1019559465781254E-12",
+      "+5m 010010000A0010 symmetric difference 5.697300488876837E-12",
+      "+5m 010010000A0907 symmetric difference 6.008007284445861E-12",
+      "+5m 010010000A0179 symmetric difference 1.189994452716806E-10",
+      "+5m 010010000A0112 symmetric difference 7.603027569318188E-11",
+      "+5m 010010000A0987 symmetric difference 6.098045968244862E-12",
+      "+5m 010010000A0944 symmetric difference 3.597449786595403E-11",
+      "+5m 010010000A1034 symmetric difference 7.271916833578157E-12",
+      "+5m 010010000A0931 symmetric difference 1.9415970999522575E-11",
+      "+5m 010010000A0965 symmetric difference 1.2239360691848751E-11",
+      "+5m 010010000A1082 symmetric difference 1.4380784132698828E-12",
+      "+5m 010010000A1009 symmetric difference 8.668123025209775E-12",
+      "+5m 010010000A0594 symmetric difference 9.948656943798632E-13",
+      "+5m 010010000A0614 symmetric difference 8.508382755006999E-12",
+      "+5m 010010000A0783 symmetric difference 9.33414281717187E-12",
+      "+5m 010010000B0269 symmetric difference 2.3933521844205193E-10",
+      "+5m 01001000ZA0079 symmetric difference 2.9652448506079684E-14",
+      "+5m 01001000ZA0024 symmetric difference 2.658958757468648E-11",
+      "+5m 01001000ZA0083 symmetric difference 6.651124857699146E-13",
+      "+5m 01001000ZA0092 symmetric difference 1.4872406170510183E-11",
+      "+5m 01001000ZA0001 symmetric difference 1.2352841985241803E-11",
+      "+5m 01001000ZB0018 symmetric difference 1.4961866981565568E-10",
+      "+5m 01001000ZB0016 symmetric difference 2.444487995826114E-13",
+      "+5m 01001000ZB0075 symmetric difference 8.852232743753581E-12",
+      "+5m 01001000ZC0085 symmetric difference 2.509349093256003E-11",
+      "+5m 01001000ZC0057 symmetric difference 1.267730040506752E-10",
+      "+5m 01001000ZC0040 symmetric difference 8.258995899904656E-13",
+      "+5m 01001000ZC0070 symmetric difference 3.246399031196208E-11",
+      "+5m 01001000ZD0054 symmetric difference 5.6485648983587514E-11",
+      "+5m 01001000ZD0094 symmetric difference 6.894079855304911E-13",
+      "+5m 01001000ZD0055 symmetric difference 1.483140841995129E-11",
+      "+5m 01001000ZD0085 symmetric difference 2.5528542879349533E-11",
+      "+5m 01001000ZE0054 symmetric difference 1.1048476526230415E-11",
+      "+5m 01001000ZE0045 symmetric difference 1.9091499437625458E-13",
+      "+5m 01001000ZE0018 symmetric difference 1.2277159996125388E-11",
+      "+5m 01001000ZE0115 symmetric difference 8.232099362767448E-12",
+      "+5m 01001000ZE0075 symmetric difference 3.3210042070729784E-12",
+      "+5m 01001000ZE0139 symmetric difference 1.7722225158690791E-12",
+      "+5m 01001000ZE0070 symmetric difference 2.0131793471623146E-12",
+      "+5m 01001000ZE0088 symmetric difference 8.298208698323226E-11",
+      "+5m 01001000ZH0004 symmetric difference 6.118741939758063E-13",
+      "+5m 01001000ZH0010 symmetric difference 1.2076091983542264E-11",
+      "+5m 01001000ZH0190 symmetric difference 7.71978012198257E-13",
+      "+5m 01001000ZH0110 symmetric difference 6.040239459270165E-13",
+      "+5m 01001000ZH0216 symmetric difference 5.884026037721661E-11",
+      "+5m 01001000ZH0068 symmetric difference 5.942270703070893E-12",
+      "+5m 01001000ZH0213 symmetric difference 1.4916181297517472E-10",
+      "+5m 01001000ZH0118 symmetric difference 9.954752121817436E-11",
+      "+5m 01001000ZI0073 symmetric difference 1.5010756410734305E-10",
+      "+5m 01001000ZI0004 symmetric difference 7.402710391316259E-11",
+      "+5m 01001000ZI0074 symmetric difference 7.416635955427964E-11",
+      "+5m 01001000ZI0079 symmetric difference 1.5342686438159042E-11",
+      "+5m 01001000ZI0018 symmetric difference 1.8702212241763394E-11",
+      "+5m 01001000ZK0010 symmetric difference 1.8097509971439996E-10",
+      "+5m 01001000ZK0002 symmetric difference 2.2447263641019964E-10",
+      "+5m 01001000ZK0080 symmetric difference 1.582833550411296E-11",
+      "+5m 01001000ZK0044 symmetric difference 2.3202303670758687E-11",
+      "+5m 01001000ZK0019 symmetric difference 5.541987976089385E-11",
+      "+5m 01001000ZL0112 symmetric difference 8.17263873158601E-11",
+      "+5m 01001000ZL0212 symmetric difference 4.385116539929752E-11",
+      "+5m 01001000ZL0079 symmetric difference 5.2099792513735896E-11",
+      "+5m 01001000ZL0033 symmetric difference 4.922958089561592E-12",
+      "+5m 01001000ZL0014 symmetric difference 3.4374055259055476E-11",
+      "+5m 01001000ZL0252 symmetric difference 6.047107776348845E-11",
+      "+5m 01001000ZL0075 symmetric difference 1.731665238983489E-10",
+      "+5m 01001000ZL0096 symmetric difference 4.0630444758625697E-11",
+      "+5m 01001000ZL0234 symmetric difference 1.3811554372678885E-11",
+      "+5m 01001000ZL0099 symmetric difference 7.800520348226349E-11",
+      "+5m 01001000ZL0225 symmetric difference 4.7450986860294044E-11",
+      "+5m 01001000ZM0091 symmetric difference 5.5756584125867126E-12",
+      "+5m 01001000ZM0033 symmetric difference 1.6583796866907916E-10",
+      "+5m 01001000ZM0012 symmetric difference 1.0754956398186607E-12",
+      "+5m 01001000ZM0027 symmetric difference 2.2772348831545642E-11",
+      "+5m 01001000ZM0020 symmetric difference 2.0645039253507183E-13",
+      "+5m 01001000ZN0093 symmetric difference 4.0111665857776025E-10",
+      "+5m 01001000ZN0023 symmetric difference 1.5726187522272697E-11",
+      "+5m 01001000ZN0011 symmetric difference 1.023834591491408E-11",
+      "+5m 01001000ZN0015 symmetric difference 1.525900071671793E-11",
+      "+5m 01001000ZN0030 symmetric difference 3.709053249828705E-12",
+      "+5m line symmetric difference 9.846907356837504E-13",
+      "-2m 010010000A0842 symmetric difference 3.752219380501152E-11",
+      "-2m 010010000A0032 symmetric difference 1.1782516574924553E-12",
+      "-2m 010010000A0035 symmetric difference 5.084142736296581E-13",
+      "-2m 010010000A0078 symmetric difference 1.3028830758888724E-11",
+      "-2m 010010000A0095 symmetric difference 3.8515420882353204E-13",
+      "-2m 010010000A0043 symmetric difference 7.173424302332583E-13",
+      "-2m 010010000A0010 symmetric difference 3.0596844343251236E-12",
+      "-2m 010010000A0907 symmetric difference 7.670883318953311E-13",
+      "-2m 010010000A0179 symmetric difference 1.2269353718333177E-13",
+      "-2m 010010000A0112 symmetric difference 8.79186729434842E-13",
+      "-2m 010010000A0903 symmetric difference 4.398060660029289E-11",
+      "-2m 010010000A0987 symmetric difference 1.778435162291726E-11",
+      "-2m 010010000A1033 symmetric difference 1.3046629328661437E-11",
+      "-2m 010010000A1034 symmetric difference 4.10787913638909E-12",
+      "-2m 010010000A0931 symmetric difference 3.021418378718976E-11",
+      "-2m 010010000A0952 symmetric difference 1.7659373223421445E-11",
+      "-2m 010010000A0965 symmetric difference 1.400668498815216E-11",
+      "-2m 010010000A1009 symmetric difference 7.2862157206662E-12",
+      "-2m 010010000A0594 symmetric difference 2.4324788367106394E-14",
+      "-2m 010010000A0601 symmetric difference 4.98084847238612E-13",
+      "-2m 010010000A0614 symmetric difference 4.408346493048919E-12",
+      "-2m 010010000A0783 symmetric difference 4.035972693007493E-12",
+      "-2m 010010000B0269 symmetric difference 5.580000264821593E-12",
+      "-2m 01001000ZA0079 symmetric difference 4.595020849054342E-11",
+      "-2m 01001000ZA0092 symmetric difference 3.0943046411884203E-12",
+      "-2m 01001000ZB0016 symmetric difference 8.185939493866149E-11",
+      "-2m 01001000ZB0075 symmetric difference 1.321474896099251E-11",
+      "-2m 01001000ZC0085 symmetric difference 3.304815504866527E-11",
+      "-2m 01001000ZC0057 symmetric difference 4.8199594870024E-11",
+      "-2m 01001000ZC0040 symmetric difference 1.903616543019205E-12",
+      "-2m 01001000ZC0070 symmetric difference 1.2586028507735806E-12",
+      "-2m 01001000ZD0054 symmetric difference 2.8593232089645708E-11",
+      "-2m 01001000ZD0085 symmetric difference 3.4893094352169305E-12",
+      "-2m 01001000ZE0053 symmetric difference 3.551354176363839E-11",
+      "-2m 01001000ZE0045 symmetric difference 2.486210453744448E-11",
+      "-2m 01001000ZE0018 symmetric difference 2.3394372666255524E-12",
+      "-2m 01001000ZE0115 symmetric difference 2.4049448989512357E-11",
+      "-2m 01001000ZE0075 symmetric difference 7.422313767169374E-12",
+      "-2m 01001000ZE0139 symmetric difference 4.1290291374421505E-13",
+      "-2m 01001000ZE0070 symmetric difference 1.0760566028593528E-13",
+      "-2m 01001000ZE0088 symmetric difference 1.0324624312077025E-13",
+      "-2m 01001000ZH0004 symmetric difference 7.353533880064854E-11",
+      "-2m 01001000ZH0010 symmetric difference 1.2840024583331812E-11",
+      "-2m 01001000ZH0190 symmetric difference 1.0041443212146376E-12",
+      "-2m 01001000ZH0216 symmetric difference 4.195934597317735E-11",
+      "-2m 01001000ZH0158 symmetric difference 2.803447626820479E-14",
+      "-2m 01001000ZH0072 symmetric difference 1.3070255484567452E-11",
+      "-2m 01001000ZH0205 symmetric difference 3.679157209141649E-12",
+      "-2m 01001000ZH0213 symmetric difference 1.3285149553081126E-10",
+      "-2m 01001000ZH0118 symmetric difference 2.4543209775350914E-11",
+      "-2m 01001000ZI0073 symmetric difference 9.587825321758981E-11",
+      "-2m 01001000ZI0004 symmetric difference 2.333594953610451E-11",
+      "-2m 01001000ZI0074 symmetric difference 7.219570363377932E-12",
+      "-2m 01001000ZI0079 symmetric difference 2.4694393410034656E-13",
+      "-2m 01001000ZI0018 symmetric difference 1.0264669317852289E-11",
+      "-2m 01001000ZK0010 symmetric difference 3.794450268012417E-12",
+      "-2m 01001000ZK0002 symmetric difference 1.4381712484846616E-10",
+      "-2m 01001000ZK0080 symmetric difference 3.592343545389826E-11",
+      "-2m 01001000ZK0044 symmetric difference 3.881462021621558E-13",
+      "-2m 01001000ZK0019 symmetric difference 1.0787923854065578E-11",
+      "-2m 01001000ZK0053 symmetric difference 3.4886235391068207E-13",
+      "-2m 01001000ZL0112 symmetric difference 8.190846142497159E-11",
+      "-2m 01001000ZL0212 symmetric difference 6.036985650015133E-12",
+      "-2m 01001000ZL0087 symmetric difference 7.10857330723718E-14",
+      "-2m 01001000ZL0079 symmetric difference 3.225950801696451E-11",
+      "-2m 01001000ZL0014 symmetric difference 7.078394630842443E-14",
+      "-2m 01001000ZL0252 symmetric difference 5.290242860820548E-11",
+      "-2m 01001000ZL0096 symmetric difference 1.8723345317858568E-11",
+      "-2m 01001000ZL0239 symmetric difference 4.910173754455787E-13",
+      "-2m 01001000ZL0205 symmetric difference 2.6254740807504017E-14",
+      "-2m 01001000ZL0183 symmetric difference 1.6942040231759622E-13",
+      "-2m 01001000ZL0099 symmetric difference 3.0049074258391944E-11",
+      "-2m 01001000ZL0219 symmetric difference 1.957597016316505E-11",
+      "-2m 01001000ZM0091 symmetric difference 2.7396404124965237E-11",
+      "-2m 01001000ZM0033 symmetric difference 1.0833118926196305E-13",
+      "-2m 01001000ZM0012 symmetric difference 5.3546117055122566E-14",
+      "-2m 01001000ZM0027 symmetric difference 5.540818641760952E-11",
+      "-2m 01001000ZM0020 symmetric difference 3.5260511871094223E-13",
+      "-2m 01001000ZM0123 symmetric difference 4.161830059005283E-11",
+      "-2m 01001000ZN0093 symmetric difference 5.7340166351848684E-11",
+      "-2m 01001000ZN0011 symmetric difference 2.409568352672042E-11",
+      "-2m 01001000ZN0015 symmetric difference 2.90877767213239E-12",
+      "-2m 01001000ZN0030 symmetric difference 2.2896449293098078E-11"
+    ]
+  }
+}

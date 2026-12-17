@@ -54,7 +54,7 @@ export function summarize(report,tests,data){
       ...(direct.some(t=>t.wasm==='blocked')?{blocked:direct.filter(t=>t.wasm==='blocked')}:{}),
       failures:direct.filter(t=>t.wasm!=='pass'&&t.wasm!=='blocked')}}
 }
-export function reviewSuite(summary,baseline,strict){
+export function reviewSuite(summary,baseline,strict,host=process.platform+'-'+process.arch){
   const issues=[]
   if(baseline&&(summary.tests!==baseline.tests||summary.jar!==baseline.jar||summary.version!==baseline.version))
     issues.push('upstream release or fixture archive changed')
@@ -68,7 +68,13 @@ export function reviewSuite(summary,baseline,strict){
   }
   for(const key of ['standard','historical','core','additional','replay']){
     for(const field of ['inventorySHA256','outcomeSHA256']){
-      if(summary[key][field]!==baseline?.[key]?.[field])issues.push(key+' '+field+' requires review')
+      if(summary[key][field]===baseline?.[key]?.[field])continue
+      // Five TestBuffer rows switch between exact and matcher equality on Linux.
+      // Accept only the reviewed full outcome digest. Keep all other gates intact.
+      if(key==='standard'&&field==='outcomeSHA256'&&host==='linux-x64'&&
+        baseline?.standard?.linuxX64OutcomeSHA256===summary.standard.outcomeSHA256&&
+        summary.standard.outcomeSHA256)continue
+      issues.push(key+' '+field+' requires review')
     }
   }
   if(strict&&(summary.core.failures.length||summary.core.jvmFailures.length||summary.replay.failures.length||

@@ -89,3 +89,20 @@ test('the snapshot fallback rejects unrelated and mixed compilation errors',asyn
   assert.deepEqual(xmlBlockers(error+trace+'[ERROR] Compilation failure\n'),[])
   assert.deepEqual(xmlBlockers(error+trace+error.replace('javax.xml','org.locationtech.jts')+trace),[])
 })
+
+test('Linux x64 accepts only the reviewed complete alternate standard XML outcome',()=>{
+  const current=structuredClone(data)
+  current.core.rows[0].wasm='pass'
+  const run=()=>summarize(report,'tests',current)
+  const baseline=run()
+  current.standard.rows[0]={...pass,parity:'tolerance'}
+  baseline.standard.linuxX64OutcomeSHA256=run().standard.outcomeSHA256
+  const check=host=>reviewSuite(run(),baseline,true,host)
+  assert.deepEqual(check('linux-x64'),[])
+  assert.deepEqual(check('darwin-arm64'),['standard outcomeSHA256 requires review'])
+  current.historical.rows[0]={...pass,parity:'tolerance'}
+  assert.deepEqual(check('linux-x64'),['historical outcomeSHA256 requires review'])
+  current.standard.rows[0].parity='different'
+  assert(check('linux-x64').includes('standard outcomeSHA256 requires review'))
+  assert(check('linux-x64').includes('standard XML diverged from JVM'))
+})

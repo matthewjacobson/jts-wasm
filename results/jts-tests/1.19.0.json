@@ -7,6 +7,7 @@
     "total": 7584,
     "inventorySHA256": "c840ece04eb10ffd06b2925a6be315cc89b1ef0dea4219dffeff86c04f9d2f73",
     "outcomeSHA256": "6a115393c6d3513c1dc9a0e6b0b4559add91ca72fb6f4b3a8db89980ca467e2e",
+    "linuxX64OutcomeSHA256": "1e5945893c89e71980b15fb1fe7ccede67f96961b3339fd726a242f18ceb1e63",
     "files": 58,
     "jvmPassed": 7584,
     "wasmPassed": 7584,

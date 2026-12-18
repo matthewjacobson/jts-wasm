@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>JTS Wasm</title>
+  <path fill="#064e49" d="M4 39 33 24 60 37V48L31 63 4 50Z"/>
+  <path fill="#14a489" d="M4 26 33 11 60 24V35L31 50 4 37Z"/>
+  <path fill="#92e2c5" stroke="#086759" stroke-width="2" stroke-linejoin="round" d="M4 17 33 2 60 15 31 30Z"/>
+  <path fill="#ffba58" stroke="#086759" stroke-width="2" stroke-linejoin="round" d="m19 18 15-9 12 5-2 6-13 6Z"/>
+  <circle cx="43" cy="20" r="4" fill="#fff" stroke="#086759" stroke-width="2"/>
+</svg>

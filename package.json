@@ -40,6 +40,9 @@
     "node": ">=24"
   },
   "scripts": {
+    "site:preview": "node tools/community/brand.mjs",
+    "github:settings": "node tools/community/github.mjs --settings",
+    "github:notes": "node tools/community/github.mjs",
     "record:jts:aliases": "node tools/record-aliases.mjs",
     "test:jts:proposal": "node tools/upgrade-candidate.mjs --rehearse",
     "test:jts:upgrade": "node tools/rehearse-jts.mjs",

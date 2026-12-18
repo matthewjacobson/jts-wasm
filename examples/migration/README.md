@@ -4,6 +4,22 @@
 
 See the [local benchmark](../../results/migration/summary.md) and [raw results](../../results/migration/report.json). This is a test application using real data and libraries. It does not measure the cost of porting an entire production codebase.
 
+## Quick reference
+
+Run `npm install jts-wasm`. In Node 24 use `import { init } from 'jts-wasm'` and `const engine = await init()`. For a browser bundle, [pass the Wasm asset URL](../vite/README.md). Keep the engine alive and create both operands in that engine.
+
+| Task | JSTS 2.12.1 | jts-wasm |
+| --- | --- | --- |
+| Read a GeoJSON geometry | `new GeoJSONReader().read(shape)` | `new engine.jts.geom.GeometryFactory().fromGeoJSON(shape)` |
+| Write a geometry | `new GeoJSONWriter().write(a)` | `a.toGeoJSON()` |
+| Parse WKT | `new WKTReader().read(text)` | `engine.read(text)` |
+| Overlay | `a.intersection(b)` with `monkey.js` | `a.intersection(b)` |
+| Simplify | `TopologyPreservingSimplifier.simplify(a, 1)` | `engine.jts.simplify.TopologyPreservingSimplifier.simplify(a, 1)` |
+| Convert a collection of geometries | `collection.toArray()` | `engine.jts.values.toGeometries(collection)` |
+| Find candidate indices | Insert envelopes and indices into `STRtree`, then query by envelope | `engine.createSTRtree(shapes).query(a)` |
+
+Keep IDs and properties outside the geometry. An index returns bounding-box candidates, so apply the exact predicate to the candidates. Use the [courtyard example](https://matthewjacobson.github.io/jts-wasm/playground/#courtyard) to test a point inside the envelope but outside the polygon. Use **JavaScript** to copy the imports and calls.
+
 ## What changed in the local run
 
 On an Apple M1 Max running macOS with Node 24.24.0 and Playwright, the Vite main-thread, worker and esbuild runs all agreed on which cases differed.

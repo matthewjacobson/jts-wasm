@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How a disappearing parcel helped us test a Java-to-WebAssembly port of JTS, from generated JavaScript bindings to an unmodified Turf buffer call.">
+<title>Bringing JTS to JavaScript with WebAssembly · JTS Wasm</title>
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../mark.svg" alt="">JTS Wasm</a>
+  <nav><a href="../playground/">Playground</a><a href="../">API reference</a></nav>
+</header>
+<main>
+<article>
+<div class="kicker">Engineering notes · Public beta 0.22.0</div>
+<h1>Bringing JTS to JavaScript with WebAssembly</h1>
+<p class="lead">One of our most useful tests came from a parcel in eastern France. We moved its boundary inward by two metres. One geometry engine returned a tiny polygon. Another returned nothing.</p>
+
+<figure>{{figure}}
+<figcaption>A local planar approximation of parcel <code>010010000A0802</code> from <a href="https://cadastre.data.gouv.fr/datasets/cadastre-etalab">Cadastre Etalab</a>, 1 January 2025 (<a href="https://www.data.gouv.fr/pages/legal/licences/etalab-2-0">Licence Ouverte 2.0</a>). We shifted a corner to the origin and used jts-wasm to generate these shapes. The dashed outline marks the original boundary.</figcaption></figure>
+
+<p>Both outcomes can look identical at the scale of a town. They have different consequences for an application. Turf drops empty buffers. A program that pairs the surviving features with the original rows by position could assign every subsequent result to the wrong parcel.</p>
+<p>That left us with two questions. Which answer would the Java version of JTS return? And how could we keep answering that question every time JTS ships a release?</p>
+
+<h2>Try the disappearing parcel</h2>
+<p>Install <code>jts-wasm@0.22.0</code> from npm and run this in a Node 24 ES module. A negative polygon buffer keeps the area at least that far inside the boundary. This parcel has no room for a circle of radius two.</p>
+<pre><code id="snippet">{{snippet}}</code></pre>
+<p>The output is <code>POLYGON EMPTY</code>. Change the distance to <code>-1</code> and the polygon reappears. The coordinates here use approximate metres. Running the same calculation on raw longitude and latitude would apply the distance in degrees.</p>
+<a class="action" href="../playground/#sliver">Change the buffer in the playground →</a>
+
+<h2>What has to survive an upgrade?</h2>
+<p>The <a href="https://github.com/locationtech/jts">JTS Topology Suite</a> implements spatial predicates, indexes, overlay operations and more in Java. JavaScript developers already have <a href="https://github.com/bjornharrtell/jsts">JSTS</a>. We wanted to see how much of the work of following a new upstream release we could automate.</p>
+<p>Start with <code>parcel.buffer(-2)</code>. It looks like a single JavaScript call. In Java, <code>buffer</code> has overloads. The generator needs to find the method on a base class, decide which signature the arguments select, pass a geometry owned by the right engine and wrap the object that comes back. TypeScript needs the same answer before the program runs.</p>
+<ol>
+<li><strong>Read the released JAR.</strong> We pin the Java binary and corresponding sources by hash. The public declarations in the binary define the inventory. Parameter names and Javadocs come from the matching sources.</li>
+<li><strong>Generate both sides of the call.</strong> The build emits a Java bridge, JavaScript classes and TypeScript declarations. TeaVM compiles the bridge and unmodified JTS Core into a WebAssembly GC module. An initialized engine owns its geometry instances.</li>
+<li><strong>Compare the inventories.</strong> A new overload can silently change how an existing call resolves. We keep reviewed explicit aliases and compare individual signatures on every upgrade. An ambiguous argument produces an error with alternatives. The release diff identifies changes that still need review.</li>
+</ol>
+<p>For JTS 1.20.0 that process exposed {{calls}} of {{total}} callable signatures. The remaining {{excluded}} include Java platform APIs such as AWT and XML parsing. The <a href="../#excluded">exclusion inventory</a> also lists unavailable types and fields. Wrapper code still handles GeoJSON, WKB transfer and workers. Those are separate, testable choices about how to use JTS from JavaScript.</p>
+
+<h2>A Java class library can change geometry behavior</h2>
+<p>In one upstream test, cloning a <code>CoordinateList</code> lost its subclass type. The problem was in the TeaVM implementation of <code>ArrayList.clone()</code>. A geometry-level workaround would have forced us to maintain a special version of the JTS class. Instead, we used a compiler plugin to preserve the runtime class and give the clone its own backing storage. We reported the <a href="https://github.com/konsoletyper/teavm/issues/1451">underlying issue to TeaVM</a>.</p>
+<p>We also found cases where priority queue ties and hash bucket order affected which geometry an algorithm chose. The primary build has three <a href="https://github.com/matthewjacobson/jts-wasm/blob/main/docs/HANDWRITTEN.md">runtime plugins</a> covering collection order, cloning and decimal conversion. Keeping those changes at the runtime boundary lets us move between upstream JARs without editing JTS. It also gives us specific behaviors to retest when TeaVM changes.</p>
+
+<h2>Test the package people install</h2>
+<p>For JTS 1.20.0, the installed package passed {{xml}} standard XML operations, with upstream tolerances where applicable. A separate Wasm build ran the Java test classes alongside the bridge. All {{junit}} regular Core tests it executed passed, with {{skip}} skipped. That second build exercises Java behavior but cannot catch a broken npm export or a missing Wasm file. The <a href="https://github.com/matthewjacobson/jts-wasm/blob/main/docs/JTS-TESTS.md">test inventory</a> separates these suites and records known failures and timeouts.</p>
+<p>To exercise the consumer boundary we bundled the same <code>@turf/buffer</code> {{turf}} twice. One build used its normal <code>@turf/jsts</code> {{backend}} dependency. An esbuild alias directed the other to <a href="https://github.com/matthewjacobson/jts-wasm/blob/main/examples/migration/turf-adapter.js">three small wrappers</a> around jts-wasm. Turf kept its own projection, inverse projection and feature handling. The replacement waits for the engine at module load so the subsequent buffer calls remain synchronous.</p>
+<p>We traced the projected inputs before Turf filtered out empty geometries. We ran those same coordinates, distances and segment counts through JVM JTS. The replacement matched the JVM within our test tolerances on all {{tests}} buffers. On the original parcel the stock Turf backend retained about {{sliver}} m². Both the JVM and jts-wasm returned empty.</p>
+<p>After inverse projection, {{boundary}} surviving boundaries differed beyond the geographic threshold between the two Turf builds. Only the small parcel changed membership. We paired features by ID, which let us isolate that single disappearance. This comparison concerns Turf’s particular dependency and our sample. An application migrating from JSTS should replay its own saved geometries.</p>
+
+<h2>The browser matters</h2>
+<p>A separate comparison used JSTS 2.12.1 directly. The cleanup workload checked validity, repaired invalid inputs with a zero buffer, simplified boundaries and reduced precision. It ran on a mix of cadastral parcels, regional polygons and two deliberately invalid geometries.</p>
+<figure class="chart"><h3>Time to clean 100 geometries</h3>{{chart}}
+<figcaption>Median main-thread milliseconds per batch, seven timed samples after one warmup. Lower is faster. Apple M1 Max, macOS, Playwright. This pre-release study used jts-wasm {{version}}. <a href="https://github.com/matthewjacobson/jts-wasm/blob/main/results/migration/summary.md">Full measurements</a></figcaption></figure>
+<p>Chromium and WebKit finished the cleanup in less than half the time with Wasm. Firefox took longer. Loading the Wasm engine also cost more, and Chromium’s renderer used more memory. Moving the work into a persistent worker kept the page responsive while preserving the synchronous geometry code inside the worker.</p>
+<p>For a one-off map click, measure cold startup. For a stream of edits, initialize once and time complete interactions, including geometry transfer. If existing records depend on exact output, check feature IDs and boundary changes as well as total area.</p>
+
+<h2>The next release is the real test</h2>
+<p>The same pipeline builds JTS 1.18.2, 1.19.0 and 1.20.0. It checks development snapshots and prepares <a href="https://github.com/matthewjacobson/jts-wasm/blob/main/UPGRADES.md">upgrade proposals</a> for new stable versions. The measure of success is how little code a maintainer needs to change when the next JAR arrives.</p>
+<p>If you have an application that stores geometry results, try one operation with an anonymized input. We’d particularly like to hear which calls were hard to express, which browser you used and whether an empty geometry changed the behavior of your app.</p>
+<a class="action" href="../playground/">Try your own geometry →</a>
+</article>
+<footer><a href="../desk/">Parcel desk</a><a href="https://github.com/matthewjacobson/jts-wasm/discussions">Discuss the experiment</a><a href="https://github.com/matthewjacobson/jts-wasm">Source</a></footer>
+</main>
+</body>
+</html>

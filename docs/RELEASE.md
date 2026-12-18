@@ -47,3 +47,4 @@ If a candidate is wrong, stop before approval. Correct the source, rerun checks 
 1. Check the public registry timestamp and dist-tags. Compare the downloaded package with the tag workflow's `distributions` artifact. The local private build has different metadata.
 2. Test the default install in an empty project and verify its lockfile integrity, registry signature and provenance. Run the README example and the installed TypeScript and browser consumer tests.
 3. Update the README, changelog, published version, digest and hosted installation instructions. Keep the original source tag intact.
+4. Run `npm run github:notes` to render the matching changelog entry with absolute links in `target/release-notes-<version>.md`. Review it and verify the deployed site before creating a GitHub Release against the existing tag. Mark beta releases as pre-releases. This command only writes a local file.

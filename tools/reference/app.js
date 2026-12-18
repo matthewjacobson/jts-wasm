@@ -33,7 +33,7 @@ function home(){
   $('#stats').innerHTML = [[counts.type,'types'],[counts.calls,'signatures'],[counts.field,'fields'],[counts.callback+counts.hook,'callbacks & hooks']]
     .map(([n,key])=>`<span><b>${n.toLocaleString('en')}</b> ${key}</span>`).join('')
   $('#sample').innerHTML = example('quickstart.ts')
-  $('.tiles').innerHTML = [
+  $('#api-tiles').innerHTML = [
     ['geom.Geometry','Geometry','Buffer, intersect and test spatial relationships.'],
     ['geom.GeometryFactory','GeometryFactory','Build shapes from coordinates and typed arrays.'],
     ['jts-wasm/geojson','GeoJSON','Read and write features with their metadata.'],

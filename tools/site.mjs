@@ -3,6 +3,7 @@ import {cpSync, mkdirSync, readdirSync, rmSync, symlinkSync, writeFileSync} from
 import {resolve} from 'node:path'
 import assert from 'node:assert/strict'
 import {install, packages, read, json, sha} from './reference/package.mjs'
+import {community,metadata} from './community/pages.mjs'
 
 const site = resolve('target/site')
 const ctx = install(packages()[0])
@@ -15,7 +16,9 @@ try {
   mkdirSync(site+'/range',{recursive:true})
   cpSync('target/range-app/Range.html',site+'/range/index.html')
   const project = 'https://github.com/matthewjacobson/jts-wasm'
-  const links = `<h2>Try the examples</h2>
+  const links = `<div class="tiles"><a href="./playground/"><b>Geometry playground</b><span>Run WKT or GeoJSON and copy the JavaScript.</span></a>
+    <a href="./article/"><b>How we ported JTS</b><span>Follow a disappearing parcel from Turf to the JVM.</span></a></div>
+    <h2>Try the examples</h2>
     <div class="tags"><a href="./survey/">Parcel survey ↗</a><a href="./range/">Range map ↗</a>
     <a href="./desk/">Parcel desk ↗</a><a href="${project}#try-it-from-source">Install from source ↗</a>
     <a href="${project}/blob/main/docs/COMPATIBILITY.md">Compatibility ↗</a>
@@ -26,7 +29,8 @@ try {
   const html = read(out+'/index.html').replace('<!-- hosted-links -->',links)
     .replace('<!-- hosted-install -->',install)
   assert(html.includes(links) && html.includes(install))
-  writeFileSync(site+'/index.html',html)
+  writeFileSync(site+'/index.html',metadata(html.replace('</head>','<link rel="icon" href="./mark.svg"></head>'),''))
+  await community(site,ctx)
   const notices = ['LICENSE','NOTICE','target/engine/JTS-NOTICES.txt','target/engine/TEAVM-NOTICES.txt']
     .map(f=>read(root+'/'+f)).join('\n\n')
   const fixture = resolve('examples/vite')

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geometry playground · JTS Wasm</title>
+<meta name="description" content="Run JTS on WKT and GeoJSON in your browser. Try polygon overlays, buffers, spatial predicates and more, then copy runnable JavaScript.">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="../"><img src="../mark.svg" alt="">JTS Wasm</a>
+  <nav><a href="../">API reference</a><a href="../article/">Engineering notes</a><a href="https://github.com/matthewjacobson/jts-wasm">GitHub ↗</a></nav>
+</header>
+<main>
+  <div class="heading">
+    <div><h1>Geometry playground</h1><span class="subtitle">WKT or GeoJSON in. JavaScript out.</span></div>
+    <div class="actions"><button id="reset">Reset</button><button id="share" title="Copy a link containing the inputs and operation">Copy link</button></div>
+  </div>
+  <div class="work">
+    <section class="editor" aria-label="Inputs and operation">
+      <label for="example">Example</label>
+      <select id="example"></select>
+      <div class="label"><label for="a"><i class="a"></i>Geometry A</label><span id="format-a"></span></div>
+      <textarea id="a" rows="3" spellcheck="false" maxlength="60000" placeholder="Paste WKT or GeoJSON"></textarea>
+      <div id="second">
+        <div class="label"><label for="b"><i class="b"></i>Geometry B</label><button id="swap" title="Swap inputs">⇅ Swap</button><span id="format-b"></span></div>
+        <textarea id="b" rows="3" spellcheck="false" maxlength="60000" placeholder="Paste WKT or GeoJSON"></textarea>
+      </div>
+      <label for="operation">Operation</label>
+      <select id="operation"></select>
+      <div id="parameter" hidden>
+        <label for="amount" id="param-name"></label>
+        <div class="actions"><input type="range" aria-labelledby="param-name" id="slider" min="-10" max="10" step=".1"><input id="amount" type="number" step="any"></div>
+      </div>
+      <div class="actions run">
+        <label><input id="auto" type="checkbox" checked> Live updates</label>
+        <button id="run" title="Run (Ctrl or Cmd + Enter)">Run ▶</button>
+      </div>
+    </section>
+    <section class="view" aria-label="Geometry preview">
+      <div class="toolbar">
+        <div class="legend"><button data-layer="0" aria-pressed="true"><i class="a"></i>A</button><button data-layer="1" aria-pressed="true"><i class="b"></i>B</button><button data-layer="2" aria-pressed="true"><i class="out"></i>Result</button></div>
+        <div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button></div>
+      </div>
+      <div class="canvas">
+        <svg id="plot" role="img" aria-label="Planar geometry preview"></svg>
+        <span id="xy">Drag to pan</span>
+        <span id="scale"></span>
+      </div>
+      <div id="metrics" aria-live="polite"></div>
+    </section>
+    <section class="output" aria-label="Result">
+      <div class="toolbar">
+        <div class="tabs"><button data-tab="wkt" aria-pressed="true">WKT</button><button data-tab="json">GeoJSON</button><button data-tab="code">JavaScript</button></div>
+        <div class="actions"><button id="use">Use as A</button><button id="copy">Copy</button></div>
+      </div>
+      <pre id="text" tabindex="0"></pre>
+      <p class="hint" id="instructions" hidden>Run <code>npm install jts-wasm</code>, save as <code>shape.mjs</code> and run <code>node shape.mjs</code> with Node 24. <a href="../">Browser setup</a></p>
+    </section>
+  </div>
+  <p role="status" id="status">Loading JTS…</p>
+  <footer><span>JTS {{jts}} · jts-wasm {{version}} · Planar units, XY preview</span><a href="../#licenses">Licenses</a></footer>
+  <p class="hint">Runs locally. A shared link includes your input geometries. Use public or anonymized data. <a href="../article/">How the bindings work ↗</a></p>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

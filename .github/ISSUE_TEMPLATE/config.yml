@@ -1,0 +1,7 @@
+contact_links:
+  - name: Usage and migration questions
+    url: https://github.com/matthewjacobson/jts-wasm/discussions
+    about: Share a workflow or ask about an integration.
+  - name: Geometry playground
+    url: https://matthewjacobson.github.io/jts-wasm/playground/
+    about: Reproduce a problem with anonymized WKT or GeoJSON before filing a bug.

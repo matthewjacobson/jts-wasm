@@ -12,7 +12,8 @@ export function generate(context) {
   data.examples = {'quickstart.ts':here('quickstart.ts'),'parcels.ts':read('examples/vite/src/parcels.ts'),
     'worker.ts':read('examples/vite/src/worker.ts'),'vite.config.js':read('examples/vite/vite.config.js')}
   // Do not interpret upstream Javadoc as HTML or replacement patterns.
-  const template = here('index.html')
+  const mark = read('docs/assets/mark.svg').replace('<svg ','<svg width="34" height="34" aria-hidden="true" ')
+  const template = here('index.html').replace('<!-- brand-mark -->',mark)
   const parts = {APP:here('app.js'),STYLE:here('style.css'),DATA:JSON.stringify(data).replaceAll('<','\\u003c')}
   const html = template.replace(/\/\*(APP|STYLE|DATA)\*\//g,(_,part)=>parts[part])
   const file = out+'/index.html'

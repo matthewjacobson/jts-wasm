@@ -1,4 +1,5 @@
-import {chromium} from 'playwright-core'
+import {checkPages} from './community/check.mjs'
+import {chromium,firefox,webkit} from 'playwright-core'
 import {extname} from 'node:path'
 import {readFileSync,readdirSync} from 'node:fs'
 import {gzipSync} from 'node:zlib'
@@ -6,7 +7,7 @@ import {startServer} from '../bench/browser-server.mjs'
 import assert from 'node:assert/strict'
 
 const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript','.wasm':'application/wasm',
-  '.json':'application/json','.css':'text/css','.txt':'text/plain'}
+  '.json':'application/json','.css':'text/css','.txt':'text/plain','.svg':'image/svg+xml','.png':'image/png','.xml':'application/xml'}
 const assets = new Map()
 for (const file of readdirSync('target/site',{recursive:true})) {
   const type = types[extname(file)]
@@ -16,8 +17,12 @@ for (const file of readdirSync('target/site',{recursive:true})) {
 }
 const remote = process.argv.includes('--live')
 const {server,url} = remote ? {url:'https://matthewjacobson.github.io'} : await startServer(assets)
-const browser = await chromium.launch({args:['--enable-unsafe-swiftshader']})
-try {
+async function check(engine) {
+  const browser = await engine.launch(engine===chromium ? {args:['--enable-unsafe-swiftshader']} : {})
+  try {await inspect(engine,browser)} finally {await browser.close()}
+}
+async function inspect(engine,browser) {
+  console.log('Testing',engine.name())
   const p = await browser.newPage()
   p.setDefaultTimeout(30000)
   const errors = []
@@ -29,6 +34,9 @@ try {
   assert.equal(await p.locator('#npm-install').innerText(),'npm install jts-wasm')
   const version = JSON.parse(readFileSync('package.json')).version
   assert((await p.locator('#version').textContent()).includes(version))
+  await checkPages(p,home,engine===chromium && process.argv.includes('--screenshots'))
+  assert.deepEqual(errors,[])
+  if(engine!==chromium)return
   for(const name of ['survey','range','desk']){
     await p.click('a[href="./'+name+'/"]')
     if(name==='survey') {
@@ -51,4 +59,7 @@ try {
     await p.goto(home)
   }
   assert.deepEqual(errors,[])
-} finally {await browser.close();server?.close()}
+}
+try {
+  for (const engine of process.argv.includes('--all')?[chromium,firefox,webkit]:[chromium]) await check(engine)
+} finally {server?.close()}

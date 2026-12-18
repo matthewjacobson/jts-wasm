@@ -40,4 +40,16 @@ The [shared CI action](../.github/actions/reference/action.yml) runs in the stab
 
 ## Public site
 
-The [hosted reference](https://matthewjacobson.github.io/jts-wasm/) links to [Parcel survey](https://matthewjacobson.github.io/jts-wasm/survey/), [Range](https://matthewjacobson.github.io/jts-wasm/range/) and [Parcel desk](https://matthewjacobson.github.io/jts-wasm/desk/). It tracks main independently of npm approval. After the archive build, Vite toolchain install and Chromium setup above, run `npm run build:site` and `npm run test:site`. The [Pages workflow](../.github/workflows/pages.yml) deploys only `target/site`. Check the deployed version with `npm run test:site -- --live`.
+The [hosted reference](https://matthewjacobson.github.io/jts-wasm/) links to the [playground](https://matthewjacobson.github.io/jts-wasm/playground/), [engineering article](https://matthewjacobson.github.io/jts-wasm/article/), [Parcel survey](https://matthewjacobson.github.io/jts-wasm/survey/), [Range](https://matthewjacobson.github.io/jts-wasm/range/) and [Parcel desk](https://matthewjacobson.github.io/jts-wasm/desk/). It tracks main independently of npm approval. After the archive build, Vite toolchain install and browser setup above, run the following.
+
+```sh
+npm run build:site
+npm run test:site -- --all --screenshots
+```
+
+The [Pages workflow](../.github/workflows/pages.yml) checks relevant PRs and deploys only `target/site` from main. Chromium tests the entire site. Firefox and WebKit also test the article and playground with `--all`. Use `--screenshots` to capture local Chromium desktop and mobile previews under `target/`. Check the deployed version with `npm run test:site -- --live --all`.
+
+- Add operations or examples in [model.js](../examples/playground/model.js). The build runs every generated JavaScript example from the repository fixtures in a fresh Node process against the installed package, verifies output and checks the bundled Wasm checksum. Visitors' geometries stay in the browser. **Copy link** encodes the input in the URL fragment, so only share public data.
+- Edit [article.html](../tools/community/article.html) and [story.mjs](../tools/community/story.mjs) together. Test counts and timings come from checked-in reports. Keep version labels and conclusions consistent when refreshing those reports. The illustration uses the playground's narrow parcel.
+- Run `npm run site:preview` after changing the logo or default geometry. Review `docs/assets/preview.png` and upload it under the repository’s **Settings → General → Social preview**. Pages uses the checked-in image automatically.
+- Maintainers with an authenticated GitHub CLI can run `npm run github:settings` to restore the project homepage, enable Discussions and add missing topics. Existing topics are preserved. This command targets the public upstream repository.

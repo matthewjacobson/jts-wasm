@@ -1,0 +1,71 @@
+*{box-sizing:border-box}
+:root{--ink:#133739;--teal:#00695a;--muted:#556e73;--line:#d6e1df;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+body{margin:0;background:#f3f7f6;color:var(--ink);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,nav,.brand,.heading,.label,.actions,.toolbar,.legend,.zoom,footer,.tabs{display:flex;align-items:center;gap:10px}
+header,.heading,.toolbar,footer,.run{justify-content:space-between}
+header{background:white;height:66px;padding:0 max(4vw,(100vw - 1260px)/2);border-bottom:1px solid var(--line)}
+.brand{font-size:21px;font-weight:740;color:var(--ink);letter-spacing:-.7px}
+.brand img{width:35px}
+nav{gap:26px}
+a{color:var(--teal);text-decoration:none;font-weight:550}
+a:hover{text-decoration:underline}
+main{width:min(1260px,92%);margin:26px auto}
+h1{margin:0;font-size:clamp(25px,3vw,36px);letter-spacing:-1.3px;line-height:1.2}
+.subtitle,.hint,footer,#status{color:var(--muted);font-size:14px}
+.heading{margin-bottom:20px}
+.work{display:grid;grid-template-columns:minmax(315px,33%) 1fr;gap:16px}
+section{border:1px solid var(--line);background:white;border-radius:14px;min-width:0;overflow:hidden;box-shadow:0 3px 8px #0a463608}
+.editor{grid-row:span 2;padding:22px;align-self:start}
+label{font-size:14px;font-weight:630;display:block}
+button,select,textarea,input{font:inherit;color:inherit;accent-color:var(--teal)}
+button,select,input[type=number],textarea{border:1px solid #c6d7d4;border-radius:8px;background:white;padding:8px 13px}
+button,select,input[type=range]{cursor:pointer}
+button{font-size:14px;font-weight:570;white-space:nowrap}
+button:hover{background:#e7f4f0}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #168879;outline-offset:2px}
+select,textarea{display:block;width:100%;margin:7px 0 18px}
+textarea,pre{font:13px/1.65 var(--mono);overflow-wrap:anywhere;white-space:pre-wrap}
+textarea{background:#f8faf9;padding:11px;resize:vertical;min-height:84px}
+.label span{margin-left:auto;color:var(--muted);font:11px var(--mono)}
+.label button{border:0;color:var(--teal);padding:1px 5px;font-size:12px}
+#amount{width:96px}
+#parameter .actions{margin:6px 0 18px}
+#slider{flex:1;min-width:60px}
+.run{padding-top:4px}
+.run label{font-weight:480}
+#run,#share{background:var(--teal);color:white;border-color:transparent}
+#run{padding-inline:22px}
+#run:hover,#share:hover{background:#0b514b}
+i{display:inline-block;background:var(--color);width:10px;height:10px;border-radius:50%;margin-right:7px}
+.a{--color:#377ac0}.b{--color:#df8622}.out{--color:#00836b}
+.toolbar{padding:11px 16px;border-bottom:1px solid var(--line)}
+.toolbar button{font-size:13px;padding:5px 10px}
+.legend,.tabs,.zoom{gap:3px}
+.legend button,.tabs button{border:0}
+.legend [aria-pressed=false]{text-decoration:line-through;opacity:.55}
+.tabs [aria-pressed=true]{color:var(--teal);background:#ddf2ea}
+.view{display:flex;flex-direction:column}
+.canvas{position:relative;min-height:290px;flex:1;background:#fbfdfa}
+#plot{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+#plot:active{cursor:grabbing}
+#xy,#scale{position:absolute;bottom:9px;left:14px;font:11px var(--mono);color:#43676b;pointer-events:none;background:#fbfdfadd;padding:3px}
+#scale{left:auto;right:14px;text-align:center;border-bottom:2px solid #6e8b8b}
+#metrics{display:flex;align-items:center;min-height:60px;gap:20px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+#metrics b{color:var(--ink);font-size:16px}
+.output{align-self:start}
+pre{background:#112f35;color:#d4f6eb;margin:0;padding:16px 20px;min-height:96px;max-height:300px;overflow:auto}
+#status{min-height:1.5em;margin:10px 0 18px;overflow-wrap:anywhere}
+#status.error{color:#a63420;font-weight:600}
+footer{border-top:1px solid var(--line);padding-top:14px}
+footer,.hint{font-size:12px}
+[hidden]{display:none!important}
+@media(max-width:830px){
+  main{margin:18px auto}.work{grid-template-columns:1fr}.editor{grid-row:auto;padding:16px}
+  nav{font-size:13px;gap:14px}nav a:nth-child(2){display:none}
+  .toolbar{padding:9px;gap:5px;flex-wrap:wrap}.toolbar button{padding:5px 7px}.heading{flex-wrap:wrap}
+  textarea{min-height:50px;height:70px;margin-bottom:10px}
+  #metrics{gap:12px;padding:10px 14px}.canvas{min-height:260px}
+  .actions{gap:6px}.actions button{font-size:13px}
+}
+#instructions{padding:0 1rem}

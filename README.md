@@ -1,8 +1,12 @@
-# jts-wasm
+# <img src="docs/assets/mark.svg" width="38" alt=""> jts-wasm
+
+[![npm version](https://img.shields.io/npm/v/jts-wasm?color=007466)](https://www.npmjs.com/package/jts-wasm)
+[![JTS compatibility and npm packages](https://github.com/matthewjacobson/jts-wasm/actions/workflows/jts.yml/badge.svg?branch=main)](https://github.com/matthewjacobson/jts-wasm/actions/workflows/jts.yml)
+[![License for original code](https://img.shields.io/badge/license-Apache--2.0-315d78)](docs/LICENSING.md)
 
 Run [JTS Topology Suite](https://github.com/locationtech/jts) in JavaScript and TypeScript. Build spatial indexes, buffer roads, check parcel boundaries and combine polygons in a browser or Node.js.
 
-[Search the API](https://matthewjacobson.github.io/jts-wasm/) · [Parcel survey](https://matthewjacobson.github.io/jts-wasm/survey/) · [Parcel desk](https://matthewjacobson.github.io/jts-wasm/desk/) · [Range map](https://matthewjacobson.github.io/jts-wasm/range/) · [Migrating from JSTS](examples/migration/README.md)
+**[Try the playground](https://matthewjacobson.github.io/jts-wasm/playground/)** · [Search the API](https://matthewjacobson.github.io/jts-wasm/) · [Migrate from JSTS](examples/migration/README.md#quick-reference) · [How we ported JTS](https://matthewjacobson.github.io/jts-wasm/article/)
 
 **[0.22.0 is the first public beta](https://www.npmjs.com/package/jts-wasm/v/0.22.0)**, built from JTS Core 1.20.0. See the [release notes](CHANGELOG.md) and [compatibility policy](docs/COMPATIBILITY.md).
 
@@ -35,6 +39,17 @@ console.log(zone.toGeoJSON().type)            // Polygon
 
 Initialize once and reuse the engine. Operations are synchronous after initialization. Coordinates are planar, so project longitude and latitude before measuring distances in metres.
 
+## Try a GIS example
+
+Open a shape and choose **JavaScript** to copy a complete Node example. Edit the inputs to see how the result changes.
+
+| Try | What to look for |
+| --- | --- |
+| [Buffer a road](https://matthewjacobson.github.io/jts-wasm/playground/#road) | Adjust the width of a corridor around a line. |
+| [Check a courtyard](https://matthewjacobson.github.io/jts-wasm/playground/#courtyard) | Move the GeoJSON point from `[7,4]` to `[1,1]` to cross a hole boundary. |
+| [Shrink a parcel](https://matthewjacobson.github.io/jts-wasm/playground/#sliver) | Change the buffer from −2 to −1 to recover a vanished polygon. |
+| [Repair a crossing](https://matthewjacobson.github.io/jts-wasm/playground/#repair) | See how a self-crossing ring becomes two polygons. |
+
 ## Bring it to the browser
 
 You need a browser with WebAssembly GC. In Vite, import the binary as an asset and pass its URL explicitly.
@@ -50,7 +65,11 @@ Serve Wasm as `application/wasm`. Use a [module worker](docs/GUIDE.md#browser-we
 
 ![Range map showing land within 350 miles of St. Louis](results/range-app/desktop.png)
 
-[Range](examples/range/README.md) lets you move the search centre, import GeoJSON and export intersections. The [JSTS comparison](examples/migration/README.md) runs the same parcel workflows with both engines and tests a real Turf buffer dependency swap.
+[Range](https://matthewjacobson.github.io/jts-wasm/range/) lets you move the search centre, import GeoJSON and export intersections. [Parcel survey](https://matthewjacobson.github.io/jts-wasm/survey/) checks an overlay in a worker pool. [Parcel desk](https://matthewjacobson.github.io/jts-wasm/desk/) runs the same workflows with JSTS or jts-wasm.
+
+## Help shape the beta
+
+See the [roadmap](ROADMAP.md) and [share your use case](https://github.com/matthewjacobson/jts-wasm/discussions). For a reproducible bug, [open an issue](https://github.com/matthewjacobson/jts-wasm/issues/new/choose) with your runtime, expected result and anonymized input. Playground links include the coordinates.
 
 ## Try it from source
 

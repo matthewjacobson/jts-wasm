@@ -20,8 +20,12 @@ try {
     <a href="./desk/">Parcel desk ↗</a><a href="${project}#try-it-from-source">Install from source ↗</a>
     <a href="${project}/blob/main/docs/COMPATIBILITY.md">Compatibility ↗</a>
     <a href="${project}/blob/main/examples/migration/README.md">Migrate from JSTS ↗</a></div>`
+  const install = `<p>Install the <a href="https://www.npmjs.com/package/jts-wasm">public beta from npm</a>.
+    See the <a href="${project}/blob/main/CHANGELOG.md">release notes</a> for version details.</p>
+    <pre id="npm-install">npm install jts-wasm</pre>`
   const html = read(out+'/index.html').replace('<!-- hosted-links -->',links)
-  assert(html.includes(links))
+    .replace('<!-- hosted-install -->',install)
+  assert(html.includes(links) && html.includes(install))
   writeFileSync(site+'/index.html',html)
   const notices = ['LICENSE','NOTICE','target/engine/JTS-NOTICES.txt','target/engine/TEAVM-NOTICES.txt']
     .map(f=>read(root+'/'+f)).join('\n\n')

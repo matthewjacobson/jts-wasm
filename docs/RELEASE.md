@@ -1,6 +1,20 @@
 # Releasing jts-wasm
 
-The primary package contains the pinned JTS Core engine. The [upgrade workflow](../UPGRADES.md) proposes changes to that pin separately from the npm version. The existing 0.21.0 staging candidate predates the attribution and metadata changes. Leave it unapproved.
+The primary package contains the pinned JTS Core engine. The [upgrade workflow](../UPGRADES.md) proposes changes to that pin separately from the npm version.
+
+## Published beta
+
+[jts-wasm@0.22.0](https://www.npmjs.com/package/jts-wasm/v/0.22.0) was published on 18 December 2026 at 00:00 UTC as the first public beta. It was assigned the `latest` dist-tag. The package embeds JTS Core 1.20.0 and uses TeaVM 0.17.1.
+
+| Release evidence | Value |
+|---|---|
+| [Source tag](https://github.com/matthewjacobson/jts-wasm/tree/v0.22.0) | `5ed4a3c84c0cb57fdb4aa2861f2006d1f4a3a5a0` |
+| [Verified GitHub Actions build](https://github.com/matthewjacobson/jts-wasm/actions/runs/50180592671) | 23 files, 1,402,531 compressed bytes |
+| [Registry archive](https://registry.npmjs.org/jts-wasm/-/jts-wasm-0.22.0.tgz) SHA-256 | `2ed7258d55609d3ed3b5a3f52b957d48376f585178afbde06456d03a5e4f23ab` |
+
+The public tarball matched the tag artifact byte for byte. npm verified the registry signature and [provenance attestation](https://registry.npmjs.org/-/npm/v1/attestations/jts-wasm@0.22.0). A clean registry installation passed both README examples, strict TypeScript checks, and Vite production tests with workers in Chromium, Firefox and WebKit.
+
+The older 0.21.0 staging candidate predates the attribution and metadata changes. Leave it unapproved.
 
 ## Test without uploading
 
@@ -27,3 +41,9 @@ Set the GitHub Actions repository variable `STAGE_JTS_WASM` to `true` to enable 
 4. Leave the stage pending until the maintainer chooses to publish. Approving a stage on npm makes it public. A maintainer must separately decide to release and authenticate with 2FA. CI has no approval step. See [npm staged publishing](https://docs.npmjs.com/staged-publishing/).
 
 If a candidate is wrong, stop before approval. Correct the source, rerun checks and choose a fresh version. Disabling the GitHub variable does not remove a candidate already on npm.
+
+## After publication
+
+1. Check the public registry timestamp and dist-tags. Compare the downloaded package with the tag workflow's `distributions` artifact. The local private build has different metadata.
+2. Test the default install in an empty project and verify its lockfile integrity, registry signature and provenance. Run the README example and the installed TypeScript and browser consumer tests.
+3. Update the README, changelog, published version, digest and hosted installation instructions. Keep the original source tag intact.

@@ -4,13 +4,12 @@ Move the boundary east to see how much garden area lies west of it. The parcels 
 
 ## Try it locally
 
-From the repository root with Node 24 and a verified release archive, run the following.
+From the repository root with Node 24, install the example's tools and the [published beta](https://www.npmjs.com/package/jts-wasm/v/0.22.0).
 
 ```sh
 npm ci --prefix examples/vite --ignore-scripts
 cd examples/vite
-archive=$(node -p "require('../../target/release/manifest.json').packages[0].file")
-npm install --no-save --ignore-scripts "../../target/release/$archive"
+npm install --no-save --ignore-scripts jts-wasm@0.22.0
 npm run dev
 ```
 

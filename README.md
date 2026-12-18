@@ -4,19 +4,21 @@ Run [JTS Topology Suite](https://github.com/locationtech/jts) in JavaScript and 
 
 [Search the API](https://matthewjacobson.github.io/jts-wasm/) · [Parcel survey](https://matthewjacobson.github.io/jts-wasm/survey/) · [Parcel desk](https://matthewjacobson.github.io/jts-wasm/desk/) · [Range map](https://matthewjacobson.github.io/jts-wasm/range/) · [Migrating from JSTS](examples/migration/README.md)
 
-**0.22.0 is a release candidate.** The source and examples are public. The library is awaiting npm approval. The registry placeholder contains no geometry engine.
+**[0.22.0 is the first public beta](https://www.npmjs.com/package/jts-wasm/v/0.22.0)**, built from JTS Core 1.20.0. See the [release notes](CHANGELOG.md) and [compatibility policy](docs/COMPATIBILITY.md).
 
-## Try it from source
+## Install
 
-Use Node 24, a JDK 21, Maven 3.9 and curl. From a clone of this repository, build the archive and install it into a separate application.
+The npm package includes WebAssembly and TypeScript declarations. You can use it without Java or Maven.
 
 ```sh
-npm ci
-npm run build
-npm run release:check
+npm install jts-wasm
 ```
 
-In your application, run `npm install /path/to/jts-wasm/target/release/jts-wasm-0.22.0.tgz`. Save this as `parcel.mjs` and run `node parcel.mjs`.
+To pin this beta, use `npm install --save-exact jts-wasm@0.22.0`.
+
+## Run a geometry operation
+
+With Node 24, save this as `parcel.mjs` and run `node parcel.mjs`.
 
 ```js
 import { init } from 'jts-wasm'
@@ -49,6 +51,10 @@ Serve Wasm as `application/wasm`. Use a [module worker](docs/GUIDE.md#browser-we
 ![Range map showing land within 350 miles of St. Louis](results/range-app/desktop.png)
 
 [Range](examples/range/README.md) lets you move the search centre, import GeoJSON and export intersections. The [JSTS comparison](examples/migration/README.md) runs the same parcel workflows with both engines and tests a real Turf buffer dependency swap.
+
+## Try it from source
+
+To rebuild the library, follow the [build instructions](PIPELINE.md#run-the-pipeline) with Node 24, JDK 21, Maven 3.9 and curl. Install the resulting archive in a separate project with `npm install /path/to/jts-wasm/target/release/jts-wasm-0.22.0.tgz`.
 
 ## What ships
 

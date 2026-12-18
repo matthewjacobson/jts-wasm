@@ -133,7 +133,7 @@ function render(){
   }
   if(group)reference(group,id)
   else if(path==='recipes')main.innerHTML=section('Guide')+'<h1>Examples</h1><h2>Start an engine</h2>'+
-    '<p>Use Node 24 with the installed archive. Coordinates are planar. Keep geometries in the engine that created them.</p>'+example('quickstart.ts')+
+    '<p>Use Node 24 with the installed package. Coordinates are planar. Keep geometries in the engine that created them.</p>'+example('quickstart.ts')+
     '<h2>Clip parcels and preserve properties</h2><p>Call <code>survey(engine)(7)</code> to clip a courtyard and a second parcel against a seven-metre strip. The affected area is 19 m². The result includes a GeoJSON collection and WKB input for workers.</p>'+example('parcels.ts')+
     '<h2>Load workers with Vite</h2><p>Use <code>await init(wasmURL)</code> and <code>await startPool()</code> in a browser. Pass WKB to independent jobs. Call <code>pool.terminate()</code> when finished.</p>'+example('worker.ts')+example('vite.config.js')
   else if(path==='excluded')main.innerHTML=section('Coverage')+'<h1>Excluded entries</h1><p>Includes types, fields, hooks and abstract constructors. These entries have no callable binding.</p>'+

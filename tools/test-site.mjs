@@ -26,6 +26,7 @@ try {
   const home = url+'/jts-wasm/'
   await p.goto(home)
   await p.waitForSelector('#sample pre')
+  assert.equal(await p.locator('#npm-install').innerText(),'npm install jts-wasm')
   const version = JSON.parse(readFileSync('package.json')).version
   assert((await p.locator('#version').textContent()).includes(version))
   for(const name of ['survey','range','desk']){

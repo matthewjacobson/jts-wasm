@@ -8,7 +8,7 @@ Run [JTS Topology Suite](https://github.com/locationtech/jts) in JavaScript and 
 
 **[Try the playground](https://matthewjacobson.github.io/jts-wasm/playground/)** · [Search the API](https://matthewjacobson.github.io/jts-wasm/) · [Migrate from JSTS](examples/migration/README.md#quick-reference) · [How we ported JTS](https://matthewjacobson.github.io/jts-wasm/article/)
 
-**[0.22.0 is the first public beta](https://www.npmjs.com/package/jts-wasm/v/0.22.0)**, built from JTS Core 1.20.0. See the [release notes](CHANGELOG.md) and [compatibility policy](docs/COMPATIBILITY.md).
+**[jts-wasm 0.23.0 is available on npm](https://www.npmjs.com/package/jts-wasm/v/0.23.0)** as a public beta built from JTS Core 1.20.0. See the [release notes](CHANGELOG.md) and [compatibility policy](docs/COMPATIBILITY.md).
 
 ## Install
 
@@ -18,7 +18,7 @@ The npm package includes WebAssembly and TypeScript declarations. You can use it
 npm install jts-wasm
 ```
 
-To pin this beta, use `npm install --save-exact jts-wasm@0.22.0`.
+To pin this beta, use `npm install --save-exact jts-wasm@0.23.0`.
 
 ## Run a geometry operation
 
@@ -39,7 +39,7 @@ console.log(zone.toGeoJSON().type)            // Polygon
 
 Initialize once and reuse the engine. Operations are synchronous after initialization. Coordinates are planar, so project longitude and latitude before measuring distances in metres.
 
-The **0.23.0 beta candidate** supports [opt-in OverlayNG](docs/GUIDE.md#choosing-an-overlay-algorithm) with `await init({ overlay: 'ng' })`. The published 0.22.0 beta predates this option.
+`await init()` keeps the JTS default. Starting with 0.23.0, use `await init({ overlay: 'ng' })` to [select OverlayNG](docs/GUIDE.md#choosing-an-overlay-algorithm) for one engine. Workers and worker pools accept the same option.
 
 ## Try a GIS example
 

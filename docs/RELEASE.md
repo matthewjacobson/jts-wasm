@@ -2,11 +2,25 @@
 
 The primary package contains the pinned JTS Core engine. The [upgrade workflow](../UPGRADES.md) proposes changes to that pin separately from the npm version.
 
-## 0.23.0 candidate
+## 0.23.0 public beta
 
-This candidate keeps JTS Core 1.20.0. During review, check both `await init()` and `await init({ overlay: 'ng' })` from the same installed archive. The [overlay comparison](OVERLAY-COMPARISON.md) documents the differences in results that make OverlayNG opt-in.
+[jts-wasm@0.23.0](https://www.npmjs.com/package/jts-wasm/v/0.23.0) was published on 30 December 2026 at 22:45:52 UTC with the `latest` dist-tag. It keeps JTS Core 1.20.0 and TeaVM 0.17.1. [OverlayNG](GUIDE.md#choosing-an-overlay-algorithm) is opt-in.
 
-## Published beta
+| Release evidence | Value |
+|---|---|
+| [Source tag](https://github.com/matthewjacobson/jts-wasm/tree/v0.23.0) | `38a860af5fe015d0dd4cf66d6074e69567d3b185` |
+| [Verified GitHub Actions build](https://github.com/matthewjacobson/jts-wasm/actions/runs/52852663248) | 23 files, 1,403,141 compressed bytes |
+| [Registry archive](https://registry.npmjs.org/jts-wasm/-/jts-wasm-0.23.0.tgz) SHA-256 | `c896e05903f33c9ac1b63fdce87bfe77b9439a2e338334fca3182fbd4b384422` |
+
+The public archive matched the tag artifact byte for byte. An unpinned install in an empty Node 24 project resolved to 0.23.0. The lockfile integrity matched the downloaded archive, and `npm audit signatures` verified the registry signature and [provenance attestation](https://registry.npmjs.org/-/npm/v1/attestations/jts-wasm@0.23.0).
+
+Both README examples passed with `await init()` and `await init({ overlay: 'ng' })`. For the [two overlapping squares](GUIDE.md#choosing-an-overlay-algorithm), both modes produced valid results with areas of 4 for intersection, 28 for union, 12 for difference and 24 for symmetric difference. The intersection rings started at different vertices. See the [overlay comparison](OVERLAY-COMPARISON.md) for inputs where the geometry itself changes.
+
+Strict TypeScript checks passed. Chromium, Firefox and WebKit passed the installed engine, worker and worker pool checks in both modes, plus the production Vite parcel survey.
+
+<a id="published-beta"></a>
+
+## 0.22.0 public beta
 
 [jts-wasm@0.22.0](https://www.npmjs.com/package/jts-wasm/v/0.22.0) was published on 18 December 2026 at 00:00 UTC as the first public beta. It was assigned the `latest` dist-tag. The package embeds JTS Core 1.20.0 and uses TeaVM 0.17.1.
 

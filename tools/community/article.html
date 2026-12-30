@@ -15,7 +15,7 @@
 </header>
 <main>
 <article>
-<div class="kicker">Engineering notes · Public beta 0.22.0</div>
+<div class="kicker">Engineering notes · jts-wasm</div>
 <h1>Bringing JTS to JavaScript with WebAssembly</h1>
 <p class="lead">One of our most useful tests came from a parcel in eastern France. We moved its boundary inward by two metres. One geometry engine returned a tiny polygon. Another returned nothing.</p>
 
@@ -26,7 +26,7 @@
 <p>That left us with two questions. Which answer would the Java version of JTS return? And how could we keep answering that question every time JTS ships a release?</p>
 
 <h2>Try the disappearing parcel</h2>
-<p>Install <code>jts-wasm@0.22.0</code> from npm and run this in a Node 24 ES module. A negative polygon buffer keeps the area at least that far inside the boundary. This parcel has no room for a circle of radius two.</p>
+<p>Use <code>npm install jts-wasm</code>, then run this example in a Node 24 ES module. A negative polygon buffer keeps the area at least that far inside the boundary. This parcel has no room for a circle of radius two.</p>
 <pre><code id="snippet">{{snippet}}</code></pre>
 <p>The output is <code>POLYGON EMPTY</code>. Change the distance to <code>-1</code> and the polygon reappears. The coordinates here use approximate metres. Running the same calculation on raw longitude and latitude would apply the distance in degrees.</p>
 <a class="action" href="../playground/#sliver">Change the buffer in the playground →</a>

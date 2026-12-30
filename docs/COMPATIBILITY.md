@@ -2,7 +2,7 @@
 
 ## Version numbers
 
-The npm version tracks the JavaScript package independently of JTS Core. Version 0.22.0 embeds JTS 1.20.0. Check the installed package's `jtsVersion` or call `engine.jts.JTSVersion.CURRENT_VERSION.toString()`. The [matrix](../PIPELINE.md) builds earlier JTS releases for regression testing. Development snapshots and experimental builds are separate.
+The npm version tracks the JavaScript package independently of JTS Core. Versions 0.22.0 and 0.23.0 both embed JTS 1.20.0. Check the installed package's `jtsVersion` or call `engine.jts.JTSVersion.CURRENT_VERSION.toString()`. The [matrix](../PIPELINE.md) builds earlier JTS releases for regression testing. Development snapshots and experimental builds are separate.
 
 During 0.x, pin an exact version for reproducible results. Patch releases target compatible fixes. A minor release may introduce API changes or upgrade JTS. Review the [changelog](../CHANGELOG.md) before moving between minor versions. Geometry results may change with fixes. Replay persisted edits and test application-specific tolerances before accepting an upgrade.
 

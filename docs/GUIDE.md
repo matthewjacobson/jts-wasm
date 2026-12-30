@@ -43,16 +43,18 @@ JTS 1.20.0 exposes 3,382 callable Java signatures, 466 types, 247 fields and 34 
 
 ## Choosing an overlay algorithm
 
-The 0.23.0 beta candidate adds this option. The 0.22.0 beta uses the JTS default. Select a mode when you initialize an engine.
+Starting with [0.23.0](https://www.npmjs.com/package/jts-wasm/v/0.23.0), select an overlay algorithm when you initialize an engine. Existing `init()` calls keep the same behavior as 0.22.0.
 
 ```js
 import { init } from 'jts-wasm'
 
 const regular = await init()
 const ng = await init({ overlay: 'ng' })
-const a = ng.read('POLYGON ((0 0,0 4,4 4,4 0,0 0))')
-const b = ng.read('POLYGON ((2 2,2 6,6 6,6 2,2 2))')
-console.log(a.intersection(b).getArea()) // 4
+for (const engine of [regular, ng]) {
+  const a = engine.read('POLYGON ((0 0,0 4,4 4,4 0,0 0))')
+  const b = engine.read('POLYGON ((2 2,2 6,6 6,6 2,2 2))')
+  console.log(a.intersection(b).getArea()) // 4 in both modes
+}
 ```
 
 Omitting the option or using `overlay: 'default'` keeps JTS's default. With a custom Wasm URL or compiled module use `await init(source, { overlay: 'ng' })`. Multiple engines can share a compiled module and select different modes. To change modes, initialize a new engine and transfer geometry via WKB or WKT.

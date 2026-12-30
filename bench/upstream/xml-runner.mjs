@@ -2,8 +2,9 @@ import {fileURLToPath} from 'node:url'
 import { execFileSync } from 'node:child_process'
 import { readdirSync, writeFileSync } from 'node:fs'
 
-export function runXml({cp,tests,root,jts,name,timeout=0}){
+export function runXml({cp,tests,root,jts,name,timeout=0,overlay='default'}){
   const slow = name==='slow', extended = name!=='standard'
+  if(overlay!=='default'&&!(slow&&overlay==='ng'))throw Error('Only the slow suite supports --overlay=ng')
   const folder = tests+'/test/resources/testxml'
   const all = readdirSync(folder,{recursive:true}).filter(p=>p.endsWith('.xml')).sort()
   const files = all.filter(p=>
@@ -11,7 +12,7 @@ export function runXml({cp,tests,root,jts,name,timeout=0}){
   const list = root+'/'+name+'.txt'
   writeFileSync(list, files.join('\n'))
   function oracle(action,input) {
-    return execFileSync('java',['-cp',cp,'XmlOracle',action,folder,list],
+    return execFileSync('java',[...overlay==='ng'?['-Djts.overlay=ng']:[],'-cp',cp,'XmlOracle',action,folder,list],
       {input,timeout:action==='compare'?timeout:0,killSignal:'SIGKILL',encoding:'utf8',maxBuffer:96*1024*1024}).trimEnd().split(/\r?\n/)
   }
   const records=oracle('emit')
@@ -20,14 +21,14 @@ export function runXml({cp,tests,root,jts,name,timeout=0}){
     // Run the exceptional large fixture in a killable process, independent
     // of the JVM deadline. Never classify a timeout as a matching exception.
     try{
-      result=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('./slow.mjs',import.meta.url)),root],
+      result=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('./slow.mjs',import.meta.url)),root,overlay],
         {input:JSON.stringify(records),timeout,killSignal:'SIGKILL',maxBuffer:96*1024*1024}))
     }catch(error){
       if(error.code!=='ETIMEDOUT')throw error
       timedOut=true
       result=executeXml(records,null)
     }
-  }else result=executeXml(records,jts)
+  }else result=executeXml(records,jts,overlay)
   const {outputs,entries}=result
   const cases=new Map(entries)
   if(!cases.size)throw Error('Empty XML suite '+name)
@@ -40,31 +41,45 @@ export function runXml({cp,tests,root,jts,name,timeout=0}){
       wasm:timedOut?'timeout':'unscored',parity:'unscored',payload:timedOut?undefined:outputs[i].slice(id.length+1,200)}))}
   }
   const results=compared.map(line=>{
-    const [id,jvm,wasm,parity,detail] = line.split('\t')
+    const [id,jvm,wasm,parity,detail,ms,areas,points] = line.split('\t')
     if (!cases.has(id)) throw Error('Unexpected JVM result '+id)
     const test = cases.get(id)
     cases.delete(id)
+    if(overlay==='ng' && ms)test.jvmOverlay={ms:+ms,areas:JSON.parse(areas),points:JSON.parse(points)}
     return timedOut?{...test,jvm,wasm:'timeout',parity:'unscored'}:{...test,jvm,wasm,parity,...detail && {detail}}
   })
   if (cases.size) throw Error('Missing JVM results')
   return {files,results,all}
 }
 
-export function executeXml(records,jts){
+export function areaDelta([x,y,u,i,ab,ba,s]){
+  return Math.max(...[x-i-ab,y-i-ba,ab+ba-s,i+s-u,u-i-ab-ba].map(Math.abs))/(x+y)
+}
+
+export function executeXml(records,jts,mode='default'){
   const methods = !jts?null: new Map(Object.getOwnPropertyNames(jts.geom.Geometry.prototype).map(k=>[k.toLowerCase(),k]))
   const preparedOps = new Set(['intersects','contains','containsProperly','covers'])
   const codes = {intersection:1,union:2,difference:3,symdifference:4}
 
   // TestCaseGeometryFunctions.overlayAreaTest checks five area identities.
-  function areaTest(a,b) {
+  function areaTest(a,b,test) {
+    const start=performance.now()
     const x = a.getArea(), y = b.getArea()
     if (x===0 || y===0) return true
-    const u = a.union(b).getArea(), i = a.intersection(b).getArea()
-    const ab = a.difference(b).getArea(), ba = b.difference(a).getArea()
-    const s = a.symDifference(b).getArea()
-    return Math.max(...[x-i-ab,y-i-ba,ab+ba-s,i+s-u,u-i-ab-ba].map(Math.abs))/(x+y) < 1e-6
+    // For these polygon inputs this is the same dispatch as JTS GeometryOverlay
+    // with -Djts.overlay=ng. The installed package's default remains unchanged.
+    const points=mode==='ng'?[a.getNumPoints(),b.getNumPoints()]:null
+    function area(left,right,op){
+      const g=mode==='ng'?jts.operation.overlayng.OverlayNGRobust.overlay(left,right,codes[op.toLowerCase()]):left[op](right)
+      if(points)points.push(g.getNumPoints())
+      return g.getArea()
+    }
+    const areas=[x,y,area(a,b,'union'),area(a,b,'intersection'),area(a,b,'difference'),area(b,a,'difference'),area(a,b,'symDifference')]
+    const passed=areaDelta(areas)<1e-6
+    if(points)test.wasmOverlay={ms:performance.now()-start,areas,points}
+    return passed
   }
-  function invoke(operation,prepared,g,args) {
+  function invoke(operation,prepared,g,args,test) {
     if (prepared && preparedOps.has(operation)) return g.prepare()[operation](...args)
     const op = operation.toLowerCase()
     const [b,scale] = args
@@ -90,7 +105,7 @@ export function executeXml(records,jts){
       case 'reduceprecision': return jts.precision.GeometryPrecisionReducer.reduce(g,new jts.geom.PrecisionModel(b))
       case 'unionarea': return g.union().getArea()
       case 'unionlength': return g.union().getLength()
-      case 'overlayareatest': return areaTest(g,b)
+      case 'overlayareatest': return areaTest(g,b,test)
       default: if(!methods.has(op))throw Error('Unsupported XML operation '+operation)
         return g[methods.get(op)](...args)
     }
@@ -135,7 +150,7 @@ export function executeXml(records,jts){
       if (error) throw error
       const values = args.map(s=>/^[ab]$/i.test(s) ? inputs[s.toUpperCase()] :
         op.toLowerCase()==='relate' ? s : Number(s))
-      outputs.push(id+'\t'+encode(invoke(op,prepared,inputs[receiver.toUpperCase()],values)))
+      outputs.push(id+'\t'+encode(invoke(op,prepared,inputs[receiver.toUpperCase()],values,test)))
     } catch (e) {
       if(e.message?.startsWith('Unsupported XML operation'))throw e
       outputs.push(id+'\tE'+String(e.message ?? e).replaceAll(/\s+/g,' '))

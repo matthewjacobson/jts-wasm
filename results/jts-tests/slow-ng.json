@@ -1,0 +1,155 @@
+[
+  {
+    "version": "1.18.2",
+    "sha256": "5021b0cdba2c49e764b92b34c6c3ed30cb3db6da4b0aa03a6dc57a3eccbd64fe",
+    "tests": "2e0fecec3accf274e551c2c26ba4b517dfa6ebde9b99202b18c3866d1acf234a",
+    "overlay": "ng",
+    "timeoutMs": 90000,
+    "total": 1,
+    "inventorySHA256": "15c84460f583aa2aa47b9e870e55f6efdfeb1a1c9f7fb518315a4db0e7c377ea",
+    "outcomeSHA256": "ae5305bf7fc0415a82b8fa31b754cb7b2a63aa52447fb1395823b9994c090288",
+    "files": 1,
+    "jvmPassed": 1,
+    "wasmPassed": 1,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "exact": 1
+    },
+    "differences": [],
+    "unscored": [],
+    "checks": [
+      {
+        "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+        "passed": true,
+        "jvmMs": 7325.194541,
+        "wasmMs": 10622.949792,
+        "jvmDelta": 1.4474314093203503e-14,
+        "wasmDelta": 1.4474314093203503e-14,
+        "maxAreaDifference": 0,
+        "samePointCounts": true,
+        "points": [
+          68754,
+          73388,
+          142019,
+          147,
+          68762,
+          73388,
+          142150
+        ],
+        "areas": [
+          10334481263.74609,
+          8575190520.778281,
+          18905298228.309017,
+          4373556.2149766255,
+          10330107707.530928,
+          8570816964.563386,
+          18900924672.09421
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.19.0",
+    "sha256": "d9996391f2b766b43796a38d4e18474f6a5949ea1e0d0f519dacfbbb52f7c681",
+    "tests": "14adaa2a6285c102f73b043b49c6ea29536107ef225c75c5febdca61b236fe33",
+    "overlay": "ng",
+    "timeoutMs": 90000,
+    "total": 1,
+    "inventorySHA256": "15c84460f583aa2aa47b9e870e55f6efdfeb1a1c9f7fb518315a4db0e7c377ea",
+    "outcomeSHA256": "ae5305bf7fc0415a82b8fa31b754cb7b2a63aa52447fb1395823b9994c090288",
+    "files": 1,
+    "jvmPassed": 1,
+    "wasmPassed": 1,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "exact": 1
+    },
+    "differences": [],
+    "unscored": [],
+    "checks": [
+      {
+        "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+        "passed": true,
+        "jvmMs": 2782.733833,
+        "wasmMs": 2700.745292,
+        "jvmDelta": 1.4474314093203503e-14,
+        "wasmDelta": 1.4474314093203503e-14,
+        "maxAreaDifference": 0,
+        "samePointCounts": true,
+        "points": [
+          68754,
+          73388,
+          142019,
+          147,
+          68762,
+          73388,
+          142150
+        ],
+        "areas": [
+          10334481263.74609,
+          8575190520.778281,
+          18905298228.309017,
+          4373556.2149766255,
+          10330107707.530928,
+          8570816964.563386,
+          18900924672.09421
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.20.0",
+    "sha256": "5eeac04df3971a0124cbf03dd86aa46c5ccc5c87f8980795004bd8c644ea82d3",
+    "tests": "2262ccc4a08991b163e331af54916c69c6fb2bc847c9c3dd2f9847d377a40e48",
+    "overlay": "ng",
+    "timeoutMs": 90000,
+    "total": 1,
+    "inventorySHA256": "15c84460f583aa2aa47b9e870e55f6efdfeb1a1c9f7fb518315a4db0e7c377ea",
+    "outcomeSHA256": "ae5305bf7fc0415a82b8fa31b754cb7b2a63aa52447fb1395823b9994c090288",
+    "files": 1,
+    "jvmPassed": 1,
+    "wasmPassed": 1,
+    "noExpectation": 0,
+    "unmet": 0,
+    "exceptions": 0,
+    "parity": {
+      "exact": 1
+    },
+    "differences": [],
+    "unscored": [],
+    "checks": [
+      {
+        "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+        "passed": true,
+        "jvmMs": 3542.159792,
+        "wasmMs": 1477.664417,
+        "jvmDelta": 1.4474314093203503e-14,
+        "wasmDelta": 1.4474314093203503e-14,
+        "maxAreaDifference": 0,
+        "samePointCounts": true,
+        "points": [
+          68754,
+          73388,
+          142019,
+          147,
+          68762,
+          73388,
+          142150
+        ],
+        "areas": [
+          10334481263.74609,
+          8575190520.778281,
+          18905298228.309017,
+          4373556.2149766255,
+          10330107707.530928,
+          8570816964.563386,
+          18900924672.09421
+        ]
+      }
+    ]
+  }
+]

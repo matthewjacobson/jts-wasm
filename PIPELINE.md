@@ -50,7 +50,7 @@ The [TeaVM release workflow](.github/workflows/teavm-upgrade.yml) checks Maven C
 
 Two isolated, read-only jobs test the proposed changes. Each checks the upstream attribution, uses FULL optimization and verifies the resolved compiler artifacts.
 
-- **Stable matrix** builds every JTS release in the repository, repeats the builds offline, runs the strict upstream suites and slow cases, and exercises the browsers, workers, installed consumers and release archive.
+- **Stable matrix** builds every JTS release in the repository, repeats the builds offline, runs the strict upstream suites and the full [GEOS #997 regression with OverlayNG](docs/JTS-TESTS.md#geos-997-overlay-regression), and exercises the browsers, workers, installed consumers and release archive.
 - **Snapshot** runs the [standalone regression](bench/upstream/twkb/Bridge.java) without a compiler patch, checks the returned value, builds a commit-pinned JTS snapshot twice, and reads a TWKB multipoint containing IDs through the installed package. It requires all three browsers, zero execution failures and no blocked XML tests or replays. JTS API review items remain visible.
 
 When both pass, a separate job creates a draft on `codex/teavm-<version>`. It reconstructs the POM, lock and NOTICE edits from trusted inputs. The first upgrade from 0.17.1 also deletes the temporary compiler patch and installer. The writer never executes candidate output. It checks that the default branch has not advanced and preserves existing open or closed PRs. Review the run summaries and 30-day artifacts before merging. There is no automatic merge, staging or publication.

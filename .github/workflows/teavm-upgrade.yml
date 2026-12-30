@@ -63,7 +63,8 @@ jobs:
       - run: npm run test:jts:helpers
       - run: npm run test:jts:decimal
       - run: npm run test:jts:suite -- --strict
-      - run: npm run test:jts:suite -- --slow-only --offline
+      - name: Verify the full GEOS 997 fixture on JVM and Wasm with OverlayNG
+        run: npm run test:jts:suite -- --slow-only --overlay=ng --strict --offline
       - run: npm run test:jts:browsers
       - run: npm test
       - run: npm run test:worker && npm run test:pool && npm run test:sharing && npm run test:buffers

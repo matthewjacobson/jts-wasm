@@ -1,8 +1,53 @@
 import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {reviewSuite,summarize,xmlSummary} from './summary.mjs'
+import {checkOverlay} from './slow-summary.mjs'
+import {executeXml,runXml} from './xml-runner.mjs'
 
 const pass={id:'simple',expected:true,jvm:'pass',wasm:'pass',parity:'exact'}
+const slowId='robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1'
+test('slow OverlayNG requires the full fixture, both successful engines and matching measurements',()=>{
+  const trace={ms:3,areas:[10,8,16,2,8,6,14],points:[5,5,9,5,7,7,14]}
+  const row={...pass,id:slowId,op:'overlayAreaTest',jvmOverlay:trace,wasmOverlay:trace}
+  const passes=extra=>checkOverlay([{...row,...extra}])[0].passed
+  assert(passes({}))
+  assert.throws(()=>checkOverlay([]),/Missing GEOS/)
+  assert.throws(()=>runXml({name:'standard',overlay:'ng'}),/slow suite/)
+  assert.throws(()=>passes({wasmOverlay:{...trace,areas:[NaN]}}))
+  for(const bad of [{expected:false},{jvm:'timeout'},{wasm:'error'},{parity:'unscored'},{wasmOverlay:undefined},
+    {wasmOverlay:{...trace,points:[5,5,9,5,7,7,13]}},
+    {wasmOverlay:{...trace,areas:trace.areas.map(a=>2*a)}},
+    {jvmOverlay:{...trace,areas:trace.areas.map(()=>1)},wasmOverlay:{...trace,areas:trace.areas.map(()=>1)}}])
+    assert(!passes(bad))
+})
+
+test('OverlayNG uses the right order for both differences and leaves default dispatch alone',()=>{
+  const calls=[]
+  class Geometry {
+    constructor(area){this.area=area}
+    getArea(){return this.area}
+    getNumPoints(){return 5}
+    union(){return new Geometry(16)}
+    intersection(){return new Geometry(2)}
+    difference(){return new Geometry(this.area-2)}
+    symDifference(){return new Geometry(14)}
+  }
+  const jts={
+    geom:{Geometry,GeometryFactory:class {}},
+    io:{WKTReader:class {read(s){return new Geometry(+s)}}},
+    operation:{overlayng:{OverlayNGRobust:{overlay(a,b,code){
+      calls.push([a.area,b.area,code])
+      return new Geometry([0,2,16,a.area-2,14][code])
+    }}}}
+  }
+  const records=['case\t\tfalse\tMTA=\tOA==','op\t'+slowId+'\t4\ttrue\toverlayAreaTest\tA\tB']
+  assert.deepEqual(executeXml(records,jts).outputs,[slowId+'\tBtrue'])
+  assert.deepEqual(calls,[])
+  const {outputs,entries}=executeXml(records,jts,'ng')
+  assert.deepEqual(outputs,[slowId+'\tBtrue'])
+  assert.deepEqual(calls,[[10,8,2],[10,8,1],[10,8,3],[8,10,3],[10,8,4]])
+  assert.deepEqual(entries[0][1].wasmOverlay.areas,[10,8,16,2,8,6,14])
+})
 const xml=rows=>xmlSummary({rows,files:['sample.xml']})
 test('expectations, error messages and timeouts have distinct outcomes',()=>{
   const result=xml([pass,{...pass,id:'b',expected:false},

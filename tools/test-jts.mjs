@@ -7,10 +7,13 @@ import assert from 'node:assert/strict'
 import {release,releases} from './upstream-release.mjs'
 import {reviewSuite,summarize,xmlSummary} from '../bench/upstream/summary.mjs'
 import {verify} from '../bench/upstream/compile.mjs'
+import {checkOverlay} from '../bench/upstream/slow-summary.mjs'
 
 const {values}=parseArgs({options:{version:{type:'string'},offline:{type:'boolean'},strict:{type:'boolean'},
-  'slow-only':{type:'boolean'},'timeout-ms':{type:'string'},'reports-only':{type:'boolean'}}})
+  'slow-only':{type:'boolean'},overlay:{type:'string'},'timeout-ms':{type:'string'},'reports-only':{type:'boolean'}}})
 const slow=values['slow-only'], timeout=Number(values['timeout-ms']??90000)
+const overlay=values.overlay??'default'
+assert(values.overlay===undefined||(slow&&['ng','default'].includes(overlay)),'Use --slow-only with --overlay=ng or --overlay=default')
 assert(!values['timeout-ms']||slow,'--timeout-ms requires --slow-only')
 assert(Number.isSafeInteger(timeout)&&timeout>0&&timeout<=2147483647,'Invalid timeout')
 const read=file=>JSON.parse(readFileSync(file))
@@ -24,16 +27,19 @@ for(const pin of values.version?[release(values.version)]:releases){
   assert.equal(report.version,version)
   verify(base+report.file,report.sha256)
   if(!values['reports-only'])for(const suite of slow?['slow']:['xml','core']){
-    execFileSync(process.execPath,['bench/upstream/stock.mjs',version,suite,...values.offline?['--offline']:[]],
+    execFileSync(process.execPath,['bench/upstream/stock.mjs',version,suite,...values.offline?['--offline']:[],...slow?['--overlay='+overlay]:[]],
       {stdio:'inherit',env:{...process.env,JTS_SLOW_MS:String(timeout)}})
   }
   if(slow){
-    const data=read(out+'slow.json')
+    const key=overlay==='ng'?'slow-ng':'slow'
+    const data=read(out+key+'.json')
+    assert.equal(data.overlay??'default',overlay)
     assert(data.version===version&&data.sha256===report.sha256&&data.tests===tests)
     const result=xmlSummary(data)
-    save(out+'slow-summary.json',{version,sha256:report.sha256,timeoutMs:data.timeoutMs,...result})
-    console.log(version,'slow XML',result.parity)
-    if(result.differences.length||result.unmet||result.exceptions||(values.strict&&result.unscored.length))
+    const checks=overlay==='ng'?checkOverlay(data.rows):undefined
+    save(out+key+'-summary.json',{version,sha256:report.sha256,tests,overlay,timeoutMs:data.timeoutMs,...result,checks})
+    console.log(version,key,'XML',result.parity,checks??'')
+    if(result.differences.length||result.unmet||result.exceptions||(values.strict&&result.unscored.length)||checks?.some(c=>!c.passed))
       issues.push(version+' slow fixture needs review')
     continue
   }

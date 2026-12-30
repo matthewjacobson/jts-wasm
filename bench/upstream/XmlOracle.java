@@ -45,7 +45,9 @@ public class XmlOracle {
         default -> t.getArgument(i);
       };
     }
+    long start = System.nanoTime();
     t.run();
+    long nanos = System.nanoTime() - start;
     Result ref = t.getException() == null ? t.getActualResult() : null;
     String jvm = ref == null ? brief(t.getException()) : t.isPassed() ? "pass" : "fail";
     String wasm = "error", parity = "error", detail = "";
@@ -64,7 +66,18 @@ public class XmlOracle {
       if (!wasm.equals("pass") || parity.equals("different"))
         detail = "Wasm " + brief(actual) + " JVM " + brief(ref) + " XML " + brief(t.getExpectedResult());
     } catch (Exception e) { detail = brief(e); }
-    System.out.println(String.join("\t", id,jvm,wasm,parity,detail));
+    String rowResult = String.join("\t", id,jvm,wasm,parity,detail);
+    if ("ng".equals(System.getProperty("jts.overlay")) && "overlayAreaTest".equalsIgnoreCase(t.getOperation()) && ref != null) {
+      // The test runner above is authoritative. Replay just the five operations
+      // for diagnostics, outside the timing of the unmodified XML test.
+      var a = target;
+      var b = (org.locationtech.jts.geom.Geometry) args[0];
+      var geometries = List.of(a,b,a.union(b),a.intersection(b),a.difference(b),b.difference(a),a.symDifference(b));
+      var areas = geometries.stream().map(g -> g.getArea()).toList();
+      var points = geometries.stream().map(g -> g.getNumPoints()).toList();
+      rowResult += "\t" + nanos / 1e6 + "\t" + areas + "\t" + points;
+    }
+    System.out.println(rowResult);
   }
 
   public static void main(String[] args) throws Exception {

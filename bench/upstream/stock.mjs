@@ -11,6 +11,7 @@ import {replay} from './replay.mjs'
 const [version,suite]=process.argv.slice(2)
 assert(['core','xml','slow'].includes(suite))
 const offline=process.argv.includes('--offline')
+const overlay=suite==='slow'&&process.argv.includes('--overlay=ng')?'ng':'default'
 const pin=release(version),tag=pin.tag??version
 const base=resolve('target/jts-build',version)
 const json=path=>JSON.parse(readFileSync(path))
@@ -41,7 +42,8 @@ assert.equal(jts.JTSVersion.CURRENT_VERSION.toString(),runtimeVersion(version))
 console.log(version,suite,root)
 const built=compileSuite(suite==='core'?'core':'xml',{root,zip,modules,jar,offline})
 function save(name,rows,files){
-  writeFileSync(target+'/'+name+'.json',JSON.stringify({version,sha256:report.sha256,tests:pin.tests,files,rows,...name==='slow'?{timeoutMs:Number(process.env.JTS_SLOW_MS??90000)}:{}})+'\n')
+  const key=overlay==='ng'?'slow-ng':name
+  writeFileSync(target+'/'+key+'.json',JSON.stringify({version,sha256:report.sha256,tests:pin.tests,files,rows,...name==='slow'?{overlay,timeoutMs:Number(process.env.JTS_SLOW_MS??90000)}:{}})+'\n')
   console.log(version,name,rows.length,'tests',rows.filter(r=>r.wasm==='pass'&&r.expected!==false).length,'passed')
 }
 if(suite==='core'){
@@ -54,7 +56,7 @@ if(suite==='core'){
 }else{
   const files=[]
   for(const name of suite==='slow'?['slow']:['standard','historical']){
-    const result=runXml({...built,root,jts,name,timeout:name==='slow'?Number(process.env.JTS_SLOW_MS??90000):0})
+    const result=runXml({...built,root,jts,name,overlay,timeout:name==='slow'?Number(process.env.JTS_SLOW_MS??90000):0})
     files.push(...result.files)
     save(name,result.results,result.files)
     if(name==='historical')assert.deepEqual(files.sort(),result.all.filter(p=>!p.endsWith('-slow.xml')))

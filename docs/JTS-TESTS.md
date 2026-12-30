@@ -23,9 +23,9 @@ npm run test:jts:suite -- --version=1.19.0
 * `--offline` uses the local caches. npm installation always runs offline with lifecycle scripts disabled.
 * `--reports-only` checks existing per-test reports against their package and upstream hashes without running tests again.
 * `--strict` also rejects any regular Core failure, failed package replay or Wasm-only failure in the additional JUnit cases, even if a baseline records it. The ordinary review gate requires the recorded test identities and outcomes, including every skip reason and known failure. It also requires every standard expectation to pass and all scored XML results to agree with the JVM under the comparison rules below.
-* `--slow-only` runs the large GEOS #997 XML fixture separately. Each engine gets its own 90-second deadline per release. Set `--timeout-ms=600000` for a longer trial. Timeouts are unscored and cause a nonzero exit with `--strict`.
+* `--slow-only` runs the large GEOS #997 XML fixture separately. Each engine gets its own 90-second deadline per release. Timeouts are unscored and cause a nonzero exit with `--strict`.
 
-CI runs the regular suite in strict mode after building the release matrix. Scheduled runs also try the slow cases. The workflow archives per-test JSON under `target/jts-tests/<version>/`. For an upgrade, inspect `standard.json`, `historical.json`, `core.json`, `replay.json` and the generated `summary.json`. Compare the named failures and skipped methods before accepting a summary in [results/jts-tests](../results/jts-tests). The runner never updates the reviewed baselines.
+CI runs the regular suite and the separate OverlayNG regression in strict mode after building the release matrix. The workflow archives per-test JSON under `target/jts-tests/<version>/`. For an upgrade, inspect `standard.json`, `historical.json`, `core.json`, `replay.json` and the generated `summary.json`. Compare the named failures and skipped methods before accepting a summary in [results/jts-tests](../results/jts-tests). The runner never updates the reviewed baselines.
 
 ## Results
 
@@ -43,7 +43,28 @@ The [XML runner](../bench/upstream/xml-runner.mjs) invokes the installed JS bind
 
 * Each release supplied 58 standard files in `general` and `validate`. On macOS arm64, five operations per version required the upstream matcher tolerance. The [first Linux x64 run](https://github.com/matthewjacobson/jts-wasm/actions/runs/50147517192) used it twice per version. Only five rows in `general/TestBuffer.xml` changed classification. Case 2.3 went from exact to tolerance and 3.5, 3.6, 4.5 and 4.6 went from tolerance to exact. Every JVM and Wasm expectation passed. Linux x64 accepts the reviewed second full outcome digest for each pin. New digest combinations, changed inventories, unscored cases and parity failures still require review.
 * The 7,205 historical operations include known failing examples. Both engines met 6,960 expectations, missed 55 and produced 172 exceptions with matching whitespace-normalized messages. Another 18 had no expectation and returned comparable results. No scored historical results diverged under these comparisons.
-* The [slow fixture](../results/jts-tests/slow.json) exceeded the separate JVM and Wasm deadlines on every release. Those three attempts have no verdict.
+
+### GEOS #997 overlay regression
+
+The original XML contains two polygons with 142,142 points in total. On 1.20.0 both engines encountered the same non-noded intersection in the legacy union. JTS retries with snapping. Its [line string snapper](https://github.com/locationtech/jts/blob/1.20.0/modules/core/src/main/java/org/locationtech/jts/operation/overlay/snap/LineStringSnapper.java) scans the other geometry repeatedly. In a JVM sample, 235 of 240 stack traces were in `findSnapForVertex`. Union alone took about 162 seconds on the JVM and 123 seconds in Wasm locally. The [original 90-second runs](../results/jts-tests/slow.json) timed out on all three releases.
+
+After the regular suite has populated the caches, reproduce the stable matrix and TeaVM upgrade check with
+
+```sh
+npm run test:jts:suite -- --slow-only --overlay=ng --strict --offline
+```
+
+The JVM executes the original XML test with JTS's [built-in OverlayNG option](https://github.com/locationtech/jts/blob/1.20.0/modules/core/src/main/java/org/locationtech/jts/geom/GeometryOverlay.java) (`-Djts.overlay=ng`). The installed Wasm package calls the corresponding `OverlayNGRobust.overlay` operations on the full inputs. Both must pass the upstream area test. The harness also requires identical areas and point counts for A, B, union, intersection, A−B, B−A and symmetric difference, in that order. The JVM replays the operations to collect those measurements outside its XML test timing. Timings exclude input parsing and are diagnostics.
+
+The [OverlayNG results](../results/jts-tests/slow-ng.json) agree across both engines on all three releases. The largest normalized area residual was 1.45 × 10⁻¹⁴ against a limit of 10⁻⁶. Matching these measurements does not establish coordinate equality. The algorithms can produce different geometries. For example, the 1.20.0 union has 142,019 points with OverlayNG and 142,014 with the default algorithm.
+
+The package default is unchanged. To run the default algorithm with an hour per engine, use
+
+```sh
+npm run test:jts:suite -- --slow-only --version=1.20.0 --timeout-ms=3600000 --strict
+```
+
+Default reports use `slow.json` and `slow-summary.json`. OverlayNG writes `slow-ng.json` and `slow-ng-summary.json` separately.
 
 ### Java Core and supplemental replays
 

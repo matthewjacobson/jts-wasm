@@ -1,9 +1,10 @@
+import {mapFixtures} from './teavm-platform.mjs'
 // Invoked only with the development pin in a private snapshot workspace.
 // The CLI and the loader come from the same checkout. Never use a released
 // compiler as a fallback if the development API or runtime layout changes.
 import assert from 'node:assert/strict'
 import {execFileSync} from 'node:child_process'
-import {copyFileSync,existsSync,mkdirSync,readFileSync,writeFileSync} from 'node:fs'
+import {copyFileSync,mkdirSync,readFileSync} from 'node:fs'
 import {delimiter,resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {release} from './upstream-release.mjs'
@@ -38,13 +39,6 @@ if(stage==='--probe'){
   // Stop Maven before process-classes. It only compiles the Java bridge.
   run('mvn','-B','-ntp','compile','-Dpoc.source='+stage+'/src/main/java',
     '-Dpoc.output='+stage+'/target','-Dpoc.graphJar='+jar)
-  run('javac','-proc:none','-cp',cp,'-d',adapters,src+'/MapFixtures.java')
-  run('java','-cp',cp+delimiter+adapters,'MapFixtures',classes,adapters)
-  if(existsSync(classes+'/javax/xml')){
-    run('javac','-proc:none','-cp',cp,'-d',adapters,src+'/FixturePolicy.java')
-    const services=adapters+'/META-INF/services/'
-    mkdirSync(services,{recursive:true})
-    writeFileSync(services+'org.teavm.extension.spi.substitution.SubstitutionPolicy','FixturePolicy\n')
-  }
+  mapFixtures(classes,adapters,cp)
   compile([cp,adapters,classes,jar].join(delimiter),stage+'/target/wasm')
 }

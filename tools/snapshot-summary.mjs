@@ -20,6 +20,8 @@ if(compiler?.mode==='development'){
   console.log('TeaVM',compiler.version,'[development commit '+compiler.commit.slice(0,12)+'](https://github.com/konsoletyper/teavm/commit/'+compiler.commit+'), unpatched\n')
 }else if(compiler?.mode==='twkb'){
   console.log('TeaVM',compiler.version,'with snapshot-only TWKB workaround',compiler.patchSha256.slice(0,12)+'\n')
+}else if(compiler?.mode==='stock'){
+  console.log('TeaVM',compiler.version,'unpatched Maven release\n')
 }
 const run=read(pin.work+'/summary.json')??read(pin.work+'/comparison.json')
 if(!run){

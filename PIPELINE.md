@@ -40,9 +40,22 @@ The [daily discovery workflow](.github/workflows/jts-upgrade.yml) opens a versio
 
 ## Development snapshots
 
-Run `npm run test:jts:upgrade` for the [isolated upgrade rehearsal](UPGRADES.md). Add `-- --snapshot --twkb-workaround` after a snapshot build to include its pinned revision. The rehearsal reports newly required factories, lost JS paths, changed TypeScript calls and old consumer results. The production matrix also writes TypeScript compatibility findings to `target/jts-build/review.json` before its promotion decision.
+Run `npm run test:jts:upgrade` for the [isolated upgrade rehearsal](UPGRADES.md). Add `-- --snapshot --teavm-pinned` after a snapshot build to include its pinned revision. The rehearsal reports newly required factories, lost JS paths, changed TypeScript calls and old consumer results. The production matrix also writes TypeScript compatibility findings to `target/jts-build/review.json` before its promotion decision.
 
-The [weekly workflow](.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC and accepts JTS and TeaVM commit SHAs on manual dispatch. Run `npm run test:jts:snapshot -- --twkb-workaround --reproduce --browsers` to compare the current development branch with the stable pin in a separate directory. The [snapshot guide](docs/SNAPSHOT.md) also covers the parallel unpatched TeaVM development build. Snapshot results leave the approved inventory, default engine and release manifest unchanged.
+The [weekly workflow](.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC and accepts JTS and TeaVM commit SHAs on manual dispatch. Run `npm run test:jts:snapshot -- --teavm-pinned --reproduce --browsers` to compare the current development branch with the stable pin in a separate directory. The [snapshot guide](docs/SNAPSHOT.md) also covers the parallel unpatched TeaVM development build. Snapshot results leave the approved inventory, default engine and release manifest unchanged.
+
+## TeaVM upgrades
+
+The [TeaVM release workflow](.github/workflows/teavm-upgrade.yml) checks Maven Central daily at 07:43 UTC. It selects the newest stable numeric version shared by Core, Classlib and the Maven plugin. It ignores previews and partial publications. The [compiler lock](tools/teavm-lock.json) records the version and three SHA-256 digests. Run `node tools/teavm-upgrade.mjs discover` to check locally.
+
+Two isolated, read-only jobs test the proposed changes. Each checks the upstream attribution, uses FULL optimization and verifies the resolved compiler artifacts.
+
+- **Stable matrix** builds every JTS release in the repository, repeats the builds offline, runs the strict upstream suites and slow cases, and exercises the browsers, workers, installed consumers and release archive.
+- **Snapshot** runs the [standalone regression](bench/upstream/twkb/Bridge.java) without a compiler patch, checks the returned value, builds a commit-pinned JTS snapshot twice, and reads a TWKB multipoint containing IDs through the installed package. It requires all three browsers, zero execution failures and no blocked XML tests or replays. JTS API review items remain visible.
+
+When both pass, a separate job creates a draft on `codex/teavm-<version>`. It reconstructs the POM, lock and NOTICE edits from trusted inputs. The first upgrade from 0.17.1 also deletes the temporary compiler patch and installer. The writer never executes candidate output. It checks that the default branch has not advanced and preserves existing open or closed PRs. Review the run summaries and 30-day artifacts before merging. There is no automatic merge, staging or publication.
+
+Run the workflow manually with **rehearse** enabled to verify the current pin without opening a PR. For 0.17.1 the standalone probe must reproduce the known compiler failure, then the snapshot tests use the isolated workaround. New releases must pass without it. A failed candidate leaves the current pin in place and can be retried on the next daily check. If the upstream notice, loader or platform APIs change, inspect the failing job before adapting the integration.
 
 ## Generated reference and integration tests
 

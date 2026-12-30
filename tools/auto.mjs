@@ -11,6 +11,7 @@ import { generator, jar, upstream, lock } from './bindings.mjs'
 import { arrayBridge } from './array-bridge.mjs'
 import { surfaceBindings } from './surface.mjs'
 import { compilePlugins } from './runtime-plugins.mjs'
+import { mapReleasedPlatform } from './teavm-platform.mjs'
 import { accessArgs, factoryPlan } from './upstream-access.mjs'
 import { adapters } from './upstream-adapters.mjs'
 import { nativeBindings } from './native.mjs'
@@ -489,6 +490,7 @@ if (!process.argv.includes('--generate-only')) {
   if(upstream){
     support.compile()
     compilePlugins(resolve(root,'target/classes'))
+    if(!lock.development)mapReleasedPlatform(resolve(root,'target/classes'))
   }
   if (upstream?.endsWith('-SNAPSHOT') && lock.development)
     execFileSync(process.execPath,['tools/snapshot-dev.mjs',upstream,root],{stdio:'inherit'})

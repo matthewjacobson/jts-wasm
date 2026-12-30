@@ -45,7 +45,7 @@ const pom=readFileSync('pom.xml','utf8')
 assert(pom.includes('<teavm.version>0.17.1</teavm.version>') && pom.includes('>FULL</optimizationLevel>'))
 writeFileSync(cwd+'/pom.xml',key==='simple'?pom.replace('>FULL</optimizationLevel>','>SIMPLE</optimizationLevel>'):pom)
 if(key==='full'){
-  flags.push('--twkb-workaround')
+  flags.push('--teavm-pinned')
   const source='teavm-core-0.17.1-sources.jar'
   const cached=['target/jts-cache/'+source,base+'/sources.jar'].find(existsSync)
   if(cached)copyFileSync(cached,cache+'/'+source)

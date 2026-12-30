@@ -26,7 +26,7 @@ export function existing(api,repo,branch){
 export function submit(api,{repo,base,sha},plan){
   const {branch,title,files}=plan
   const pr=existing(api,repo,branch)
-  if(pr&&(!retryable(pr)||!plan.verified||pr.base.ref!==base))
+  if(pr&&(plan.createOnly||!retryable(pr)||!plan.verified||pr.base.ref!==base))
     return {status:'already proposed',url:pr.html_url}
   const ref=base.split('/').map(encodeURIComponent).join('/')
   assert.equal(api('GET','/git/ref/heads/'+ref).object.sha,sha,'Default branch advanced. Retry from its latest commit.')
@@ -34,7 +34,8 @@ export function submit(api,{repo,base,sha},plan){
   const current=refs.find(r=>r.ref==='refs/heads/'+branch)?.object.sha
   const parent=api('GET','/git/commits/'+sha)
   const treeFor=entries=>api('POST','/git/trees',{base_tree:parent.tree.sha,
-    tree:entries.map(([path,content])=>({path,mode:'100644',type:'blob',content}))}).sha
+    tree:entries.map(([path,content])=>({path,mode:'100644',type:'blob',
+      ...content===null?{sha:null}:{content}}))}).sha
   const entries=Object.entries(files)
   const tree=treeFor(entries)
   let head=current
@@ -54,9 +55,17 @@ export function submit(api,{repo,base,sha},plan){
     head=api('POST','/git/commits',{message:title,tree,parents:[sha]}).sha
     api('POST','/git/refs',{ref:'refs/heads/'+branch,sha:head})
   }
-  const body=marked(plan,head)
+  const body=plan.createOnly?plan.body:marked(plan,head)
   const result=pr?api('PATCH','/pulls/'+pr.number,{body}):api('POST','/pulls',{title,head:branch,base,draft:true,body})
   return {status:pr?'updated':'created',url:result.html_url}
+}
+
+export function githubApi(repo){
+  return (method,path,data)=>{
+    const args=['api','--method',method,'repos/'+repo+path]
+    if(data)args.push('--input','-')
+    return JSON.parse(execFileSync('gh',args,{input:JSON.stringify(data),encoding:'utf8',maxBuffer:8*1024*1024}))
+  }
 }
 
 if(import.meta.main){
@@ -67,11 +76,7 @@ if(import.meta.main){
   assert.equal(env.GITHUB_REF,'refs/heads/'+base)
   const pin=JSON.parse(env.JTS_PIN)
   validatePin(pin,JSON.parse(readFileSync('tools/jts-lock.json')).version)
-  function api(method,path,data){
-    const args=['api','--method',method,'repos/'+repo+path]
-    if(data)args.push('--input','-')
-    return JSON.parse(execFileSync('gh',args,{input:JSON.stringify(data),encoding:'utf8',maxBuffer:8*1024*1024}))
-  }
+  const api=githubApi(repo)
   if(process.argv.includes('--check')){
     const pr=existing(api,repo,'codex/jts-'+pin.version)
     if(pr)console.log('Existing proposal',pr.html_url)

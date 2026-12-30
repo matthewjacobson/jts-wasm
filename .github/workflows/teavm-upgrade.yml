@@ -1,0 +1,155 @@
+name: Propose stable TeaVM upgrades
+on:
+  schedule:
+    - cron: '43 7 * * *'
+  workflow_dispatch:
+    inputs:
+      rehearse:
+        description: Test the existing pin and the regression gate without creating a PR
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+concurrency:
+  group: stable-teavm-upgrade
+  cancel-in-progress: false
+env:
+  DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+  REHEARSE: ${{ inputs.rehearse && 'true' || 'false' }}
+
+jobs:
+  discover:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      needed: ${{ steps.release.outputs.needed }}
+      pin: ${{ steps.release.outputs.pin }}
+      jts: ${{ steps.release.outputs.jts }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tools/teavm-upgrade.test.mjs tools/upgrade-pr.test.mjs
+      - id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node tools/teavm-upgrade.mjs discover
+
+  # Different runners, no shared caches or write credentials. Run the full
+  # stable matrix even when the new compiler fails the independent probe.
+  stable:
+    needs: discover
+    if: needs.discover.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      TEAVM_PIN: ${{ needs.discover.outputs.pin }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/teavm-candidate
+      - run: npm run test:jts:matrix
+      - run: npm run record:jts:aliases -- --check
+      - run: npm run test:jts:matrix -- --offline --reproduce
+      - run: npm run test:jts:helpers
+      - run: npm run test:jts:decimal
+      - run: npm run test:jts:suite -- --strict
+      - run: npm run test:jts:suite -- --slow-only --offline
+      - run: npm run test:jts:browsers
+      - run: npm test
+      - run: npm run test:worker && npm run test:pool && npm run test:sharing && npm run test:buffers
+      - run: npm run release:check && npm run test:packed
+      - uses: ./.github/actions/reference
+        with:
+          source: matrix
+      - run: npm run test:app
+      - run: node tools/teavm-verify.mjs matrix
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: teavm-stable-matrix-${{ github.run_attempt }}
+          retention-days: 30
+          path: |
+            tools/teavm-lock.json
+            target/jts-build/*.json
+            target/jts-build/*/report.json
+            target/jts-build/*/*.tgz
+            target/jts-tests/*/*.json
+            target/release/*.json
+
+  snapshot:
+    needs: discover
+    if: needs.discover.outputs.needed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TEAVM_PIN: ${{ needs.discover.outputs.pin }}
+      JTS_COMMIT: ${{ needs.discover.outputs.jts }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: ./.github/actions/teavm-candidate
+      - name: Compile and execute the standalone null-array reproducer
+        run: node tools/teavm-verify.mjs probe
+      - name: Rebuild the pinned JTS snapshot with the proposed compiler
+        run: npm run test:jts:snapshot -- --teavm-pinned --reproduce --browsers "--commit=$JTS_COMMIT"
+      - name: Require an installed TWKB read with skipped IDs
+        run: node tools/teavm-verify.mjs snapshot
+      - uses: ./.github/actions/reference
+        with:
+          source: snapshot
+      - run: npm run test:jts:upgrade -- --snapshot --teavm-pinned
+      - if: always()
+        run: node tools/snapshot-summary.mjs >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: teavm-snapshot-${{ github.run_attempt }}
+          retention-days: 30
+          path: |
+            tools/teavm-lock.json
+            target/teavm-check/probe.log
+            target/jts-snapshot/*/compiler.json
+            target/jts-snapshot/*/comparison.json
+            target/jts-snapshot/*/summary.json
+            target/jts-snapshot/*/target/jts-tests/*-SNAPSHOT/*.json
+            target/jts-snapshot/*/target/jts-build/*-SNAPSHOT/*.tgz
+            target/jts-upgrade/summary.json
+
+  propose:
+    needs: [discover, stable, snapshot]
+    if: >-
+      !inputs.rehearse && needs.discover.outputs.needed == 'true' &&
+      needs.stable.result == 'success' && needs.snapshot.result == 'success' &&
+      github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Reconstruct a versioned draft from trusted inputs only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEAVM_PIN: ${{ needs.discover.outputs.pin }}
+          JTS_COMMIT: ${{ needs.discover.outputs.jts }}
+          STABLE_RESULT: ${{ needs.stable.result }}
+          SNAPSHOT_RESULT: ${{ needs.snapshot.result }}
+        run: node tools/teavm-upgrade.mjs propose

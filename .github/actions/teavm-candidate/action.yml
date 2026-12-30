@@ -1,0 +1,19 @@
+name: Prepare TeaVM candidate
+description: Stage the same reviewed files used by the trusted draft writer on an isolated runner
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24
+    - uses: actions/setup-java@v4
+      with:
+        distribution: temurin
+        java-version: 21
+    - shell: bash
+      run: |
+        node tools/teavm-upgrade.mjs stage
+        npm ci
+        npm run test:jts:review
+        node --test tools/snapshot-compiler.test.mjs tools/teavm-upgrade.test.mjs
+        npx playwright-core install --with-deps chromium firefox webkit

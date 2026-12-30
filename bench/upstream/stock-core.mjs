@@ -6,6 +6,7 @@ import {resolve} from 'node:path'
 import {compileLineReader} from '../../tools/upstream-adapters.mjs'
 import {xmlBlockers} from './snapshot-diagnostics.mjs'
 import {release} from '../../tools/upstream-release.mjs'
+import {mapReleasedPlatform} from '../../tools/teavm-platform.mjs'
 import {discover,driver,execute} from './core-runner.mjs'
 
 // Java tests need direct class access. Recreate the package bridge, check
@@ -39,6 +40,7 @@ export async function runCore(options){
   for(const dep of deps)execFileSync('jar',['xf',dep,'junit/','org/'],{cwd:build})
   if(JSON.parse(readFileSync(stage+'/inventory.json')).some(m=>m.adapter==='LineNumberReader'))compileLineReader(stage,jar)
   compilePlatform(build,root)
+  if(!release(version).development)mapReleasedPlatform(build)
   const original=new Set(execFileSync('jar',['tf',jar],{encoding:'utf8'}).split(/\r?\n/))
   for(const name of readdirSync(build,{recursive:true}).filter(p=>p.endsWith('.class')))
     assert(!original.has(name),'Tests shadow JTS class '+name)

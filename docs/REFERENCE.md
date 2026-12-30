@@ -29,7 +29,7 @@ The example runs in Chromium during development and Chromium, Firefox and WebKit
 | --- | --- | --- |
 | Default | `npm run release:check` | current/ |
 | `--matrix` | `npm run test:jts:matrix` | One folder per stable JTS version |
-| `--snapshot` | `npm run test:jts:snapshot -- --twkb-workaround` | snapshot/ |
+| `--snapshot` | `npm run test:jts:snapshot -- --teavm-pinned` | snapshot/ |
 | `--candidate` | Verified private candidate from the upgrade workflow | candidate/ |
 
 For a local upgrade rehearsal set `JTS_PROPOSAL_DIR` to the checkout printed by `npm run test:jts:proposal` when running with `--candidate`. Verified upgrade PRs link directly to the reference and reports.

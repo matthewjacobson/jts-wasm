@@ -2,13 +2,13 @@
 
 **The failure is fixed on TeaVM master.** At [fc0abd2](https://github.com/konsoletyper/teavm/commit/fc0abd2ce732dc7e1b1cd3753e97915c0ebe66ae) the compiler handled both the [standalone reproducer](../bench/upstream/twkb/Bridge.java) and the unmodified JTS reader at full optimization. The exported functions returned 55 for ten IDs and one point for a TWKB point in Node. The [upstream fix](https://github.com/konsoletyper/teavm/commit/9a747f2b961f6153770e184e6f5b55554b56866a) handles null-only array operands in the backend.
 
-The [weekly snapshot workflow](SNAPSHOT.md#weekly-ci) now exercises patched FULL and unpatched development builds in separate jobs. Production stays pinned to stock 0.17.1. The SIMPLE trial remains available for comparison.
+The [weekly snapshot workflow](SNAPSHOT.md#weekly-ci) exercises pinned FULL and unpatched development builds separately. The [daily upgrade check](../PIPELINE.md#teavm-upgrades) tests when the workaround can be retired. To repeat the original 0.17.1 comparison after upgrading, use [the investigation commit](https://github.com/matthewjacobson/jts-wasm/tree/902f4ef24c3c6f5751a55ac7c31f0c3dba7d5ac6).
 
 ## What failed
 
 The [weekly build](https://github.com/matthewjacobson/jts-wasm/actions/runs/52797110854) broke after [TWKB moved to Core](https://github.com/locationtech/jts/commit/c120e8cad40010310a23c0c1e107d1798acb0046). [TWKBReader.skipIdList](https://github.com/locationtech/jts/blob/d4d422a61f8ab4038e057985aea2c4323806f76c/modules/core/src/main/java/org/locationtech/jts/io/twkb/TWKBReader.java#L277-L289) passes a null `long[]` to consume IDs without storing them. TeaVM 0.17.1 at `ADVANCED` or `FULL` can leave an array unwrap with no inferred type. `WasmCodeGenerator.visit(UnwrapArrayInstruction)` then dereferences that missing type during compilation. The reproducer has no JTS dependency.
 
-The [trial patch](../bench/upstream/twkb/null-array.patch) handles only a `LONG` array unwrap with missing type information and a known null constant. It gives the destination local the nullable Wasm i64 array type and emits a matching null. An untyped reference failed Wasm validation. The HPPC imports account for relocation in TeaVM's published jar. The patch changes one compiler class in a private Maven repository. No JTS source, bytecode or generated binding needs rewriting. This is a narrow experiment tied to 0.17.1. Upstream handles the general case.
+The [trial patch](https://github.com/matthewjacobson/jts-wasm/blob/902f4ef24c3c6f5751a55ac7c31f0c3dba7d5ac6/bench/upstream/twkb/null-array.patch) handles only a `LONG` array unwrap with missing type information and a known null constant. It gives the destination local the nullable Wasm i64 array type and emits a matching null. An untyped reference failed Wasm validation. The HPPC imports account for relocation in TeaVM's published jar. The patch changes one compiler class in a private Maven repository. No JTS source, bytecode or generated binding needs rewriting. This is a narrow experiment tied to 0.17.1. Upstream handles the general case.
 
 ## Correctness
 

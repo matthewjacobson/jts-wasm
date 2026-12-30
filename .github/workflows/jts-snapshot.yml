@@ -43,7 +43,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        compiler: [twkb-workaround, teavm-dev]
+        compiler: [teavm-pinned, teavm-dev]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -87,12 +87,12 @@ jobs:
           COMPILER: ${{ matrix.compiler }}
         run: npm run test:jts:snapshot -- --reproduce --browsers "--commit=$JTS_COMMIT" "--$COMPILER"
       - uses: ./.github/actions/reference
-        if: matrix.compiler == 'twkb-workaround'
+        if: matrix.compiler == 'teavm-pinned'
         with:
           source: snapshot
       - name: Replay upgrades with only earlier release history
-        if: matrix.compiler == 'twkb-workaround'
-        run: npm run test:jts:upgrade -- --snapshot --twkb-workaround
+        if: matrix.compiler == 'teavm-pinned'
+        run: npm run test:jts:upgrade -- --snapshot --teavm-pinned
       - name: Report compatibility even if the suite fails
         if: always()
         run: node tools/snapshot-summary.mjs >> "$GITHUB_STEP_SUMMARY"

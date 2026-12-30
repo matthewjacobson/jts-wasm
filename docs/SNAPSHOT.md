@@ -10,12 +10,12 @@ The generator handled **86 of 86 new callable signatures** at [JTS commit 2bedba
 
 The [snapshot workflow](../.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC. It resolves the JTS and TeaVM master commits once. A manual dispatch accepts optional full SHAs in `commit` and `teavm_commit`. Two independent jobs test the same JTS sources, each against a stock stable baseline.
 
-- **twkb-workaround** uses TeaVM 0.17.1 FULL and a [narrow compiler patch](../bench/upstream/twkb/null-array.patch). The [installer](../tools/snapshot-compiler.mjs) verifies compiler inputs and creates a private Maven repository inside the temporary snapshot directory. This job also tests the reference, Vite app and upgrade rehearsal. The rehearsal applies the patch only after rebuilding the stable versions.
+- **teavm-pinned** uses the [reviewed Maven release](../tools/teavm-lock.json) with FULL optimization. Only 0.17.1 needs the [TWKB workaround](TEAVM-TWKB.md). On that version the installer verifies compiler inputs and creates a private Maven repository inside the temporary snapshot directory. This job also tests the reference, Vite app and upgrade rehearsal. The rehearsal always builds stable JTS versions first with the stock compiler.
 - **teavm-dev** builds the upstream CLI and runtime with JDK 25, then returns to JDK 21 for the JTS build. It runs the standalone null-array probe, compiles the package and JUnit harness with the development CLI, and tests the installed package. The [development runner](../tools/snapshot-dev.mjs) adapts our platform shims to TeaVM's new class mapping. No compiler patch or fallback is used. The Java bridge still compiles against the pinned API.
 
 Both jobs verify an offline rebuild, run Chromium, Firefox and WebKit, and execute the upstream suites. A failure in one job leaves the other running. Each has read-only repository access, no release cache and no publish step. Diagnostic artifacts last 30 days. Each summary shows compiler provenance, size, coverage, alias changes, skips and failures. Review-only differences stay visible without automatically approving them.
 
-When a released TeaVM contains the [upstream fix](TEAVM-TWKB.md), retest the same JTS commit without either flag. Verify the loader, class mappings, platform checks and stable release matrix before removing the workaround. The installer rejects a changed compiler pin.
+The [daily TeaVM workflow](../PIPELINE.md#teavm-upgrades) independently tests new Maven releases. A passing upgrade draft removes the patch and its installer. Once merged, the pinned job uses the unpatched compiler automatically.
 
 ## Reproduce
 
@@ -24,8 +24,8 @@ Use the [pipeline prerequisites](../PIPELINE.md), `tar` and `unzip`. The [snapsh
 ```sh
 npm ci
 npx playwright-core install chromium firefox webkit
-npm run test:jts:snapshot -- --twkb-workaround --reproduce --browsers
-npm run test:jts:upgrade -- --snapshot --twkb-workaround
+npm run test:jts:snapshot -- --teavm-pinned --reproduce --browsers
+npm run test:jts:upgrade -- --snapshot --teavm-pinned
 ```
 
 - The two compiler flags are mutually exclusive. Omitting both runs the unmodified pinned compiler. The patch requires `patch` and the default Maven cache, warmed by the stock baseline build. If reusing an existing baseline with an empty Maven cache, run `npm run build` first.

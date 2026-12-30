@@ -1,6 +1,6 @@
 import {compatibility} from './upstream-compatibility.mjs'
 import {compileSnapshot} from './snapshot-core.mjs'
-import {checkSnapshot,patchCompiler} from './snapshot-compiler.mjs'
+import {checkSnapshot,pinnedCompiler} from './snapshot-compiler.mjs'
 // Build a commit-pinned development package in its own checkout-shaped
 // directory. No release locks, approved baselines or production assets change.
 import {execFileSync} from 'node:child_process'
@@ -15,8 +15,9 @@ import {release} from './upstream-release.mjs'
 import {summarize,reviewSuite} from '../bench/upstream/summary.mjs'
 
 const {values}=parseArgs({options:{strict:{type:'boolean'},commit:{type:'string'},offline:{type:'boolean'},browsers:{type:'boolean'},reproduce:{type:'boolean'},
-  'twkb-workaround':{type:'boolean'},'teavm-dev':{type:'boolean'}}})
-assert(!(values['teavm-dev']&&values['twkb-workaround']),'Development builds must run without the workaround')
+  'teavm-pinned':{type:'boolean'},'twkb-workaround':{type:'boolean'},'teavm-dev':{type:'boolean'}}})
+if(values['twkb-workaround'])values['teavm-pinned']=true
+assert(!(values['teavm-dev']&&values['teavm-pinned']),'Development builds must run without the workaround')
 const read=file=>JSON.parse(readFileSync(file))
 const save=(file,data)=>writeFileSync(file,JSON.stringify(data,null,2)+'\n')
 const sha=file=>createHash('sha256').update(readFileSync(file)).digest('hex')
@@ -91,7 +92,7 @@ const archive=stable+'/'+baseline.file
 assert.equal(sha(archive),baseline.sha256)
 const published=JSON.parse(execFileSync('tar',['-xOf',archive,'package/'+base.exports['./api.json'].slice(2)],{maxBuffer:8*1024*1024}))
 let compiler={mode:'stock',version:baseline.teavm}
-if(values['twkb-workaround'])compiler=patchCompiler(work,pin,values.offline)
+if(values['teavm-pinned'])compiler=await pinnedCompiler(work,pin,values.offline)
 if(values['teavm-dev']){
   checkSnapshot(work,pin)
   const dev=resolve('target/teavm-dev')

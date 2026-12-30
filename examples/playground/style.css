@@ -16,7 +16,7 @@ h1{margin:0;font-size:clamp(25px,3vw,36px);letter-spacing:-1.3px;line-height:1.2
 .work{display:grid;grid-template-columns:minmax(315px,33%) 1fr;gap:16px}
 section{border:1px solid var(--line);background:white;border-radius:14px;min-width:0;overflow:hidden;box-shadow:0 3px 8px #0a463608}
 .editor{grid-row:span 2;padding:22px;align-self:start}
-label{font-size:14px;font-weight:630;display:block}
+label,#algorithm-title{font-size:14px;font-weight:630;display:block}
 button,select,textarea,input{font:inherit;color:inherit;accent-color:var(--teal)}
 button,select,input[type=number],textarea{border:1px solid #c6d7d4;border-radius:8px;background:white;padding:8px 13px}
 button,select,input[type=range]{cursor:pointer}
@@ -47,16 +47,16 @@ i{display:inline-block;background:var(--color);width:10px;height:10px;border-rad
 .tabs [aria-pressed=true]{color:var(--teal);background:#ddf2ea}
 .view{display:flex;flex-direction:column}
 .canvas{position:relative;min-height:290px;flex:1;background:#fbfdfa}
-#plot{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
-#plot:active{cursor:grabbing}
-#xy,#scale{position:absolute;bottom:9px;left:14px;font:11px var(--mono);color:#43676b;pointer-events:none;background:#fbfdfadd;padding:3px}
-#scale{left:auto;right:14px;text-align:center;border-bottom:2px solid #6e8b8b}
-#metrics{display:flex;align-items:center;min-height:60px;gap:20px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
-#metrics b{color:var(--ink);font-size:16px}
+.canvas svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:none}
+.canvas svg:active{cursor:grabbing}
+.xy,.scale{position:absolute;bottom:9px;left:14px;font:11px var(--mono);color:#43676b;pointer-events:none;background:#fbfdfadd;padding:3px}
+.scale{left:auto;right:14px;text-align:center;border-bottom:2px solid #6e8b8b}
+.metrics{display:flex;align-items:center;min-height:60px;gap:20px;flex-wrap:wrap;padding:12px 20px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+.metrics b{color:var(--ink);font-size:16px}
 .output{align-self:start}
 pre{background:#112f35;color:#d4f6eb;margin:0;padding:16px 20px;min-height:96px;max-height:300px;overflow:auto}
 #status{min-height:1.5em;margin:10px 0 18px;overflow-wrap:anywhere}
-#status.error{color:#a63420;font-weight:600}
+.error{color:#a63420;font-weight:600}
 footer{border-top:1px solid var(--line);padding-top:14px}
 footer,.hint{font-size:12px}
 [hidden]{display:none!important}
@@ -65,7 +65,69 @@ footer,.hint{font-size:12px}
   nav{font-size:13px;gap:14px}nav a:nth-child(2){display:none}
   .toolbar{padding:9px;gap:5px;flex-wrap:wrap}.toolbar button{padding:5px 7px}.heading{flex-wrap:wrap}
   textarea{min-height:50px;height:70px;margin-bottom:10px}
-  #metrics{gap:12px;padding:10px 14px}.canvas{min-height:260px}
+  .metrics{gap:12px;padding:10px 14px}.canvas{min-height:260px}
   .actions{gap:6px}.actions button{font-size:13px}
 }
 #instructions{padding:0 1rem}
+
+.examples,#examples,#modes,#modes button,.start{display:flex;align-items:center}
+.examples{flex-wrap:wrap;gap:6px 14px;margin:-4px 0 18px;font-size:14px}
+#examples{gap:6px;flex-wrap:wrap}
+#examples a{border:1px solid #bdd8d1;border-radius:20px;background:#fff;padding:5px 12px;font-size:13px}
+#examples a:hover,#examples a[aria-current=true]{background:#ddf2ea;border-color:#54a798;text-decoration:none}
+#modes{margin:7px 0 18px;background:#edf4f2;padding:3px;border-radius:10px}
+#modes button{justify-content:center;gap:5px;flex:1;padding:7px 3px;font-size:13px;background:transparent;border:0}
+#modes button:hover{background:#d8ebe6}
+#modes [aria-pressed=true],#modes [aria-pressed=true]:hover{background:var(--teal);color:white}
+.panes{display:grid;grid-template-columns:minmax(0,1fr);flex:1}
+.pane{min-width:0;display:flex;flex-direction:column}
+.work:not(.compare) .compare-only{display:none}
+.compare .panes{grid-template-columns:repeat(2,minmax(0,1fr))}
+.compare .pane+.pane{border-left:1px solid var(--line)}
+.pane h2{font-size:15px;letter-spacing:-.3px;margin:0;text-align:center;padding:8px;background:#f4f9f7;border-bottom:1px solid var(--line)}
+.start{font-size:12px;margin-left:8px;color:var(--muted)}
+.start i{--color:var(--ink)}
+.compare .metrics{display:grid;grid-template-columns:1fr 1fr auto;gap:2px 10px;min-height:94px;padding:10px 16px;overflow-wrap:anywhere}
+.compare .metrics span:first-child{grid-column:1/-1}
+.compare .metrics b{display:block;font-size:15px;font-variant-numeric:tabular-nums}
+.compare .metrics.error{display:block;height:94px;overflow:auto;color:#a63420}
+#comparison{border-top:1px solid #c2e4db;padding:10px 16px;background:#eaf7f2;color:#12584c;font-size:13px}
+#explanation{color:var(--ink)}
+.output{position:relative}
+.output .actions{padding:7px 14px;gap:6px;font-size:13px}
+.output .actions b{margin-right:auto}
+.output .actions button{font-size:13px;padding:5px 10px}
+.work:not(.compare) .output .actions{position:absolute;right:0;top:4px}
+.compare pre{flex:1 1 auto;padding:13px 15px}
+.compare .output .pane+.pane{border-color:#c6d7d4}
+@media(max-width:1080px){
+  .compare .metrics{padding:9px;gap:3px;font-size:12px}
+  .compare .metrics b{font-size:13px}
+  .output .actions{padding:7px}
+  .output .actions button{padding:5px 7px}
+}
+@media(max-width:830px){
+  .work:not(.compare) .output .actions{top:2px}
+  .examples{margin-top:0}
+  .start{margin-left:4px}
+}
+@media(max-width:620px){
+  #examples a{padding:4px 9px;font-size:12px}
+  .compare .canvas{min-height:200px}
+  .compare .metrics{display:block;min-height:108px}
+  .compare .metrics span{display:flex;justify-content:space-between;gap:3px;flex-wrap:wrap}
+  .compare .metrics span:first-child{margin-bottom:6px}
+  .compare .xy,.output .hint.compare-only{display:none}
+  .compare .output .panes{grid-template-columns:minmax(0,1fr)}
+  .compare .output .pane+.pane{border-left:none}
+  .compare .toolbar{flex-wrap:wrap}
+  .compare .legend{gap:1px}
+  .compare .view .toolbar button{padding-inline:4px}
+  .start{font-size:11px}
+  .compare .toolbar i{margin-right:4px}
+  .output .toolbar button,.output .actions button{font-size:12px;padding-inline:5px}
+}
+@media(max-width:390px){
+  .work:not(.compare) .output .actions{position:static;justify-content:flex-end}
+  #modes button{font-size:12px}
+}

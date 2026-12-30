@@ -47,6 +47,9 @@ Open a shape and choose **JavaScript** to copy a complete Node example. Edit the
 
 | Try | What to look for |
 | --- | --- |
+| [Compare a narrow notch](https://matthewjacobson.github.io/jts-wasm/playground/#notch) | OverlayNG shortens the perimeter by about 200 units with almost no change in area. |
+| [Compare ring order](https://matthewjacobson.github.io/jts-wasm/playground/#rings) | The first vertex moves while the intersection stays the same. |
+| [Intersect an invalid ring](https://matthewjacobson.github.io/jts-wasm/playground/#spike) | The default algorithm reports an error while OverlayNG returns a polygon. |
 | [Buffer a road](https://matthewjacobson.github.io/jts-wasm/playground/#road) | Adjust the width of a corridor around a line. |
 | [Check a courtyard](https://matthewjacobson.github.io/jts-wasm/playground/#courtyard) | Move the GeoJSON point from `[7,4]` to `[1,1]` to cross a hole boundary. |
 | [Shrink a parcel](https://matthewjacobson.github.io/jts-wasm/playground/#sliver) | Change the buffer from −2 to −1 to recover a vanished polygon. |

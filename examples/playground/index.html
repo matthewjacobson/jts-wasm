@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Geometry playground · JTS Wasm</title>
-<meta name="description" content="Run JTS on WKT and GeoJSON in your browser. Try polygon overlays, buffers, spatial predicates and more, then copy runnable JavaScript.">
+<meta name="description" content="Compare JTS default and OverlayNG side by side with WKT or GeoJSON. Try overlays, buffers and spatial predicates, then copy runnable JavaScript.">
 <link rel="icon" href="../mark.svg">
 <link rel="stylesheet" href="./style.css">
 </head>
@@ -15,9 +15,10 @@
 </header>
 <main>
   <div class="heading">
-    <div><h1>Geometry playground</h1><span class="subtitle">WKT or GeoJSON in. JavaScript out.</span></div>
+    <div><h1>Geometry playground</h1><span class="subtitle">Run WKT or GeoJSON in your browser and copy the JavaScript.</span></div>
     <div class="actions"><button id="reset">Reset</button><button id="share" title="Copy a link containing the inputs and operation">Copy link</button></div>
   </div>
+  <div class="examples"><strong>Compare overlays</strong><div id="examples"></div></div>
   <div class="work">
     <section class="editor" aria-label="Inputs and operation">
       <label for="example">Example</label>
@@ -30,6 +31,14 @@
       </div>
       <label for="operation">Operation</label>
       <select id="operation"></select>
+      <div id="algorithm">
+        <span id="algorithm-title">Overlay algorithm</span>
+        <div id="modes" role="group" aria-labelledby="algorithm-title">
+          <button data-mode="default" aria-pressed="true">JTS default</button>
+          <button data-mode="ng" aria-pressed="false">OverlayNG</button>
+          <button data-mode="compare" aria-pressed="false"><svg width="15" height="14" viewBox="0 0 15 14" aria-hidden="true"><rect x="1" y="1" width="13" height="12" rx="2" stroke="currentColor" fill="none"/><path d="M7.5 1V13" stroke="currentColor"/></svg>Compare</button>
+        </div>
+      </div>
       <div id="parameter" hidden>
         <label for="amount" id="param-name"></label>
         <div class="actions"><input type="range" aria-labelledby="param-name" id="slider" min="-10" max="10" step=".1"><input id="amount" type="number" step="any"></div>
@@ -41,28 +50,53 @@
     </section>
     <section class="view" aria-label="Geometry preview">
       <div class="toolbar">
-        <div class="legend"><button data-layer="0" aria-pressed="true"><i class="a"></i>A</button><button data-layer="1" aria-pressed="true"><i class="b"></i>B</button><button data-layer="2" aria-pressed="true"><i class="out"></i>Result</button></div>
+        <div class="legend"><button data-layer="0" aria-pressed="true"><i class="a"></i>A</button><button data-layer="1" aria-pressed="true"><i class="b"></i>B</button><button data-layer="2" aria-pressed="true"><i class="out"></i>Result</button><span class="start compare-only"><i></i>First vertex</span></div>
         <div class="zoom"><button id="minus" aria-label="Zoom out">−</button><button id="plus" aria-label="Zoom in">+</button><button id="fit">Fit</button></div>
       </div>
-      <div class="canvas">
-        <svg id="plot" role="img" aria-label="Planar geometry preview"></svg>
-        <span id="xy">Drag to pan</span>
-        <span id="scale"></span>
+      <div class="panes">
+        <div class="pane">
+          <h2 class="compare-only">JTS default</h2>
+          <div class="canvas">
+            <svg id="plot" role="img" aria-label="Planar geometry preview"></svg>
+            <span class="xy">Drag to pan</span><span class="scale"></span>
+          </div>
+          <div id="metrics" class="metrics" aria-live="polite"></div>
+        </div>
+        <div class="pane compare-only">
+          <h2>OverlayNG</h2>
+          <div class="canvas">
+            <svg id="plot-ng" role="img" aria-label="OverlayNG geometry preview"></svg>
+            <span class="xy">Drag to pan</span><span class="scale"></span>
+          </div>
+          <div id="metrics-ng" class="metrics" aria-live="polite"></div>
+        </div>
       </div>
-      <div id="metrics" aria-live="polite"></div>
+      <div id="comparison" class="compare-only" aria-live="polite">
+        <strong id="summary"></strong><div id="explanation"></div>
+      </div>
     </section>
     <section class="output" aria-label="Result">
       <div class="toolbar">
         <div class="tabs"><button data-tab="wkt" aria-pressed="true">WKT</button><button data-tab="json">GeoJSON</button><button data-tab="code">JavaScript</button></div>
-        <div class="actions"><button id="use">Use as A</button><button id="copy">Copy</button></div>
+        <a class="compare-only hint" href="https://github.com/matthewjacobson/jts-wasm/blob/main/docs/OVERLAY-COMPARISON.md">About the differences ↗</a>
       </div>
-      <pre id="text" tabindex="0"></pre>
+      <div class="panes">
+        <div class="pane">
+          <div class="actions"><b class="compare-only">JTS default</b><button id="use">Use as A</button><button id="copy">Copy</button></div>
+          <pre id="text" tabindex="0"></pre>
+        </div>
+        <div class="pane compare-only">
+          <div class="actions"><b>OverlayNG</b><button id="use-ng">Use as A</button><button id="copy-ng">Copy</button></div>
+          <pre id="text-ng" tabindex="0"></pre>
+        </div>
+      </div>
       <p class="hint" id="instructions" hidden>Run <code>npm install jts-wasm</code>, save as <code>shape.mjs</code> and run <code>node shape.mjs</code> with Node 24. <a href="../">Browser setup</a></p>
     </section>
   </div>
   <p role="status" id="status">Loading JTS…</p>
   <footer><span>JTS {{jts}} · jts-wasm {{version}} · Planar units, XY preview</span><a href="../#licenses">Licenses</a></footer>
   <p class="hint">Runs locally. A shared link includes your input geometries. Use public or anonymized data. <a href="../article/">How the bindings work ↗</a></p>
+  <p class="hint">Narrow notch adapted from <a href="https://github.com/locationtech/jts/blob/1.20.0/modules/tests/src/test/resources/testxml/misc/geos-bug838-union.xml">JTS Core test data for GEOS 838</a> · <a href="../#licenses">EDL 1.0</a></p>
 </main>
 <script type="module" src="./app.js"></script>
 </body>

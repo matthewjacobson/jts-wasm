@@ -36,7 +36,7 @@ export async function community(site,{cwd,root,pkg}) {
   assert.equal(sha(resolve(cwd,wasm)),sha(root+'/target/engine/target/wasm/jts.wasm'))
   const {init}=await import(pathToFileURL(root+'/index.js'))
   const engine=await init()
-  checkSnippets(engine,cwd)
+  checkSnippets(engine,await init({overlay:'ng'}),cwd)
   mkdirSync(site+'/article')
   writeFileSync(site+'/article/index.html',metadata(article(engine),'article/'))
   cpSync('tools/community/article.css',site+'/article/style.css')

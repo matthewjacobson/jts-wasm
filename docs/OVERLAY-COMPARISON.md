@@ -2,6 +2,14 @@
 
 The generated packages keep JTS's default algorithm. [Select OverlayNG](GUIDE.md#choosing-an-overlay-algorithm) with `await init({ overlay: 'ng' })` for workloads that benefit from it, especially difficult overlays such as GEOS #997. It can change the structure and sometimes the boundary of geometries returned by existing applications.
 
+## Compare your own geometries
+
+Open the [narrow notch](https://matthewjacobson.github.io/jts-wasm/playground/#notch), [ring order](https://matthewjacobson.github.io/jts-wasm/playground/#rings) or [invalid spike](https://matthewjacobson.github.io/jts-wasm/playground/#spike) example. Replace either input with WKT or GeoJSON and select intersection, union, difference or symmetric difference. **Compare** runs the same operation in two independent browser workers. The previews share the same scale, pan and layer controls. The dark dot marks the first output vertex.
+
+The summary compares the exact XY GeoJSON outputs, then compares them again after JTS normalization to account for ordering. Different normalized outputs can still represent the same point set. The reported changes in area, length and point count subtract the default result from OverlayNG before display rounding. A failure or timeout on one side leaves the other side available.
+
+Select **JavaScript** to copy a runnable example for either algorithm. **Copy link** saves the inputs, operation and mode in the URL fragment. Share only public or anonymized inputs.
+
 ## Correctness
 
 Each cell shows default → OverlayNG. Counts are per suite, with repeated measurements counted once. Both engines agreed on which expectations passed. The installed packages reproduced the [earlier private build's](../results/jts-tests/overlay/1.20.0.json) verdicts on all three JTS releases. Chromium, Firefox and WebKit also passed checks for isolated engines, dedicated workers and pools resized to zero and back.

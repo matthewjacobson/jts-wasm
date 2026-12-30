@@ -4,7 +4,7 @@
 
 [Stable upgrade automation](../UPGRADES.md#automatic-draft-prs) checks Maven Central daily and prepares a draft PR with compatibility findings, migration guidance and verified npm artifacts. See the [historical PR preview](../results/jts-proposal/draft.md).
 
-Use `npm run test:jts:snapshot` for an isolated trial of the latest development commit. See the [snapshot results and limitations](../docs/SNAPSHOT.md). Run `npm run test:jts:upgrade -- --snapshot` afterward to [replay the upgrades and test rollback](../UPGRADES.md).
+Use `npm run test:jts:snapshot -- --twkb-workaround` for an isolated trial of the latest development commit. See the [snapshot results and TeaVM development build](../docs/SNAPSHOT.md). Run `npm run test:jts:upgrade -- --snapshot --twkb-workaround` afterward to [replay the upgrades and test rollback](../UPGRADES.md).
 
 Run these checks after installing dependencies. The [pipeline guide](../PIPELINE.md) explains the three release pins, [upstream test suite](../docs/JTS-TESTS.md) and [decimal checks](../docs/DECIMAL.md).
 

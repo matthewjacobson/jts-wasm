@@ -1,0 +1,9 @@
+gradle.afterProject { p ->
+  if (p.path == ':tools:cli') {
+    def cp = p.sourceSets.main.runtimeClasspath
+    p.tasks.register("probeRuntime") {
+      dependsOn(cp)
+      doLast { new File(p.rootDir.parentFile, "dev.cp").text = cp.asPath }
+    }
+  }
+}

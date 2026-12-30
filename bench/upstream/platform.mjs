@@ -38,6 +38,10 @@ export const install=`
     return TestResources.localeCalls+TestResources.worldCalls+TestResources.africaCalls;
   }
   @org.teavm.jso.JSExport public static void mountFixture(String name,String text) throws Exception {
+    if (name.endsWith(".csv")) {
+      TestResources.mountCsv(name, text);
+      return;
+    }
     try(java.io.FileOutputStream out=new java.io.FileOutputStream(name)){
       out.write(text.getBytes(java.nio.charset.StandardCharsets.UTF_8));
     }
@@ -70,6 +74,15 @@ export function setupPlatform(probe,root,core){
   for(const token of ['','0b11','0o17','1.2.3','1e','1_0','malformed'])
     assert.equal(probe.decimalBits(token),'invalid',token)
   for(const file of ['world.wkt','africa.wkt'])probe.mountFixture(file,readFileSync(core+'/resources/testdata/'+file,'utf8'))
+  // Java ClassLoader paths use forward slashes. Only expose upstream text fixtures
+  // in this test module, never a host filesystem lookup from Wasm.
+  const resources=core+'/resources/testdata'
+  for(const entry of readdirSync(resources,{recursive:true,withFileTypes:true})){
+    if(!entry.isFile() || !entry.name.endsWith('.csv'))continue
+    const path=resolve(entry.parentPath,entry.name)
+    const key=path.slice(resolve(resources).length+1).replaceAll('\\','/')
+    probe.mountFixture('testdata/'+key,readFileSync(path,'utf8'))
+  }
   let parsed=0
   probe.installXml(input=>{
     parsed++

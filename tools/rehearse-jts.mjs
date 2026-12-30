@@ -12,8 +12,10 @@ import {catalog} from './upstream-audit.mjs'
 import {history} from './upstream-aliases.mjs'
 import {stageRelease,withVersion} from './stage-jts.mjs'
 import {compileSnapshot} from './snapshot-core.mjs'
+import {patchCompiler} from './snapshot-compiler.mjs'
 
-const {values}=parseArgs({options:{offline:{type:'boolean'},snapshot:{type:'boolean'}}})
+const {values}=parseArgs({options:{offline:{type:'boolean'},snapshot:{type:'boolean'},'twkb-workaround':{type:'boolean'}}})
+assert(!values['twkb-workaround']||values.snapshot,'The TWKB workaround requires --snapshot')
 const parent=resolve('target/jts-upgrade')
 mkdirSync(parent,{recursive:true})
 const work=mkdtempSync(parent+'/run-')
@@ -90,6 +92,7 @@ for(let i=0;i<releases.length+Number(!!values.snapshot);i++){
   // Second pass measures the current generator, including the existing
   // hand-reviewed recipes. The two counts must never be conflated.
   write('tools/jts-factories.json',factories)
+  if(pin.commit&&values['twkb-workaround'])write('compiler.json',patchCompiler(work,pin,values.offline))
   try{
     node('tools/build-jts.mjs','--diagnostic','--version='+version,...(values.offline?['--offline']:[]))
   }catch(error){

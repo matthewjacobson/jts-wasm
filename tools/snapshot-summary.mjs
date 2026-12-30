@@ -14,6 +14,13 @@ if(!pin){
 assert.equal(dirname(pin.work),root)
 assert.match(pin.commit,/^[0-9a-f]{40}$/)
 console.log('[Upstream revision '+pin.commit.slice(0,12)+'](https://github.com/locationtech/jts/commit/'+pin.commit+')\n')
+const compiler=read(pin.work+'/compiler.json')
+if(compiler?.mode==='development'){
+  assert.match(compiler.commit,/^[0-9a-f]{40}$/)
+  console.log('TeaVM',compiler.version,'[development commit '+compiler.commit.slice(0,12)+'](https://github.com/konsoletyper/teavm/commit/'+compiler.commit+'), unpatched\n')
+}else if(compiler?.mode==='twkb'){
+  console.log('TeaVM',compiler.version,'with snapshot-only TWKB workaround',compiler.patchSha256.slice(0,12)+'\n')
+}
 const run=read(pin.work+'/summary.json')??read(pin.work+'/comparison.json')
 if(!run){
   console.log('No completed catalog comparison. See the build log.')
@@ -38,6 +45,7 @@ if(replayed?.builds.at(-1)?.pin.commit===pin.commit){
   }
 }
 console.log('\nIdentical rebuild',run.reproduced?'verified':'not requested')
+console.log('\nGzipped runtime',run.report.runtimeGzip,'bytes · Private archive',run.report.bytes,'bytes')
 if(!results){
   console.log('\nTest suite incomplete. See the build log.')
   process.exit(0)

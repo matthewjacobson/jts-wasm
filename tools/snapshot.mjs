@@ -1,5 +1,6 @@
 import {compatibility} from './upstream-compatibility.mjs'
 import {compileSnapshot} from './snapshot-core.mjs'
+import {checkSnapshot,patchCompiler} from './snapshot-compiler.mjs'
 // Build a commit-pinned development package in its own checkout-shaped
 // directory. No release locks, approved baselines or production assets change.
 import {execFileSync} from 'node:child_process'
@@ -13,7 +14,9 @@ import {review} from './upstream-review.mjs'
 import {release} from './upstream-release.mjs'
 import {summarize,reviewSuite} from '../bench/upstream/summary.mjs'
 
-const {values}=parseArgs({options:{strict:{type:'boolean'},commit:{type:'string'},offline:{type:'boolean'},browsers:{type:'boolean'},reproduce:{type:'boolean'}}})
+const {values}=parseArgs({options:{strict:{type:'boolean'},commit:{type:'string'},offline:{type:'boolean'},browsers:{type:'boolean'},reproduce:{type:'boolean'},
+  'twkb-workaround':{type:'boolean'},'teavm-dev':{type:'boolean'}}})
+assert(!(values['teavm-dev']&&values['twkb-workaround']),'Development builds must run without the workaround')
 const read=file=>JSON.parse(readFileSync(file))
 const save=(file,data)=>writeFileSync(file,JSON.stringify(data,null,2)+'\n')
 const sha=file=>createHash('sha256').update(readFileSync(file)).digest('hex')
@@ -87,6 +90,22 @@ assert.equal(baseline.jtsSourceEdits,0)
 const archive=stable+'/'+baseline.file
 assert.equal(sha(archive),baseline.sha256)
 const published=JSON.parse(execFileSync('tar',['-xOf',archive,'package/'+base.exports['./api.json'].slice(2)],{maxBuffer:8*1024*1024}))
+let compiler={mode:'stock',version:baseline.teavm}
+if(values['twkb-workaround'])compiler=patchCompiler(work,pin,values.offline)
+if(values['teavm-dev']){
+  checkSnapshot(work,pin)
+  const dev=resolve('target/teavm-dev')
+  const commit=execFileSync('git',['-C',dev+'/dev','rev-parse','HEAD'],{encoding:'utf8'}).trim()
+  assert.match(commit,/^[0-9a-f]{40}$/)
+  const version=readFileSync(dev+'/dev/gradle.properties','utf8').match(/^teavm\.project\.version=([\w.-]+)$/m)?.[1]
+  assert(version,'Missing TeaVM development version')
+  compiler={mode:'development',version,commit}
+  symlinkSync(dev,work+'/target/teavm-dev','dir')
+  save(work+'/tools/jts-releases.json',[...read('tools/jts-releases.json'),{...pin,development:compiler}])
+}
+save(work+'/compiler.json',compiler)
+console.log('Snapshot compiler',compiler)
+if(values['teavm-dev'])node('tools/snapshot-dev.mjs',version,'--probe')
 const report=candidate()
 if(values.reproduce)candidate('--reproduce','--offline')
 const api=read(dir+'/api.json')
@@ -102,7 +121,7 @@ const calls=api.filter(m=>added.has(m.id)&&['instance','new','static'].includes(
 const counts={added:added.size,removed:delta.removed.length,changed:delta.changed.length,
   newCalls:calls.length,newCallsExposed:calls.filter(m=>m.path).length}
 console.log('Catalog comparison',counts,'review items',issues.length,'helper changes',helperChanges)
-const summary={pin,baseline:{version:current,sha256:baseline.sha256,coverage:baseline.coverage.callable,
+const summary={pin,compiler,baseline:{version:current,sha256:baseline.sha256,coverage:baseline.coverage.callable,
   runtimeGzip:baseline.runtimeGzip,bytes:baseline.bytes},report,reproduced:!!values.reproduce,
   counts,delta,impact,issues,verifiedAdapters,helperChanges,helperCount:Object.keys(actual).length}
 save(work+'/comparison.json',summary)

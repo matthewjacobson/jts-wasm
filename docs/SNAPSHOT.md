@@ -1,12 +1,21 @@
 # JTS development snapshot trial
 
+For the later TWKB compiler failure at JTS d4d422a, see the [TeaVM investigation, benchmark and reproduction steps](TEAVM-TWKB.md).
+
 The generator handled **86 of 86 new callable signatures** at [JTS commit 2bedbab](https://github.com/locationtech/jts/tree/2bedbab61d007fbeb0d61696fdc8cf50bf05edeb), dated December 10, 2026. The [upstream POM](https://github.com/locationtech/jts/blob/2bedbab61d007fbeb0d61696fdc8cf50bf05edeb/pom.xml) identifies the revision as 1.21.0-SNAPSHOT. The trial used the head of `master` resolved on December 17. It compiled Core from the exact source revision with JDK 21 targeting Java 8. That gives us matching Java classes, Javadocs and tests, independent of Maven snapshot deployment timing.
 
 **Keep 1.20.0 as the default.** The snapshot package built, installed and reproduced. All executed regular Core tests passed after the TeaVM clone fix. The 20 API review items and unapproved test inventory still require release review. See the [machine-readable comparison and test results](../results/jts-snapshot/summary.json) and [separate API probes](../results/jts-snapshot/probes.json).
 
 ## Weekly CI
 
-The [snapshot workflow](../.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC. A manual dispatch accepts an optional 40-character upstream SHA. Each run builds from source, verifies an offline rebuild, runs the three browsers and executes the upstream suites. The job has read-only repository access, runs separately from the stable workflow and has no publish step. It retains diagnostic artifacts for 30 days, including partial results on failure. The job summary shows coverage, alias changes, skips and failures. A correctness failure fails the job. Review-only differences stay visible without automatically approving them.
+The [snapshot workflow](../.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC. It resolves the JTS and TeaVM master commits once. A manual dispatch accepts optional full SHAs in `commit` and `teavm_commit`. Two independent jobs test the same JTS sources, each against a stock stable baseline.
+
+- **twkb-workaround** uses TeaVM 0.17.1 FULL and a [narrow compiler patch](../bench/upstream/twkb/null-array.patch). The [installer](../tools/snapshot-compiler.mjs) verifies compiler inputs and creates a private Maven repository inside the temporary snapshot directory. This job also tests the reference, Vite app and upgrade rehearsal. The rehearsal applies the patch only after rebuilding the stable versions.
+- **teavm-dev** builds the upstream CLI and runtime with JDK 25, then returns to JDK 21 for the JTS build. It runs the standalone null-array probe, compiles the package and JUnit harness with the development CLI, and tests the installed package. The [development runner](../tools/snapshot-dev.mjs) adapts our platform shims to TeaVM's new class mapping. No compiler patch or fallback is used. The Java bridge still compiles against the pinned API.
+
+Both jobs verify an offline rebuild, run Chromium, Firefox and WebKit, and execute the upstream suites. A failure in one job leaves the other running. Each has read-only repository access, no release cache and no publish step. Diagnostic artifacts last 30 days. Each summary shows compiler provenance, size, coverage, alias changes, skips and failures. Review-only differences stay visible without automatically approving them.
+
+When a released TeaVM contains the [upstream fix](TEAVM-TWKB.md), retest the same JTS commit without either flag. Verify the loader, class mappings, platform checks and stable release matrix before removing the workaround. The installer rejects a changed compiler pin.
 
 ## Reproduce
 
@@ -15,16 +24,30 @@ Use the [pipeline prerequisites](../PIPELINE.md), `tar` and `unzip`. The [snapsh
 ```sh
 npm ci
 npx playwright-core install chromium firefox webkit
-npm run test:jts:snapshot -- --reproduce --browsers
-npm run test:jts:snapshot -- --commit=2bedbab61d007fbeb0d61696fdc8cf50bf05edeb --offline
+npm run test:jts:snapshot -- --twkb-workaround --reproduce --browsers
+npm run test:jts:upgrade -- --snapshot --twkb-workaround
 ```
 
+- The two compiler flags are mutually exclusive. Omitting both runs the unmodified pinned compiler. The patch requires `patch` and the default Maven cache, warmed by the stock baseline build. If reusing an existing baseline with an empty Maven cache, run `npm run build` first.
 - `--offline` needs a cached source ZIP, stable baseline, Maven dependencies and test libraries. Without a commit it reuses the last resolved SHA.
 - `--reproduce` rebuilds the snapshot package offline and requires identical archive and API catalog hashes. `--browsers` adds Playwright engine, worker and worker pool tests. Worker tests need permission to bind a temporary server on `127.0.0.1` even in offline mode.
 - Execution errors and correctness failures return a nonzero exit code. `--strict` also returns 2 for review-only issues, including a snapshot with no approved upstream test inventory. A successful exploratory run never authorizes a release.
 - Each run has a fresh directory under `target/jts-snapshot/`. See `latest.json` for its location and source hashes, `comparison.json` inside that directory for the API review, and `summary.json` for completed checks. The private tarball lives under that run's `target/jts-build/<version>/`. The release job has no path to this archive.
 
-## What happened automatically
+### Development compiler
+
+From the repository root, use a fresh checkout and point `JAVA_HOME_25` to JDK 25. Keep the regular JDK 21 environment for the final command. To replay an exact pair of commits, check out the desired TeaVM SHA before Gradle runs and supply `--commit=<JTS SHA>` to the snapshot command. Rebuild the CLI whenever changing revisions.
+
+```sh
+git clone --depth 1 --branch master https://github.com/konsoletyper/teavm.git target/teavm-dev/dev
+probe="$PWD/bench/upstream/twkb/probe.gradle"
+(cd target/teavm-dev/dev && JAVA_HOME="$JAVA_HOME_25" ./gradlew \
+  --no-configuration-cache --no-daemon --max-workers=2 -Pteavm.localNodeJS=true \
+  --init-script "$probe" :tools:cli:probeRuntime)
+npm run test:jts:snapshot -- --teavm-dev --reproduce --browsers
+```
+
+## Original December 17 trial
 
 The original release command rejected the snapshot version before compilation. The new command handles commit discovery, archive checking, deterministic JAR construction and Maven versus runtime qualifier spelling. It builds a private npm prerelease with a commit suffix. The regular generator, type checker and installed-package tests then ran without edits to JTS or snapshot-specific binding rules. The existing Bézier factory covered a new method.
 

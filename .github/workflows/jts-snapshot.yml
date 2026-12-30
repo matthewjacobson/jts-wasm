@@ -8,10 +8,42 @@ on:
         description: Full upstream JTS commit SHA (leave empty for master)
         required: false
         type: string
+      teavm_commit:
+        description: Full TeaVM development SHA (leave empty for master)
+        required: false
+        type: string
 permissions:
   contents: read
 jobs:
+  revisions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      jts: ${{ steps.pin.outputs.jts }}
+      teavm: ${{ steps.pin.outputs.teavm }}
+    steps:
+      - name: Resolve both upstream revisions once
+        id: pin
+        env:
+          JTS: ${{ inputs.commit }}
+          TEAVM: ${{ inputs.teavm_commit }}
+        run: |
+          resolve_revision() {
+            local revision="$2"
+            if [[ -z "$revision" ]]; then
+              revision=$(git ls-remote --exit-code "https://github.com/$3.git" refs/heads/master | cut -f1)
+            fi
+            [[ "$revision" =~ ^[0-9a-f]{40}$ ]] || { echo "Expected full $1 SHA" >&2; exit 1; }
+            echo "$1=$revision" | tee -a "$GITHUB_OUTPUT"
+          }
+          resolve_revision jts "$JTS" locationtech/jts
+          resolve_revision teavm "$TEAVM" konsoletyper/teavm
   snapshot:
+    needs: revisions
+    strategy:
+      fail-fast: false
+      matrix:
+        compiler: [twkb-workaround, teavm-dev]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -23,39 +55,60 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 24
+      - uses: actions/checkout@v4
+        if: matrix.compiler == 'teavm-dev'
+        with:
+          repository: konsoletyper/teavm
+          ref: ${{ needs.revisions.outputs.teavm }}
+          path: target/teavm-dev/dev
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        if: matrix.compiler == 'teavm-dev'
+        with:
+          distribution: temurin
+          java-version: 25
+      - name: Compile the TeaVM development CLI and Wasm GC runtime
+        if: matrix.compiler == 'teavm-dev'
+        working-directory: target/teavm-dev/dev
+        run: |
+          ./gradlew --no-configuration-cache --no-daemon --max-workers=2 -Pteavm.localNodeJS=true \
+            --init-script "$GITHUB_WORKSPACE/bench/upstream/twkb/probe.gradle" :tools:cli:probeRuntime
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
       - run: npm ci
       - run: npm run test:jts:review
+      - run: node --test tools/snapshot-compiler.test.mjs
       - run: npx playwright-core install --with-deps chromium firefox webkit
       - name: Build twice and compare the installed snapshot with stable JTS
         env:
-          JTS_COMMIT: ${{ inputs.commit }}
-        run: |
-          args=(--reproduce --browsers)
-          if [[ -n "$JTS_COMMIT" ]]; then args+=("--commit=$JTS_COMMIT"); fi
-          npm run test:jts:snapshot -- "${args[@]}"
+          JTS_COMMIT: ${{ needs.revisions.outputs.jts }}
+          COMPILER: ${{ matrix.compiler }}
+        run: npm run test:jts:snapshot -- --reproduce --browsers "--commit=$JTS_COMMIT" "--$COMPILER"
       - uses: ./.github/actions/reference
+        if: matrix.compiler == 'twkb-workaround'
         with:
           source: snapshot
       - name: Replay upgrades with only earlier release history
-        run: npm run test:jts:upgrade -- --snapshot
+        if: matrix.compiler == 'twkb-workaround'
+        run: npm run test:jts:upgrade -- --snapshot --twkb-workaround
       - name: Report compatibility even if the suite fails
         if: always()
         run: node tools/snapshot-summary.mjs >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: jts-snapshot-${{ github.run_id }}-${{ github.run_attempt }}
+          name: jts-snapshot-${{ matrix.compiler }}-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 30
           path: |
             target/jts-upgrade/summary.json
             target/jts-upgrade/*/steps.json
+            target/jts-upgrade/*/compiler.json
             target/jts-upgrade/*/target/upgrade/*.json
             target/jts-snapshot/latest.json
             target/jts-snapshot/*/snapshot.json
+            target/jts-snapshot/*/compiler.json
             target/jts-snapshot/*/comparison.json
             target/jts-snapshot/*/summary.json
             target/jts-snapshot/*/target/jts-build/*-SNAPSHOT/*.json

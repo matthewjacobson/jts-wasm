@@ -40,9 +40,9 @@ The [daily discovery workflow](.github/workflows/jts-upgrade.yml) opens a versio
 
 ## Development snapshots
 
-Run `npm run test:jts:upgrade` for the [isolated upgrade rehearsal](UPGRADES.md). Add `-- --snapshot` after a snapshot build to include its pinned revision. The rehearsal reports newly required factories, lost JS paths, changed TypeScript calls and old consumer results. The production matrix also writes TypeScript compatibility findings to `target/jts-build/review.json` before its promotion decision.
+Run `npm run test:jts:upgrade` for the [isolated upgrade rehearsal](UPGRADES.md). Add `-- --snapshot --twkb-workaround` after a snapshot build to include its pinned revision. The rehearsal reports newly required factories, lost JS paths, changed TypeScript calls and old consumer results. The production matrix also writes TypeScript compatibility findings to `target/jts-build/review.json` before its promotion decision.
 
-The [weekly workflow](.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC and accepts a commit SHA on manual dispatch. Run `npm run test:jts:snapshot -- --reproduce --browsers` to compare the current development branch with the stable pin in a separate directory. The [snapshot trial](docs/SNAPSHOT.md) documents prerequisites, commit pinning, review flags and incomplete tests. Snapshot results leave the approved inventory, default engine and release manifest unchanged.
+The [weekly workflow](.github/workflows/jts-snapshot.yml) runs on Wednesdays at 09:17 UTC and accepts JTS and TeaVM commit SHAs on manual dispatch. Run `npm run test:jts:snapshot -- --twkb-workaround --reproduce --browsers` to compare the current development branch with the stable pin in a separate directory. The [snapshot guide](docs/SNAPSHOT.md) also covers the parallel unpatched TeaVM development build. Snapshot results leave the approved inventory, default engine and release manifest unchanged.
 
 ## Generated reference and integration tests
 

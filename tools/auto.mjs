@@ -7,7 +7,7 @@ import { graphJar } from './graph.mjs'
 import { documentation } from './docs.mjs'
 import { planAliases } from './upstream-aliases.mjs'
 import { dispatcher } from './dispatch.mjs'
-import { generator, jar, upstream } from './bindings.mjs'
+import { generator, jar, upstream, lock } from './bindings.mjs'
 import { arrayBridge } from './array-bridge.mjs'
 import { surfaceBindings } from './surface.mjs'
 import { compilePlugins } from './runtime-plugins.mjs'
@@ -490,7 +490,9 @@ if (!process.argv.includes('--generate-only')) {
     support.compile()
     compilePlugins(resolve(root,'target/classes'))
   }
-  execFileSync('mvn', ['-B','-ntp','process-classes','-Dpoc.source=' + resolve(root,'src/main/java'),
+  if (upstream?.endsWith('-SNAPSHOT') && lock.development)
+    execFileSync(process.execPath,['tools/snapshot-dev.mjs',upstream,root],{stdio:'inherit'})
+  else execFileSync('mvn', ['-B','-ntp','process-classes','-Dpoc.source=' + resolve(root,'src/main/java'),
     '-Dpoc.output=' + resolve(root,'target'), ...(upstream ? ['-Dpoc.graphJar='+jar] : decimal ? ['-Dpoc.graphJar=' + graphJar(root,docs.archive,standard)] : [])],{stdio:'inherit'})
   // TeaVM 0.17.1 unconditionally recompiles non-URL inputs. Bypass only
   // that compilation for a structured-cloned module. Keep TeaVM's import

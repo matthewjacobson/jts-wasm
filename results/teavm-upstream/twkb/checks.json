@@ -1,0 +1,218 @@
+{
+  "snapshot": "d4d422a61f8ab4038e057985aea2c4323806f76c",
+  "developmentCompiler": "fc0abd2ce732dc7e1b1cd3753e97915c0ebe66ae",
+  "baselineJts": "1.20.0",
+  "stableSha256": "5eeac04df3971a0124cbf03dd86aa46c5ccc5c87f8980795004bd8c644ea82d3",
+  "builds": {
+    "simple": {
+      "standard": {
+        "total": 7851,
+        "wasmPassed": 7851,
+        "unmet": 0,
+        "exceptions": 0,
+        "differences": 0,
+        "unscored": 0,
+        "outcomeSHA256": "503715b370df5be61cd05af5d147316d75a2352b4fbdda09cc87f9ac152353d7"
+      },
+      "historical": {
+        "total": 3268,
+        "wasmPassed": 3021,
+        "unmet": 93,
+        "exceptions": 148,
+        "differences": 0,
+        "unscored": 0,
+        "outcomeSHA256": "06298ee7c80d009158da99da929abd407610244c36298b1aa7d223d2d9ddb4eb"
+      },
+      "junit": {
+        "total": 2411,
+        "passed": 2404,
+        "skipped": 7,
+        "failures": 0,
+        "outcomeSHA256": "7d361e98fb63c79823c9238b3649bd84bb3087ed9451414ea21382745f246151"
+      },
+      "twkbSubset": {
+        "total": 49,
+        "passed": 49,
+        "skipped": 0,
+        "failures": 0,
+        "outcomeSHA256": "ff52f9c785477d3238a62deac4b5cdd45fd2cacfb23e900702d6caa12eb34feb"
+      },
+      "replay": {
+        "total": 98,
+        "passed": 98,
+        "skipped": 0,
+        "failures": 0,
+        "outcomeSHA256": "037dc318998eb1a8a105e2dfe420705795b80f581c794709c72ae8b55236bb01"
+      },
+      "workers": [
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "f84054300f56be27d491ec6a2e18eccc9d86eccab3176e6cbe96c7cb98577c72",
+          "browser": "chromium",
+          "engine": "151.0.7922.34",
+          "worker": true,
+          "pool": true
+        },
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "f84054300f56be27d491ec6a2e18eccc9d86eccab3176e6cbe96c7cb98577c72",
+          "browser": "firefox",
+          "engine": "153.0",
+          "worker": true,
+          "pool": true
+        },
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "f84054300f56be27d491ec6a2e18eccc9d86eccab3176e6cbe96c7cb98577c72",
+          "browser": "webkit",
+          "engine": "26.5",
+          "worker": true,
+          "pool": true
+        }
+      ]
+    },
+    "full": {
+      "standard": {
+        "total": 7851,
+        "wasmPassed": 7851,
+        "unmet": 0,
+        "exceptions": 0,
+        "differences": 0,
+        "unscored": 0,
+        "outcomeSHA256": "503715b370df5be61cd05af5d147316d75a2352b4fbdda09cc87f9ac152353d7"
+      },
+      "historical": {
+        "total": 3268,
+        "wasmPassed": 3021,
+        "unmet": 93,
+        "exceptions": 148,
+        "differences": 0,
+        "unscored": 0,
+        "outcomeSHA256": "06298ee7c80d009158da99da929abd407610244c36298b1aa7d223d2d9ddb4eb"
+      },
+      "junit": {
+        "total": 2411,
+        "passed": 2404,
+        "skipped": 7,
+        "failures": 0,
+        "outcomeSHA256": "7d361e98fb63c79823c9238b3649bd84bb3087ed9451414ea21382745f246151"
+      },
+      "twkbSubset": {
+        "total": 49,
+        "passed": 49,
+        "skipped": 0,
+        "failures": 0,
+        "outcomeSHA256": "ff52f9c785477d3238a62deac4b5cdd45fd2cacfb23e900702d6caa12eb34feb"
+      },
+      "replay": {
+        "total": 98,
+        "passed": 98,
+        "skipped": 0,
+        "failures": 0,
+        "outcomeSHA256": "037dc318998eb1a8a105e2dfe420705795b80f581c794709c72ae8b55236bb01"
+      },
+      "workers": [
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "a374796fbba6f5bca3f877a3e7e7e878ba0f4c236d15231aff53581a1126f5b1",
+          "browser": "chromium",
+          "engine": "151.0.7922.34",
+          "worker": true,
+          "pool": true
+        },
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "a374796fbba6f5bca3f877a3e7e7e878ba0f4c236d15231aff53581a1126f5b1",
+          "browser": "firefox",
+          "engine": "153.0",
+          "worker": true,
+          "pool": true
+        },
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "a374796fbba6f5bca3f877a3e7e7e878ba0f4c236d15231aff53581a1126f5b1",
+          "browser": "webkit",
+          "engine": "26.5",
+          "worker": true,
+          "pool": true
+        }
+      ]
+    },
+    "master": {
+      "standard": {
+        "total": 7851,
+        "wasmPassed": 7851,
+        "unmet": 0,
+        "exceptions": 0,
+        "differences": 0,
+        "unscored": 0,
+        "outcomeSHA256": "503715b370df5be61cd05af5d147316d75a2352b4fbdda09cc87f9ac152353d7"
+      },
+      "historical": {
+        "total": 3268,
+        "wasmPassed": 3021,
+        "unmet": 93,
+        "exceptions": 148,
+        "differences": 0,
+        "unscored": 0,
+        "outcomeSHA256": "06298ee7c80d009158da99da929abd407610244c36298b1aa7d223d2d9ddb4eb"
+      },
+      "junit": {
+        "total": 2411,
+        "passed": 2404,
+        "skipped": 7,
+        "failures": 0,
+        "outcomeSHA256": "7d361e98fb63c79823c9238b3649bd84bb3087ed9451414ea21382745f246151"
+      },
+      "twkbSubset": {
+        "total": 49,
+        "passed": 49,
+        "skipped": 0,
+        "failures": 0,
+        "outcomeSHA256": "ff52f9c785477d3238a62deac4b5cdd45fd2cacfb23e900702d6caa12eb34feb"
+      },
+      "replay": {
+        "total": 98,
+        "passed": 98,
+        "skipped": 0,
+        "failures": 0,
+        "outcomeSHA256": "037dc318998eb1a8a105e2dfe420705795b80f581c794709c72ae8b55236bb01"
+      },
+      "workers": [
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "e2440912262b26c031225bade77cb0c7134526b456a66d0715e37ac52439693c",
+          "browser": "chromium",
+          "engine": "151.0.7922.34",
+          "worker": true,
+          "pool": true
+        },
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "e2440912262b26c031225bade77cb0c7134526b456a66d0715e37ac52439693c",
+          "browser": "firefox",
+          "engine": "153.0",
+          "worker": true,
+          "pool": true
+        },
+        {
+          "version": "1.21.0-SNAPSHOT",
+          "file": "jts-wasm-0.22.0-jts.1.21.0-SNAPSHOT.gitd4d422a61f8a.tgz",
+          "sha256": "e2440912262b26c031225bade77cb0c7134526b456a66d0715e37ac52439693c",
+          "browser": "webkit",
+          "engine": "26.5",
+          "worker": true,
+          "pool": true
+        }
+      ]
+    }
+  }
+}

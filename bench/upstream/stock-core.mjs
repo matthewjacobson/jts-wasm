@@ -5,6 +5,7 @@ import {cpSync,readFileSync,writeFileSync,readdirSync} from 'node:fs'
 import {resolve} from 'node:path'
 import {compileLineReader} from '../../tools/upstream-adapters.mjs'
 import {xmlBlockers} from './snapshot-diagnostics.mjs'
+import {release} from '../../tools/upstream-release.mjs'
 import {discover,driver,execute} from './core-runner.mjs'
 
 // Java tests need direct class access. Recreate the package bridge, check
@@ -43,7 +44,9 @@ export async function runCore(options){
     assert(!original.has(name),'Tests shadow JTS class '+name)
   const compile=stdio=>execFileSync('mvn',[...(offline?['-o']:[]),'-q','-B','-ntp','process-classes',
     '-Dpoc.source='+input,'-Dpoc.output='+output,'-Dpoc.graphJar='+jar],{stdio,encoding:'utf8',maxBuffer:16*1024*1024})
-  if(!options.snapshot)compile('inherit')
+  if(options.snapshot&&release(version).development)
+    execFileSync(process.execPath,['tools/snapshot-dev.mjs',version,stage],{stdio:'inherit'})
+  else if(!options.snapshot)compile('inherit')
   else try{compile('pipe')}catch(error){
     // Only a diagnostic snapshot can retry. Preserve the compiler errors
     // and every affected test ID. A second failure always propagates.

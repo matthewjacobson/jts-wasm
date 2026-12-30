@@ -20,7 +20,7 @@ export function distribution(dir,engine,jts,count,{experimental=false}={}){
     version:jts===current?version:version+'-jts.'+jts,jtsVersion:jts,
     private:true,license:base.license,repository:base.repository,homepage:base.homepage,
     bugs:base.bugs,keywords:base.keywords,type,sideEffects,engines,types,exports:{...exports},files:[...files]}
-  const commit=releases.find(pin=>pin.version===jts)?.commit
+  const {commit,development}=releases.find(pin=>pin.version===jts)??{}
   if(commit){
     pkg.jtsCommit=commit
     pkg.version+='.git'+commit.slice(0,12)
@@ -35,7 +35,8 @@ export function distribution(dir,engine,jts,count,{experimental=false}={}){
       experimental&&file.startsWith('worker-options.') ? 'experimental/'+file : file
     copyAsset(from,dir+'/'+file)
   }
-  const teavm=readFileSync('pom.xml','utf8').match(/<teavm.version>([^<]+)/)[1]
+  const teavm=commit&&development ? development.version+' git '+development.commit :
+    readFileSync('pom.xml','utf8').match(/<teavm.version>([^<]+)/)[1]
   writeFileSync(dir+'/'+engineDir+'/TEAVM-NOTICES.txt','TeaVM '+teavm+' https://teavm.org/\n\n'+readFileSync('tools/LICENSE_Apache-2.0.txt','utf8'))
   const {description,readme,example}=guide(pkg,experimental?'experimental':'upstream',jts,count)
   pkg.description=description

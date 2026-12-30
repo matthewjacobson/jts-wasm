@@ -28,7 +28,7 @@ const save=(file,value)=>writeFileSync(file,JSON.stringify(value,null,2)+'\n')
 const digest=bytes=>createHash('sha256').update(bytes).digest('hex')
 const hash=file=>digest(readFileSync(file))
 const name=project.name
-const teavm=read('pom.xml').match(/<teavm.version>([^<]+)/)[1]
+const stockTeaVM=read('pom.xml').match(/<teavm.version>([^<]+)/)[1]
 function archive(pin,kind){
   const v=pin.version
   const file='jts-core-'+v+(kind==='jar'?'':'-sources')+'.jar'
@@ -95,6 +95,7 @@ function build(version){
   for(const test of ['example','smoke','audit','geojson'])execFileSync(process.execPath,[consumer+'/'+test+'.mjs'],{stdio:'inherit'})
   execFileSync('node_modules/.bin/tsc',['--noEmit','--strict','--module','nodenext','--target','es2022',
     consumer+'/smoke.mts',consumer+'/api.mts',consumer+'/geojson.ts',consumer+'/worker-types.ts',consumer+'/pool-types.ts'],{stdio:'inherit'})
+  const teavm=pin.commit&&pin.development ? pin.development.version : stockTeaVM
   const report={version,name,packageVersion:pkg.version,teavm,jar:pin.jar,sources:pin.sources,jtsSourceEdits:0,coverage,docs,
     file:pack.filename,sha256:hash(archiveFile),bytes:pack.size,
     runtimeGzip:pkg.files.filter(f=>/\.(m?js|wasm)$/.test(f)).reduce((n,f)=>n+gzipSync(readFileSync(dist+'/'+f)).length,0),

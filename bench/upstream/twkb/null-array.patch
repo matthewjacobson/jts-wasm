@@ -1,0 +1,30 @@
+--- a/org/teavm/backend/wasm/generate/methods/WasmCodeGenerator.java
++++ b/org/teavm/backend/wasm/generate/methods/WasmCodeGenerator.java
+@@ -15,8 +15,8 @@
+  */
+ package org.teavm.backend.wasm.generate.methods;
+-
+-import com.carrotsearch.hppc.IntHashSet;
+-import com.carrotsearch.hppc.IntStack;
++
++import org.teavm.hppc.IntHashSet;
++import org.teavm.hppc.IntStack;
+ import java.util.ArrayList;
+ import java.util.Collections;
+ import java.util.Comparator;
+@@ -1449,5 +1449,15 @@
+     @Override
+     public void visit(UnwrapArrayInstruction insn) {
++        if (insn.getElementType() == ArrayElementType.LONG
++                && typeInference.typeOf(insn.getArray()) == null
++                && nullConstants[insn.getArray().getIndex()]) {
++            var target = mapToLocal(insn.getReceiver());
++            var array = context.classInfoProvider().getPrimitiveArrayType(WasmType.INT64.asStorage());
++            target.setType(array.getReference());
++            builder.nullConst(array.getReference());
++            builder.setLocal(target);
++            return;
++        }
+         emitLocal(builder, insn.getArray());
+         var type = typeInference.typeOf(insn.getArray());
+         var arrayType = (WasmType.CompositeReference) context.typeMapper().mapType(type.valueType);

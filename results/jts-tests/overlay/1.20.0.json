@@ -1,0 +1,695 @@
+{
+  "version": "1.20.0",
+  "sha256": "5eeac04df3971a0124cbf03dd86aa46c5ccc5c87f8980795004bd8c644ea82d3",
+  "jar": "6a783d8f9dba3d3cf7265435f134402f63c05838aa6cbcc4297ad3a5b2842baf",
+  "tests": "2262ccc4a08991b163e331af54916c69c6fb2bc847c9c3dd2f9847d377a40e48",
+  "rounds": 3,
+  "old": {
+    "standard": {
+      "total": 7803,
+      "jvmPassed": 7803,
+      "wasmPassed": 7803,
+      "unmet": 0,
+      "exceptions": 0,
+      "noExpectation": 0,
+      "parity": {
+        "exact": 7798,
+        "tolerance": 5
+      }
+    },
+    "historical": {
+      "total": 2603,
+      "jvmPassed": 2444,
+      "wasmPassed": 2444,
+      "unmet": 39,
+      "exceptions": 114,
+      "noExpectation": 6,
+      "parity": {
+        "exact": 2488,
+        "same error message": 114,
+        "tolerance": 1
+      }
+    },
+    "core": {
+      "total": 2138,
+      "jvmPassed": 2138,
+      "executed": 2131,
+      "wasmPassed": 2131,
+      "skipped": 7,
+      "failures": [],
+      "jvmFailures": []
+    },
+    "additional": {
+      "total": 8,
+      "jvmPassed": 6,
+      "executed": 8,
+      "wasmPassed": 6,
+      "skipped": 0,
+      "failures": [
+        "test.jts.fail.overlayng.Issue784#testUnion_p3p5",
+        "test.jts.fail.overlayng.Issue820#testIntersection"
+      ],
+      "jvmFailures": [
+        "test.jts.fail.overlayng.Issue784#testUnion_p3p5",
+        "test.jts.fail.overlayng.Issue820#testIntersection"
+      ]
+    },
+    "replay": {
+      "total": 93,
+      "wasmPassed": 93,
+      "failures": []
+    }
+  },
+  "ng": {
+    "standard": {
+      "total": 7803,
+      "jvmPassed": 7800,
+      "wasmPassed": 7800,
+      "unmet": 3,
+      "exceptions": 0,
+      "noExpectation": 0,
+      "parity": {
+        "exact": 7798,
+        "tolerance": 5
+      }
+    },
+    "historical": {
+      "total": 2603,
+      "jvmPassed": 2466,
+      "wasmPassed": 2466,
+      "unmet": 39,
+      "exceptions": 90,
+      "noExpectation": 8,
+      "parity": {
+        "exact": 2510,
+        "same error message": 90,
+        "tolerance": 3
+      }
+    },
+    "core": {
+      "total": 2138,
+      "jvmPassed": 2138,
+      "executed": 2131,
+      "wasmPassed": 2131,
+      "skipped": 7,
+      "failures": [],
+      "jvmFailures": []
+    },
+    "additional": {
+      "total": 8,
+      "jvmPassed": 6,
+      "executed": 8,
+      "wasmPassed": 6,
+      "skipped": 0,
+      "failures": [
+        "test.jts.fail.overlayng.Issue784#testUnion_p3p5",
+        "test.jts.fail.overlayng.Issue820#testIntersection"
+      ],
+      "jvmFailures": [
+        "test.jts.fail.overlayng.Issue784#testUnion_p3p5",
+        "test.jts.fail.overlayng.Issue820#testIntersection"
+      ]
+    },
+    "replay": {
+      "total": 93,
+      "wasmPassed": 93,
+      "failures": []
+    }
+  },
+  "transitions": {
+    "pass -> fail": 5,
+    "error -> fail": 3,
+    "error -> pass": 19,
+    "error -> no expectation": 2,
+    "fail -> pass": 5
+  },
+  "controlIssues": [],
+  "divergences": [],
+  "sharedOverlayCount": 2580,
+  "timing": {
+    "regular": {
+      "jvm": {
+        "oldMs": 16425.79,
+        "ngMs": 14961.04,
+        "changePct": -8.92,
+        "oldRunsMs": [
+          26468.29,
+          16425.79,
+          15897.8
+        ],
+        "ngRunsMs": [
+          15298.26,
+          14888.01,
+          14961.04
+        ]
+      },
+      "wasm": {
+        "oldMs": 28325.27,
+        "ngMs": 27566.45,
+        "changePct": -2.68,
+        "oldRunsMs": [
+          36244.41,
+          28325.27,
+          27606.04
+        ],
+        "ngRunsMs": [
+          27566.45,
+          27163.64,
+          27578.21
+        ]
+      }
+    },
+    "standard": {
+      "jvm": {
+        "oldMs": 333.33,
+        "ngMs": 309.17,
+        "changePct": -7.25,
+        "oldRunsMs": [
+          791.13,
+          333.33,
+          320.13
+        ],
+        "ngRunsMs": [
+          313.68,
+          309.17,
+          296.41
+        ]
+      },
+      "wasm": {
+        "oldMs": 94.06,
+        "ngMs": 89.16,
+        "changePct": -5.2,
+        "oldRunsMs": [
+          266.74,
+          92.21,
+          94.06
+        ],
+        "ngRunsMs": [
+          162.64,
+          89.16,
+          86.21
+        ]
+      }
+    },
+    "historical": {
+      "jvm": {
+        "oldMs": 6619.97,
+        "ngMs": 3961.21,
+        "changePct": -40.16,
+        "oldRunsMs": [
+          11648.53,
+          6619.97,
+          6470.49
+        ],
+        "ngRunsMs": [
+          3941.6,
+          3998.17,
+          3961.21
+        ]
+      },
+      "wasm": {
+        "oldMs": 8004.96,
+        "ngMs": 6399.1,
+        "changePct": -20.06,
+        "oldRunsMs": [
+          14246.9,
+          8004.96,
+          7801.45
+        ],
+        "ngRunsMs": [
+          6224.23,
+          6497.32,
+          6399.1
+        ]
+      }
+    },
+    "overlayXML": {
+      "jvm": {
+        "oldMs": 4502.32,
+        "ngMs": 1935.17,
+        "changePct": -57.02,
+        "oldRunsMs": [
+          7341.85,
+          4502.32,
+          4402.51
+        ],
+        "ngRunsMs": [
+          1938.63,
+          1935.17,
+          1876.95
+        ]
+      },
+      "wasm": {
+        "oldMs": 5710.82,
+        "ngMs": 4232.91,
+        "changePct": -25.88,
+        "oldRunsMs": [
+          10660.05,
+          5710.82,
+          5680.09
+        ],
+        "ngRunsMs": [
+          3989.99,
+          4324.01,
+          4232.91
+        ]
+      }
+    },
+    "sharedOverlayXML": {
+      "jvm": {
+        "oldMs": 4246.12,
+        "ngMs": 1727.54,
+        "changePct": -59.31,
+        "oldRunsMs": [
+          6959.37,
+          4246.12,
+          4150.38
+        ],
+        "ngRunsMs": [
+          1731.11,
+          1727.54,
+          1677.47
+        ]
+      },
+      "wasm": {
+        "oldMs": 5466.12,
+        "ngMs": 3979.19,
+        "changePct": -27.2,
+        "oldRunsMs": [
+          10311.98,
+          5466.12,
+          5440.19
+        ],
+        "ngRunsMs": [
+          3747.32,
+          4070.67,
+          3979.19
+        ]
+      }
+    },
+    "junit": {
+      "jvm": {
+        "oldMs": 9472.49,
+        "ngMs": 10703.42,
+        "changePct": 12.99,
+        "oldRunsMs": [
+          14028.63,
+          9472.49,
+          9107.18
+        ],
+        "ngRunsMs": [
+          11042.98,
+          10580.67,
+          10703.42
+        ]
+      },
+      "wasm": {
+        "oldMs": 12726.85,
+        "ngMs": 13435.02,
+        "changePct": 5.56,
+        "oldRunsMs": [
+          13998.43,
+          12726.85,
+          12065.16
+        ],
+        "ngRunsMs": [
+          13435.22,
+          12965.73,
+          13435.02
+        ]
+      }
+    },
+    "replay": {
+      "wasm": {
+        "oldMs": 7645.36,
+        "ngMs": 7657.88,
+        "changePct": 0.16,
+        "oldRunsMs": [
+          7732.33,
+          7501.25,
+          7645.36
+        ],
+        "ngRunsMs": [
+          7744.36,
+          7611.42,
+          7657.88
+        ]
+      }
+    },
+    "africa": {
+      "jvm": {
+        "oldMs": 6375.35,
+        "ngMs": 7700.54,
+        "changePct": 20.79,
+        "oldRunsMs": [
+          8735.53,
+          6375.35,
+          6133.75
+        ],
+        "ngRunsMs": [
+          7700.54,
+          7592.96,
+          7761.31
+        ]
+      },
+      "wasm": {
+        "oldMs": 6248.1,
+        "ngMs": 6431.87,
+        "changePct": 2.94,
+        "oldRunsMs": [
+          6475.84,
+          6248.1,
+          5342.21
+        ],
+        "ngRunsMs": [
+          6431.87,
+          6427.02,
+          6567.27
+        ]
+      }
+    }
+  },
+  "slow": {
+    "ng": [
+      {
+        "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+        "line": 4,
+        "op": "overlayAreaTest",
+        "expected": true,
+        "prepared": false,
+        "wasmMs": 1049.398958,
+        "jvmMs": 1075.988125,
+        "jvm": "pass",
+        "wasm": "pass",
+        "parity": "exact"
+      }
+    ]
+  },
+  "geometryDifferences": [
+    {
+      "id": "general/TestOverlayAAPrec.xml#5.1",
+      "expectedType": "GeometryCollection",
+      "actualType": "Polygon",
+      "expectedPoints": 9,
+      "actualPoints": 7,
+      "expectedValid": true,
+      "actualValid": true,
+      "equalAfterUnion": true,
+      "areaDelta": 0,
+      "lengthDelta": -10,
+      "discreteHausdorff": 0
+    },
+    {
+      "id": "general/TestOverlayAAPrec.xml#14.1",
+      "expectedType": "GeometryCollection",
+      "actualType": "Polygon",
+      "expectedPoints": 9,
+      "actualPoints": 7,
+      "expectedValid": true,
+      "actualValid": true,
+      "equalAfterUnion": true,
+      "areaDelta": 0,
+      "lengthDelta": -20,
+      "discreteHausdorff": 0
+    },
+    {
+      "id": "general/TestOverlayLLPrec.xml#1.2",
+      "expectedType": "MultiLineString",
+      "actualType": "MultiLineString",
+      "expectedPoints": 9,
+      "actualPoints": 8,
+      "expectedValid": true,
+      "actualValid": true,
+      "equalAfterUnion": true,
+      "areaDelta": 0,
+      "lengthDelta": -220,
+      "discreteHausdorff": 0
+    },
+    {
+      "id": "misc/TestOverlay.xml#1.1",
+      "expectedType": "Polygon",
+      "actualType": "Polygon",
+      "expectedPoints": 169,
+      "actualPoints": 168,
+      "expectedValid": true,
+      "actualValid": true,
+      "equalAfterUnion": false,
+      "areaDelta": 3.725290298461914e-8,
+      "lengthDelta": -1.4551915228366852e-11,
+      "discreteHausdorff": 5.684341886080802e-14
+    },
+    {
+      "id": "misc/geos-bug838-union.xml#1.1",
+      "expectedType": "Polygon",
+      "actualType": "Polygon",
+      "expectedPoints": 10,
+      "actualPoints": 8,
+      "expectedValid": true,
+      "actualValid": true,
+      "equalAfterUnion": false,
+      "areaDelta": -1.9361323211342096e-8,
+      "lengthDelta": -200.20809174417013,
+      "discreteHausdorff": 70.74858655563833
+    }
+  ],
+  "changes": [
+    {
+      "suite": "standard",
+      "id": "general/TestOverlayAAPrec.xml#5.1",
+      "op": "intersection",
+      "from": "pass",
+      "to": "fail"
+    },
+    {
+      "suite": "standard",
+      "id": "general/TestOverlayAAPrec.xml#14.1",
+      "op": "intersection",
+      "from": "pass",
+      "to": "fail"
+    },
+    {
+      "suite": "standard",
+      "id": "general/TestOverlayLLPrec.xml#1.2",
+      "op": "union",
+      "from": "pass",
+      "to": "fail"
+    },
+    {
+      "suite": "historical",
+      "id": "misc/TestOverlay.xml#1.1",
+      "op": "union",
+      "from": "pass",
+      "to": "fail"
+    },
+    {
+      "suite": "historical",
+      "id": "misc/TestOverlay.xml#2.1",
+      "op": "union",
+      "from": "error",
+      "to": "fail"
+    },
+    {
+      "suite": "historical",
+      "id": "misc/TestOverlay.xml#3.1",
+      "op": "intersection",
+      "from": "error",
+      "to": "fail"
+    },
+    {
+      "suite": "historical",
+      "id": "misc/TestOverlay.xml#4.1",
+      "op": "intersection",
+      "from": "error",
+      "to": "fail"
+    },
+    {
+      "suite": "historical",
+      "id": "misc/geos-bug838-union.xml#1.1",
+      "op": "union",
+      "from": "pass",
+      "to": "fail"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-1051.xml#1.1",
+      "op": "overlayareatest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-350.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-350.xml#1.2",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-350.xml#2.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-368.xml#1.1",
+      "op": "intersection",
+      "from": "error",
+      "to": "no expectation"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-488.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-522.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-geos-586.xml#1.1",
+      "op": "intersection",
+      "from": "error",
+      "to": "no expectation"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-isochrone.xml#12.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-isochrone.xml#65.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-isochrone.xml#86.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-jts-300.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-jts-798.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "fail",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-jts-798.xml#2.1",
+      "op": "overlayAreaTest",
+      "from": "fail",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-jts-798.xml#3.1",
+      "op": "overlayAreaTest",
+      "from": "fail",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-misc-4.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-misc-4.xml#5.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-2055.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-2176.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-4182-2.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-4538.xml#1.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-4738.xml#1.1",
+      "op": "unionLength",
+      "from": "fail",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-list.xml#3.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-list.xml#4.1",
+      "op": "unionLength",
+      "from": "fail",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-pg-list.xml#5.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    },
+    {
+      "suite": "historical",
+      "id": "robust/overlay/TestOverlay-stmlf.xml#1864.1",
+      "op": "overlayAreaTest",
+      "from": "error",
+      "to": "pass"
+    }
+  ]
+}

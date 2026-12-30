@@ -4,7 +4,7 @@ import { delimiter, resolve } from 'node:path'
 import { cpSync, mkdtempSync, rmSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import {pathToFileURL} from 'node:url'
 
-export function discover({root,cp,core,files,extended=false}){
+export function discover({root,cp,core,files,extended=false,trial}){
   const names = files.filter(p=>(p.startsWith('org/locationtech/jts/') &&
     (p.endsWith('Test.java') || (extended && p.endsWith('TestOne.java')))) ||
     (extended && p.startsWith('test/jts/fail/') && p.endsWith('.java')))
@@ -17,12 +17,13 @@ export function discover({root,cp,core,files,extended=false}){
     // The union test silently returns when its old data/ path is missing.
     mkdirSync(resources+'/data')
     cpSync(resources+'/testdata/africa.wkt',resources+'/data/africa.wkt')
-    execFileSync('java',['-cp',resources+delimiter+cp,'CoreSuite',root+'/classes.txt',root+'/core.tsv'],
+    execFileSync('java',[...trial?['-Djts.overlay='+trial]:[],'-cp',resources+delimiter+cp,'CoreSuite',root+'/classes.txt',root+'/core.tsv',
+      ...trial?['org.locationtech.jts.geom.OverlayTrial']:[]],
       {maxBuffer:16*1024*1024})
   } finally { rmSync(resources,{recursive:true}) }
   const cases = readFileSync(root+'/core.tsv','utf8').trimEnd().split(/\r?\n/).map(row=>{
-    const [id,jvm,skip,hooks,param=''] = row.split('\t')
-    return {id,jvm,skip,hooks,param}
+    const [id,jvm,skip,hooks,param='',ns] = row.split('\t')
+    return {id,jvm,skip,hooks,param,...trial&&{jvmMs:Number(ns)/1e6}}
   })
   if(!extended)console.log(cases.length,'JUnit tests,',cases.filter(t=>t.skip).length,'Wasm exclusions')
 
@@ -58,16 +59,20 @@ export function driver(cases){
   ${methods.join('\n')}
 `
 }
-export async function execute(cases,output,setup){
+export async function execute(cases,output,setup,trial){
   const {load} = await import(pathToFileURL(output+'/wasm/runtime.mjs'))
   const {exports:probe} = await load(readFileSync(output+'/wasm/jts.wasm'))
   const guard=setup?.(probe)
   for (const t of cases) if (!t.skip) {
     const before=t.adapter?guard():null
+    if(trial)probe.selectOverlay(trial==='ng')
+    const start=trial&&performance.now()
     try { t.wasm = probe.run(t.group,t.index) }
     catch (e) { t.wasm = String(e) }
+    if(trial)t.wasmMs=performance.now()-start
     if(t.adapter && t.wasm==='pass' && before===guard())throw Error('Unused platform adapter: '+t.id)
   }
-  const results = cases.map(({id,jvm,wasm,skip,platform})=>({id,jvm,...platform && {platform},...skip ? {skip} : {wasm}}))
+  const results = cases.map(({id,jvm,wasm,skip,platform,jvmMs,wasmMs})=>({id,jvm,...platform && {platform},...skip ? {skip} : {wasm},
+    ...trial&&{jvmMs,wasmMs}}))
   return results
 }

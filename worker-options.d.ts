@@ -1,5 +1,7 @@
+import type { EngineOptions } from './index.js'
+
 /** Numerical overrides are available only in the experimental package. */
-export interface WorkerEngineOptions {
+export interface WorkerEngineOptions extends EngineOptions {
   robustOrientation?: never
   robustArea?: never
   robustIntersection?: never

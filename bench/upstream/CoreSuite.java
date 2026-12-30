@@ -10,10 +10,18 @@ import org.junit.runner.notification.*;
 // cannot discover test methods by reflection at run time.
 public class CoreSuite extends RunListener {
   final Map<String,String> outcomes = new TreeMap<>();
+  final Map<String,Long> durations = new HashMap<>();
+  Runnable resetOverlay;
+  long start;
 
   static String id(Description d) { return d.getClassName() + "#" + d.getMethodName(); }
   public void testStarted(Description d) {
+    if (resetOverlay != null) resetOverlay.run();
     if (outcomes.put(id(d), "pass") != null) throw new IllegalStateException("Duplicate " + id(d));
+    if (resetOverlay != null) start = System.nanoTime();
+  }
+  public void testFinished(Description d) {
+    if (resetOverlay != null) durations.put(id(d), System.nanoTime() - start);
   }
   public void testFailure(Failure f) {
     outcomes.put(id(f.getDescription()), f.getException().toString().replaceAll("\\s+", " "));
@@ -31,6 +39,10 @@ public class CoreSuite extends RunListener {
 
   public static void main(String[] args) throws Exception {
     var suite = new CoreSuite();
+    if (args.length == 3) {
+      suite.resetOverlay = (Runnable) Class.forName(args[2]).getConstructor().newInstance();
+      suite.resetOverlay.run();
+    }
     var junit = new JUnitCore();
     junit.addListener(suite);
     for (String name : Files.readAllLines(Path.of(args[0]))) {
@@ -63,7 +75,9 @@ public class CoreSuite extends RunListener {
             hooks = true;
         }
       }
-      rows.add(String.join("\t", id, entry.getValue(), skip(id), Boolean.toString(hooks), param));
+      String row = String.join("\t", id, entry.getValue(), skip(id), Boolean.toString(hooks), param);
+      if (suite.resetOverlay != null) row += "\t" + suite.durations.get(id);
+      rows.add(row);
     }
     Files.write(Path.of(args[1]), rows);
   }

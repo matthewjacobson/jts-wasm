@@ -1,0 +1,100 @@
+{
+  "overlay": "default",
+  "timeoutMs": 3600000,
+  "notes": [
+    "Default JTS Geometry methods on the original GEOS 997 XML. The local harness started the upstream JVM XML test in parallel with the installed Wasm package.",
+    "Parity is for the XML boolean. Elapsed times include setup within each process. Runs overlapped under heavy CPU load.",
+    "Separate 1.20.0 measurements list inputs A, B and then union, intersection, A-B, B-A, symmetric difference. Timings cover the five operations only."
+  ],
+  "results": [
+    {
+      "version": "1.18.2",
+      "sha256": "5021b0cdba2c49e764b92b34c6c3ed30cb3db6da4b0aa03a6dc57a3eccbd64fe",
+      "tests": "2e0fecec3accf274e551c2c26ba4b517dfa6ebde9b99202b18c3866d1acf234a",
+      "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+      "jvm": "pass",
+      "wasm": "pass",
+      "parity": "exact",
+      "pairElapsedMs": 649787
+    },
+    {
+      "version": "1.19.0",
+      "sha256": "d9996391f2b766b43796a38d4e18474f6a5949ea1e0d0f519dacfbbb52f7c681",
+      "tests": "14adaa2a6285c102f73b043b49c6ea29536107ef225c75c5febdca61b236fe33",
+      "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+      "jvm": "pass",
+      "wasm": "pass",
+      "parity": "exact",
+      "pairElapsedMs": 650170
+    },
+    {
+      "version": "1.20.0",
+      "sha256": "5eeac04df3971a0124cbf03dd86aa46c5ccc5c87f8980795004bd8c644ea82d3",
+      "tests": "2262ccc4a08991b163e331af54916c69c6fb2bc847c9c3dd2f9847d377a40e48",
+      "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
+      "jvm": "pass",
+      "wasm": "pass",
+      "parity": "exact",
+      "pairElapsedMs": 1136101
+    }
+  ],
+  "measurements": {
+    "version": "1.20.0",
+    "jvm": {
+      "areas": [
+        10334481263.74609,
+        8575190520.778281,
+        18905298228.309536,
+        4373556.218900998,
+        10330107707.52919,
+        8570816964.561606,
+        18900924672.0907
+      ],
+      "points": [
+        68754,
+        73388,
+        142014,
+        146,
+        68760,
+        73386,
+        142146
+      ],
+      "normalizedResidual": 1.1771097245134836e-13,
+      "operationSeconds": [
+        162.246145875,
+        344.254087375,
+        266.594355083,
+        192.608534292,
+        162.047110667
+      ]
+    },
+    "wasm": {
+      "areas": [
+        10334481263.74609,
+        8575190520.778281,
+        18905298228.309536,
+        4373556.218900998,
+        10330107707.52919,
+        8570816964.561606,
+        18900924672.0907
+      ],
+      "points": [
+        68754,
+        73388,
+        142014,
+        146,
+        68760,
+        73386,
+        142146
+      ],
+      "normalizedResidual": 1.1771097245134836e-13,
+      "operationSeconds": [
+        122.888465,
+        198.64039929099997,
+        205.72080591600005,
+        179.98012004199995,
+        175.36949537500007
+      ]
+    }
+  }
+}

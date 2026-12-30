@@ -17,7 +17,7 @@
     "Geometry.toWKB": "toWKB(): Uint8Array",
     "Geometry.write": "write(): string",
     "SpatialIndex.query": "query(search: Geometry): Int32Array",
-    "module.init": "export function init(url?: URL | WebAssembly.Module): Promise<Engine>",
+    "module.init": "export function init(...args: [options: EngineOptions] | [url?: URL | (WebAssembly.Module & {overlay?: never}), options?: EngineOptions]): Promise<Engine>",
     "module.isOverloadError": "export function isOverloadError(error: unknown): error is OverloadError",
     "values.asGeometry": "asGeometry(value: JtsHandle<\"java.lang.Object\">): Geometry",
     "values.asInt": "asInt(value: JtsHandle<\"java.lang.Object\">): number",

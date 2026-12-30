@@ -2,6 +2,8 @@
 
 All 5,409 regular Core JUnit tests executed in Wasm passed across the three releases. The installed npm packages passed all 22,958 standard XML operations and 220 supplemental replays on Node 24. The [four previous discrepancies](#collection-ordering-in-the-wasm-runtime) now pass with the released `jts-core` JARs, original tagged tests and unchanged expectations. Seven Java serialization tests per release remain JVM-only.
 
+The separate [OverlayNG comparison](OVERLAY-COMPARISON.md) runs the same inventory in both overlay modes and records changed expectations, JVM/Wasm disagreements and execution times.
+
 ## Reproduce
 
 Use the [build prerequisites](../PIPELINE.md) and run from the project root.
@@ -54,7 +56,7 @@ After the regular suite has populated the caches, reproduce the stable matrix an
 npm run test:jts:suite -- --slow-only --overlay=ng --strict --offline
 ```
 
-The JVM executes the original XML test with JTS's [built-in OverlayNG option](https://github.com/locationtech/jts/blob/1.20.0/modules/core/src/main/java/org/locationtech/jts/geom/GeometryOverlay.java) (`-Djts.overlay=ng`). The installed Wasm package calls the corresponding `OverlayNGRobust.overlay` operations on the full inputs. Both must pass the upstream area test. The harness also requires identical areas and point counts for A, B, union, intersection, A−B, B−A and symmetric difference, in that order. The JVM replays the operations to collect those measurements outside its XML test timing. Timings exclude input parsing and are diagnostics.
+The JVM executes the original XML test with JTS's [built-in OverlayNG option](https://github.com/locationtech/jts/blob/1.20.0/modules/core/src/main/java/org/locationtech/jts/geom/GeometryOverlay.java) (`-Djts.overlay=ng`). The installed Wasm package uses `init({ overlay: 'ng' })` and ordinary geometry methods on the full inputs. Both must pass the upstream area test. The harness also requires identical areas and point counts for A, B, union, intersection, A−B, B−A and symmetric difference, in that order. The JVM replays the operations to collect those measurements outside its XML test timing. Timings exclude input parsing and are diagnostics.
 
 The [OverlayNG results](../results/jts-tests/slow-ng.json) agree across both engines on all three releases. The largest normalized area residual was 1.45 × 10⁻¹⁴ against a limit of 10⁻⁶. Matching these measurements does not establish coordinate equality. The algorithms can produce different geometries. For example, the 1.20.0 union has 142,019 points with OverlayNG and 142,014 with the default algorithm.
 

@@ -1,7 +1,7 @@
 {
   "name": "jts-wasm",
   "description": "Generated TypeScript bindings for unmodified JTS Core, compiled to WebAssembly for browsers and Node.js.",
-  "version": "0.22.0",
+  "version": "0.23.0",
   "private": true,
   "type": "module",
   "exports": {
@@ -55,6 +55,8 @@
     "test:jts:decimal": "node bench/upstream/decimal.mjs",
     "bench:jts:decimal": "node bench/upstream/decimal.mjs --bench",
     "test:jts:suite": "node tools/test-jts.mjs",
+    "test:jts:overlay": "node tools/compare-overlay.mjs",
+    "bench:jts:overlay": "node bench/upstream/overlay-package.mjs",
     "test:jts:browsers": "node tools/upstream-browser.mjs",
     "build:app": "node examples/range/build.mjs",
     "build:app:compare": "node examples/range/build.mjs --compare",

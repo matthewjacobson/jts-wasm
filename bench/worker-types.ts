@@ -1,4 +1,21 @@
 import { createWorker, type GeometryTask } from 'jts-wasm/worker'
+import { init, type EngineOptions } from 'jts-wasm'
+
+async function modes(url: URL, module: WebAssembly.Module) {
+  const options: EngineOptions = {overlay:'ng'}
+  await init(options)
+  await init(url, options)
+  await init(module, {overlay:'default'})
+  await init(undefined, options)
+  await init(module)
+  await createWorker(options)
+  // @ts-expect-error Unknown algorithm.
+  await init({overlay:'invalid'})
+  // @ts-expect-error Numerical overrides require the experimental package.
+  await init({robustOrientation:true})
+  // @ts-expect-error Invalid mode on workers.
+  await createWorker({overlay:true})
+}
 
 async function example() {
   const worker = await createWorker()

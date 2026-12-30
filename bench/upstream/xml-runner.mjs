@@ -2,7 +2,7 @@ import {fileURLToPath} from 'node:url'
 import { execFileSync } from 'node:child_process'
 import { readdirSync, writeFileSync } from 'node:fs'
 
-export function runXml({cp,tests,root,jts,name,timeout=0,overlay='default'}){
+export function runXml({cp,tests,root,jts,name,timeout=0,overlay='default',trial}){
   const slow = name==='slow', extended = name!=='standard'
   if(overlay!=='default'&&!(slow&&overlay==='ng'))throw Error('Only the slow suite supports --overlay=ng')
   const folder = tests+'/test/resources/testxml'
@@ -12,7 +12,8 @@ export function runXml({cp,tests,root,jts,name,timeout=0,overlay='default'}){
   const list = root+'/'+name+'.txt'
   writeFileSync(list, files.join('\n'))
   function oracle(action,input) {
-    return execFileSync('java',[...overlay==='ng'?['-Djts.overlay=ng']:[],'-cp',cp,'XmlOracle',action,folder,list],
+    const flags=trial?['-Djts.overlay='+trial,'-Dtrial.timing=true']:overlay==='ng'?['-Djts.overlay=ng']:[]
+    return execFileSync('java',[...flags,'-cp',cp,'XmlOracle',action,folder,list],
       {input,timeout:action==='compare'?timeout:0,killSignal:'SIGKILL',encoding:'utf8',maxBuffer:96*1024*1024}).trimEnd().split(/\r?\n/)
   }
   const records=oracle('emit')
@@ -21,14 +22,15 @@ export function runXml({cp,tests,root,jts,name,timeout=0,overlay='default'}){
     // Run the exceptional large fixture in a killable process, independent
     // of the JVM deadline. Never classify a timeout as a matching exception.
     try{
-      result=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('./slow.mjs',import.meta.url)),root,overlay],
+      result=JSON.parse(execFileSync(process.execPath,[fileURLToPath(new URL('./slow.mjs',import.meta.url)),root,overlay,
+        ...trial?[trial]:[]],
         {input:JSON.stringify(records),timeout,killSignal:'SIGKILL',maxBuffer:96*1024*1024}))
     }catch(error){
       if(error.code!=='ETIMEDOUT')throw error
       timedOut=true
       result=executeXml(records,null)
     }
-  }else result=executeXml(records,jts,overlay)
+  }else result=executeXml(records,jts,overlay,!!trial)
   const {outputs,entries}=result
   const cases=new Map(entries)
   if(!cases.size)throw Error('Empty XML suite '+name)
@@ -45,6 +47,7 @@ export function runXml({cp,tests,root,jts,name,timeout=0,overlay='default'}){
     if (!cases.has(id)) throw Error('Unexpected JVM result '+id)
     const test = cases.get(id)
     cases.delete(id)
+    if(trial)test.jvmMs=Number(ms)
     if(overlay==='ng' && ms)test.jvmOverlay={ms:+ms,areas:JSON.parse(areas),points:JSON.parse(points)}
     return timedOut?{...test,jvm,wasm:'timeout',parity:'unscored'}:{...test,jvm,wasm,parity,...detail && {detail}}
   })
@@ -56,7 +59,7 @@ export function areaDelta([x,y,u,i,ab,ba,s]){
   return Math.max(...[x-i-ab,y-i-ba,ab+ba-s,i+s-u,u-i-ab-ba].map(Math.abs))/(x+y)
 }
 
-export function executeXml(records,jts,mode='default'){
+export function executeXml(records,jts,mode='default',timing=false){
   const methods = !jts?null: new Map(Object.getOwnPropertyNames(jts.geom.Geometry.prototype).map(k=>[k.toLowerCase(),k]))
   const preparedOps = new Set(['intersects','contains','containsProperly','covers'])
   const codes = {intersection:1,union:2,difference:3,symdifference:4}
@@ -66,11 +69,10 @@ export function executeXml(records,jts,mode='default'){
     const start=performance.now()
     const x = a.getArea(), y = b.getArea()
     if (x===0 || y===0) return true
-    // For these polygon inputs this is the same dispatch as JTS GeometryOverlay
-    // with -Djts.overlay=ng. The installed package's default remains unchanged.
+    // Use the installed engine's dispatch for both modes. Only the strict slow check records traces.
     const points=mode==='ng'?[a.getNumPoints(),b.getNumPoints()]:null
     function area(left,right,op){
-      const g=mode==='ng'?jts.operation.overlayng.OverlayNGRobust.overlay(left,right,codes[op.toLowerCase()]):left[op](right)
+      const g=left[op](right)
       if(points)points.push(g.getNumPoints())
       return g.getArea()
     }
@@ -150,7 +152,11 @@ export function executeXml(records,jts,mode='default'){
       if (error) throw error
       const values = args.map(s=>/^[ab]$/i.test(s) ? inputs[s.toUpperCase()] :
         op.toLowerCase()==='relate' ? s : Number(s))
-      outputs.push(id+'\t'+encode(invoke(op,prepared,inputs[receiver.toUpperCase()],values,test)))
+      let actual
+      const start=timing&&performance.now()
+      try {actual=invoke(op,prepared,inputs[receiver.toUpperCase()],values,test)}
+      finally {if(timing)test.wasmMs=performance.now()-start}
+      outputs.push(id+'\t'+encode(actual))
     } catch (e) {
       if(e.message?.startsWith('Unsupported XML operation'))throw e
       outputs.push(id+'\tE'+String(e.message ?? e).replaceAll(/\s+/g,' '))

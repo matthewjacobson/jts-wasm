@@ -11,7 +11,7 @@ import {discover,driver,execute} from './core-runner.mjs'
 
 // Java tests need direct class access. Recreate the package bridge, check
 // its public bindings against the installation, then add a test-only entry.
-export async function runCore(options){
+export async function prepareCore(options){
   const {root,jar,version,classes,deps,installed,offline}=options
   const cases=discover({...options,extended:true})
   for(const t of cases)if(['XML parser','Java2D','Locale.forLanguageTag','external resource'].includes(t.skip)){
@@ -33,7 +33,12 @@ export async function runCore(options){
   const path=input+'/poc/Bridge.java'
   const source=readFileSync(path,'utf8')
   assert(source.trimEnd().endsWith('}'))
-  const generate=()=>writeFileSync(path,source.slice(0,source.lastIndexOf('}'))+install+gml.java+driver(cases)+'}\n')
+  const selector=options.trial?`
+    @org.teavm.jso.JSExport public static void selectOverlay(boolean ng) {
+      org.locationtech.jts.geom.OverlayTrial.select(ng);
+    }
+  `:''
+  const generate=()=>writeFileSync(path,source.slice(0,source.lastIndexOf('}'))+selector+install+gml.java+driver(cases)+'}\n')
   generate()
   const build=output+'/classes'
   cpSync(classes,build,{recursive:true})
@@ -69,6 +74,12 @@ export async function runCore(options){
     generate()
     compile('inherit')
   }
+  return {cases,output,gml,blockers}
+}
+
+export async function runCore(options){
+  const {root}=options
+  const {cases,output,gml,blockers}=await prepareCore(options)
   let module
   const rows=await execute(cases,output,probe=>{
     module=probe

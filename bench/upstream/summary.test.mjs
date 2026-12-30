@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import {reviewSuite,summarize,xmlSummary} from './summary.mjs'
 import {checkOverlay} from './slow-summary.mjs'
 import {executeXml,runXml} from './xml-runner.mjs'
+import {overlayReport,transitions} from './overlay-report.mjs'
 
 const pass={id:'simple',expected:true,jvm:'pass',wasm:'pass',parity:'exact'}
 const slowId='robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1'
@@ -21,7 +22,7 @@ test('slow OverlayNG requires the full fixture, both successful engines and matc
     assert(!passes(bad))
 })
 
-test('OverlayNG uses the right order for both differences and leaves default dispatch alone',()=>{
+test('slow traces use engine dispatch and the correct operand order in both differences',()=>{
   const calls=[]
   class Geometry {
     constructor(area){this.area=area}
@@ -29,23 +30,19 @@ test('OverlayNG uses the right order for both differences and leaves default dis
     getNumPoints(){return 5}
     union(){return new Geometry(16)}
     intersection(){return new Geometry(2)}
-    difference(){return new Geometry(this.area-2)}
+    difference(b){calls.push([this.area,b.area]);return new Geometry(this.area-2)}
     symDifference(){return new Geometry(14)}
   }
   const jts={
     geom:{Geometry,GeometryFactory:class {}},
-    io:{WKTReader:class {read(s){return new Geometry(+s)}}},
-    operation:{overlayng:{OverlayNGRobust:{overlay(a,b,code){
-      calls.push([a.area,b.area,code])
-      return new Geometry([0,2,16,a.area-2,14][code])
-    }}}}
+    io:{WKTReader:class {read(s){return new Geometry(+s)}}}
   }
   const records=['case\t\tfalse\tMTA=\tOA==','op\t'+slowId+'\t4\ttrue\toverlayAreaTest\tA\tB']
   assert.deepEqual(executeXml(records,jts).outputs,[slowId+'\tBtrue'])
-  assert.deepEqual(calls,[])
+  assert.deepEqual(calls.splice(0),[[10,8],[8,10]])
   const {outputs,entries}=executeXml(records,jts,'ng')
   assert.deepEqual(outputs,[slowId+'\tBtrue'])
-  assert.deepEqual(calls,[[10,8,2],[10,8,1],[10,8,3],[8,10,3],[10,8,4]])
+  assert.deepEqual(calls,[[10,8],[8,10]])
   assert.deepEqual(entries[0][1].wasmOverlay.areas,[10,8,16,2,8,6,14])
 })
 const xml=rows=>xmlSummary({rows,files:['sample.xml']})
@@ -67,6 +64,54 @@ const report={version:'1.0.0',sha256:'archive',jar:'binary'}
 const suite=rows=>({...report,tests:'tests',files:['a'],rows})
 const data={standard:suite([pass]),historical:suite([pass]),replay:suite([pass]),
   core:suite([{id:'ATest#x',jvm:'pass',wasm:'assertion'},{id:'BTest#x',jvm:'pass',skip:'AWT'},{id:'CTestOne#y',jvm:'pass',wasm:'pass'}])}
+test('overlay comparisons separate changed expectations, missing expectations and parity',()=>{
+  const error={...pass,id:'exception',expected:false,wasm:'error'}
+  assert.deepEqual(transitions([error],[{...error,wasm:'pass'}]).map(t=>[t.from,t.to]),[['error','no expectation']])
+  assert.throws(()=>transitions([pass],[{...pass,skip:'changed'}]),/Inventory drift/)
+  assert.throws(()=>transitions([pass],[{...pass,id:'different'}]),/Inventory drift/)
+})
+test('paired overlay reports reject incomplete, unstable or stale measurements',()=>{
+  const base=structuredClone(data)
+  base.core.rows[0].wasm='pass'
+  base.replay.rows[0]={...pass,expected:[1,2,3]}
+  base.standard.rows[0]={...pass,op:'intersection'}
+  base.historical.rows[0]={...pass,id:'other'}
+  const baseline=summarize(report,'tests',base)
+  const run={...report,tests:'tests',samples:[],rounds:3,slow:{}}
+  const files={run}
+  for(const [i,ms] of [2,900,3].entries())for(const trial of ['old','ng']){
+    run.samples.push({trial,i})
+    const current=structuredClone(base)
+    if(trial==='ng')Object.assign(current.standard.rows[0],{wasm:'fail',jvm:'fail'})
+    for(const [key,s] of Object.entries(current)){
+      for(const t of s.rows)Object.assign(t,{jvmMs:ms,wasmMs:ms})
+      files[trial+'-'+i+'-'+key]={...s,trial}
+    }
+  }
+  const check=()=>overlayReport(name=>files[name],report,'tests',baseline)
+  const result=check()
+  assert.equal(result.timing.standard.wasm.oldMs,3)
+  assert.equal(result.sharedOverlayCount,0)
+  assert.deepEqual(result.transitions,{'pass -> fail':1})
+  assert.deepEqual(result.divergences,[])
+  run.slow.ng=[{id:'robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1',wasm:'timeout'}]
+  assert.throws(check,/Review slow/)
+  delete run.slow.ng
+  for(let i=0;i<3;i++)Object.assign(files['ng-'+i+'-historical'].rows[0],
+    {wasm:'error',jvm:'TopologyException',parity:'error',detail:'different location'})
+  assert.equal(check().divergences[0].bothThrew,true)
+  const s=files['ng-1-standard']
+  s.rows[0].wasm='pass'
+  assert.throws(check,/Unstable/)
+  s.rows[0].wasm='fail'
+  s.sha256='wrong'
+  assert.throws(check,/Wrong package/)
+  s.sha256=report.sha256
+  delete s.rows[0].wasmMs
+  assert.throws(check,/Missing wasm timing/)
+  run.samples.pop()
+  assert.throws(check)
+})
 test('mixing packages or test releases is rejected',()=>{
   assert.throws(()=>summarize({...report,sha256:'second'},'tests',data),/Wrong package/)
   assert.throws(()=>summarize(report,'other',data),/Wrong package/)

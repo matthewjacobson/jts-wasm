@@ -2,6 +2,10 @@
 
 The primary package contains the pinned JTS Core engine. The [upgrade workflow](../UPGRADES.md) proposes changes to that pin separately from the npm version.
 
+## 0.23.0 candidate
+
+This candidate keeps JTS Core 1.20.0. During review, check both `await init()` and `await init({ overlay: 'ng' })` from the same installed archive. The [overlay comparison](OVERLAY-COMPARISON.md) documents the differences in results that make OverlayNG opt-in.
+
 ## Published beta
 
 [jts-wasm@0.22.0](https://www.npmjs.com/package/jts-wasm/v/0.22.0) was published on 18 December 2026 at 00:00 UTC as the first public beta. It was assigned the `latest` dist-tag. The package embeds JTS Core 1.20.0 and uses TeaVM 0.17.1.

@@ -14,7 +14,7 @@
 
 Replace the old package name in dependencies, imports and bundler entries with `jts-wasm`. Keep the same public subpaths, such as `jts-wasm/worker`. The experimental build is now `jts-wasm-experimental`. Use the current package's JS, worker runtime and Wasm together. Rebuild any code that referenced internal `target/native` paths using the public exports above.
 
-For ordinary JTS calls use `await init()`. The primary engine accepts a URL or a compiled module. Remove the old second options argument. Workers retain fixed-grid OverlayNG through `precisionScale`. Numerical overrides, `robustOverlay` and `overlaySources` belong to the [separate experimental package](../EXPERIMENTAL.md). Unsupported numerical requests are rejected. The earlier Standard, Core and Analysis profiles are research builds outside the release manifest.
+For ordinary JTS calls use `await init()`. The primary engine accepts a URL or a compiled module. Remove prototype numerical flags when migrating. Workers retain fixed-grid OverlayNG through `precisionScale`. Numerical overrides, `robustOverlay` and `overlaySources` belong to the [separate experimental package](../EXPERIMENTAL.md). Unsupported numerical requests are rejected. The earlier Standard, Core and Analysis profiles are research builds outside the release manifest.
 
 ## Using the package
 
@@ -40,6 +40,26 @@ console.log(engine.createSTRtree([square, circle]).query(point))
 Initialize once per workload. Calls are synchronous after initialization. Keep objects in their original engine. Java state stays in Wasm and separate JavaScript objects can wrap the same mutable value. Rebuild prepared geometries and indexes if their inputs change. Distances use planar input coordinate units. The convenience WKT writer emits two dimensions.
 
 JTS 1.20.0 exposes 3,382 callable Java signatures, 466 types, 247 fields and 34 callback interfaces. Use `instanceof` to narrow base types and `jts.values` to work with Java collections and boxed values. The [handwritten code audit](../docs/HANDWRITTEN.md) covers array copy behavior, runtime adjustments and package-private dependencies.
+
+## Choosing an overlay algorithm
+
+The 0.23.0 beta candidate adds this option. The 0.22.0 beta uses the JTS default. Select a mode when you initialize an engine.
+
+```js
+import { init } from 'jts-wasm'
+
+const regular = await init()
+const ng = await init({ overlay: 'ng' })
+const a = ng.read('POLYGON ((0 0,0 4,4 4,4 0,0 0))')
+const b = ng.read('POLYGON ((2 2,2 6,6 6,6 2,2 2))')
+console.log(a.intersection(b).getArea()) // 4
+```
+
+Omitting the option or using `overlay: 'default'` keeps JTS's default. With a custom Wasm URL or compiled module use `await init(source, { overlay: 'ng' })`. Multiple engines can share a compiled module and select different modes. To change modes, initialize a new engine and transfer geometry via WKB or WKT.
+
+OverlayNG applies to ordinary JTS geometry calls including intersection, union, difference and symmetric difference. Explicit algorithm calls keep their own behavior. The [comparison](OVERLAY-COMPARISON.md) covers cases where OverlayNG avoids a topology exception and cases where vertex order, redundant linework or narrow boundaries change. Recheck applications that compare exact geometry structure or lengths.
+
+Browser clients accept `await createWorker({ overlay: 'ng' })` and `await createWorkerPool({ size: 2, overlay: 'ng' })`. The pool keeps its mode across resizes. A task's `precisionScale` still selects explicit fixed-grid overlay.
 
 ## Browser Web Workers
 

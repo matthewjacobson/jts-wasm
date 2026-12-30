@@ -67,7 +67,9 @@ public class XmlOracle {
         detail = "Wasm " + brief(actual) + " JVM " + brief(ref) + " XML " + brief(t.getExpectedResult());
     } catch (Exception e) { detail = brief(e); }
     String rowResult = String.join("\t", id,jvm,wasm,parity,detail);
-    if ("ng".equals(System.getProperty("jts.overlay")) && "overlayAreaTest".equalsIgnoreCase(t.getOperation()) && ref != null) {
+    if (Boolean.getBoolean("trial.timing")) {
+      rowResult += "\t" + nanos / 1e6;
+    } else if ("ng".equals(System.getProperty("jts.overlay")) && "overlayAreaTest".equalsIgnoreCase(t.getOperation()) && ref != null) {
       // The test runner above is authoritative. Replay just the five operations
       // for diagnostics, outside the timing of the unmodified XML test.
       var a = target;

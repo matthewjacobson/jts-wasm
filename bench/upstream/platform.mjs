@@ -118,7 +118,7 @@ export function gmlChecks(cases){
     gmlInput=null;
     return expected.equalsExact(new org.locationtech.jts.io.gml2.GMLReader().read(xml,expected.getFactory()));
   }`
-  function run(probe,jts){
+  function run(probe,jts,timing=false){
     const reader=new jts.io.WKBReader()
     const writer=new jts.io.gml2.GMLWriter()
     writer.setPrefix(null)
@@ -126,12 +126,14 @@ export function gmlChecks(cases){
     writer.setSrsName('foo')
     return tests.map(({id},i)=>{
       const row={id,op:'GMLWriter'}
+      const start=timing&&performance.now()
       try{
         const geometry=reader.read(probe.generateGmlInput(i))
         const sink=jts.values.writer("<?xml version='1.0' encoding='UTF-8'?>\n")
         writer.write(geometry,sink)
         row.wasm=probe.verifyGmlOutput(jts.values.text(sink))?'pass':'fail'
       }catch(e){row.wasm='error';row.error=String(e)}
+      if(timing)row.wasmMs=performance.now()-start
       return row
     })
   }

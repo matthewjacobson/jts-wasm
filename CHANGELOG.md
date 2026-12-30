@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.23.0 · Beta candidate
+
+- Added `overlay: 'ng'` for engine initialization, browser workers and worker pools. Omit it to keep the upstream JTS default. See [usage and compatibility](docs/GUIDE.md#choosing-an-overlay-algorithm) and the [three-release comparison](docs/OVERLAY-COMPARISON.md).
+
 ## 0.22.0 · Public beta · 2026-12-18 UTC
 
 The first public library release is available on [npm](https://www.npmjs.com/package/jts-wasm/v/0.22.0). Install this exact version with `npm install --save-exact jts-wasm@0.22.0`.

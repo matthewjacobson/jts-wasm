@@ -1,7 +1,7 @@
 [
   {
     "version": "1.18.2",
-    "sha256": "5021b0cdba2c49e764b92b34c6c3ed30cb3db6da4b0aa03a6dc57a3eccbd64fe",
+    "sha256": "43d86c06669923ffcb4a732570fde3f801a870fb9f36a4598061d678dae63e5b",
     "tests": "2e0fecec3accf274e551c2c26ba4b517dfa6ebde9b99202b18c3866d1acf234a",
     "overlay": "ng",
     "timeoutMs": 90000,
@@ -23,8 +23,8 @@
       {
         "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
         "passed": true,
-        "jvmMs": 7325.194541,
-        "wasmMs": 10622.949792,
+        "jvmMs": 2712.213542,
+        "wasmMs": 2980.089083,
         "jvmDelta": 1.4474314093203503e-14,
         "wasmDelta": 1.4474314093203503e-14,
         "maxAreaDifference": 0,
@@ -52,7 +52,7 @@
   },
   {
     "version": "1.19.0",
-    "sha256": "d9996391f2b766b43796a38d4e18474f6a5949ea1e0d0f519dacfbbb52f7c681",
+    "sha256": "fcb57766e7b7a9ee355af31d01a6a29ec1a768f35a4fc38625aa8eede8cfc3a2",
     "tests": "14adaa2a6285c102f73b043b49c6ea29536107ef225c75c5febdca61b236fe33",
     "overlay": "ng",
     "timeoutMs": 90000,
@@ -74,8 +74,8 @@
       {
         "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
         "passed": true,
-        "jvmMs": 2782.733833,
-        "wasmMs": 2700.745292,
+        "jvmMs": 1668.652542,
+        "wasmMs": 1472.599167,
         "jvmDelta": 1.4474314093203503e-14,
         "wasmDelta": 1.4474314093203503e-14,
         "maxAreaDifference": 0,
@@ -103,7 +103,7 @@
   },
   {
     "version": "1.20.0",
-    "sha256": "5eeac04df3971a0124cbf03dd86aa46c5ccc5c87f8980795004bd8c644ea82d3",
+    "sha256": "7158bacc0cdde856eab24691229eb923ece8c50bee9ab8cf594a1e2c1cff56cb",
     "tests": "2262ccc4a08991b163e331af54916c69c6fb2bc847c9c3dd2f9847d377a40e48",
     "overlay": "ng",
     "timeoutMs": 90000,
@@ -125,8 +125,8 @@
       {
         "id": "robust/overlay/TestOverlay-geos-997-union-slow.xml#1.1",
         "passed": true,
-        "jvmMs": 3542.159792,
-        "wasmMs": 1477.664417,
+        "jvmMs": 1733.274334,
+        "wasmMs": 2044.9210000000003,
         "jvmDelta": 1.4474314093203503e-14,
         "wasmDelta": 1.4474314093203503e-14,
         "maxAreaDifference": 0,

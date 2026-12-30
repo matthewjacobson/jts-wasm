@@ -30,7 +30,9 @@ ${example}
 
 Initialize once and reuse the engine. Geometry calls are synchronous. Keep geometries in the engine that created them. Rebuild indexes and prepared geometries after edits. Distances and areas use planar coordinate units. The default WKT and WKB writers emit XY coordinates.
 
-## Browser deployment
+${profile==='upstream'?`Use \`await init({ overlay: 'ng' })\` to select JTS OverlayNG for one engine. With a custom URL or compiled module use \`await init(source, { overlay: 'ng' })\`. The same option works with createWorker and createWorkerPool. Omit it to keep JTS defaults. Results can differ in vertex order, linework and precision.
+
+`:''}## Browser deployment
 
 Keep the Wasm file relative to the generated entry or copy the asset exported at \`${name}/jts.wasm\` to your public directory. For a separately hosted asset use \`await init(new URL('/assets/jts.wasm', location.href))\`. Serve Wasm with the \`application/wasm\` MIME type. A bundler that rewrites module URLs may require explicit asset copying. The TeaVM glue generates functions at runtime, so test your content security policy before deployment.
 

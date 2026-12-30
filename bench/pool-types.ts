@@ -2,7 +2,9 @@ import { createWorkerPool } from 'jts-wasm/worker-pool'
 import type { GeometryTask } from 'jts-wasm/worker'
 
 async function example() {
-  const pool = await createWorkerPool({size:4,chunkSize:16,shareModule:true,sharedBuffers:true})
+  const pool = await createWorkerPool({size:4,chunkSize:16,shareModule:true,sharedBuffers:true,overlay:'ng'})
+  // @ts-expect-error Unknown algorithm.
+  await createWorkerPool({overlay:'unsupported'})
   // @ts-expect-error Numerical overrides require the experimental package.
   await createWorkerPool({size:2,robustArea:true})
   await pool.resize(0)

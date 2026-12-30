@@ -9,7 +9,7 @@ import {runXml} from './xml-runner.mjs'
 import {replay} from './replay.mjs'
 
 const [version,suite]=process.argv.slice(2)
-assert(['core','xml','slow'].includes(suite))
+assert(['core','xml','slow','overlay'].includes(suite))
 const offline=process.argv.includes('--offline')
 const overlay=suite==='slow'&&process.argv.includes('--overlay=ng')?'ng':'default'
 const pin=release(version),tag=pin.tag??version
@@ -21,7 +21,7 @@ assert.equal(report.jar,pin.jar)
 assert.equal(report.sources,pin.sources)
 const jar=resolve('target/jts-cache/jts-core-'+version+'.jar')
 verify(jar,pin.jar)
-const target=resolve('target/jts-tests',version)
+const target=resolve(suite==='overlay'?'target/overlay':'target/jts-tests',version)
 mkdirSync(target,{recursive:true})
 const root=mkdtempSync(target+'/run-')
 const current=version===json('tools/jts-lock.json').version
@@ -40,13 +40,16 @@ const {init}=await import(pathToFileURL(root+'/consumer.mjs'))
 const {jts}=await init()
 assert.equal(jts.JTSVersion.CURRENT_VERSION.toString(),runtimeVersion(version))
 console.log(version,suite,root)
-const built=compileSuite(suite==='core'?'core':'xml',{root,zip,modules,jar,offline})
+const built=compileSuite(suite==='core'||suite==='overlay'?'core':'xml',{root,zip,modules,jar,offline})
 function save(name,rows,files){
   const key=overlay==='ng'?'slow-ng':name
   writeFileSync(target+'/'+key+'.json',JSON.stringify({version,sha256:report.sha256,tests:pin.tests,files,rows,...name==='slow'?{overlay,timeoutMs:Number(process.env.JTS_SLOW_MS??90000)}:{}})+'\n')
   console.log(version,name,rows.length,'tests',rows.filter(r=>r.wasm==='pass'&&r.expected!==false).length,'passed')
 }
-if(suite==='core'){
+if(suite==='overlay'){
+  const {compare}=await import('./overlay-trial.mjs')
+  await compare({...built,root,zip,modules,version,jar,offline,installed,init,report,target})
+}else if(suite==='core'){
   const {runCore}=await import('./stock-core.mjs')
   const {rows,writers,blockers}=await runCore({...built,root,version,jar,offline,installed,jts,
     snapshot:!!pin.commit&&pin.commit===report.commit&&report.distribution==='snapshot'})

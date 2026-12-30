@@ -71,3 +71,35 @@ for(const key of ['robustArea','robustOrientation','robustIntersection','robustG
 }
 assert(import.meta.resolve('jts-wasm/worker-runtime').endsWith('/worker-runtime.js'))
 assert(import.meta.resolve('jts-wasm/jts.wasm').endsWith('/jts.wasm'))
+
+// The same compiled module must give each engine independent class state.
+const wasmURL=new URL(import.meta.resolve('jts-wasm/jts.wasm'))
+const module=await WebAssembly.compile(readFileSync(wasmURL),{builtins:['js-string']})
+const opts={overlay:'ng'}
+const creating=init(module,opts)
+opts.overlay='default'
+const [ng,control,fromURL,fromOptions]=await Promise.all([
+  creating,init(module),init(wasmURL,{overlay:'ng'}),init({overlay:'ng'})
+])
+function checkOverlay(api,enabled){
+  const a=api.read('POLYGON ((0 0, 0 4, 4 4, 4 0, 0 0))')
+  const b=api.read('POLYGON ((2 2, 2 6, 6 6, 6 2, 2 2))')
+  const {OverlayNGRobust}=api.jts.operation.overlayng
+  for(const [i,op] of ['intersection','union','difference','symDifference'].entries()){
+    const actual=a[op](b),expected=OverlayNGRobust.overlay(a,b,i+1)
+    // These rings have distinct starting vertices even though their normalized forms agree.
+    assert.equal(actual.equalsExact(expected),enabled,op+' dispatch')
+    assert(actual.norm().equalsExact(expected.norm()))
+  }
+}
+for(const api of [ng,fromURL,fromOptions])checkOverlay(api,true)
+for(const api of [engine,control,await init({overlay:'default'}),await init()])checkOverlay(api,false)
+checkOverlay(ng,true)
+for(const overlay of [false,'NG',null,'typo',42]){
+  for(const start of [init,createWorker,createWorkerPool])
+    await assert.rejects(start({overlay}),/overlay/)
+}
+await assert.rejects(init({overlay:'ng'},{overlay:'default'}),/only once/)
+await assert.rejects(init({overaly:'ng'}),/Unknown engine option/)
+await assert.rejects(init({robustOrientation:true}),/experimental/)
+console.log('OverlayNG initialization and engine isolation passed')

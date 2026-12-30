@@ -39,6 +39,8 @@ console.log(zone.toGeoJSON().type)            // Polygon
 
 Initialize once and reuse the engine. Operations are synchronous after initialization. Coordinates are planar, so project longitude and latitude before measuring distances in metres.
 
+The **0.23.0 beta candidate** supports [opt-in OverlayNG](docs/GUIDE.md#choosing-an-overlay-algorithm) with `await init({ overlay: 'ng' })`. The published 0.22.0 beta predates this option.
+
 ## Try a GIS example
 
 Open a shape and choose **JavaScript** to copy a complete Node example. Edit the inputs to see how the result changes.
@@ -73,7 +75,7 @@ See the [roadmap](ROADMAP.md) and [share your use case](https://github.com/matth
 
 ## Try it from source
 
-To rebuild the library, follow the [build instructions](PIPELINE.md#run-the-pipeline) with Node 24, JDK 21, Maven 3.9 and curl. Install the resulting archive in a separate project with `npm install /path/to/jts-wasm/target/release/jts-wasm-0.22.0.tgz`.
+To rebuild the library, follow the [build instructions](PIPELINE.md#run-the-pipeline) with Node 24, JDK 21, Maven 3.9 and curl. Install the resulting archive in a separate project with `npm install /path/to/jts-wasm/target/release/jts-wasm-0.23.0.tgz`.
 
 ## What ships
 

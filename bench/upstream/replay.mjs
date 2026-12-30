@@ -3,17 +3,19 @@ import {readFileSync} from 'node:fs'
 import assert from 'node:assert/strict'
 
 // Supplemental checks against the npm surface. Never add these to JUnit totals.
-export function replay({core,files},jts,tests){
+export function replay({core,files},jts,tests,timing=false){
   const source=file=>readFileSync(core+'/java/'+file,'utf8')
   const discovered=new Map(tests.map(t=>[t.id,t]))
   const out=[]
   function check(id,op,fn){
     assert(discovered.has(id),id)
     const row={id,op}
+    const start=timing&&performance.now()
     try{
       const {pass,...detail}=fn()
       Object.assign(row,{wasm:pass?'pass':'fail',...detail})
     }catch(e){Object.assign(row,{wasm:'error',error:String(e)})}
+    if(timing)row.wasmMs=performance.now()-start
     out.push(row)
   }
   const {Coordinate,GeometryFactory}=jts.geom

@@ -354,6 +354,11 @@ function render(obj, types, depth = 1, prefix = '') {
   }).join(types ? '\n' : ',\n') + '\n' + pad.slice(2) + '}'
 }
 const append = `
+${upstream ? `
+    @JSExport public static void __enableOverlayNG() {
+        System.setProperty("jts.overlay", "ng");
+    }
+` : ''}
 ${decimal ? readFileSync('tools/decimal.java.inc','utf8') : ''}${graph ? `
     @JSExport public static void __enableRobustGrid() {
         org.locationtech.jts.algorithm.ExactGrid.enabled = true;
@@ -426,9 +431,26 @@ edit('index.js', s => {
   if (typeof robustGrid !== 'boolean') throw TypeError('Expected boolean robustGrid')
   const source = url.protocol`)
     .replace('  return { read:', '  if (robustOrientation) exports.__enableRobustOrientation()\n  if (robustArea) exports.__enableRobustArea()\n  if (robustIntersection) exports.__enableRobustIntersection()\n  if (robustGrid) exports.__enableRobustGrid()\n  return { read:')
-  if(upstream)s=s.replace('  const source = url.protocol', `  if (arguments[1] !== undefined) throw TypeError('Numerical options require the experimental package')
-  const source = url.protocol`).replace('const { exports } = await load(source, { installImports })',()=>
-    'const { exports: rawExports } = await load(source, { installImports })'+arrays.install())
+  if(upstream)s=s.replace("init(url = new URL('./target/wasm/jts.wasm', import.meta.url)) {", `init(url, options) {
+  if (url && typeof url === 'object' && !(url instanceof URL) && !(url instanceof WebAssembly.Module)
+      && !(url instanceof ArrayBuffer) && !ArrayBuffer.isView(url)) {
+    if (options !== undefined) throw TypeError('Pass engine options only once')
+    options = url
+    url = undefined
+  }
+  if (options !== undefined) {
+    if (!options || typeof options !== 'object' || Array.isArray(options)) throw TypeError('Expected engine options')
+    for (const key of Object.keys(options)) {
+      if (key.startsWith('robust')) throw TypeError('Numerical options require the experimental package')
+      if (key !== 'overlay') throw TypeError('Unknown engine option ' + key)
+    }
+  }
+  const overlay = options?.overlay
+  if (overlay !== undefined && overlay !== 'default' && overlay !== 'ng') throw TypeError('Expected overlay "default" or "ng"')
+  if (url === undefined) url = new URL('./target/wasm/jts.wasm', import.meta.url)`)
+    .replace('const { exports } = await load(source, { installImports })',()=>
+      `const { exports: rawExports } = await load(source, { installImports })
+  if (overlay === 'ng') rawExports.__enableOverlayNG()`+arrays.install())
   const source = s.replace('return { read:', () => 'return { jts: ' + render(tree,false) + ', read:')
   if (!native) return runtime + source
   const parts=overlays ? ['bulk','overlay-sources','grid-repair','contact-nodes','small-restore'] : ['bulk']
@@ -456,7 +478,12 @@ writeFileSync(resolve(root,'index.d.ts'), declarations.replace('npm run generate
   /** Round fixed-grid coordinates and crossings using the supplied binary64 grid. Defaults to false. */
   robustGrid?: boolean
 }
-export function init(url?: URL | WebAssembly.Module, options?: EngineOptions)` : standard || upstream ? 'export function init(url?: URL | WebAssembly.Module)' : 'export function init(url?: URL)')
+export function init(url?: URL | WebAssembly.Module, options?: EngineOptions)` : upstream ? `export interface EngineOptions {
+  /** Use JTS OverlayNG for this engine's geometry overlays. Omit to keep JTS defaults. */
+  overlay?: 'default' | 'ng'
+}
+/** Initialize an isolated engine with optional Wasm source and overlay selection. */
+export function init(...args: [options: EngineOptions] | [url?: URL | (WebAssembly.Module & {overlay?: never}), options?: EngineOptions])` : standard ? 'export function init(url?: URL | WebAssembly.Module)' : 'export function init(url?: URL)')
   .replace('export interface Engine {', () => `${native ? classes.definitions + '\n' : ''}declare const jtsClass: unique symbol
 export interface JtsHandle<T extends string> { readonly [jtsClass]: Record<T, true> }
 export interface Engine {
